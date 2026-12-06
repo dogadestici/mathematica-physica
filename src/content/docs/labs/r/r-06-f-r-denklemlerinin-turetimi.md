@@ -1,5 +1,5 @@
 ---
-title: "R.06 — f(R) denklemlerinin türetimi"
+title: "f(R) denklemlerinin türetimi"
 description: "Aşama 3 araştırma laboratuvarı iskeleti; çözülmüş çalışma değildir."
 contentType: lab
 status: skeleton

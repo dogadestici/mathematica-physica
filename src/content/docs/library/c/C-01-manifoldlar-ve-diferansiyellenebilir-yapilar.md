@@ -1,5 +1,5 @@
 ---
-title: "C.01 — Manifoldlar ve diferansiyellenebilir yapılar"
+title: "Manifoldlar ve diferansiyellenebilir yapılar"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

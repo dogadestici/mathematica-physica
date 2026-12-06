@@ -1,5 +1,5 @@
 ---
-title: "K.03 — Kuantum alan teorisinin yapısı"
+title: "Kuantum alan teorisinin yapısı"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

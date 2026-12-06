@@ -1,5 +1,5 @@
 ---
-title: "H.02 — Yüksek eğrilikli kütleçekim ve kuadratik teoriler"
+title: "Yüksek eğrilikli kütleçekim ve kuadratik teoriler"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

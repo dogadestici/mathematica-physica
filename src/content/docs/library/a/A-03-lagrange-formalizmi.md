@@ -1,5 +1,5 @@
 ---
-title: "A.03 — Lagrange formalizmi"
+title: "Lagrange formalizmi"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

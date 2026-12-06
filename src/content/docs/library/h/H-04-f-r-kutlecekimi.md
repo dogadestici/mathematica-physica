@@ -1,5 +1,5 @@
 ---
-title: "H.04 — f(R) kütleçekimi"
+title: "f(R) kütleçekimi"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

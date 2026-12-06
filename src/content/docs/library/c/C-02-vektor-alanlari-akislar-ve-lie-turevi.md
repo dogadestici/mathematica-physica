@@ -1,5 +1,5 @@
 ---
-title: "C.02 — Vektör alanları, akışlar ve Lie türevi"
+title: "Vektör alanları, akışlar ve Lie türevi"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

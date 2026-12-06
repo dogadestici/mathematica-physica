@@ -1,5 +1,5 @@
 ---
-title: "G.04 — Enerji koşulları ve egzotik madde"
+title: "Enerji koşulları ve egzotik madde"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

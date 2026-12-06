@@ -1,5 +1,5 @@
 ---
-title: "H.08 — Massive gravity ve üç boyutlu kütleçekim"
+title: "Massive gravity ve üç boyutlu kütleçekim"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

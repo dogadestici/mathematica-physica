@@ -1,5 +1,5 @@
 ---
-title: "H.09 — Torsiyon, teleparallel ve metrik-afin kütleçekim"
+title: "Torsiyon, teleparallel ve metrik-afin kütleçekim"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

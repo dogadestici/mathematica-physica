@@ -2,6 +2,7 @@
 
 ## 2026-12-06
 
+- Giriş animasyonu için M87* ve Sgr A* gibi belirli nesne referansları bırakıldı. Ana sayfada özgün, sanatsal kara delik sahnesi kullanılacak; SVG/CSS tabanlı temsil bilimsel simülasyon olarak sunulmayacak.
 - Proje `mathematica-physica` adlı ayrı yerel çalışma dizinine kuruldu.
 - Astro 7.4.14, Starlight 0.43.2, `@astrojs/check` 0.9.12 ve TypeScript 6.0.3 sürümleri seçildi. Astro kontrol aracının desteklediği TypeScript sürümü kullanıldı. Sürümler lockfile'a kaydedildi.
 - Ortamda `npm` komutu bulunmadığı için mevcut paket yöneticisi pnpm 11.25.0 kullanıldı.

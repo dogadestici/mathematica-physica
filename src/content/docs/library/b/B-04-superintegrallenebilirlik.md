@@ -1,5 +1,5 @@
 ---
-title: "B.04 — Süperintegrallenebilirlik"
+title: "Süperintegrallenebilirlik"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

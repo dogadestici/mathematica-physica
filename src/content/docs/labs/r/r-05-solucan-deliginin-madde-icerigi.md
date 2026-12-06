@@ -1,5 +1,5 @@
 ---
-title: "R.05 — Solucan deliğinin madde içeriği"
+title: "Solucan deliğinin madde içeriği"
 description: "Aşama 3 araştırma laboratuvarı iskeleti; çözülmüş çalışma değildir."
 contentType: lab
 status: skeleton

@@ -1,5 +1,5 @@
 ---
-title: "F.03 — Killing tensörleri ve gizli simetriler"
+title: "Killing tensörleri ve gizli simetriler"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

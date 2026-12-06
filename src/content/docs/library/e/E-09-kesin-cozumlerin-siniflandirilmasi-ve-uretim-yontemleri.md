@@ -1,5 +1,5 @@
 ---
-title: "E.09 — Kesin çözümlerin sınıflandırılması ve üretim yöntemleri"
+title: "Kesin çözümlerin sınıflandırılması ve üretim yöntemleri"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

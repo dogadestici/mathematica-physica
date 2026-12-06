@@ -1,5 +1,5 @@
 ---
-title: "I.04 — Abbott–Deser ve Abbott–Deser–Tekin yükleri"
+title: "Abbott–Deser ve Abbott–Deser–Tekin yükleri"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

@@ -1,5 +1,5 @@
 ---
-title: "G.06 — Anizotropik kozmoloji ve Bianchi uzayzamanları"
+title: "Anizotropik kozmoloji ve Bianchi uzayzamanları"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

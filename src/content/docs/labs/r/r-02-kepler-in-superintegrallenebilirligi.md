@@ -1,5 +1,5 @@
 ---
-title: "R.02 — Kepler'in süperintegrallenebilirliği"
+title: "Kepler'in süperintegrallenebilirliği"
 description: "Aşama 3 araştırma laboratuvarı iskeleti; çözülmüş çalışma değildir."
 contentType: lab
 status: skeleton

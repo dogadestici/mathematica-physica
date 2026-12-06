@@ -1,5 +1,5 @@
 ---
-title: "A.02 — Varyasyonlar hesabı ve durağan eylem ilkesi (Calculus of Variations)"
+title: "Varyasyonlar hesabı ve durağan eylem ilkesi"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

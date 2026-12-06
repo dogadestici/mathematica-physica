@@ -1,5 +1,5 @@
 ---
-title: "H.01 — Genel göreliliğin sınırları ve alternatif teorilerin doğuşu"
+title: "Genel göreliliğin sınırları ve alternatif teorilerin doğuşu"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

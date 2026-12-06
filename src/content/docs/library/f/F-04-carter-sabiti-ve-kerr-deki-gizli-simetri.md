@@ -1,5 +1,5 @@
 ---
-title: "F.04 — Carter sabiti ve Kerr'deki gizli simetri"
+title: "Carter sabiti ve Kerr'deki gizli simetri"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

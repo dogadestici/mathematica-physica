@@ -1,5 +1,5 @@
 ---
-title: "B.01 — Hamilton–Jacobi teorisi"
+title: "Hamilton–Jacobi teorisi"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

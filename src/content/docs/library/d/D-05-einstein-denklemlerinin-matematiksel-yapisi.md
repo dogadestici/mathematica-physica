@@ -1,5 +1,5 @@
 ---
-title: "D.05 — Einstein denklemlerinin matematiksel yapısı"
+title: "Einstein denklemlerinin matematiksel yapısı"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

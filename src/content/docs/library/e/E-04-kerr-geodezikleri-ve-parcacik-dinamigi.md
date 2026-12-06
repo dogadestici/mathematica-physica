@@ -1,5 +1,5 @@
 ---
-title: "E.04 — Kerr geodezikleri ve parçacık dinamiği"
+title: "Kerr geodezikleri ve parçacık dinamiği"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

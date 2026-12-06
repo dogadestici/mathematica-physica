@@ -1,5 +1,5 @@
 ---
-title: "G.08 — Dinamik, dönen ve modifiye kütleçekimde solucan delikleri"
+title: "Dinamik, dönen ve modifiye kütleçekimde solucan delikleri"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

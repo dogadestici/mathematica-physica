@@ -1,5 +1,5 @@
 ---
-title: "J.02 — Genel görelilikte lineer pertürbasyonlar"
+title: "Genel görelilikte lineer pertürbasyonlar"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

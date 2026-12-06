@@ -1,5 +1,5 @@
 ---
-title: "E.02 — Reissner–Nordström ve Einstein–Maxwell çözümleri"
+title: "Reissner–Nordström ve Einstein–Maxwell çözümleri"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

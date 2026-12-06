@@ -1,5 +1,5 @@
 ---
-title: "C.09 — Lorentz geometrisi ve nedensellik"
+title: "Lorentz geometrisi ve nedensellik"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

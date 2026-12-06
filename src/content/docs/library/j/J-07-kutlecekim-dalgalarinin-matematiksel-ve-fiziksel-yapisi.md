@@ -1,5 +1,5 @@
 ---
-title: "J.07 — Kütleçekim dalgalarının matematiksel ve fiziksel yapısı"
+title: "Kütleçekim dalgalarının matematiksel ve fiziksel yapısı"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

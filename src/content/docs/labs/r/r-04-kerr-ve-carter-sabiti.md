@@ -1,5 +1,5 @@
 ---
-title: "R.04 — Kerr ve Carter sabiti"
+title: "Kerr ve Carter sabiti"
 description: "Aşama 3 araştırma laboratuvarı iskeleti; çözülmüş çalışma değildir."
 contentType: lab
 status: skeleton

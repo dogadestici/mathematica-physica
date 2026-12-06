@@ -1,5 +1,5 @@
 ---
-title: "G.02 — Temel madde modelleri ve durum denklemleri"
+title: "Temel madde modelleri ve durum denklemleri"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

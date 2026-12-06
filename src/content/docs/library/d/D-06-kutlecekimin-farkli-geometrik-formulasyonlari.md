@@ -1,5 +1,5 @@
 ---
-title: "D.06 — Kütleçekimin farklı geometrik formülasyonları"
+title: "Kütleçekimin farklı geometrik formülasyonları"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

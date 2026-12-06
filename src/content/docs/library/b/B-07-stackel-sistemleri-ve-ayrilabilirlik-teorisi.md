@@ -1,5 +1,5 @@
 ---
-title: "B.07 — Stäckel sistemleri ve ayrılabilirlik teorisi"
+title: "Stäckel sistemleri ve ayrılabilirlik teorisi"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

@@ -1,5 +1,5 @@
 ---
-title: "C.03 — Tensörler ve metrik geometrisi"
+title: "Tensörler ve metrik geometrisi"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

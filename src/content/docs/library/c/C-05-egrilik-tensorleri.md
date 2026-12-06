@@ -1,5 +1,5 @@
 ---
-title: "C.05 — Eğrilik tensörleri"
+title: "Eğrilik tensörleri"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

@@ -1,5 +1,5 @@
 ---
-title: "A.01 — Newton'dan Lagrange'a: Mekaniğin dönüşümü"
+title: "Newton'dan Lagrange'a: Mekaniğin dönüşümü"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

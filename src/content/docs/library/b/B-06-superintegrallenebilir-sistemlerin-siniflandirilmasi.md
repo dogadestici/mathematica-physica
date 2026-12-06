@@ -1,5 +1,5 @@
 ---
-title: "B.06 — Süperintegrallenebilir sistemlerin sınıflandırılması"
+title: "Süperintegrallenebilir sistemlerin sınıflandırılması"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

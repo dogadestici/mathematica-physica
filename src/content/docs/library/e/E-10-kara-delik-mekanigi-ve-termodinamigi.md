@@ -1,5 +1,5 @@
 ---
-title: "E.10 — Kara delik mekaniği ve termodinamiği"
+title: "Kara delik mekaniği ve termodinamiği"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

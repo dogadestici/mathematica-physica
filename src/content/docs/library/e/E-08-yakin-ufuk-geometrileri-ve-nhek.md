@@ -1,5 +1,5 @@
 ---
-title: "E.08 — Yakın-ufuk geometrileri ve NHEK"
+title: "Yakın-ufuk geometrileri ve NHEK"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

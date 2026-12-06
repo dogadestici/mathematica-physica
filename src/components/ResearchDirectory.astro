@@ -36,7 +36,7 @@ function personHref(personId: string) {
 }
 
 function renderTopics(topicIds: string[] = []) {
-	return topicIds.map((topicId) => ({ id: topicId, href: topicHref(topicId) }));
+	return topicIds.map((topicId) => ({ id: topicId, title: topicById.get(topicId) ?? topicId, href: topicHref(topicId) }));
 }
 
 function renderReferences(referenceIds: string[] = []) {
@@ -63,7 +63,7 @@ function renderPeople(personIds: string[] = []) {
 						<li><a href={reference.url}>{reference.urlLabel}</a></li>
 						{reference.doi && <li><a href={`https://doi.org/${reference.doi}`}>DOI: {reference.doi}</a></li>}
 						{renderPeople(reference.personIds).map((person) => <li><a href={person.href}>{person.name}</a></li>)}
-						{renderTopics(reference.topicIds).map((topic) => <li><a href={topic.href}>{topic.id} konu sayfası</a></li>)}
+						{renderTopics(reference.topicIds).map((topic) => <li><a href={topic.href}>{topic.title}</a></li>)}
 					</ul>
 					<p class="research-verified">Bibliyografik kayıt gözden geçirme tarihi: {reference.verifiedAt}. Dış kaynağın erişim koşulları sağlayıcısına bağlıdır.</p>
 				</li>
@@ -75,7 +75,7 @@ function renderPeople(personIds: string[] = []) {
 {mode === 'timeline' && (
 	<section class="research-directory" aria-labelledby="timeline-title">
 		<h2 id="timeline-title">Kaynaklı örnek kronoloji</h2>
-		<p>Yalnızca kaynakla desteklenen başlangıç olayları yer alıyor. Kapsam henüz 0.01 konusunun tarih çizelgesinin tamamı değildir.</p>
+		<p>Yalnızca kaynakla desteklenen başlangıç olayları yer alıyor. Bu çizelge matematiksel fizik tarihinin tamamını kapsamıyor.</p>
 		<div class="timeline-filters">
 			<label for="timeline-person-filter">Araştırmacıya göre filtrele</label>
 			<select id="timeline-person-filter">
@@ -85,7 +85,7 @@ function renderPeople(personIds: string[] = []) {
 			<label for="timeline-topic-filter">Konuya göre filtrele</label>
 			<select id="timeline-topic-filter">
 				<option value="all">Tüm konular</option>
-				{timelineTopicIds.map((id) => <option value={id}>{id} — {topicById.get(id) ?? id}</option>)}
+				{timelineTopicIds.map((id) => <option value={id}>{topicById.get(id) ?? id}</option>)}
 			</select>
 			<p id="timeline-filter-status" aria-live="polite"></p>
 		</div>
@@ -97,7 +97,7 @@ function renderPeople(personIds: string[] = []) {
 					<p>{event.description}</p>
 					<ul>
 						{renderPeople(event.personIds).map((person) => <li><a href={person.href}>{person.name}</a></li>)}
-						{renderTopics(event.topicIds).map((topic) => <li><a href={topic.href}>{topic.id} konu sayfası</a></li>)}
+						{renderTopics(event.topicIds).map((topic) => <li><a href={topic.href}>{topic.title}</a></li>)}
 						{renderReferences(event.referenceIds).map((reference) => <li><a href={reference.href}>Kaynak: {reference.title}</a></li>)}
 					</ul>
 				</li>
@@ -116,7 +116,7 @@ function renderPeople(personIds: string[] = []) {
 					<h3>{person.name}</h3>
 					<p>{person.field}</p>
 					<h4>İlgili konular</h4>
-					<ul>{renderTopics(person.topicIds).map((topic) => <li><a href={topic.href}>{topic.id} konu sayfası</a></li>)}</ul>
+					<ul>{renderTopics(person.topicIds).map((topic) => <li><a href={topic.href}>{topic.title}</a></li>)}</ul>
 					<h4>Kaynaklar</h4>
 					<ul>{renderReferences(person.referenceIds).map((reference) => <li><a href={reference.href}>{reference.title}</a></li>)}</ul>
 				</li>
@@ -163,7 +163,7 @@ function renderPeople(personIds: string[] = []) {
 					<p><strong>Arama terimleri:</strong> {concept.aliases.join(' · ')}</p>
 					<p>Tanım ve kaynaklandırma bekliyor.</p>
 					{concept.topicIds.length ? (
-						<ul>{renderTopics(concept.topicIds).map((topic) => <li><a href={topic.href}>{topic.id} konu sayfası</a></li>)}</ul>
+						<ul>{renderTopics(concept.topicIds).map((topic) => <li><a href={topic.href}>{topic.title}</a></li>)}</ul>
 					) : <p>İlgili konu eşleştirmesi bekliyor.</p>}
 					{concept.referenceIds.length > 0 && <ul>{renderReferences(concept.referenceIds).map((reference) => <li><a href={reference.href}>Kaynak: {reference.title}</a></li>)}</ul>}
 				</li>

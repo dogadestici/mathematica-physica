@@ -1,5 +1,5 @@
 ---
-title: "J.05 — Quasinormal modlar ve kara delik spektroskopisi"
+title: "Quasinormal modlar ve kara delik spektroskopisi"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

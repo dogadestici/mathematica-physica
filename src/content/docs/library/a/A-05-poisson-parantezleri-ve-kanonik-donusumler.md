@@ -1,5 +1,5 @@
 ---
-title: "A.05 — Poisson parantezleri ve kanonik dönüşümler"
+title: "Poisson parantezleri ve kanonik dönüşümler"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

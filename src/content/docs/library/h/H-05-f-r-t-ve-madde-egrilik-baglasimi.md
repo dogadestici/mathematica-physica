@@ -1,5 +1,5 @@
 ---
-title: "H.05 — f(R,T) ve madde-eğrilik bağlaşımı"
+title: "f(R,T) ve madde-eğrilik bağlaşımı"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

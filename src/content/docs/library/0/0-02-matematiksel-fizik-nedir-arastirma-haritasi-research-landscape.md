@@ -1,5 +1,5 @@
 ---
-title: "0.02 — Matematiksel fizik nedir? Araştırma haritası (Research Landscape)"
+title: "Matematiksel fizik nedir? Araştırma haritası"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

@@ -4,16 +4,16 @@
 		const root = document.documentElement;
 		const themes = ['white', 'warm', 'cool', 'black', 'matte'];
 		let storedTheme = 'white';
-		let focusEnabled = false;
+		let sidebarClosed = false;
 		try {
 			storedTheme = localStorage.getItem('mathematica-physica-theme') ?? 'white';
-			focusEnabled = localStorage.getItem('mathematica-physica-focus') === 'true';
+			sidebarClosed = localStorage.getItem('mathematica-physica-sidebar-closed') === 'true';
 		} catch {
 			// Keep the white default when browser storage is unavailable.
 		}
 		const theme = themes.includes(storedTheme) ? storedTheme : 'white';
 		root.dataset.readingTheme = theme;
 		root.dataset.theme = theme === 'black' || theme === 'matte' ? 'dark' : 'light';
-		if (focusEnabled) root.dataset.focusMode = 'true';
+		if (sidebarClosed) root.dataset.sidebarClosed = 'true';
 	})();
 </script>

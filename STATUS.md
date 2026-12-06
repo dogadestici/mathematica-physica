@@ -1,5 +1,9 @@
 # Proje durumu
 
+## Aşama 7 — Özgün kara delik girişi
+
+**Durum: Ana sayfaya prototip eklendi; kullanıcı görsel değerlendirmesi bekleniyor.** M87*/Sgr A* referansları kaldırıldı. Giriş, dış varlık veya bağımlılık kullanmadan SVG/CSS ile çizilen özgün bir kara delik sahnesi gösteriyor. Birikim diski, ışık halkası ve az sayıda yıldız hafifçe hareket ediyor; `prefers-reduced-motion` açıkken duruyor. Kütüphaneye giriş/atlama bağlantıları hemen kullanılabiliyor. Görsel sanatsal temsil olarak etiketlendi, fiziksel simülasyon iddiası taşımıyor.
+
 ## Aşama 6 — Özel erişim ve çevrimdışı okuma
 
 **Durum: Kaynak depo private olarak GitHub'a gönderildi; site henüz yayınlanmadı.** `dogadestici/mathematica-physica` private. GitHub Pages ayarları, mevcut hesapta private depodan Pages açmak için planı yükseltmek veya depoyu public yapmak gerektiğini gösteriyor. Depo private kalacak. Kullanıcı public siteyi istiyor; uygun yayın yolunu seçmesi bekleniyor.
@@ -126,3 +130,26 @@ Kişi, kronoloji ve kaynak dizinleri seçilmiş tarihsel bir örnek kümesidir; 
 ## Sonraki aşama
 
 Aşama 6'nın kalan işi özel site yayını için sağlayıcı ve hedef repository'yi netleştirmek, kullanıcının kendi GitHub hesabıyla yetkilendirmek ve yayın sonrası anonim erişim/offline temizleme denetimlerini tamamlamak. Aşama 2 için görsel düzeltmeler kullanıcı değerlendirmesiyle ayrıca ele alınabilir.
+
+## Aşama 8 — 0.03 pilot yazımı
+
+**Durum: Devam ediyor, 6 Aralık 2026.** Kullanıcı 0.03 için `docs/0-03-notasyon-pilot-plani.md` içindeki ayrıntılı planı onayladı. 0.03 kaydı `draft` durumuna geçirildi; okuma rehberi, notasyon ihtiyacı, indisler, Einstein toplamı, serbest/kukla indisler, metrik ve Minkowski örneği yazıldı. Eğrilik, diferansiyel formlar, birimler ve diğer planlı bölümler bekliyor. Carroll §1'deki imza ve toplam kuralı ile karşılaştırma ve iki sayısal örnek için hesap kontrolü ilgili sayfada ayrı kaydedildi; bağımsız kapsamlı bilimsel inceleme henüz yapılmadı.
+
+- `node scripts/validate-curriculum.mjs` — başarılı: 100 konu, 10 laboratuvar ve 5 katalog. Konular için `skeleton`, `draft`, `ready` durumları kabul ediliyor; laboratuvar ve katalog denetimleri değiştirilmedi.
+- `node scripts/validate-stage4.mjs` — başarılı: 100 konu, 10 laboratuvar ve kaynak/katalog ilişkileri.
+- Sayısal çarpım ve Minkowski normu Node ile kontrol edildi: sırasıyla 11 ve −3.
+- `MP_GITHUB_PAGES=1 …/node node_modules/astro/bin/astro.mjs build` — başarılı: 256 sayfa; 0.03 HTML çıktısı üretildi. Gerçek tarayıcı ve Markdown indirme bağlantısı bu oturumda ayrıca denenmedi.
+
+### 0.03 — Tamamlanan not ve kontrol, 6 Aralık 2026
+
+0.03 notu çerçeveler, simetrizasyon, yönelim ve Hodge yıldızı, eğrilik işareti, birim ve boyut analizi, asimptotik gösterim ve araştırmacı kontrolü ile tamamlandı; kullanıcı isteği doğrultusunda içerik durumu `ready` olarak güncellendi. Kaynakça ve kaynak/matematik kontrol kapsamları sayfanın sonunda belirtilmiştir. Carroll §1 ve §3, Andriot Ek A.1 ve CODATA 2022 tablosu ilgili tanım ve değerlerle karşılaştırıldı. Kontroller aynı çalışma oturumunda yapıldı; bağımsız uzman hakemliği yapılmadı.
+
+- `node scripts/validate-curriculum.mjs` ve `node scripts/validate-stage4.mjs` — başarılı.
+- Sayısal örnekler, Hodge işareti ve boyut üsleri Node ile kontrol edildi — başarılı.
+- `MP_GITHUB_PAGES=1 …/node node_modules/astro/bin/astro.mjs build` — başarılı, 256 sayfa. 0.03 çıktısında denklem numaraları, kaynakça ve KaTeX HTML'i bulundu; `katex-error` bulunmadı. Gerçek tarayıcı ve yayın sonrası bağlantı kontrolleri bu aşamada yapılmadı.
+
+## Okuma arayüzü — 6 Aralık 2026
+
+Konu ve laboratuvar başlıklarında görünen kodlar kaldırıldı, rotalar ve kayıt kimlikleri korundu. Sol menü anlamlı grup adlarıyla yeniden düzenlendi; masaüstünde menüyü açıp kapatan düğme, mobilde mevcut menü denetimi kullanılır. Dil seçici geçici olarak gizlendi, İngilizce rotalar silinmedi. Metin seçiminin yanında işaretleme düğmesi açılır; mevcut işaretleme deposu kullanılır. Başlık rengi griye ve metin fontu Palatino ailesine ayarlandı.
+
+Doğrulama: müfredat, aşama 4 ve aşama 5 doğrulayıcıları, 15 aşama 6 testi ve GitHub Pages derlemesi başarılı. Yerel tarayıcıda masaüstü menüsü açılıp kapatıldı, seçimden işaretleme ekleme ve silme denendi; 390 piksel mobil yerleşim görsel kontrol edildi. Fiziksel cihazda dokunmatik seçim ayrıca denenmedi. Değişiklikler canlıya gönderilmedi.

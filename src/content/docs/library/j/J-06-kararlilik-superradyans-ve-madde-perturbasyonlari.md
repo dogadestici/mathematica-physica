@@ -1,5 +1,5 @@
 ---
-title: "J.06 — Kararlılık, süperradyans ve madde pertürbasyonları"
+title: "Kararlılık, süperradyans ve madde pertürbasyonları"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

@@ -1,5 +1,5 @@
 ---
-title: "I.03 — ADM, Bondi ve quasi-local kütle"
+title: "ADM, Bondi ve quasi-local kütle"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

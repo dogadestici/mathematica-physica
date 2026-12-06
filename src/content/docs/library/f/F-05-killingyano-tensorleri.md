@@ -1,5 +1,5 @@
 ---
-title: "F.05 — Killing–Yano tensörleri"
+title: "Killing–Yano tensörleri"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

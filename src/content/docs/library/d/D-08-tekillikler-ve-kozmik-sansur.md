@@ -1,5 +1,5 @@
 ---
-title: "D.08 — Tekillikler ve kozmik sansür"
+title: "Tekillikler ve kozmik sansür"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

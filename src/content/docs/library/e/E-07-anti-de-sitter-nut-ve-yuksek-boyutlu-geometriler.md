@@ -1,5 +1,5 @@
 ---
-title: "E.07 — (Anti-)de Sitter, NUT ve yüksek boyutlu geometriler"
+title: "(Anti-)de Sitter, NUT ve yüksek boyutlu geometriler"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

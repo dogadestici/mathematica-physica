@@ -1,5 +1,5 @@
 ---
-title: "E.06 — Ekstremal ve overspinning uzayzamanlar"
+title: "Ekstremal ve overspinning uzayzamanlar"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

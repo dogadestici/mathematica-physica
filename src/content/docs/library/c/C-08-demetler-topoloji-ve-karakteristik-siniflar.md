@@ -1,5 +1,5 @@
 ---
-title: "C.08 — Demetler, topoloji ve karakteristik sınıflar"
+title: "Demetler, topoloji ve karakteristik sınıflar"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

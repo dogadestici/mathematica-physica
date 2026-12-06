@@ -1,5 +1,5 @@
 ---
-title: "K.05 — Kuantum kütleçekimi ve etkin alan teorileri"
+title: "Kuantum kütleçekimi ve etkin alan teorileri"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

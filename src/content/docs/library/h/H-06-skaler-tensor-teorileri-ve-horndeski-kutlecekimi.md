@@ -1,5 +1,5 @@
 ---
-title: "H.06 — Skaler-tensör teorileri ve Horndeski kütleçekimi"
+title: "Skaler-tensör teorileri ve Horndeski kütleçekimi"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

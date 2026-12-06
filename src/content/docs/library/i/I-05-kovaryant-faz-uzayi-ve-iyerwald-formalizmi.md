@@ -1,5 +1,5 @@
 ---
-title: "I.05 — Kovaryant faz uzayı ve Iyer–Wald formalizmi"
+title: "Kovaryant faz uzayı ve Iyer–Wald formalizmi"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

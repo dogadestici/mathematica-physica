@@ -1,5 +1,5 @@
 ---
-title: "L.05 — Bilimsel yazım, ispat ve yayın"
+title: "Bilimsel yazım, ispat ve yayın"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

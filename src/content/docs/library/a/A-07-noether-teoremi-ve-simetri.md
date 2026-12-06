@@ -1,5 +1,5 @@
 ---
-title: "A.07 — Noether teoremi ve simetri"
+title: "Noether teoremi ve simetri"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

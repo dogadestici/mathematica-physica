@@ -1,5 +1,5 @@
 ---
-title: "R.09 — Kütleçekim yüklerinin hesabı"
+title: "Kütleçekim yüklerinin hesabı"
 description: "Aşama 3 araştırma laboratuvarı iskeleti; çözülmüş çalışma değildir."
 contentType: lab
 status: skeleton

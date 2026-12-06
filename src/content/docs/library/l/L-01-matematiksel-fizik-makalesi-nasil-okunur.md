@@ -1,5 +1,5 @@
 ---
-title: "L.01 — Matematiksel fizik makalesi nasıl okunur?"
+title: "Matematiksel fizik makalesi nasıl okunur?"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

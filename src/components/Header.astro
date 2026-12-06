@@ -1,5 +1,4 @@
 ---
-import LanguageSelect from '@astrojs/starlight/components/LanguageSelect.astro';
 import Search from '@astrojs/starlight/components/Search.astro';
 import SiteTitle from '@astrojs/starlight/components/SiteTitle.astro';
 import SocialIcons from '@astrojs/starlight/components/SocialIcons.astro';
@@ -8,14 +7,13 @@ import FocusToggle from './FocusToggle.astro';
 ---
 
 <div class="site-header">
-	<div class="title-wrapper"><SiteTitle /></div>
+	<div class="title-wrapper"><FocusToggle /><SiteTitle /></div>
 	<div class="search-area">
 		<Search />
 	</div>
 	<div class="right-group">
 		<div class="social-icons"><SocialIcons /></div>
-		<FocusToggle />
-		<div class="desktop-preferences"><ThemeSelect /><LanguageSelect /></div>
+		<div class="desktop-preferences"><ThemeSelect /></div>
 	</div>
 </div>
 
@@ -35,7 +33,7 @@ import FocusToggle from './FocusToggle.astro';
 			gap: var(--sl-nav-gap);
 			height: 100%;
 		}
-		.title-wrapper { min-width: 0; overflow: clip; }
+		.title-wrapper { min-width: 0; display: flex; align-items: center; gap: .75rem; }
 		.search-area { flex: 1; min-width: 0; }
 		.right-group, .desktop-preferences {
 			display: flex;
@@ -50,7 +48,7 @@ import FocusToggle from './FocusToggle.astro';
 		@media (min-width: 50rem) {
 			.site-header {
 				display: grid;
-				grid-template-columns: minmax(12rem, 1fr) minmax(12rem, 2fr) auto;
+				grid-template-columns: minmax(15rem, 1fr) minmax(10rem, 2fr) auto;
 			}
 			.desktop-preferences { display: flex; gap: 0.5rem; }
 			.social-icons { display: flex; }

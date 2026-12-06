@@ -1,5 +1,5 @@
 ---
-title: "H.10 — Bir kütleçekim teorisi nasıl değerlendirilir?"
+title: "Bir kütleçekim teorisi nasıl değerlendirilir?"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

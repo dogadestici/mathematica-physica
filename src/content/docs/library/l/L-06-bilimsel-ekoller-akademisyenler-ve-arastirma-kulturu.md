@@ -1,5 +1,5 @@
 ---
-title: "L.06 — Bilimsel ekoller, akademisyenler ve araştırma kültürü"
+title: "Bilimsel ekoller, akademisyenler ve araştırma kültürü"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

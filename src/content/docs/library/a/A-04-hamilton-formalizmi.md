@@ -1,5 +1,5 @@
 ---
-title: "A.04 — Hamilton formalizmi"
+title: "Hamilton formalizmi"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

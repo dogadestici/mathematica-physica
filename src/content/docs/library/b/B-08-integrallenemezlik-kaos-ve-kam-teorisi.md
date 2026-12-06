@@ -1,5 +1,5 @@
 ---
-title: "B.08 — İntegrallenemezlik, kaos ve KAM teorisi"
+title: "İntegrallenemezlik, kaos ve KAM teorisi"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

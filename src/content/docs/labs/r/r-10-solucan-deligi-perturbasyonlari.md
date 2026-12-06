@@ -1,5 +1,5 @@
 ---
-title: "R.10 — Solucan deliği pertürbasyonları"
+title: "Solucan deliği pertürbasyonları"
 description: "Aşama 3 araştırma laboratuvarı iskeleti; çözülmüş çalışma değildir."
 contentType: lab
 status: skeleton

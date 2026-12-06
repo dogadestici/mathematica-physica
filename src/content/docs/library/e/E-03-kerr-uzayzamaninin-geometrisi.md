@@ -1,5 +1,5 @@
 ---
-title: "E.03 — Kerr uzayzamanının geometrisi"
+title: "Kerr uzayzamanının geometrisi"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

@@ -1,5 +1,5 @@
 ---
-title: "C.06 — Diferansiyel formlar ve Cartan formalizmi"
+title: "Diferansiyel formlar ve Cartan formalizmi"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

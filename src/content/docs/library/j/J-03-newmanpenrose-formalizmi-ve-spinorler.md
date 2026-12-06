@@ -1,5 +1,5 @@
 ---
-title: "J.03 — Newman–Penrose formalizmi ve spinörler"
+title: "Newman–Penrose formalizmi ve spinörler"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

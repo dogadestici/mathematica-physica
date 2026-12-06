@@ -1,5 +1,5 @@
 ---
-title: "L.02 — Literatür taraması ve araştırma problemi belirleme"
+title: "Literatür taraması ve araştırma problemi belirleme"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

@@ -1,5 +1,5 @@
 ---
-title: "K.06 — Holografi, AdS/CFT ve Kerr/CFT"
+title: "Holografi, AdS/CFT ve Kerr/CFT"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

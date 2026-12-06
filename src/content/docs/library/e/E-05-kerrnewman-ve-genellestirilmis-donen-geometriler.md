@@ -1,5 +1,5 @@
 ---
-title: "E.05 — Kerr–Newman ve genelleştirilmiş dönen geometriler"
+title: "Kerr–Newman ve genelleştirilmiş dönen geometriler"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

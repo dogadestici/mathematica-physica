@@ -1,5 +1,5 @@
 ---
-title: "F.09 — Bir uzayzamanın gizli simetrileri nasıl araştırılır?"
+title: "Bir uzayzamanın gizli simetrileri nasıl araştırılır?"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

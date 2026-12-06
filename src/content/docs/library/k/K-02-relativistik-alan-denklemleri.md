@@ -1,5 +1,5 @@
 ---
-title: "K.02 — Relativistik alan denklemleri"
+title: "Relativistik alan denklemleri"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

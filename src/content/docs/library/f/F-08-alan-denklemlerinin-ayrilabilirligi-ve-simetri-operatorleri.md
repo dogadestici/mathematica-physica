@@ -1,5 +1,5 @@
 ---
-title: "F.08 — Alan denklemlerinin ayrılabilirliği ve simetri operatörleri"
+title: "Alan denklemlerinin ayrılabilirliği ve simetri operatörleri"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

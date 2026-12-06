@@ -1,5 +1,5 @@
 ---
-title: "B.03 — Liouville–Arnold teoremi"
+title: "Liouville–Arnold teoremi"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

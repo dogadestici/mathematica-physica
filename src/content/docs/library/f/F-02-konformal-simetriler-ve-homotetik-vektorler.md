@@ -1,5 +1,5 @@
 ---
-title: "F.02 — Konformal simetriler ve homotetik vektörler"
+title: "Konformal simetriler ve homotetik vektörler"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

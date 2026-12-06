@@ -1,5 +1,5 @@
 ---
-title: "R.08 — Geodezik integrallenebilirliğin bozulması"
+title: "Geodezik integrallenebilirliğin bozulması"
 description: "Aşama 3 araştırma laboratuvarı iskeleti; çözülmüş çalışma değildir."
 contentType: lab
 status: skeleton

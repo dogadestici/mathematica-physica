@@ -1,5 +1,5 @@
 ---
-title: "I.01 — Kütleçekimde enerjinin tanımlanması problemi"
+title: "Kütleçekimde enerjinin tanımlanması problemi"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

@@ -1,5 +1,5 @@
 ---
-title: "R.07 — Metrikte gizli simetri arama"
+title: "Metrikte gizli simetri arama"
 description: "Aşama 3 araştırma laboratuvarı iskeleti; çözülmüş çalışma değildir."
 contentType: lab
 status: skeleton

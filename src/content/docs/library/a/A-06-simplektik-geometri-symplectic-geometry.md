@@ -1,5 +1,5 @@
 ---
-title: "A.06 — Simplektik geometri (Symplectic Geometry)"
+title: "Simplektik geometri"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

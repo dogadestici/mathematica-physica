@@ -1,5 +1,5 @@
 ---
-title: "C.07 — Lie grupları ve Lie cebirleri"
+title: "Lie grupları ve Lie cebirleri"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

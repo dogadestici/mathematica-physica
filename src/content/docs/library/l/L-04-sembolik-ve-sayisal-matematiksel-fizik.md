@@ -1,5 +1,5 @@
 ---
-title: "L.04 — Sembolik ve sayısal matematiksel fizik"
+title: "Sembolik ve sayısal matematiksel fizik"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

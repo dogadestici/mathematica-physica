@@ -1,5 +1,5 @@
 ---
-title: "D.03 — Einstein–Hilbert eylemi ve alan denklemleri"
+title: "Einstein–Hilbert eylemi ve alan denklemleri"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

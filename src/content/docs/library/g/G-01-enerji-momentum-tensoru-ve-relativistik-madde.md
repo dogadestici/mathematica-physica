@@ -1,5 +1,5 @@
 ---
-title: "G.01 — Enerji-momentum tensörü ve relativistik madde"
+title: "Enerji-momentum tensörü ve relativistik madde"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

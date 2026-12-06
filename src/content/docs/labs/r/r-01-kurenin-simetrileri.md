@@ -1,5 +1,5 @@
 ---
-title: "R.01 — Kürenin simetrileri"
+title: "Kürenin simetrileri"
 description: "Aşama 3 araştırma laboratuvarı iskeleti; çözülmüş çalışma değildir."
 contentType: lab
 status: skeleton

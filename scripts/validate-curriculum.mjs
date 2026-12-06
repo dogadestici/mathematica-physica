@@ -86,7 +86,7 @@ for (const { file, source } of topics) {
 	if (!Object.hasOwn(expectedGroups, groupCode)) failures.push(`${file}: invalid groupCode ${groupCode}`);
 	else groupCounts[groupCode]++;
 	if (topicId && topicId.split('.')[0] !== groupCode) failures.push(`${file}: ${topicId} does not belong to group ${groupCode}`);
-	if (frontmatter(source, 'status') !== 'skeleton') failures.push(`${file}: topic must remain status=skeleton`);
+	if (!['skeleton', 'draft', 'ready'].includes(frontmatter(source, 'status'))) failures.push(`${file}: invalid topic status`);
 	if (!frontmatter(source, 'scope')?.startsWith('|')) failures.push(`${file}: planned scope is missing`);
 	if (!frontmatter(source, 'outline')) failures.push(`${file}: outline is missing`);
 	for (const field of ['prerequisites', 'relatedTopics']) {

@@ -498,7 +498,10 @@ async function renderPageTools(root: HTMLElement): Promise<void> {
 			await renderPageHighlights(root, recordId, recordType);
 		}, 'reading-button reading-highlight-action');
 		highlightButton.disabled = true;
-		toolbar.append(highlightButton);
+		const selectionAction = makeButton(c.highlightSelection, () => highlightButton.click(), 'reading-button reading-selection-action');
+		selectionAction.hidden = true;
+		selectionAction.addEventListener('pointerdown', (event) => event.preventDefault());
+		document.body.append(selectionAction);
 		root.append(toolbar);
 		const pageNote = element('div', undefined, 'reading-note-panel');
 		pageNote.hidden = true;
@@ -511,11 +514,17 @@ async function renderPageTools(root: HTMLElement): Promise<void> {
 		root.append(message);
 		const updateSelectionButton = () => {
 			const selection = window.getSelection();
-			const hasSelection = Boolean(selection && !selection.isCollapsed && selection.toString().trim() && article().contains(selection.anchorNode));
+			const hasSelection = Boolean(selection && selection.rangeCount && !selection.isCollapsed && selection.toString().trim() && article().contains(selection.anchorNode) && article().contains(selection.focusNode));
 			highlightButton.disabled = !hasSelection;
+			selectionAction.hidden = !hasSelection;
+			if (hasSelection && selection) {
+				const rect = selection.getRangeAt(0).getBoundingClientRect();
+				selectionAction.style.left = `${Math.max(8, Math.min(window.innerWidth - selectionAction.offsetWidth - 8, rect.left + rect.width / 2 - selectionAction.offsetWidth / 2))}px`;
+				selectionAction.style.top = `${Math.max(8, rect.top - selectionAction.offsetHeight - 8)}px`;
+			}
 		};
 		document.addEventListener('selectionchange', updateSelectionButton);
-		root.addEventListener('astro:before-swap', () => document.removeEventListener('selectionchange', updateSelectionButton), { once: true });
+		document.addEventListener('astro:before-swap', () => { document.removeEventListener('selectionchange', updateSelectionButton); selectionAction.remove(); }, { once: true });
 		await renderPageHighlights(root, recordId, recordType);
 	}
 
@@ -600,8 +609,7 @@ function recordLink(record: Pick<HistoryRecord, 'route' | 'headingId'>, label: s
 }
 
 function displayTitle(record: { recordId: string; title: string }): string {
-	const prefix = `${record.recordId} — `;
-	return record.title.startsWith(prefix) ? record.title : `${prefix}${record.title}`;
+	return record.title.replace(/^(?:[A-Z0-9]+\.\d{2}|[A-Z]\d+)\s*[—–-]\s*/i, '').trim();
 }
 
 function renderEmpty(parent: HTMLElement, text: string): void { parent.append(element('p', text, 'reading-empty')); }
@@ -749,7 +757,9 @@ async function renderWorkspaceContent(root: HTMLElement): Promise<void> {
 		const list = element('ul', undefined, 'reading-record-list');
 		for (const record of progress) {
 			const item = element('li');
-			item.append(element('span', `${record.recordId} · ${record.status === 'completed' ? c.completed : record.status === 'reading' ? c.reading : c.unread}`));
+			const titledRecord = records.find((item) => item.recordId === record.recordId && 'title' in item);
+			const title = titledRecord && 'title' in titledRecord ? displayTitle(titledRecord) : (locale() === 'tr' ? 'Başlığı bulunamayan kayıt' : 'Untitled record');
+			item.append(element('span', `${title} · ${record.status === 'completed' ? c.completed : record.status === 'reading' ? c.reading : c.unread}`));
 			list.append(item);
 		}
 		progressSection.append(list);
@@ -761,7 +771,7 @@ async function renderWorkspaceContent(root: HTMLElement): Promise<void> {
 		const list = element('ul', undefined, 'reading-record-list');
 		for (const record of bookmarks) {
 			const item = element('li');
-			item.append(recordLink(record, record.headingText ? `${record.recordId} — ${record.headingText}` : displayTitle(record)));
+			item.append(recordLink(record, record.headingText ? `${displayTitle(record)} — ${record.headingText}` : displayTitle(record)));
 			item.append(makeButton(c.remove, async () => { await deleteRecord(record.key); await renderWorkspaceContent(root); }));
 			list.append(item);
 		}
@@ -773,7 +783,7 @@ async function renderWorkspaceContent(root: HTMLElement): Promise<void> {
 	if (notes.length) {
 		for (const record of notes) {
 			const item = element('article', undefined, 'reading-record');
-			item.append(recordLink(record, record.headingText ? `${record.recordId} — ${record.headingText}` : displayTitle(record)));
+			item.append(recordLink(record, record.headingText ? `${displayTitle(record)} — ${record.headingText}` : displayTitle(record)));
 			const textarea = element('textarea', undefined, 'reading-textarea');
 			textarea.value = record.text;
 			textarea.rows = 4;
@@ -791,7 +801,7 @@ async function renderWorkspaceContent(root: HTMLElement): Promise<void> {
 	if (highlights.length) {
 		for (const record of highlights) {
 			const item = element('article', undefined, 'reading-record');
-			item.append(recordLink(record, record.headingText ? `${record.recordId} — ${record.headingText}` : displayTitle(record)));
+			item.append(recordLink(record, record.headingText ? `${displayTitle(record)} — ${record.headingText}` : displayTitle(record)));
 			item.append(element('blockquote', `“${record.quote}”`));
 			if (record.linkStatus === 'stale') item.append(element('p', c.stale, 'reading-match-stale'));
 			const textarea = element('textarea', undefined, 'reading-textarea');

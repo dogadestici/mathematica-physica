@@ -1,5 +1,5 @@
 ---
-title: "G.05 — Kozmolojinin matematiksel temelleri"
+title: "Kozmolojinin matematiksel temelleri"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

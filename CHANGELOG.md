@@ -2,6 +2,7 @@
 
 ## 2026-12-06
 
+- Aşama 7 prototipi: splash düzeninde, SVG/CSS ile çizilmiş özgün kara delik giriş sahnesi; atlanabilir gezinme, reduced-motion desteği ve sanatsal temsil notu eklendi.
 - Aşama 6: Worker düzeyinde fail-closed Cloudflare Access kapısı ve kullanıcı seçimine bağlı çevrimdışı konu/laboratuvar sayfası cache'i eklendi; canlı hesap bağlantısı henüz yapılmadı.
 - Astro + Starlight yerel iskeleti oluşturuldu.
 - Markdown/MDX ve KaTeX gösterim hattı eklendi.

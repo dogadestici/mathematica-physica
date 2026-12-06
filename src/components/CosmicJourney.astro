@@ -1,0 +1,61 @@
+---
+interface Props { scene: 'universe' | 'classroom' }
+const { scene } = Astro.props;
+const base = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/`;
+---
+
+{scene === 'universe' ? (
+	<section class="journey journey--universe" aria-labelledby="journey-title">
+		<div class="cosmos" aria-hidden="true"><div class="nebula nebula-one"></div><div class="nebula nebula-two"></div><div class="stars"></div></div>
+		<div class="universe-copy">
+			<p class="overline">MATHEMATICA PHYSICA</p>
+			<h1 id="journey-title">Evrene biraz<br /><em>daha yakından.</em></h1>
+			<p>Uzayın derinliklerinden düşüncenin izine uzanan bir yolculuk.</p>
+			<a href="#journey-end">Yolculuğu atla <span aria-hidden="true">↗</span></a>
+		</div>
+		<div class="scroll-cue" aria-hidden="true"><span>AŞAĞI KAYDIR</span><i></i></div>
+	</section>
+) : (
+	<section class="journey journey--classroom" id="journey-end" aria-labelledby="classroom-title">
+		<div class="classroom-art" aria-hidden="true">
+			<div class="blackboard"><span>R<sub>μν</sub> − ½Rg<sub>μν</sub> = 8πT<sub>μν</sub></span><span>∇ · E = ρ / ε₀</span><span>∫ e<sup>−x²</sup> dx = √π</span><span>ds² = g<sub>μν</sub> dx<sup>μ</sup>dx<sup>ν</sup></span></div>
+			<svg class="einstein" viewBox="0 0 300 540" role="presentation"><defs><linearGradient id="coat" x2="1" y2="1"><stop stop-color="#64645c"/><stop offset="1" stop-color="#202420"/></linearGradient></defs><path d="M36 540 Q42 383 84 338 Q113 315 119 290 L182 287 Q190 316 218 334 Q262 369 276 540Z" fill="url(#coat)"/><path d="M118 292 Q151 321 182 289 L190 341 151 399 110 341Z" fill="#b4aea0"/><path d="M134 325 L151 347 168 325 159 383 151 400 143 383Z" fill="#343b3b"/><path d="M98 155 Q94 78 151 69 Q211 76 203 158 L198 219 Q187 276 151 286 Q114 275 104 220Z" fill="#b5aea0"/><path d="M99 182 Q83 158 88 136 L75 118 95 120 83 100 102 103 92 81 114 86 112 63 129 75 138 52 151 68 166 51 173 72 193 61 193 83 215 75 206 97 229 94 212 112 229 120 211 135 211 160 201 174 196 128 Q172 115 151 124 Q128 115 105 130Z" fill="#ddd8ca"/><path d="M111 182 Q127 174 139 182 M164 182 Q177 174 191 182" fill="none" stroke="#514d48" stroke-width="5" stroke-linecap="round"/><path d="M119 230 Q135 219 150 226 Q165 219 181 230 Q169 242 151 234 Q132 242 119 230Z" fill="#eee8da"/><path d="M135 253 Q150 260 166 253" fill="none" stroke="#70675f" stroke-width="3"/></svg>
+		</div>
+		<div class="classroom-copy"><p class="overline">MERAKTAN ANLAYIŞA</p><h2 id="classroom-title">Evreni anlamanın<br /><em>bir yolu var.</em></h2><p>Sorularla başlayıp denklemlerle derinleşen bir keşif. Matematiksel fiziğin dünyasına hoş geldin.</p><a class="journey-button" href={`${base}library/`}>Kütüphaneye gir <span aria-hidden="true">↗</span></a></div>
+	</section>
+)}
+
+<style>
+	:global(body:has(.flight) main > .content-panel:has(.journey)) { padding: 0; }
+	:global(body:has(.flight) main > .content-panel:first-child:not(:has(.flight))) { display: none; }
+	:global(body:has(.flight) .content-panel:has(.journey) > .sl-container) { max-width: none; padding: 0; }
+	:global(body:has(.flight) .sl-markdown-content > *) { margin-top: 0; }
+	:global(body:has(.flight) main footer) { display: none; }
+	.journey { position: relative; isolation: isolate; overflow: hidden; color: #f5f2ed; background: #050810; font-family: var(--sl-font); }
+	.journey--universe { min-height: 100svh; display: flex; align-items: center; padding: 7rem clamp(1.5rem, 9vw, 9rem); }
+	.cosmos, .nebula, .stars { position: absolute; inset: 0; pointer-events: none; }
+	.cosmos { z-index: -1; background: radial-gradient(ellipse at 75% 38%, #18223d 0%, #090d1c 42%, #03050b 80%); }
+	.nebula { inset: -25%; filter: blur(45px); opacity: .8; }
+	.nebula-one { background: radial-gradient(ellipse at 74% 43%, #d4a6a035 0%, #714d8c35 14%, #304c8d32 28%, transparent 48%); transform: rotate(-22deg); }
+	.nebula-two { background: radial-gradient(ellipse at 63% 55%, #d2946830, #5c466b1a 23%, transparent 45%); }
+	.stars { opacity: .8; background-image: radial-gradient(1px 1px at 12% 25%, #fff 90%, transparent), radial-gradient(1px 1px at 70% 32%, #fff 90%, transparent), radial-gradient(1.5px 1.5px at 37% 78%, #c5d9ff 90%, transparent), radial-gradient(1px 1px at 88% 68%, #f4d5b8 90%, transparent); background-size: 183px 187px, 251px 223px, 337px 291px, 431px 379px; }
+	.universe-copy, .classroom-copy { position: relative; max-width: 47rem; }
+	.overline { margin: 0 0 1.7rem; font: 600 .7rem/1.4 system-ui, sans-serif; letter-spacing: .24em; color: #d6c0af; }
+	.universe-copy h1, .classroom-copy h2 { margin: 0; color: #f6f2ed; font: 400 clamp(3.1rem, 7.8vw, 7.5rem)/.98 Georgia, serif; letter-spacing: -.06em; }
+	.universe-copy em, .classroom-copy em { color: #dbc6b5; font-weight: 400; }
+	.universe-copy > p:not(.overline), .classroom-copy > p:not(.overline) { max-width: 29rem; margin: 2rem 0; color: #d8d8dd; font: 400 clamp(1rem, 1.5vw, 1.25rem)/1.65 Georgia, serif; }
+	.universe-copy a { color: #e3e2df; font-size: .78rem; text-underline-offset: .3em; }
+	.scroll-cue { position: absolute; bottom: 2.5rem; left: 50%; display: grid; justify-items: center; gap: .7rem; transform: translateX(-50%); color: #e7d9ca; font: 600 .58rem system-ui, sans-serif; letter-spacing: .2em; white-space: nowrap; }
+	.scroll-cue i { width: 1px; height: 2.5rem; background: linear-gradient(#e8d4bb, transparent); }
+	.journey--classroom { min-height: 100svh; display: flex; align-items: center; padding: 8rem clamp(1.5rem, 9vw, 9rem); background: #0e1616; }
+	.classroom-art { position: absolute; inset: 0; z-index: -1; overflow: hidden; background: radial-gradient(ellipse at 70% 28%, #394437 0%, #1b2b26 32%, #0b1111 78%); }
+	.classroom-art::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, #080d0deb 0%, #0b1212d9 35%, #10181745 75%); }
+	.blackboard { position: absolute; inset: 7% 5% 10% 28%; border: 12px solid #302f27; box-shadow: 0 0 0 2px #72654b, inset 0 0 80px #0008; color: #dce2ce9c; font: italic clamp(1rem, 3vw, 2.6rem) Georgia, serif; transform: perspective(900px) rotateY(-5deg); }
+	.blackboard span { position: absolute; white-space: nowrap; } .blackboard span:nth-child(1){top:15%;left:10%}.blackboard span:nth-child(2){top:38%;left:39%;font-size:.65em}.blackboard span:nth-child(3){top:63%;left:12%;font-size:.75em}.blackboard span:nth-child(4){top:77%;left:51%;font-size:.6em}
+	.einstein { position: absolute; right: 7%; bottom: -3%; height: 75%; filter: drop-shadow(0 0 35px #0008); }
+	.classroom-copy { padding-block: 2rem; } .classroom-copy h2 { font-size: clamp(3rem, 6.4vw, 6.25rem); }
+	.journey-button { display: inline-flex; gap: 2rem; padding: 1rem 1.3rem; border: 1px solid #e3d4c2; border-radius: 100px; background: #e9dccb; color: #131915; text-decoration: none; font-size: .87rem; font-weight: 650; transition: transform .2s; }
+	.journey-button:hover { transform: translateY(-3px); } .journey a:focus-visible { outline: 3px solid #fff; outline-offset: 5px; }
+	@supports (animation-timeline: view()) { @media (prefers-reduced-motion: no-preference) { .cosmos, .classroom-art { animation: drift linear both; animation-timeline: view(); animation-range: entry 0% exit 100%; } @keyframes drift { from { transform: scale(1.04) translateY(-2%); } to { transform: scale(1.18) translateY(2%); } } } }
+	@media (max-width: 44rem) { .journey--universe { min-height: 100svh; align-items: center; } .universe-copy h1 { font-size: clamp(3rem, 13vw, 5rem); } .journey--classroom { min-height: 100svh; align-items: flex-end; padding-bottom: 5rem; } .classroom-art::after { background: linear-gradient(0deg, #080d0df7 0%, #080d0db5 52%, #080d0d33 100%); } .blackboard { inset: 6% -25% 35% 3%; } .einstein { right: -5%; height: 48%; bottom: 38%; opacity: .8; } .classroom-copy h2 { font-size: clamp(2.8rem, 11vw, 4.5rem); } }
+</style>

@@ -1,5 +1,5 @@
 ---
-title: "D.02 — Klasik alan teorisi"
+title: "Klasik alan teorisi"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

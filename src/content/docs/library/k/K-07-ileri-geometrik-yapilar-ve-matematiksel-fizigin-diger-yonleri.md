@@ -1,5 +1,5 @@
 ---
-title: "K.07 — İleri geometrik yapılar ve matematiksel fiziğin diğer yönleri"
+title: "İleri geometrik yapılar ve matematiksel fiziğin diğer yönleri"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

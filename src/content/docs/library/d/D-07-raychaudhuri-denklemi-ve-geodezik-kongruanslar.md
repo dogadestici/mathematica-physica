@@ -1,5 +1,5 @@
 ---
-title: "D.07 — Raychaudhuri denklemi ve geodezik kongrüanslar"
+title: "Raychaudhuri denklemi ve geodezik kongrüanslar"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

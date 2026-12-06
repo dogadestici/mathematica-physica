@@ -1,5 +1,5 @@
 ---
-title: "G.03 — İzotropi, anizotropi ve homojenlik"
+title: "İzotropi, anizotropi ve homojenlik"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

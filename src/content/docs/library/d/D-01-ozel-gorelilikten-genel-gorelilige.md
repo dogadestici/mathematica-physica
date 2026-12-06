@@ -1,5 +1,5 @@
 ---
-title: "D.01 — Özel görelilikten genel göreliliğe"
+title: "Özel görelilikten genel göreliliğe"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

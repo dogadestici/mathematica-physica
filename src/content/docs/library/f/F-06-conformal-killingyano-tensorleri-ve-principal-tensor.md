@@ -1,5 +1,5 @@
 ---
-title: "F.06 — Conformal Killing–Yano tensörleri ve principal tensor"
+title: "Conformal Killing–Yano tensörleri ve principal tensor"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

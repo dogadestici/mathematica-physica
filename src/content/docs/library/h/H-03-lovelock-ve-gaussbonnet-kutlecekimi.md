@@ -1,5 +1,5 @@
 ---
-title: "H.03 — Lovelock ve Gauss–Bonnet kütleçekimi"
+title: "Lovelock ve Gauss–Bonnet kütleçekimi"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

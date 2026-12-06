@@ -1,5 +1,5 @@
 ---
-title: "R.03 — Schwarzschild geometrisinin analizi"
+title: "Schwarzschild geometrisinin analizi"
 description: "Aşama 3 araştırma laboratuvarı iskeleti; çözülmüş çalışma değildir."
 contentType: lab
 status: skeleton

@@ -1,5 +1,5 @@
 ---
-title: "B.05 — Kepler problemi, Runge–Lenz vektörü ve gizli simetriler"
+title: "Kepler problemi, Runge–Lenz vektörü ve gizli simetriler"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

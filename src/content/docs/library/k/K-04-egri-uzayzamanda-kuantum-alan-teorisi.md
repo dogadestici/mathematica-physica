@@ -1,5 +1,5 @@
 ---
-title: "K.04 — Eğri uzayzamanda kuantum alan teorisi"
+title: "Eğri uzayzamanda kuantum alan teorisi"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

@@ -1,17 +1,10 @@
 ---
 title: Mathematica Physica
 description: Matematiksel fizik için akademik çalışma kütüphanesi.
+template: splash
+tableOfContents: false
 ---
 
-import { interfaceText } from '../../data/i18n.ts';
+import UniverseFlight from '../../components/UniverseFlight.astro';
 
-<div class="home-intro">
-	<p class="home-eyebrow">{interfaceText.tr.homeEyebrow}</p>
-	<h1>Mathematica Physica</h1>
-	<p class="home-lead">{interfaceText.tr.homeLead}</p>
-	<div class="home-actions">
-		<a class="primary-action" href="/library/">{interfaceText.tr.enterLibrary}</a>
-		<a href="/library/#groups">{interfaceText.tr.skipIntro}</a>
-	</div>
-	<p class="home-support-link"><a href="/research/">Kaynaklar, tarihçe ve kavram bağlantıları</a> · <a href="/workspace/">Kişisel çalışma alanı</a></p>
-</div>
+<UniverseFlight />

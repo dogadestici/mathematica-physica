@@ -1,5 +1,5 @@
 ---
-title: "F.01 — Killing vektörleri"
+title: "Killing vektörleri"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

@@ -1,5 +1,5 @@
 ---
-title: "B.02 — İntegrallenebilirlik nedir?"
+title: "İntegrallenebilirlik nedir?"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

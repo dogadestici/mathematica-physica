@@ -1,5 +1,5 @@
 ---
-title: "0.01 — Matematiksel fiziğin doğuşu ve tarihi (History of Mathematical Physics)"
+title: "Matematiksel fiziğin doğuşu ve tarihi"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

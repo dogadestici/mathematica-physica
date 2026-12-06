@@ -1,5 +1,5 @@
 ---
-title: "B.09 — Modern integrallenebilirlik yöntemleri"
+title: "Modern integrallenebilirlik yöntemleri"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

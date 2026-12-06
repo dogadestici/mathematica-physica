@@ -68,8 +68,8 @@ Merkezde matematiksel yapı, geometri, simetri, korunum, integrallenebilirlik ve
 | Temalar | Doğal beyaz, sıcak, soğuk, tam siyah, mat karanlık |
 | Özellikler | Arama, okuma ilerlemesi, yer imleri, kişisel notlar, geçmiş, Markdown indirme, kavram bağlantıları, kaynak kütüphanesi, metin işaretleme, bilim tarihi kronolojisi, akademisyenler/ekoller, çevrimdışı okuma |
 | Giriş hikâyesi | Ölçekler arası yolculuk (zoom). Evren, galaksiler, yıldızlar, bulutsular, kara delikler ve geometri |
-| Kara delik referansı | Hem M87* hem Sagittarius A* |
-| Giriş estetiği | Gri ve siyah ağırlıklı sisli, etkileyici, ışıltılı görüntüler. Renkli bulutsular olabilir. Turuncu EHT görüntüsünü birebir tasarım olarak kopyalama |
+| Kara delik görseli | M87* veya Sagittarius A* referansı olmadan, özgün ve etkileyici sanatsal kara delik sahnesi |
+| Giriş estetiği | Gri-siyah uzay, parlak merceklenme halkası ve birikim diski; gözlemsel veri veya fiziksel simülasyon iddiası yok |
 | Akademik müfredat | 100 ana konu, 10 araştırma laboratuvarı, genişletilebilir kataloglar ve ekler kabul edildi |
 | Üretim yaklaşımı | Önce site altyapısı, sonra konu ve alt başlık iskeletleri, ardından içerikler tek tek |
 
@@ -737,33 +737,22 @@ Tanım/teorem/ispat etiketleri metin başlığı veya ince tipografik vurgu olab
 
 Yazdırma için temel CSS önerilir, ancak otomatik PDF üretimi bu seçimde zorunlu değildir. Kişisel veriler için export/import, cihaz değişimi ve yedekleme temel gereksinimdir. Arayüz kişisel notları üçüncü taraf servise otomatik göndermez.
 
-## 11. Giriş animasyonu — astronomik yolculuk
+## 11. Giriş animasyonu — özgün kara delik sahnesi
 
 ### 11.1. Konsept ve hikâye
 
 Kullanıcı "zoom / ölçekler arası yolculuk" seçti. Kara deliğe tek yönlü yaklaşmakla sınırlı değil. Uzak evrenden galaksi kümelerine, yıldızlara, bulutsulara, galaktik merkeze ve kara delik çevresine hareket eden bir kamera. Gerekirse sahne yeniden açılarak yıldızlara ve daha geniş evrene döner. Sonunda geometri, simetri, korunum ve integrallenebilirliğe sade bir geçiş ve kütüphane bağlantısı. Girişin kesin storyboard'u ve hareket süresi henüz seçilmedi. İlk prototipte aşağıdaki sıra önerilir:
 
-1. Koyu siyah uzay ve gri sis. Az sayıda parlak yıldız. Tipografik "Mathematica Physica".
-2. Kamera derin uzayda ilerler, uzak galaksiler ve renkli olabilen bulutsular görünür. Ölçek değişimi hissi.
-3. Gri-siyah, sinematik ve merceklenme etkili kara delik sahnesi. Parlayan halka ve parçacıklar. M87* ile Sgr A* gerçek astronomik referanslar, fakat EHT turuncu renkleri zorunlu tasarım değildir.
-4. Kamera kara delik çevresinden uzaklaşıp yıldız alanı veya renkli bulutsuya geçer. Gerçek bir fiziksel gözlemcinin olay ufkunu geçip dışarı çıktığı iddia edilmez.
-5. Matematiksel geometriye geçiş: az sayıda çizgi veya bir denklem, isteğe bağlı. "Kütüphaneye gir / Enter library". Animasyon her zaman atlanabilir.
+1. Koyu uzay, seyrek yıldızlar ve özgün sanatsal bir kara delik sahnesi.
+2. Parlak, renk geçişli birikim diski; merkezde koyu olay ufku; çevresinde ışık halkası/merceklenme ve az sayıda parçacık.
+3. Sahne dekoratif bir giriş görselidir. M87*, Sgr A* veya başka bir gerçek nesneye ait veri olarak sunulmaz; fiziksel ışın izleme simülasyonu olduğu iddia edilmez.
+4. Başlık, kısa açıklama ve "Kütüphaneye gir / Enter library" ile doğrudan konu gruplarına atlayan bağlantı aynı ekranda görünür. Animasyon gezinmeyi geciktirmez.
 
 Gri ve siyah sis, parlaklık ve derinlik girişin ana duygusudur. Renkli bulutsular kontrast sağlayabilir, girişin tamamını parlak turuncuya boyama. Göz yoran hızlı flaşlar, ses, sürekli hareket veya zorunlu animasyon yok. Giriş kütüphanenin normal arayüzündeki metin ve sayfa tasarımını belirlemez.
 
-### 11.2. Gerçek veri, fiziksel model ve görsel yorum ayrımı
+### 11.2. Temsil sınırı
 
-M87* ve Sagittarius A* gerçek nesnelerdir. EHT görüntüleri milimetre dalga boyundaki gözlemlerden rekonstre edilmiştir, görünür ışıkta çekilmiş olay ufku fotoğrafı değildir. Görselin halka, gölge ve emisyon yapısını referans olarak kullan. Kütle, mesafe, açısal halka çapı ve spinle ilgili parametreler kullanılacaksa her birini ilgili kaynak, hata aralığı, gözlem yılı ve model bağımlılığıyla belgeye ekle. Spin gibi kesin bilinmeyen değerleri gerçek ölçüm gibi sunma. Kara deliğin geometrik parametrelerini (M, a/M, gözlemci açısı vb.) gözlemsel değer veya açıkça belirtilen model varsayımı olarak kaydet.
-
-Görüntü oluşturma üç farklı düzeyde olabilir: (1) gerçek gözlemsel görüntü/veri, (2) Kerr/Schwarzschild metriğinde model tabanlı ışın izleme, (3) sanatsal shader/sis/ışıltı ve temsili hareket. İlk prototip (3) ve gerçek veri referanslarından yararlanabilir. Fiziksel olarak doğru ışın izleme ancak null geodezik integrasyonu, kamera çerçevesi, emisyon modeli ve sayısal doğrulama yapıldığında öyle tanıtılır. Renk değiştirme, bloom veya sis katmanı veri değiştirilmiş görsel yorum ise krediyle birlikte açıkça belirtilir. Galaksi ve bulutsu görüntüleri farklı mesafelerdeki bağımsız gözlem nesneleri olabilir. Tek bir gerçek 3D kozmik yolun haritasıymış gibi sunma.
-
-Kaynak başlangıç noktaları (06.12.2026 tarihinde web üzerinden kontrol edilen kayıtlar):
-
-- M87* ilk görüntü, NASA: https://science.nasa.gov/resource/first-image-of-a-black-hole/
-- Sgr A* ilk görüntü, ESO: https://www.eso.org/public/news/eso2208-eht-mw/
-- İki kara deliğin EHT karşılaştırması: https://cdn3.eso.org/public/images/eso2208-eht-mwd/
-- Polarizasyon karşılaştırması: https://cdn3.eso.org/public/images/eso2406b/
-- EHT ana kaynak: https://eventhorizontelescope.org/ (veri arşivine erişim ayrıca araştırılacak)
+İlk görsel HTML içi SVG/CSS ile üretilmiş özgün bir sanatsal temsildir; harici astronomik varlık, gözlemsel veri veya fiziksel ışın izleme kullanmaz. Bu nedenle belirli bir kara deliğin ölçülerini, görünür ışık görüntüsünü ya da bilimsel simülasyonu temsil ettiği söylenmez. İleride gerçek veri veya model tabanlı ışın izleme eklenirse kaynak, varsayım ve fiziksel doğrulama ayrı kaydedilir.
 - Görsel kredi/izin: https://www.eso.org/public/copyright/ ve https://esawebb.org/copyright/ ve https://www.nasa.gov/nasa-brand-center/images-and-media/
 
 Ham veriler veya görseller bu belge hazırlanırken indirilmedi. Her varlık için `asset-id`, kaynak URL, gözlem/işleme tarihi, kredi, lisans/izin, yapılan değişiklikler, nesne adı ve görsel sınıfı kayıt altına alınır. NASA/ESA/ESO medyasının tamamının aynı lisansa sahip olduğunu varsayma. Logoları veya üçüncü taraf hakları olan verileri izinsiz kullanma.
@@ -922,7 +911,7 @@ Test raporunda çalıştırılan komut, tarih, sonuç, kullanılan ortam ve vars
 | 4 | Okuma ve kaynak işlevleri | Arama, Markdown indirme, links, kaynaklar, timeline, people | Arama, indirme, referans ve gezinme testleri |
 | 5 | Kişisel çalışma araçları | Progress, bookmarks, history, notes, highlights, export/import | Kalıcılık, veri silme, güvenli yeniden bağlama testleri |
 | 6 | Özel erişim ve offline | Girişli özel online yayın, cihaz kontrollü offline | Yetkisiz erişim ve bypass testleri, offline/temizleme testi |
-| 7 | Astronomik giriş | Bağımsız storyboard ve prototip, veri/varlık manifesti, sonra entegrasyon | Kullanıcı estetik onayı, kredi, reduced-motion ve performans testleri |
+| 7 | Astronomik giriş | Özgün sanatsal kara delik prototipi; SVG/CSS, dış varlık yok | Kullanıcı estetik değerlendirmesi, reduced-motion ve performans denetimi |
 | 8 | Akademik yazım standardı ve pilot | 0.03 notasyon, ilk ayrıntılı dosya planı, örnek içerik | Kullanıcı plan onayı, gerçek kaynak ve matematik kontrolü |
 | 9 | Akademik üretim | Tek tek 100 konu, araştırma laboratuvarları ve katalog kayıtları | Her dosya için bağımsız kontrol, derleme, sürüm kaydı |
 | 10 | Sürdürülebilir geliştirme | Literatür güncellemeleri, hata düzeltme, yeni araştırma alanları | Tarihli güncellemeler ve geri alınabilir değişiklikler |
@@ -988,7 +977,7 @@ Aşama 1'de 100 gerçek ders metnini oluşturma. Merkezi müfredat şemasını h
 | D-03 | TR/EN arayüz, Türkçe akademik gövde ve İngilizce terimler | Kullanıcı onayı |
 | D-04 | 5 tema, serif, focus, sade ve kutusuz arayüz | Kullanıcı onayı |
 | D-05 | 12 seçili çalışma özelliği | Kullanıcı onayı |
-| D-06 | Zoom, M87* ve Sgr A*, gri-siyah sis, renkli bulutsular | Kullanıcı onayı |
+| D-06 | M87*/Sgr A* referansı olmadan özgün, gri-siyah ve ışıltılı sanatsal kara delik sahnesi | 6 Aralık 2026'da kullanıcı tarafından güncellendi |
 | D-07 | 100 ana konu, 10 araştırma laboratuvarı | Kullanıcı onayı |
 | D-08 | Markdown ana belge ve portatif kaynaklar, gerektiğinde MDX | Bu belgenin format kararı |
 | D-09 | Astro/Starlight/KaTeX/Pagefind/TypeScript | Yerel temel altyapı seçildi ve derleme ile doğrulandı; sürümler `DECISIONS.md` içinde |

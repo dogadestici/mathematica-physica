@@ -1,5 +1,5 @@
 ---
-title: "H.07 — Chern–Simons kütleçekimi"
+title: "Chern–Simons kütleçekimi"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

@@ -1,5 +1,5 @@
 ---
-title: "J.04 — Schwarzschild ve Kerr pertürbasyonları"
+title: "Schwarzschild ve Kerr pertürbasyonları"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

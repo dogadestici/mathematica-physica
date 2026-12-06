@@ -1,5 +1,5 @@
 ---
-title: "I.02 — Komar yükleri"
+title: "Komar yükleri"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

@@ -1,5 +1,5 @@
 ---
-title: "F.07 — Kerr–NUT–(A)dS geometrileri ve geometrik integrallenebilirlik"
+title: "Kerr–NUT–(A)dS geometrileri ve geometrik integrallenebilirlik"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

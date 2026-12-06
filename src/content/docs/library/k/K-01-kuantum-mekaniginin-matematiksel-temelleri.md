@@ -1,5 +1,5 @@
 ---
-title: "K.01 — Kuantum mekaniğinin matematiksel temelleri"
+title: "Kuantum mekaniğinin matematiksel temelleri"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

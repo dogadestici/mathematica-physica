@@ -1,5 +1,5 @@
 ---
-title: "E.01 — Schwarzschild uzayzamanı"
+title: "Schwarzschild uzayzamanı"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

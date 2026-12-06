@@ -1,5 +1,5 @@
 ---
-title: "L.03 — Bir uzayzaman geometrisi üzerinde araştırma yapma"
+title: "Bir uzayzaman geometrisi üzerinde araştırma yapma"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

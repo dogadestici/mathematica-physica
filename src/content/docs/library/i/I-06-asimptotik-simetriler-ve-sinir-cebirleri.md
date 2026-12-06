@@ -1,5 +1,5 @@
 ---
-title: "I.06 — Asimptotik simetriler ve sınır cebirleri"
+title: "Asimptotik simetriler ve sınır cebirleri"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

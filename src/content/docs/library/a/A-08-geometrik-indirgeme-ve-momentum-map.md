@@ -1,5 +1,5 @@
 ---
-title: "A.08 — Geometrik indirgeme ve momentum map"
+title: "Geometrik indirgeme ve momentum map"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton

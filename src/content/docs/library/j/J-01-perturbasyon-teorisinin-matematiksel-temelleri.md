@@ -1,5 +1,5 @@
 ---
-title: "J.01 — Pertürbasyon teorisinin matematiksel temelleri"
+title: "Pertürbasyon teorisinin matematiksel temelleri"
 description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
 contentType: topic
 status: skeleton
