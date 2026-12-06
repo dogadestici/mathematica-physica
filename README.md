@@ -30,7 +30,7 @@ Derlenmiş önizlemede arama, kaynak, kronoloji ve indirme davranışını incel
 
 ## İnternet yayını ve çevrimdışı okuma
 
-GitHub Pages için kaynak repository'si private tutulur, site public yayınlanır. `pnpm build:github-pages` GitHub Pages alt yolu `/mathematica-physica/` ile derler ve ham Markdown indirmelerini çıktıya almaz. GitHub Actions, repository'den Pages'e otomatik yayın yapar. GitHub ayarlarında Pages kaynağını **GitHub Actions** olarak seçin. Site adresi `https://dogadestici.github.io/mathematica-physica/` olur. Ayrıntılar için [GitHub Pages yönergesine](docs/github-pages.md) bakın.
+Kaynak repository'si private olarak GitHub'a gönderildi. Bu hesapta GitHub Pages, private depodan yayın için plan yükseltmesi istiyor; dolayısıyla site şu an yayında değil. `pnpm build:github-pages` `/mathematica-physica/` alt yoluna uygun, ham Markdown indirmelerini içermeyen derlenmiş çıktıyı hazırlar. GitHub'da ücretsiz yayın seçeneği olarak ayrı bir public çıktı deposu ancak onayla kurulabilir. Ayrıntılar için [GitHub Pages yönergesine](docs/github-pages.md) bakın.
 
 ## Proje kayıtları
 

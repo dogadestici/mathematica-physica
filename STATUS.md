@@ -2,7 +2,7 @@
 
 ## Aşama 6 — Özel erişim ve çevrimdışı okuma
 
-**Durum: Tercih net; private kaynak depo + public Pages hazırlığı tamamlandı.** GitHub Desktop'ta `dogadestici` hesabı açık. Kullanıcı kaynak repository'sinin private, sitenin public olmasını istedi. Henüz GitHub'da repository oluşturulmadı veya push yapılmadı; hesabın private repository'den Pages yayınını destekleyip desteklemediği kontrol edilmeli.
+**Durum: Kaynak depo private olarak GitHub'a gönderildi; site henüz yayınlanmadı.** `dogadestici/mathematica-physica` private. GitHub Pages ayarları, mevcut hesapta private depodan Pages açmak için planı yükseltmek veya depoyu public yapmak gerektiğini gösteriyor. Depo private kalacak. Kullanıcı public siteyi istiyor; uygun yayın yolunu seçmesi bekleniyor.
 
 - Üretim Worker'ı fail-closed: Access kimliği ve `ACCESS_ALLOWED_EMAIL` secret'ındaki tek e-posta eşleşmeden varlık sunmuyor. Secret eksikse 503, Access kimliği/izinli kişi yoksa 403. Yerel istisna yalnız `local` Wrangler env'inde ve loopback URL'de çalışıyor.
 - Tüm site rotaları Worker denetiminden geçiyor; production cache header'ları `private, no-store`. Preview URL'leri kapalı.
@@ -10,8 +10,9 @@
 - Çevrimdışı içerik aynı cihazda, Access oturumu sona erdikten sonra da açılabilir; bu sınır arayüzde açıklanıyor. Temizleme denetimi var.
 - Tasarım ve uygulama planı: `docs/superpowers/specs/2026-12-06-private-access-offline-design.md`, `docs/superpowers/plans/2026-12-06-private-access-offline.md`; dashboard yönergesi `docs/cloudflare-access.md`.
 - GitHub Pages build'i `/mathematica-physica/` alt yolu için hazırlandı; authored iç bağlantıları bu tabana göre düzeltiliyor, ham `.md` indirmeleri çıkarılıyor. Kişisel notlar tarayıcıda kalır.
-- Public output-only repo taslağı GitHub Desktop'ta iptal edildi ve yerel geçici klasör silindi; hiçbir public depo oluşturulmadı.
-- Sonraki adım: `mathematica-physica` kaynak repository'sini private olarak oluşturup Pages → GitHub Actions seçmek. Plan private repository Pages'i desteklemiyorsa görünürlüğü değiştirmeden kullanıcıya alternatif sor.
+- GitHub Pages build'i yerelde hazır: 256 HTML sayfası, 23 MB toplam çıktı, ham `.md` dosyası yok. Çıktı yalnız derlenmiş, public site içeriğidir; kaynak depo ve çalışma belgeleri private depoda kalır.
+- Public output-only repo taslağı daha önce iptal edildi; `mathematica-physica` kaynak deposu private olarak oluşturuldu ve push tamamlandı. İkinci bir public repo henüz oluşturulmadı.
+- Sonraki adım: kullanıcı onaylarsa ayrı, yalnız derlenmiş site çıktısını içeren public repo oluşturmak; alternatif olarak GitHub plan yükseltmesi veya başka hosting seçmek. Kaynak deposu public'e çevrilmeyecek.
 
 ## Aşama 5 — Kişisel çalışma araçları
 
