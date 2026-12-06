@@ -1,49 +1,39 @@
-# Starlight Starter Kit: Basics
+# Mathematica Physica
 
-[![Built with Starlight](https://astro.badg.es/v2/built-with-starlight/tiny.svg)](https://starlight.astro.build)
+Astro ve Starlight tabanlı yerel akademik kütüphane altyapısı. Proje kapsamı, akademik standartlar ve yol haritası için [PROJECT.md](./PROJECT.md) dosyasını okuyun.
 
-```
-pnpm create astro@latest -- --template starlight
-```
+## Gereksinimler
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+- Node.js 22.23.4 veya üzeri
+- pnpm 11
 
-## 🚀 Project Structure
+## Başlatma
 
-Inside of your Astro + Starlight project, you'll see the following folders and files:
-
-```
-.
-├── public/
-├── src/
-│   ├── assets/
-│   ├── content/
-│   │   └── docs/
-│   └── content.config.ts
-├── astro.config.mjs
-├── package.json
-└── tsconfig.json
+```sh
+pnpm install
+pnpm check
+pnpm dev
 ```
 
-Starlight looks for `.md` or `.mdx` files in the `src/content/docs/` directory. Each file is exposed as a route based on its file name.
+Yerel geliştirme sunucusu `http://localhost:4321` adresinde açılır.
+Not: Pagefind arama denemelerini geliştirme sunucusunda değil, aşağıdaki derlenmiş önizlemede yapın; Starlight geliştirme modunda aramayı kapatır.
 
-Images can be added to `src/assets/` and embedded in Markdown with a relative link.
+## Derleme ve önizleme
 
-Static assets, like favicons, can be placed in the `public/` directory.
+```sh
+pnpm check
+pnpm build
+pnpm preview
+```
 
-## 🧞 Commands
+Derlenmiş önizlemede arama, kaynak, kronoloji ve indirme davranışını inceleyin. Konu sayfalarında Markdown indirme bağlantısı; araştırma dizinleri ana sayfadaki “Kaynaklar, tarihçe ve kavram bağlantıları” bağlantısında yer alır. Kişisel ilerleme, notlar ve yer imleri `/workspace/` (English: `/en/workspace/`) sayfasında bulunur; bunlar bu tarayıcıda saklanır. Başka cihaza geçmek için bu sayfadan JSON yedeği indirip içe aktarın.
 
-All commands are run from the root of the project, from a terminal:
+## İnternet yayını ve çevrimdışı okuma
 
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `pnpm install`             | Installs dependencies                            |
-| `pnpm dev`             | Starts local dev server at `localhost:4321`      |
-| `pnpm build`           | Build your production site to `./dist/`          |
-| `pnpm preview`         | Preview your build locally, before deploying     |
-| `pnpm astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `pnpm astro -- --help` | Get help using the Astro CLI                     |
+GitHub Pages için kaynak repository'si private tutulur, site public yayınlanır. `pnpm build:github-pages` GitHub Pages alt yolu `/mathematica-physica/` ile derler ve ham Markdown indirmelerini çıktıya almaz. GitHub Actions, repository'den Pages'e otomatik yayın yapar. GitHub ayarlarında Pages kaynağını **GitHub Actions** olarak seçin. Site adresi `https://dogadestici.github.io/mathematica-physica/` olur. Ayrıntılar için [GitHub Pages yönergesine](docs/github-pages.md) bakın.
 
-## 👀 Want to learn more?
+## Proje kayıtları
 
-Check out [Starlight’s docs](https://starlight.astro.build/), read [the Astro documentation](https://docs.astro.build), or jump into the [Astro Discord server](https://astro.build/chat).
+- [Durum](./STATUS.md)
+- [Kararlar](./DECISIONS.md)
+- [Değişiklik günlüğü](./CHANGELOG.md)
