@@ -1,66 +1,162 @@
 ---
 title: "Varyasyonlar hesabı ve durağan eylem ilkesi"
-description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
+description: "Fonksiyoneller, sabit uçlu varyasyonlar ve Euler–Lagrange denkleminin türetimi."
 contentType: topic
-status: skeleton
+status: ready
 topicId: "A.02"
 groupCode: "A"
 prerequisites: ["A.01"]
 prerequisiteReview: mapped
-relatedTopics: ["A.01"]
+relatedTopics: ["A.01", "A.03", "D.02", "D.03"]
 scope: |
-  Fonksiyonel, fonksiyonelin varyasyonu, varyasyonel türev, sabit uç noktalar, kısmi integrasyon, sınır terimleri, Euler–Lagrange denkleminin adım adım türetimi, ikinci varyasyon, durağan eylem/minimum eylem ayrımı, brachistochrone, Fermat ilkesi, Hamilton ilkesi, geodeziğin varyasyonel karakterizasyonu. Daha sonra alan teorisi ve Einstein–Hilbert eylemine taşınacak yöntemler.
-outline: ["0. Okuma rehberi", "1. Hikâye", "2. Kalem ve kâğıt", "3. Konunun alandaki yeri", "4. Güncel literatür haritası", "5. Araştırmacının not defteri", "6. Kaynakça ve doğrulama kaydı"]
+  Fonksiyoneller, birinci ve ikinci varyasyon, sınır koşulları, Euler–Lagrange denklemi, durağan eylem ve seçilmiş uygulamalar.
+outline: ["Okuma rehberi", "Fonksiyondan fonksiyonele", "Euler–Lagrange denklemi", "Durağan eylem", "İkinci varyasyon", "Uygulamalar", "Kaynakça ve doğrulama"]
 ---
 
 <div data-reading-tools data-record-id="A.02" data-record-type="topic"></div>
 
+> Bu not yapay zekâ desteğiyle hazırlanmıştır. Türetim ve kaynak kontrollerinin kapsamı sayfanın sonunda belirtilmiştir.
 
-> **İçerik durumu: iskelet.** Bu kayıt konu başlığını ve planlanan kapsamı korur. Aşağıdaki bölümler yazılmış akademik anlatım, kaynak doğrulaması veya tamamlanmış türetim değildir.
+<a id="0-okuma-rehberi"></a>
+## Okuma rehberi
 
-## 0. Okuma rehberi
+Bir fonksiyonun en küçük değerini ararken değişkeni biraz değiştiririz. Varyasyonlar hesabında ise karşılaştırılan nesne tek bir sayı değil, **bir fonksiyonun tamamıdır**: iki nokta arasında çizilebilen yollar gibi. Bu sayfada bir fonksiyonele küçük yol değişimleri uygulayıp Euler–Lagrange denklemini çıkaracağız; ardından mekanikte eylemin neden her zaman minimum olmak zorunda olmadığını göreceğiz.
 
-Aşağıdaki bağlantılar önerilen hazırlıktır, zorunlu okuma sırası değildir. Dosyada hatırlatılacak matematiksel ve fiziksel kavramlar, amaç ve teknik terimlerin İngilizce karşılıkları içerik yazımı sırasında eklenecek.
+Tek değişkenli türev, integral ve kısmi türev bilgisi beklenir. [Newton'dan Lagrange'a](/library/a/a-01-newton-dan-lagrange-a-mekanigin-donusumu/) sayfası hareket denklemleri ve genelleştirilmiş koordinatlara hazırlık sağlar. Burada yeterince düzgün fonksiyonlarla, sonlu bir zaman aralığında çalışacağız.
 
-## Planlanan akademik kapsam
+<a id="1-hikaye"></a>
+## Fonksiyondan fonksiyonele
 
-Fonksiyonel, fonksiyonelin varyasyonu, varyasyonel türev, sabit uç noktalar, kısmi integrasyon, sınır terimleri, Euler–Lagrange denkleminin adım adım türetimi, ikinci varyasyon, durağan eylem/minimum eylem ayrımı, brachistochrone, Fermat ilkesi, Hamilton ilkesi, geodeziğin varyasyonel karakterizasyonu. Daha sonra alan teorisi ve Einstein–Hilbert eylemine taşınacak yöntemler.
+Bir $f(x)$ fonksiyonu sayıya sayı atar. Bir **fonksiyonel** ise uygun bir fonksiyona sayı atar. Örneğin verilen $q(t)$ yolu için
 
-## 1. Hikâye
+$$
+S[q]=\int_{t_1}^{t_2}L(q(t),\dot q(t),t)\,dt
+$$
 
-Tarihsel bağlam ve kaynakları, içerik üretimi aşamasında araştırılacak.
+bir fonksiyoneldir. Mekanikte $S$'ye **eylem**, $L$'ye **Lagrange fonksiyonu** denir. İki farklı yol genellikle farklı eylem değerleri verir. $L$'nin enerji boyutu taşıması durumunda eylemin boyutu enerji × zamandır.
 
-## 2. Kalem ve kâğıt
+Seçilmiş $q(t)$ yoluna yakın yolları $q_\varepsilon(t)=q(t)+\varepsilon\eta(t)$ ile tanımlayalım. $\varepsilon$ küçük gerçek bir parametre, $\eta(t)$ ise değişimin biçimidir. Başlangıç ve bitiş konumları sabit tutuluyorsa
 
-Matematiksel tanımlar, notasyon, varsayımlar, türetimler, örnekler, sınır durumları ve fiziksel yorum bu başlık altında planlanacak.
+$$
+\eta(t_1)=\eta(t_2)=0.
+$$
 
-### Temel okuma
+**Birinci varyasyon**, eylemin bu yol ailesi boyunca $\varepsilon=0$ noktasındaki türevidir:
 
-Temel kavramlar ve gerekli hatırlatmalar henüz yazılmadı.
+$$
+\delta S[q;\eta]=\left.\frac{d}{d\varepsilon}S[q+\varepsilon\eta]\right|_{\varepsilon=0}.
+$$
 
-### İleri okuma
+Durağanlık, izin verilen **her** $\eta$ için $\delta S=0$ demektir. Bu, eylemin bütün yollar arasında en küçük değerini aldığı sonucunu tek başına vermez [1].
 
-İleri sonuçlar ve araştırma bağlantıları henüz planlanmadı.
+<a id="2-kalem-ve-kagit"></a>
+## Euler–Lagrange denkleminin türetimi
 
-## 3. Konunun alandaki yeri
+$L$'nin ilgili değişkenlerinde yeterince türevlenebilir, $q$ ve $\eta$'nın da aşağıdaki işlemlere izin verecek kadar düzgün olduğunu varsayalım. Zincir kuralıyla
 
-Komşu konular ve yöntemlerin kullanım sınırları içerik yazımı sırasında açıklanacak.
+$$
+\delta S=\int_{t_1}^{t_2}
+\left(\frac{\partial L}{\partial q}\eta+
+\frac{\partial L}{\partial\dot q}\dot\eta\right)dt.
+$$
 
-## 4. Güncel literatür haritası
+Bu kısmi türevlerde $q$ ve $\dot q$, $L(q,\dot q,t)$ fonksiyonunun ayrı girdileri olarak tutulur; türev alındıktan sonra seçilen yol üzerine yerleştirilir. İkinci terime kısmi integrasyon uygularsak
 
-Güncel literatür taraması henüz yapılmadı. Kaynak uydurulmamıştır.
+$$
+\delta S=
+\left[\frac{\partial L}{\partial\dot q}\eta\right]_{t_1}^{t_2}
++\int_{t_1}^{t_2}\left(
+\frac{\partial L}{\partial q}-\frac{d}{dt}\frac{\partial L}{\partial\dot q}
+\right)\eta\,dt.
+$$
 
-## 5. Araştırmacının not defteri
+Uçlar sabit olduğundan $\eta(t_1)=\eta(t_2)=0$ ve köşeli parantezdeki **sınır terimi** kaybolur. Varyasyonlar hesabının temel lemmasına göre geriye kalan integral bütün uygun $\eta$'lar için sıfırsa, yeterli düzgünlük altında integrandaki katsayı sıfırdır. Dolayısıyla
 
-Yeniden üretilebilir hesap adımları ve hata kontrolleri daha sonra eklenecek.
+$$
+\boxed{\frac{d}{dt}\frac{\partial L}{\partial\dot q}-\frac{\partial L}{\partial q}=0.}
+$$
 
-## 6. Kaynakça, ileri okuma ve doğrulama kaydı
+Bu **Euler–Lagrange denklemi**dir [1, 2]. Birden fazla bağımsız koordinat için her $q^i$ adına ayrı bir denklem elde edilir. Uç değerler serbest bırakılırsa sınır terimi kendiliğinden kaybolmaz; seçilen probleme uygun ek sınır koşulları gerekir.
 
-Kaynakça ve matematik/tarih doğrulaması henüz yapılmadı.
+### Fonksiyonel türev
 
-## Ön koşullar ve konu bağlantıları
+Sabit uçlu varyasyonlar için birinci varyasyon
 
-### Önerilen ön koşullar
-- [A.01 — Newton'dan Lagrange'a: Mekaniğin dönüşümü](/library/a/a-01-newton-dan-lagrange-a-mekanigin-donusumu/)
+$$
+\delta S=\int_{t_1}^{t_2}\frac{\delta S}{\delta q(t)}\,\eta(t)\,dt,
+\qquad
+\frac{\delta S}{\delta q(t)}=
+\frac{\partial L}{\partial q}-\frac{d}{dt}\frac{\partial L}{\partial\dot q}
+$$
+
+biçiminde yazılabilir. Buradaki fonksiyonel türev, bu problemde sınır terimi ayrıldıktan sonra $\eta$'nın katsayısını gösterir. Farklı sınır koşulları veya daha yüksek türev içeren fonksiyoneller ek terimler doğurabilir.
+
+## Hamilton'un durağan eylem ilkesi
+
+Belirtilen uç zamanlarda konumlar sabitken, Hamilton ilkesinde fiziksel hareket uygun karşılaştırma yolları arasında eylemi **durağan** kılar. Bu ifade fiziksel cismin geleceği önceden bildiği anlamına gelmez; denklemlerin sınır değerleriyle kurulabilen matematiksel bir ifade biçimidir. Başlangıç konumu ve hızıyla kurulan Newton problemi ile iki uç konumun sabitlendiği bu varyasyonel problem aynı tür sınır verilerine sahip değildir; sınır değer probleminde çözüm bulunması veya tekliği ayrıca incelenmelidir.
+
+Sabit kütleli tek boyutlu bir parçacık için
+
+$$
+L=\frac12m\dot q^2-V(q),\qquad m>0
+$$
+
+alalım. $\partial L/\partial\dot q=m\dot q$ ve $\partial L/\partial q=-V'(q)$ olduğundan Euler–Lagrange denklemi
+
+$$
+m\ddot q=-V'(q)
+$$
+
+verir: bu, $F=-V'(q)$ konservatif kuvveti için Newton'un hareket yasasıdır [2]. Bu eşdeğerlik belirtilen model için gösterilmiştir; her kuvvet ve kısıt için sorgusuzca $L=T-V$ kullanılamaz.
+
+## Durağan, minimum demek değildir
+
+Birinci varyasyon sıfır olduğunda eylemin yakın yollarda artıp artmadığını anlamak için daha yüksek mertebeye bakarız. $q_\varepsilon=q+\varepsilon\eta$ boyunca, burada **ikinci varyasyonu**
+
+$$
+\delta^2S[q;\eta]=\left.\frac{d^2}{d\varepsilon^2}S[q+\varepsilon\eta]\right|_{\varepsilon=0}
+$$
+
+olarak tanımlayalım. Bazı kaynaklar Taylor açılımındaki $1/2$ katsayısını tanımın içine alır; iki gösterim de tanım açıkça verildiğinde kullanılabilir. İkinci varyasyonun işareti yerel davranış hakkında bilgi verir, fakat tek başına her fonksiyon uzayında minimum için yeterli bir kanıt sayılmaz.
+
+### Somut karşı örnek
+
+Harmonik salınıcıda $L=\frac12m(\dot q^2-\omega^2q^2)$, $m,\omega>0$ olsun. $q(0)=q(T)=0$ uç koşulları altında $q(t)=0$ durağan bir çözümdür. İzin verilen $q_\varepsilon(t)=\varepsilon\sin(n\pi t/T)$ yolları için, $n$ pozitif tam sayı olduğunda doğrudan integrasyon
+
+$$
+S[q_\varepsilon]-S[0]
+=\frac{m\varepsilon^2T}{4}
+\left[\left(\frac{n\pi}{T}\right)^2-\omega^2\right]
+$$
+
+verir. $T>\pi/\omega$ seçilirse $n=1$ için fark negatiftir; yeterince büyük $n$ için pozitiftir. Dolayısıyla sıfır yolu bazı yakın yönlerde eylemi artırırken başka yönlerde azaltır: bu durumda durağan çözüme minimum denemez. Sıfır eylem farkının birinci mertebede değil, $\varepsilon^2$ mertebesinde başlaması da durağanlıkla tutarlıdır.
+
+<a id="3-konunun-alandaki-yeri"></a>
+## Yöntemin başka kullanımları
+
+**En hızlı iniş eğrisi** veya brakistokron probleminde, iki nokta arasında yerçekimi etkisiyle ve belirli idealizasyonlarla kayan bir parçacığın iniş süresi fonksiyonel olarak ele alınır. Aranan yolun en kısa geometrik yol olması gerekmez: hız yol boyunca değişir [3].
+
+**Fermat ilkesi** geometrik optikte ışık yollarını optik yol uzunluğu veya geçiş süresinin durağanlığı üzerinden ifade eder. **Geodezikler** de uygun koşullarda uzunluk ya da enerji fonksiyonellerinin durağan eğrileri olarak ele alınabilir; durağanlık küresel olarak en kısa yol olmayı garanti etmez. Lorentz imzalı uzayzamanda zaman benzeri eğriler için öz zamanın yorumu Öklid uzunluğundan farklıdır.
+
+Alan teorisinde değişken bir yol $q(t)$ yerine uzayzamana bağlı alan olur ve integral uzayzaman üzerinde alınır. Kısmi integrasyon yine hareket denklemleri ve sınır terimleri üretir. Einstein–Hilbert eylemi de bu daha geniş çerçevede ele alınır; geometrik sınır terimlerinin işlenmesi ayrı dikkat gerektirir ve bu bölümde türetilmemiştir.
+
+<a id="4-guncel-literatur-haritasi"></a>
+## İleri okuma
+
+MIT'nin [varyasyonlar hesabı ders notları](https://ocw.mit.edu/courses/18-s096-matrix-calculus-for-machine-learning-and-beyond-january-iap-2023/pages/lecture-notes-and-readings/) [1], fonksiyonel türevi ve sabit uçlu kısmi integrasyonu adım adım açıklar. [Klasik mekanik notları](https://ocw.mit.edu/courses/8-09-classical-mechanics-iii-fall-2014/pages/lecture-notes/) [2] yöntemi mekanik sistemlere taşır.
+
+<a id="5-arastirmacinin-not-defteri"></a>
+## Hesap kontrolü
+
+Bir varyasyon hesabına başlarken hangi fonksiyonların karşılaştırıldığını, uçların sabit olup olmadığını ve fonksiyonelin hangi türevlere bağlı olduğunu yazın. Kısmi integrasyondan çıkan sınır terimini gösterin; onu yalnızca uygun koşullar altında sıfırlayın. Son olarak elde edilen diferansiyel denklemde işaretleri, boyutları ve bilinen basit bir sınır durumunu denetleyin.
+
+<a id="6-kaynakca-ileri-okuma-ve-dogrulama-kaydi"></a>
+## Kaynakça ve doğrulama
+
+1. MIT OpenCourseWare, [*Calculus of Variations* ders notları](https://live.ocw.mit.edu/courses/18-s096-matrix-calculus-for-machine-learning-and-beyond-january-iap-2023/mit18_s096iap23_lec10.pdf). Fonksiyoneller ve sabit uçlu Euler–Lagrange türetimi.
+2. MIT OpenCourseWare, [*A Review of Analytical Mechanics*, §1.5](https://ocw.mit.edu/courses/8-09-classical-mechanics-iii-fall-2014/04c9b750af0e52b90121e2fe00edf434_MIT8_09F14_Chapter_1.pdf). Varyasyonlar ve mekanikte eylem.
+3. MIT OpenCourseWare, [*Relativity*, varyasyonlar hesabı ders slaytları](https://ocw.mit.edu/courses/8-033-relativity-fall-2006/resources/lecture8_euler/). Brakistokron ve Euler–Lagrange örnekleri.
+
+**Kontrolün kapsamı:** Birinci varyasyon ve sınır terimi doğrudan kısmi integrasyonla, Newton örneği yerine koymayla kontrol edildi. Salınıcı karşı örneğinde sinüs ve kosinüs karelerinin integralinden fark ve işaretler hesaplandı. Jeodezik, optik ve alan teorisi bağlantıları giriş düzeyinde özetlenmiştir; kapsamlı ispatları burada verilmemiştir.
 
 <a href="/downloads/topic/a-02.md" download="topic-a-02.md">Markdown olarak indir (.md)</a>
