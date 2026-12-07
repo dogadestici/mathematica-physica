@@ -1,8 +1,8 @@
 ---
 title: "Kerr geodezikleri ve parçacık dinamiği"
-description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
+description: "Kavramlar, türetimler ve kaynaklarla matematiksel fizik dersi."
 contentType: topic
-status: skeleton
+status: ready
 topicId: "E.04"
 groupCode: "E"
 prerequisites: ["E.03", "D.04", "F.01"]
@@ -10,53 +10,91 @@ prerequisiteReview: mapped
 relatedTopics: ["D.04", "E.03", "F.01"]
 scope: |
   Geodezik Lagrangian ve Hamiltonian, enerji ve açısal momentum, Carter sabiti, radyal/açısal ayrılma, Carter denklemleri, Mino zamanı, ekvatoryal hareket, küresel ve dairesel yörüngeler, kritik yörüngeler, bağlı/bağsız hareket, turning point, etkin radyal potansiyel, yakalama/saçılma, foton bölgesi, frekans analizi, eliptik integraller.
-outline: ["0. Okuma rehberi", "1. Hikâye", "2. Kalem ve kâğıt", "3. Konunun alandaki yeri", "4. Güncel literatür haritası", "5. Araştırmacının not defteri", "6. Kaynakça ve doğrulama kaydı"]
+outline: ["Okuma rehberi", "Temel kavramlar", "Örnek ve hesap", "Kaynakça"]
 ---
 
 <div data-reading-tools data-record-id="E.04" data-record-type="topic"></div>
 
+## Okuma rehberi
 
-> **İçerik durumu: iskelet.** Bu kayıt konu başlığını ve planlanan kapsamı korur. Aşağıdaki bölümler yazılmış akademik anlatım, kaynak doğrulaması veya tamamlanmış türetim değildir.
+Bir kara deliğin geometrisini bilmek, onun çevresine bırakılan her cismin yolunu hemen bilmek demek değildir. Şimdi şu soruyu soracağız: Başlangıç konumu ve hızı verilmiş bir test parçacığı ne yapar? Kerr'de dönme ekseni seçkin olduğu için hareket genel olarak tek bir düzlemde kalmaz. Şaşırtıcı olan, denklemlerin yine de radyal ve kutupsal parçalara ayrılabilmesidir [1, 2].
 
-## 0. Okuma rehberi
+$G=c=1$, $(-,+,+,+)$ ve [önceki bölümdeki](/library/e/e-03-kerr-uzayzamaninin-geometrisi/) $\Sigma$, $\Delta$ tanımları geçerlidir. Arka plan üzerindeki bir test parçacığını ele alıyoruz: kendi kütleçekimini, spinini ve radyasyonla geri tepkisini ihmal ediyoruz.
 
-Aşağıdaki bağlantılar önerilen hazırlıktır, zorunlu okuma sırası değildir. Dosyada hatırlatılacak matematiksel ve fiziksel kavramlar, amaç ve teknik terimlerin İngilizce karşılıkları içerik yazımı sırasında eklenecek.
+## Önce korunan nicelikler
 
-## Planlanan akademik kapsam
+Bir geodeziğin teğet momentumu $p_\mu$ olsun. Durağanlık ve eksenel simetri sayesinde
 
-Geodezik Lagrangian ve Hamiltonian, enerji ve açısal momentum, Carter sabiti, radyal/açısal ayrılma, Carter denklemleri, Mino zamanı, ekvatoryal hareket, küresel ve dairesel yörüngeler, kritik yörüngeler, bağlı/bağsız hareket, turning point, etkin radyal potansiyel, yakalama/saçılma, foton bölgesi, frekans analizi, eliptik integraller.
+$$
+E=-p_t,\qquad L_z=p_\varphi
+$$
 
-## 1. Hikâye
+yol boyunca sabittir. $E$ simetriyle ilişkili enerji, $L_z$ dönme ekseni etrafındaki açısal momentumdur. Zamansı birim kütleli parçacık için bunlar birim kütle başına niceliklerdir; null durumda afin parametreyle bağlantılı bir ölçek seçilir. $E$ her gözlemcinin yerel enerji ölçümü değildir: bir gözlemcinin ölçtüğü enerji $-p_\mu u^\mu$ ile bulunur.
 
-Tarihsel bağlam ve kaynakları, içerik üretimi aşamasında araştırılacak.
+Bunların yanında **Carter sabiti** $\mathcal Q$ vardır. Bu sembol burada elektrik yükü değildir. Daha genel bir Killing tensöründen elde edilen, momentuma göre ikinci dereceden korunmuş bir niceliğin uygun düzenlenmiş hâlidir. $\mathcal Q$'yu aşağıdaki açısal denklemde tanımlayacağız. Farklı kaynakların $K$ veya $Q$ için $(L_z-aE)^2$ terimini ekleyip eklememesi farklı olabilir [1].
 
-## 2. Kalem ve kâğıt
+## Hareket denklemlerinin ayrılması
 
-Matematiksel tanımlar, notasyon, varsayımlar, türetimler, örnekler, sınır durumları ve fiziksel yorum bu başlık altında planlanacak.
+$\mu=1$ birim kütleli zamansı, $\mu=0$ null geodezik olsun. Zamansı durumda $s=\tau$ öz zamandır; null durumda $s$ uygun afin parametredir. Şu fonksiyonları tanımlayalım:
 
-### Temel okuma
+$$
+P(r)=E(r^2+a^2)-aL_z,
+$$
 
-Temel kavramlar ve gerekli hatırlatmalar henüz yazılmadı.
+$$
+R(r)=P(r)^2-\Delta\left[\mu^2r^2+(L_z-aE)^2+\mathcal Q\right],
+$$
 
-### İleri okuma
+$$
+\Theta(\theta)=\mathcal Q-\cos^2\theta\left[a^2(\mu^2-E^2)+\frac{L_z^2}{\sin^2\theta}\right].
+$$
 
-İleri sonuçlar ve araştırma bağlantıları henüz planlanmadı.
+$R$ radyal, $\Theta$ kutupsal harekete ayrılan fonksiyonlardır; denklemler
 
-## 3. Konunun alandaki yeri
+$$
+\Sigma\frac{dr}{ds}=\pm\sqrt{R(r)},\qquad
+\Sigma\frac{d\theta}{ds}=\pm\sqrt{\Theta(\theta)}
+$$
 
-Komşu konular ve yöntemlerin kullanım sınırları içerik yazımı sırasında açıklanacak.
+şeklindedir. Karekök altları hareket boyunca negatif olamaz. İşaret, parçacığın o sırada hangi yönde gittiğini belirtir ve bir dönüş noktasında değişebilir. $\sin\theta=0$ için açısal koordinat tekildir; eksen geçişi bu ifadeden doğrudan bölme yapılarak değerlendirilmez [1, 2].
 
-## 4. Güncel literatür haritası
+Diğer iki denklem de $P$ ve aynı sabitlerle yazılır:
 
-Güncel literatür taraması henüz yapılmadı. Kaynak uydurulmamıştır.
+$$
+\Sigma\frac{d\varphi}{ds}=\frac{L_z}{\sin^2\theta}-aE+\frac{aP}{\Delta},\qquad
+\Sigma\frac{dt}{ds}=a(L_z-aE\sin^2\theta)+\frac{(r^2+a^2)P}{\Delta}.
+$$
 
-## 5. Araştırmacının not defteri
+$\Delta$ paydasının ufuktaki davranışı, kullanılan koordinatların sınırıyla birlikte değerlendirilmelidir; buradan tek başına fiziksel bir ıraksama çıkarılmaz.
 
-Yeniden üretilebilir hesap adımları ve hata kontrolleri daha sonra eklenecek.
+## Bir formül nereden geliyor?
 
-## 6. Kaynakça, ileri okuma ve doğrulama kaydı
+Hamiltonyen $H=\tfrac12g^{\mu\nu}p_\mu p_\nu=-\mu^2/2$ ve Hamilton–Jacobi eylem fonksiyonu
 
-Kaynakça ve matematik/tarih doğrulaması henüz yapılmadı.
+$$
+S=-Et+L_z\varphi+S_r(r)+S_\theta(\theta)+\frac12\mu^2s
+$$
+
+olsun. $p_\mu=\partial_\mu S$ ile $g^{\mu\nu}\partial_\mu S\partial_\nu S=-\mu^2$ denklemine koyduğumuzda, $\Sigma$ ile çarpılmış ifade yalnız $r$'ye ve yalnız $\theta$'ya bağlı iki parçaya ayrılır. Birinin değişmesi diğerine bağlı olamayacağından her parça bir sabite eşitlenir. Bu ayrılma sabiti uygun terimler düzenlenince $\mathcal Q$ biçiminde yazılır. Böylece yukarıdaki $R$ ve $\Theta$ ortaya çıkar; sabit gökten düşmüş yeni bir kuvvet değildir.
+
+## Dönüş noktası ve örnek
+
+$R(r_*)=0$ olan uygun bir $r_*$ radyal hızın sıfırlandığı olası dönüş noktasıdır. Fakat her kök fiziksel yörünge değildir: $R\geq0$, $\Theta\geq0$, geleceğe yönelme ve seçilen bölgenin koşulları birlikte incelenir. Basit kökte parçacık yön değiştirebilir; çift kök kritik bir yörüngeye işaret edebilir. Sabit yarıçaplı **küresel yörünge** için $R(r_0)=R'(r_0)=0$ aranır; açısal hareket yine devam edebilir. Dairesel ekvatoryal yörüngede ayrıca $\theta=\pi/2$ sabittir [1].
+
+Örneğin başlangıçta $\theta=\pi/2$, $p_\theta=0$ ve $\mathcal Q=0$ ise denklem bu simetri düzleminde kalmaya uygundur. $a=0$ alındığında Kerr Schwarzschild'e döner. Bu limitte ve ekvator düzleminde $R/r^4=E^2-(1-2M/r)(\mu^2+L_z^2/r^2)$ elde edilir; bu, önceki bölümdeki radyal denkleme geri dönüşümüzdür.
+
+## Mino zamanı ne işe yarar?
+
+$ds=\Sigma\,d\lambda$ ile yeni bir parametre tanımlayalım. $\lambda$ **Mino zamanı** diye anılır; bir saatin ölçtüğü öz zaman olması gerekmez. Artık $(dr/d\lambda)^2=R$ ve $(d\theta/d\lambda)^2=\Theta$ olur: iki hareket denklemi birbirinden açıkça ayrılır. Bağlı hareketlerde radyal ve kutupsal salınımlar bu parametrede ayrı periyotlarla incelenebilir. Bu periyotlar, koordinat zamanı $t$ ile ölçülen frekanslara dönüştürülürken $dt/d\lambda$ da hesaba katılmalıdır [2].
+
+![Olası bir radyal fonksiyonun pozitif bölgesi ve dönüş noktaları.](/illustrations/kerr-radyal.svg)
+
+Şekilde $M=1$, $a=0{,}5$, $E=0{,}96$, $L_z=3{,}5$, $\mathcal Q=2$ ve $\mu=1$ için $R(r)/r^4$ çizilmiştir. $r>0$ olduğundan $r^4$ ile bölmek kökleri ve işareti değiştirmez; yatay eksenle kesişimlerin hangi bölgede ve hangi parçacık için fiziksel olduğunu belirlemek yine ayrı koşullar gerektirir. Bazı integraller uygun değişkenlerle eliptik integrallere indirgenebilir; frekanslar ve rezonanslar, örneğin kara delik çevresindeki bağlı yörüngelerin uzun süreli evriminde kullanılır [2].
+
+## Kaynakça
+
+1. S. Chandrasekhar, *The Mathematical Theory of Black Holes*, Oxford University Press (1983), Kerr geodezikleri; açık başlangıç için Sean Carroll, [*Lecture Notes on General Relativity*](https://arxiv.org/abs/gr-qc/9712019).
+2. Steve Drasco ve Scott A. Hughes, [“Rotating black hole orbit functionals in the frequency domain”](https://arxiv.org/abs/astro-ph/0308479): Mino parametresi ve bağlı yörünge frekansları.
 
 ## Ön koşullar ve konu bağlantıları
 

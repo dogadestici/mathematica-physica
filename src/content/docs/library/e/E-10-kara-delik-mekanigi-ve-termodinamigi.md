@@ -1,8 +1,8 @@
 ---
 title: "Kara delik mekaniği ve termodinamiği"
-description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
+description: "Kavramlar, örnekler ve kaynaklarla matematiksel fizik dersi."
 contentType: topic
-status: skeleton
+status: ready
 topicId: "E.10"
 groupCode: "E"
 prerequisites: ["D.03", "E.01"]
@@ -10,53 +10,81 @@ prerequisiteReview: mapped
 relatedTopics: ["D.03", "E.01"]
 scope: |
   Killing ufku, yüzey kütleçekimi, alan, dört yasa, Bekenstein entropisi, Hawking sıcaklığı, Smarr bağıntısı, Penrose süreci, süperradyans, Öklidyen yaklaşım, Wald entropisi, AdS ve genişletilmiş termodinamik, faz geçişleri. Klasik mekanik yasaları ile kuantum sıcaklık/entropi yorumunu ayır.
-outline: ["0. Okuma rehberi", "1. Hikâye", "2. Kalem ve kâğıt", "3. Konunun alandaki yeri", "4. Güncel literatür haritası", "5. Araştırmacının not defteri", "6. Kaynakça ve doğrulama kaydı"]
+outline: ["Okuma rehberi", "Temel kavramlar", "Örnek ve hesap", "Kaynakça"]
 ---
 
 <div data-reading-tools data-record-id="E.10" data-record-type="topic"></div>
 
+## Okuma rehberi
 
-> **İçerik durumu: iskelet.** Bu kayıt konu başlığını ve planlanan kapsamı korur. Aşağıdaki bölümler yazılmış akademik anlatım, kaynak doğrulaması veya tamamlanmış türetim değildir.
+Bir kara deliğe enerji verirsek kütlesi değişir. Dönen bir kara delikten enerji çekmek de mümkündür. Bu değişimleri düzenleyen klasik yasaların, termodinamiğin yasalarına şaşırtıcı biçimde benzediği görülür. Ama benzerlik ile fiziksel sıcaklık aynı iddia değildir: gerçek Hawking sıcaklığı için eğri uzayzamandaki kuantum alanlarına başvurulur [1, 2].
 
-## 0. Okuma rehberi
+Önce $G=c=1$ kullanalım. $M$ kütle, $J$ açısal momentum, $Q$ elektrik yükü; $A$ olay ufkunun kesit alanı, $\kappa$ yüzey kütleçekimi, $\Omega_H$ ufkun açısal hızı ve $\Phi_H$ ufuktaki uygun normalize elektrik potansiyelidir.
 
-Aşağıdaki bağlantılar önerilen hazırlıktır, zorunlu okuma sırası değildir. Dosyada hatırlatılacak matematiksel ve fiziksel kavramlar, amaç ve teknik terimlerin İngilizce karşılıkları içerik yazımı sırasında eklenecek.
+## Ufuk için dört klasik yasa
 
-## Planlanan akademik kapsam
+**Sıfırıncı yasa:** Uygun durağanlık ve madde koşulları altında bir Killing ufkunun $\kappa$ değeri ufuk boyunca sabittir. Bir **Killing ufku**, belirli bir Killing vektörünün ufuk üzerinde null olduğu yüzeydir. Sabitlik her hareketli uzayzaman veya her ufuk için koşulsuz söylenmez.
 
-Killing ufku, yüzey kütleçekimi, alan, dört yasa, Bekenstein entropisi, Hawking sıcaklığı, Smarr bağıntısı, Penrose süreci, süperradyans, Öklidyen yaklaşım, Wald entropisi, AdS ve genişletilmiş termodinamik, faz geçişleri. Klasik mekanik yasaları ile kuantum sıcaklık/entropi yorumunu ayır.
+**Birinci yasa:** Yakın duran iki denge çözümü arasındaki küçük değişimler için
 
-## 1. Hikâye
+$$
+\delta M=\frac{\kappa}{8\pi}\delta A+\Omega_H\,\delta J+\Phi_H\,\delta Q.
+$$
 
-Tarihsel bağlam ve kaynakları, içerik üretimi aşamasında araştırılacak.
+Buradaki $\delta$, bir dünya çizgisi boyunca zaman türevi olmak zorunda değildir; uygun çözüm ailesindeki sonsuz küçük değişimdir. Denklemde açısal momentum ve yük değişiyorsa yalnızca alan terimini kullanamayız.
 
-## 2. Kalem ve kâğıt
+**İkinci yasa:** Klasik genel görelilikte, uygun enerji ve küresel düzenlilik/nedensellik varsayımları altında gelecekteki olay ufkunun alanı azalmaz. Bu, rastgele bir koordinat küresinin alanının artması demek değildir. **Üçüncü yasa** ise uygun fiziksel süreç koşullarında $\kappa=0$ ekstremal durumuna sonlu adımda ulaşılamamasına ilişkin formülasyonlara sahiptir; kapsam kullanılan varsayımlara bağlıdır [1, 3].
 
-Matematiksel tanımlar, notasyon, varsayımlar, türetimler, örnekler, sınır durumları ve fiziksel yorum bu başlık altında planlanacak.
+## Schwarzschild ile birinci yasayı sınayalım
 
-### Temel okuma
+Dönmeyen, yüksüz Schwarzschild için $r_H=2M$, $A=4\pi r_H^2=16\pi M^2$ ve $\kappa=1/(4M)$. $A$'nın türevi $\delta A=32\pi M\,\delta M$ olur. Yerine koyarsak
 
-Temel kavramlar ve gerekli hatırlatmalar henüz yazılmadı.
+$$
+\frac{\kappa}{8\pi}\delta A
+=\frac{1}{4M}\frac{32\pi M}{8\pi}\delta M
+=\delta M.
+$$
 
-### İleri okuma
+$J=Q=0$ ailesinde diğer iki terim yoktur; dolayısıyla birinci yasa bu örnekte sağlanır. Bu basit kontrol, yasayı bütün çözümler için ispatlamaz, fakat katsayının ve birimlerin nasıl çalıştığını gösterir.
 
-İleri sonuçlar ve araştırma bağlantıları henüz planlanmadı.
+![Schwarzschild kara deliğinde alanın kütleyle değişimi.](/illustrations/kara-delik-alan.svg)
 
-## 3. Konunun alandaki yeri
+Grafikte $G=c=1$ ve kütle birimi seçilmiş, $A/M_0^2=16\pi(M/M_0)^2$ çizilmiştir. Bu bir denge çözümleri ailesidir; tek bir kara deliğin zamanla mutlaka bu eğri boyunca büyüdüğünü söylemez.
 
-Komşu konular ve yöntemlerin kullanım sınırları içerik yazımı sırasında açıklanacak.
+## Sıcaklık ve entropi ne zaman ortaya çıkar?
 
-## 4. Güncel literatür haritası
+Bekenstein ufuk alanıyla ilişkili bir entropi önerdi; Hawking'in eğri uzayzamanda kuantum alanları hesabı uygun koşullarda sıcaklıkla ilişkili ışıma verdi. Einstein kütleçekiminde bu nicelikler SI sabitleri geri konduğunda
 
-Güncel literatür taraması henüz yapılmadı. Kaynak uydurulmamıştır.
+$$
+S_{\rm BH}=\frac{k_Bc^3A}{4G\hbar},\qquad
+T_H=\frac{\hbar c^3}{8\pi G M_{\rm fiziksel}k_B}
+\quad\text{(Schwarzschild)}
+$$
 
-## 5. Araştırmacının not defteri
+olur. Burada $k_B$ Boltzmann sabiti, $\hbar$ indirgenmiş Planck sabitidir. İkinci formül yalnızca yüksüz, dönmeyen Schwarzschild çözümüne aittir. $A$ fiziksel alan, $M_{\rm fiziksel}$ fiziksel kütledir. Kütle iki katına çıkınca alan dört katına, Hawking sıcaklığı ise yarıya iner. Klasik alan artış teoremi, kuantum etkilerini hesaba katmadan kara deliğin tek başına bütün termodinamiğini vermez [2].
 
-Yeniden üretilebilir hesap adımları ve hata kontrolleri daha sonra eklenecek.
+## Smarr bağıntısı, enerji çekme ve dalgalar
 
-## 6. Kaynakça, ileri okuma ve doğrulama kaydı
+Dört boyutlu asimptotik düz Kerr–Newman ailesinde
 
-Kaynakça ve matematik/tarih doğrulaması henüz yapılmadı.
+$$
+M=\frac{\kappa A}{4\pi}+2\Omega_HJ+\Phi_HQ
+$$
+
+**Smarr bağıntısıdır**. Bu, birinci yasanın sonsuz küçük biçiminden farklı olarak denge çözümünün niceliklerini birbirine bağlayan eşitliktir. Dönen kara deliğin ergobölgesinde bazı parçalanma süreçlerinde uzak gözlemciye çıkan parçanın enerjisi geleninkinden büyük olabilir; fark kara deliğin dönme enerjisinden gelir. Buna **Penrose süreci** denir.
+
+Dalga saçılmasında da uygun bosonik dalgalar için, mod frekansı $\omega$ ve açısal mod sayısı $m$ ile uygun koşullarda $0<\omega<m\Omega_H$ aralığında yansıyan akı büyüyebilir: buna süperradyans denir. Bu ifade yüksüz alan ve uygun sınır koşulları içindir; her dalga türü ve her kara delik için koşulsuz değildir [3].
+
+## Daha ileriye bakış
+
+Öklidyen yaklaşımda zamanı uygun biçimde karmaşıklaştırıp ufuk yakınında düzgünlük istemek, termal periyodiklikle bağlantı kurar; küresel durum ve kuantum hâli önemlidir. Einstein dışındaki genel difeomorfizma değişmez kuramlarda entropi alanın dörtte biri olmak zorunda değildir: **Wald entropisi**, uygun koşullar altında eylemin eğrilik bağımlılığına bağlı Noether yüküyle hesaplanır. Negatif kozmolojik sabitin basınç gibi ele alındığı genişletilmiş termodinamikte ilave değişkenler ve faz geçişleri araştırılır [3, 4].
+
+## Kaynakça
+
+1. James M. Bardeen, Brandon Carter ve Stephen W. Hawking, [“The Four Laws of Black Hole Mechanics”](https://doi.org/10.1007/BF01645742), *Communications in Mathematical Physics* 31 (1973), 161–170.
+2. Stephen W. Hawking, [“Particle Creation by Black Holes”](https://doi.org/10.1007/BF02345020), *Communications in Mathematical Physics* 43 (1975), 199–220.
+3. Robert M. Wald, [“The Thermodynamics of Black Holes”](https://arxiv.org/abs/gr-qc/9912119): yasaların koşulları ve termodinamik yorum.
+4. Robert M. Wald, [“Black hole entropy is the Noether charge”](https://arxiv.org/abs/gr-qc/9307038).
 
 ## Ön koşullar ve konu bağlantıları
 

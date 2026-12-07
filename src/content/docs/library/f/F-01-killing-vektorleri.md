@@ -1,8 +1,8 @@
 ---
 title: "Killing vektörleri"
-description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
+description: "Kavramlar, örnekler ve kaynaklarla matematiksel fizik dersi."
 contentType: topic
-status: skeleton
+status: ready
 topicId: "F.01"
 groupCode: "F"
 prerequisites: ["C.01", "C.02", "C.03", "C.04"]
@@ -11,53 +11,92 @@ relatedTopics: ["C.01", "C.02", "C.03", "C.04"]
 conceptIds: ["killing-vector"]
 scope: |
   Simetrinin geometrik motivasyonu, izometriler, izometri grupları, bir parametreli akış, Lie türevi, metriğin korunumu, Killing denkleminin adım adım türetilmesi, Killing cebiri, maksimal simetrik uzaylar, eğrilik kaynaklı integrallenebilirlik koşulları, geodezik ilk integraller ve Noether, düzlem/küre/hiperbolik uzay/Minkowski/Schwarzschild/Kerr örnekleri, bir metrikten Killing vektörü bulmak. Ana hat: Lie_xi g = 0 → nabla_(mu) xi_(nu) + nabla_(nu) xi_(mu) = 0 → afin geodezikte xi_mu u^mu sabit. Burada tanıma atlama, akış fikrinden başlayarak anlat.
-outline: ["0. Okuma rehberi", "1. Hikâye", "2. Kalem ve kâğıt", "3. Konunun alandaki yeri", "4. Güncel literatür haritası", "5. Araştırmacının not defteri", "6. Kaynakça ve doğrulama kaydı"]
+outline: ["Okuma rehberi", "Temel kavramlar", "Örnek ve hesap", "Kaynakça"]
 ---
 
 <div data-reading-tools data-record-id="F.01" data-record-type="topic"></div>
 
+## Okuma rehberi
 
-> **İçerik durumu: iskelet.** Bu kayıt konu başlığını ve planlanan kapsamı korur. Aşağıdaki bölümler yazılmış akademik anlatım, kaynak doğrulaması veya tamamlanmış türetim değildir.
+Bir düzlemin üzerindeki bütün noktaları aynı yönde bir metre kaydıralım. İki nokta arasındaki uzaklık değişmez. Düzlemi bir açı kadar döndürsek de değişmez. Bu işlemlerin her biri geometrinin simetrisidir. Şimdi bu gündelik fikri eğri uzaylara taşıyacağız: Önce noktaları hareket ettireceğiz, sonra hareketin metriği koruyup korumadığını soracağız [1, 2].
 
-## 0. Okuma rehberi
+## Simetri ve akış
 
-Aşağıdaki bağlantılar önerilen hazırlıktır, zorunlu okuma sırası değildir. Dosyada hatırlatılacak matematiksel ve fiziksel kavramlar, amaç ve teknik terimlerin İngilizce karşılıkları içerik yazımı sırasında eklenecek.
+Bir $M$ manifoldu üzerinde $\Phi_s:M\to M$ düzgün dönüşüm ailesi düşünelim; $s$ gerçek bir parametredir, $\Phi_0$ özdeşliktir ve uygun yerlerde $\Phi_{s+t}=\Phi_s\circ\Phi_t$ sağlanır. Bu aile bir **akış**tır. Her noktanın $s$ değişirken izlediği yolun başlangıç hızı
 
-## Planlanan akademik kapsam
+$$
+\xi(p)=\left.\frac{d}{ds}\Phi_s(p)\right|_{s=0}
+$$
 
-Simetrinin geometrik motivasyonu, izometriler, izometri grupları, bir parametreli akış, Lie türevi, metriğin korunumu, Killing denkleminin adım adım türetilmesi, Killing cebiri, maksimal simetrik uzaylar, eğrilik kaynaklı integrallenebilirlik koşulları, geodezik ilk integraller ve Noether, düzlem/küre/hiperbolik uzay/Minkowski/Schwarzschild/Kerr örnekleri, bir metrikten Killing vektörü bulmak. Ana hat: Lie_xi g = 0 → nabla_(mu) xi_(nu) + nabla_(nu) xi_(mu) = 0 → afin geodezikte xi_mu u^mu sabit. Burada tanıma atlama, akış fikrinden başlayarak anlat.
+ile tanımlanır. $\xi$ vektör alanına akışın üreteci denir. Düzlemde $\xi=\partial_x$ sağa ötelemenin; $\xi=-y\partial_x+x\partial_y$ orijin etrafında dönmenin üretecidir.
 
-## 1. Hikâye
+Bir dönüşümün **izometri** olması, iki teğet vektörün metrik iç çarpımını dönüşümle taşıdıktan sonra da korumasıdır. Başka bir deyişle $\Phi_s^*g=g$. Burada $\Phi_s^*g$ metriğin dönüşümle geri çekilmesidir: dönüşümden sonra uzunluk ölçümünün başlangıç noktalarına taşınmış biçimini anlatır. Bu eşitlik bütün uygun $s$ için sağlanıyorsa akışın üretecine **Killing vektör alanı** denir.
 
-Tarihsel bağlam ve kaynakları, içerik üretimi aşamasında araştırılacak.
+![Düzlemde dönme akışının çemberler boyunca noktaları taşıması.](/illustrations/killing-donus.svg)
 
-## 2. Kalem ve kâğıt
+Oklar bir vektör alanını, noktalı çemberler onun akış yollarını gösterir. Orijin dönmeden etkilenmez; dönme üreteci orada sıfırdır. Bir Killing alanının bazı noktalarda sıfırlanması simetriyi geçersiz kılmaz.
 
-Matematiksel tanımlar, notasyon, varsayımlar, türetimler, örnekler, sınır durumları ve fiziksel yorum bu başlık altında planlanacak.
+## Akıştan Killing denklemine
 
-### Temel okuma
+Akışın metriği ne kadar değiştirdiğini $s=0$'da türevleyelim. Bu türeve **Lie türevi** denir:
 
-Temel kavramlar ve gerekli hatırlatmalar henüz yazılmadı.
+$$
+\mathcal L_\xi g=\left.\frac{d}{ds}\Phi_s^*g\right|_{s=0}.
+$$
 
-### İleri okuma
+Akış izometriyse bu türev sıfırdır. Tersine, uygun yerel akış için Lie türevi sıfırsa metrik akış boyunca korunur. Levi-Civita bağlantısıyla $\nabla_\rho g_{\mu\nu}=0$ olduğundan bileşenleri
 
-İleri sonuçlar ve araştırma bağlantıları henüz planlanmadı.
+$$
+(\mathcal L_\xi g)_{\mu\nu}
+=\xi^\rho\nabla_\rho g_{\mu\nu}
++g_{\rho\nu}\nabla_\mu\xi^\rho
++g_{\mu\rho}\nabla_\nu\xi^\rho
+=\nabla_\mu\xi_\nu+\nabla_\nu\xi_\mu
+$$
 
-## 3. Konunun alandaki yeri
+olur. Böylece Killing denklemi
 
-Komşu konular ve yöntemlerin kullanım sınırları içerik yazımı sırasında açıklanacak.
+$$
+\nabla_\mu\xi_\nu+\nabla_\nu\xi_\mu=0
+$$
 
-## 4. Güncel literatür haritası
+şeklindedir. İlk terim sıfırlanırken metrik uyumluluğunu kullandık. Bu bir vektör alanının bileşenleri için kısmi diferansiyel denklemdir; her vektör alanı Killing alanı değildir.
 
-Güncel literatür taraması henüz yapılmadı. Kaynak uydurulmamıştır.
+## Bir hesap: dönme gerçekten simetri mi?
 
-## 5. Araştırmacının not defteri
+Öklid düzleminde $g=dx^2+dy^2$ ve $\xi^x=-y$, $\xi^y=x$ olsun. Kartezyen koordinatlarda bağlantı bileşenleri sıfırdır. Metrikle indis indirdiğimizde $\xi_x=-y$, $\xi_y=x$. Böylece
 
-Yeniden üretilebilir hesap adımları ve hata kontrolleri daha sonra eklenecek.
+$$
+\partial_x\xi_x=0,\quad \partial_y\xi_y=0,\quad
+\partial_x\xi_y+\partial_y\xi_x=1-1=0.
+$$
 
-## 6. Kaynakça, ileri okuma ve doğrulama kaydı
+Killing denkleminin bütün bağımsız bileşenleri sağlandı. Aynı alan kutupsal koordinatlarda $\partial_\varphi$ olarak yazılır; fakat $\varphi$ orijinde koordinat olmadığından oradaki düzgünlüğü Kartezyen ifadeden görmek daha güvenlidir.
 
-Kaynakça ve matematik/tarih doğrulaması henüz yapılmadı.
+## Geodezikte neden korunum var?
+
+Afin parametreli bir geodeziğin teğeti $u^\mu=dx^\mu/ds$ olsun; geodezik denklemi $u^\nu\nabla_\nu u^\mu=0$ der. $C=\xi_\mu u^\mu$ niceliğinin yol boyunca türevi
+
+$$
+\frac{dC}{ds}=u^\nu\nabla_\nu(\xi_\mu u^\mu)
+=u^\nu u^\mu\nabla_\nu\xi_\mu
+=\frac12u^\nu u^\mu(\nabla_\nu\xi_\mu+\nabla_\mu\xi_\nu)=0
+$$
+
+olur. İkinci adımda geodezik denklemini, üçüncüde $u^\nu u^\mu$ çarpımının simetrisini kullandık. Zamansal Killing alanı için bu sonuç enerjiyle, dönme alanı için açısal momentumla ilgilidir. Bunların her gözlemcinin ölçtüğü yerel değerle aynı olduğunu varsaymamalıyız [2].
+
+## Başka örnekler ve sınırlar
+
+Minkowski uzayındaki zaman ve uzay ötelemeleri, dönmeler ve Lorentz boost'ları Killing alanlarına karşılık gelir. Kürede üç bağımsız dönme üreteci vardır; tek bir $\partial_\varphi$ bunlardan yalnızca biridir. Schwarzschild'de zaman ötelemesi ve üç dönme; Kerr'de belirgin olarak zaman ötelemesi ve eksen çevresi dönme simetrisi vardır. Bir koordinatın metrik bileşenlerinde görünmemesi, o koordinatın $\partial$ alanının o yamada Killing olduğuna pratik bir işarettir; olası bütün Killing alanlarını listelemek için genel denklem çözülmelidir.
+
+Killing alanlarının Lie parantezi yine Killing alanıdır; böylece alanlar bir **Lie cebiri** oluşturur. $n$ boyutlu bağlantılı pseudo-Riemann manifoldunun yerel Killing alanları için üst sınır $n(n+1)/2$'dir; bu üst sınıra ulaşan maksimal simetrik uzayların eğriliği sabittir. Küresel topoloji veya seçilen bölge, yerel alanların tüm uzaya uzanmasını engelleyebilir [1].
+
+Killing denklemini bir kez daha türevleyip kovaryant türevleri yer değiştirince ikinci türevler eğrilik ve $\xi$ ile ilişkilendirilir. Böyle **integrallenebilirlik koşulları**, bir noktada seçilen aday başlangıç verilerinin geometriyle uyuşup uyuşmadığını sınar; yalnızca bir noktada denklem sağlamak bütün bölgede çözüm bulmak için yeterli değildir.
+
+## Kaynakça
+
+1. David Tong, [*General Relativity*, §4](https://www.damtp.cam.ac.uk/user/tong/gr/grhtml/S4.html): izometriler, Killing vektörleri ve korunmuş nicelikler.
+2. Sean Carroll, [*Lecture Notes on General Relativity*](https://arxiv.org/abs/gr-qc/9712019): Lie türevi, simetriler ve geodezikler.
 
 ## Ön koşullar ve konu bağlantıları
 

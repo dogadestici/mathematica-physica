@@ -1,8 +1,8 @@
 ---
 title: "Konformal simetriler ve homotetik vektörler"
-description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
+description: "Kavramlar, örnekler ve kaynaklarla matematiksel fizik dersi."
 contentType: topic
-status: skeleton
+status: ready
 topicId: "F.02"
 groupCode: "F"
 prerequisites: ["F.01", "C.03"]
@@ -10,53 +10,85 @@ prerequisiteReview: mapped
 relatedTopics: ["C.03", "F.01"]
 scope: |
   İzometri/konformal dönüşüm ayrımı, conformal Killing vektörleri ve denklem, homotetik vektör alanları, özbenzerlik, konformal gruplar, null geodeziklerde korunum, metrik ölçekleme ve eğrilik, kozmolojik homotetik simetriler, dinamik uzayzamanlar, konformal simetri ve alan denklemleri.
-outline: ["0. Okuma rehberi", "1. Hikâye", "2. Kalem ve kâğıt", "3. Konunun alandaki yeri", "4. Güncel literatür haritası", "5. Araştırmacının not defteri", "6. Kaynakça ve doğrulama kaydı"]
+outline: ["Okuma rehberi", "Temel kavramlar", "Örnek ve hesap", "Kaynakça"]
 ---
 
 <div data-reading-tools data-record-id="F.02" data-record-type="topic"></div>
 
+## Okuma rehberi
 
-> **İçerik durumu: iskelet.** Bu kayıt konu başlığını ve planlanan kapsamı korur. Aşağıdaki bölümler yazılmış akademik anlatım, kaynak doğrulaması veya tamamlanmış türetim değildir.
+Bir haritayı fotokopi makinesinde büyüttüğümüzde uzunluklar değişir, fakat küçük açıların biçimi korunur. Elbette genel bir eğri uzayda ölçek noktadan noktaya değişebilir. **Konformal simetri**, metrik tam sabit kalmasa bile onun her noktada aynı yönde, ortak bir çarpanla değişmesini anlatır. Neden bu tür bir simetrinin özellikle ışık yollarıyla ilgili olduğunu adım adım göreceğiz [1, 2].
 
-## 0. Okuma rehberi
+## Uzunluk korunmasa da açı korunabilir
 
-Aşağıdaki bağlantılar önerilen hazırlıktır, zorunlu okuma sırası değildir. Dosyada hatırlatılacak matematiksel ve fiziksel kavramlar, amaç ve teknik terimlerin İngilizce karşılıkları içerik yazımı sırasında eklenecek.
+Bir dönüşüm altında metrik $g$ yerine $\widetilde g=\Omega^2g$ gelsin; $\Omega$ düzgün ve pozitif bir fonksiyondur. Her $v,w$ için
 
-## Planlanan akademik kapsam
+$$
+\widetilde g(v,w)=\Omega^2g(v,w),\qquad
+\frac{\widetilde g(v,w)}{\sqrt{\widetilde g(v,v)\widetilde g(w,w)}}
+=\frac{g(v,w)}{\sqrt{g(v,v)g(w,w)}}
+$$
 
-İzometri/konformal dönüşüm ayrımı, conformal Killing vektörleri ve denklem, homotetik vektör alanları, özbenzerlik, konformal gruplar, null geodeziklerde korunum, metrik ölçekleme ve eğrilik, kozmolojik homotetik simetriler, dinamik uzayzamanlar, konformal simetri ve alan denklemleri.
+olur; açı formülü paydadaki normların tanımlı olduğu uzaysı/pozitif tanımlı durum için yazılmıştır. Lorentz metriğinde null vektörün uzunluğu sıfır olduğundan bu açı ifadesini ona uygulamayız. Fakat $g(k,k)=0$ ise $\widetilde g(k,k)=\Omega^2g(k,k)=0$: ışık konileri yön olarak korunur. $\Omega=1$ ise dönüşüm izometridir ve uzunluk da korunur.
 
-## 1. Hikâye
+## Konformal Killing denklemi
 
-Tarihsel bağlam ve kaynakları, içerik üretimi aşamasında araştırılacak.
+Bir $\xi$ vektör alanının akışı için metrikteki sonsuz küçük değişim
 
-## 2. Kalem ve kâğıt
+$$
+\mathcal L_\xi g_{\mu\nu}=2\psi\,g_{\mu\nu}
+$$
 
-Matematiksel tanımlar, notasyon, varsayımlar, türetimler, örnekler, sınır durumları ve fiziksel yorum bu başlık altında planlanacak.
+biçimindeyse $\xi$ bir **konformal Killing vektörüdür**. $\psi$ konuma bağlı ölçeklenme hızıdır; $\psi=0$ ise önceki bölümdeki Killing denklemi geri gelir. Lie türevi açılırsa
 
-### Temel okuma
+$$
+\nabla_\mu\xi_\nu+\nabla_\nu\xi_\mu=2\psi g_{\mu\nu}.
+$$
 
-Temel kavramlar ve gerekli hatırlatmalar henüz yazılmadı.
+$n$ boyutta iki tarafın izini alalım: $2\nabla_\mu\xi^\mu=2n\psi$. Dolayısıyla $\psi=(1/n)\nabla_\mu\xi^\mu$. Bu, yeni $\psi$ fonksiyonunun bağımsızca keyfî seçilmediğini gösterir [1].
 
-### İleri okuma
+## Örnek: düzlemde büyütme
 
-İleri sonuçlar ve araştırma bağlantıları henüz planlanmadı.
+Öklid düzleminde $\xi=x\partial_x+y\partial_y$ alanına bakalım. Akışı $\Phi_s(x,y)=(e^sx,e^sy)$'dir: noktalar orijinden uzaklıklarına orantılı hızla dışarı taşınır. $dx$ ve $dy$ aynı $e^s$ çarpanını aldığından $\Phi_s^*g=e^{2s}g$. Türevi $s=0$'da alırsak $\mathcal L_\xi g=2g$, yani $\psi=1$ bulunur.
 
-## 3. Konunun alandaki yeri
+![Düzlemde ölçekleme: şekil büyürken karşılık gelen açılar korunur.](/illustrations/konformal-olcek.svg)
 
-Komşu konular ve yöntemlerin kullanım sınırları içerik yazımı sırasında açıklanacak.
+Şekilde iki üçgenin köşeleri aynı sabit ölçekle ilişkilidir. Genel konformal dönüşümde ölçek konumdan konuma değişebilir; bu resim yalnız sabit ölçekli en basit örneği gösterir.
 
-## 4. Güncel literatür haritası
+## Homotetik alan ve özbenzerlik
 
-Güncel literatür taraması henüz yapılmadı. Kaynak uydurulmamıştır.
+$\psi$ sabitse $\xi$'ye **homotetik** alan denir. $\psi=0$ özel durumunda alan Killing'dir; bazı kaynaklar “uygun homoteti” diyerek $\psi\ne0$ koşulunu ekler. Sabit $\psi$ için akış boyunca $\Phi_s^*g=e^{2\psi s}g$ olur. Kozmolojide veya çöküş modellerinde bu tip ölçek simetrisi **özbenzer** çözümleri araştırmakta kullanılır. Bir çözümün yaklaşık olarak farklı ölçeklerde benzemesi, tek başına tam bir homotetik alan bulunduğunu ispatlamaz.
 
-## 5. Araştırmacının not defteri
+Örneğin Minkowski uzayında $\xi=x^\mu\partial_\mu$ için $\mathcal L_\xi\eta=2\eta$; bu alan bir homotetidir. Uzay ve zaman koordinatları aynı sabit çarpanla büyür, ışık konisinin yönleri değişmez. Kullanılan $x^0$ zaman koordinatı da uygun uzunluk birimiyle ($x^0=ct$) yazılmalıdır.
 
-Yeniden üretilebilir hesap adımları ve hata kontrolleri daha sonra eklenecek.
+## Işık yolunda ne korunur?
 
-## 6. Kaynakça, ileri okuma ve doğrulama kaydı
+$k^\mu$ afin parametreli bir null geodeziğin teğeti olsun: $k^\nu\nabla_\nu k^\mu=0$ ve $g_{\mu\nu}k^\mu k^\nu=0$. Önceki bölümdeki hesabı tekrarlayalım:
 
-Kaynakça ve matematik/tarih doğrulaması henüz yapılmadı.
+$$
+\frac{d}{d\lambda}(\xi_\mu k^\mu)
+=\frac12 k^\mu k^\nu(\nabla_\mu\xi_\nu+\nabla_\nu\xi_\mu)
+=\psi\,g_{\mu\nu}k^\mu k^\nu=0.
+$$
+
+Demek ki konformal Killing alanı da null geodezik boyunca $\xi\cdot k$ korunumu verir. Zamansı birim geodezikte aynı türev $-\psi$ olur; $\psi\ne0$ ise genellikle sabit değildir. Bu hesapta $k$'nın **afin** parametreyle tanımlanması kullanıldı. Konformal olarak ilişkili iki metrikte null geodeziklerin izleri uygun koşullarda aynıdır, ancak afin parametreleri genel olarak değişir [1].
+
+## Ölçek değişince eğrilik ne olur?
+
+Açıları korumak, eğriliği korumak demek değildir. Örneğin Öklid düzleminde $\widetilde g=e^{2\omega(x,y)}(dx^2+dy^2)$ için Gauss eğriliği
+
+$$
+\widetilde K=-e^{-2\omega}(\partial_x^2+\partial_y^2)\omega
+$$
+
+olur. $\omega=x^2+y^2$ seçersek $\widetilde K=-4e^{-2(x^2+y^2)}$: başlangıçtaki düz metrikle konformal ilişkili olmasına rağmen eğrilik sıfır değildir. Bu, yerel pozitif çarpanın geometrik uzunluk ve eğrilik bilgisini değiştirebildiğini açıkça gösterir.
+
+Benzer şekilde, bir metriğin konformal simetrisi bulunması, o metriğin belirli madde modeliyle Einstein denklemlerini otomatik olarak çözdüğü anlamına gelmez. Alanlar ve kaynakların da dönüşüm altında nasıl davrandığı ayrıca incelenmelidir.
+
+## Kaynakça
+
+1. Sean Carroll, [*Lecture Notes on General Relativity*](https://arxiv.org/abs/gr-qc/9712019): simetriler, konformal yapı ve null yollar.
+2. David Tong, [*General Relativity*, §4](https://www.damtp.cam.ac.uk/user/tong/gr/grhtml/S4.html): konformal dönüşümler ve uzayzamanın nedensel yapısı.
 
 ## Ön koşullar ve konu bağlantıları
 
