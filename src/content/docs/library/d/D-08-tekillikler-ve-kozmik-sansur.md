@@ -1,8 +1,8 @@
 ---
 title: "Tekillikler ve kozmik sansür"
-description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
+description: "Açıklamalar, örnekler ve kaynaklarla matematiksel fizik dersi."
 contentType: topic
-status: skeleton
+status: ready
 topicId: "D.08"
 groupCode: "D"
 prerequisites: ["D.03", "D.07"]
@@ -10,53 +10,68 @@ prerequisiteReview: mapped
 relatedTopics: ["D.03", "D.07"]
 scope: |
   Koordinat ve eğrilik tekilliği, geodezik tamamlanmışlık, Hawking–Penrose teoremlerinin koşulları, tuzaklanmış yüzey, enerji koşulları, çıplak tekillik, zayıf/güçlü kozmik sansür, Cauchy ufku, düzenlilik sınıflarına göre strong cosmic censorship, ekstremal/overspinning/overcharged geometriler. Hipotez ile teoremi ayır, eğrilik skalerinin ıraksamasını tekilliğin tek tanımı olarak verme.
-outline: ["0. Okuma rehberi", "1. Hikâye", "2. Kalem ve kâğıt", "3. Konunun alandaki yeri", "4. Güncel literatür haritası", "5. Araştırmacının not defteri", "6. Kaynakça ve doğrulama kaydı"]
+outline: ["Okuma rehberi", "Temel kavramlar", "Örnek ve hesap", "Kaynakça"]
 ---
 
 <div data-reading-tools data-record-id="D.08" data-record-type="topic"></div>
 
+## Okuma rehberi
 
-> **İçerik durumu: iskelet.** Bu kayıt konu başlığını ve planlanan kapsamı korur. Aşağıdaki bölümler yazılmış akademik anlatım, kaynak doğrulaması veya tamamlanmış türetim değildir.
+Bir koordinat formülünde sonsuzluk görürsek hemen uzayzamanın bittiğine karar vermemeliyiz. Dünya'nın kutbunda boylamın belirsizleşmesi, yüzeyin orada delik olduğu anlamına gelmez. Genel görelilikte de önce koordinat sorunu ile uzatılamayan geodeziği ayırırız. Sonra, tekillik teoremlerinin neyi kanıtladığını ve kozmik sansürün neyi hâlâ sorduğunu ele alırız [1, 2].
 
-## 0. Okuma rehberi
+## Koordinat sorunu mu, geometri sorunu mu?
 
-Aşağıdaki bağlantılar önerilen hazırlıktır, zorunlu okuma sırası değildir. Dosyada hatırlatılacak matematiksel ve fiziksel kavramlar, amaç ve teknik terimlerin İngilizce karşılıkları içerik yazımı sırasında eklenecek.
+Schwarzschild koordinatlarında $r=2M$ noktasında metrik bileşenlerinden biri ıraksar. Fakat başka bir koordinat sistemiyle bu yüzey düzgünce geçilebilir. Buna karşılık $r=0$ yaklaşımında eğrilik skalerlerinden Kretschmann değişmezi
 
-## Planlanan akademik kapsam
+$$
+R_{\alpha\beta\gamma\delta}R^{\alpha\beta\gamma\delta}=\frac{48M^2}{r^6}
+$$
 
-Koordinat ve eğrilik tekilliği, geodezik tamamlanmışlık, Hawking–Penrose teoremlerinin koşulları, tuzaklanmış yüzey, enerji koşulları, çıplak tekillik, zayıf/güçlü kozmik sansür, Cauchy ufku, düzenlilik sınıflarına göre strong cosmic censorship, ekstremal/overspinning/overcharged geometriler. Hipotez ile teoremi ayır, eğrilik skalerinin ıraksamasını tekilliğin tek tanımı olarak verme.
+ıraksar ($G=c=1$, $M>0$). Bir skalerin ıraksaması koordinat değiştirerek giderilemeyecek bir eğrilik sorununun işaretidir. Yine de **tekillik yalnızca eğrilik skalerinin ıraksamasıyla tanımlanmaz**: skalerlerin sonlu kaldığı başka eksiklik türleri de vardır [1].
 
-## 1. Hikâye
+**Geodezik eksiklik**, afin parametreli en az bir geodeziğin sonlu parametre değerinde, söz konusu uzayzaman içinde daha ileri uzatılamamasıdır. Kütleli serbest gözlemci için afin parametre öz zaman seçilebilir. Ancak sırf uzayzamanın bir parçasını yapay biçimde kesmek de eksiklik yaratır; fiziksel yorumda daha büyük, uygun düzgünlükte bir uzantı olup olmadığına bakmak gerekir.
 
-Tarihsel bağlam ve kaynakları, içerik üretimi aşamasında araştırılacak.
+### Bir eksiklik örneği: düzlemden bir nokta çıkarırsak
 
-## 2. Kalem ve kâğıt
+Sıradan Öklid düzleminden $(0,0)$ noktasını çıkaralım. $x$ ekseni boyunca orijine yaklaşan doğru, sonlu uzunlukta çıkarılmış noktaya ulaşır; ama üzerinde çalıştığımız delikli düzlemde daha ileri devam ettirilemez. Buna rağmen düzlemin eğriliği her yerde sıfırdır. Eksikliği kaldırmak için çıkarılan noktayı geri ekleyebiliriz.
 
-Matematiksel tanımlar, notasyon, varsayımlar, türetimler, örnekler, sınır durumları ve fiziksel yorum bu başlık altında planlanacak.
+Bu, Lorentz uzayzamanında bir tekillik teoreminin kendisi değildir; yalnızca “geodezik eksikliği” ile “eğrilik ıraksaması”nın ayrı fikirler olduğunu gösteren basit bir benzetmedir. Fiziksel bir uzayzamanı genişletirken hangi alanların ve hangi türevlerin uzantıda bulunmasını istediğimizi belirtmemiz gerekir.
 
-### Temel okuma
+## Penrose teoremi ne söyler?
 
-Temel kavramlar ve gerekli hatırlatmalar henüz yazılmadı.
+Teoremin yaygın bir biçiminde uzayzaman küresel hiperboliktir ve kompakt olmayan bir Cauchy yüzeyine sahiptir; kapalı, geleceğe tuzaklanmış bir yüzey bulunur ve her null $k$ için $R_{\mu\nu}k^\mu k^\nu\geq0$ geçerlidir. Uygun düzgünlük varsayımları altında sonuç, geleceğe doğru en az bir null geodeziğin eksik olmasıdır [2].
 
-### İleri okuma
+**Cauchy yüzeyi**, uzayzaman içindeki her uzatılamayan nedensel eğrinin tam bir kez kestiği uzaysı başlangıç yüzeyidir. Tuzaklanmış yüzeyde her iki geleceğe yönelmiş dik ışık demetinin genişlemesi negatiftir. Raychaudhuri denklemi bu demetlerin odaklanmasına yardımcı olur; teoremin son adımı ise küresel nedensel ve topolojik varsayımları kullanır. Dolayısıyla “madde varsa her durumda tekillik oluşur” teoremin sonucu değildir. Teorem ayrıca tekilliğin tam yerini, eğrilik hızını veya uzaktaki bir gözlemciye görünürlüğünü tek başına söylemez.
 
-İleri sonuçlar ve araştırma bağlantıları henüz planlanmadı.
+Hawking ve Hawking–Penrose teoremleri farklı başlangıç, enerji, nedensellik ve jeneriklik koşulları kullanır. Her birinin varsayımlarını ayrı okumak gerekir; bunlar tek bir koşulsuz teorem değildir [2].
 
-## 3. Konunun alandaki yeri
+### Neden üç tür varsayım var?
 
-Komşu konular ve yöntemlerin kullanım sınırları içerik yazımı sırasında açıklanacak.
+Tuzaklanmış yüzey bize belirli bir başlangıç bölgesinde ışık demetlerinin daraldığını söyler. Null yakınsama koşulu, bu daralmayı Raychaudhuri denkleminde tersine çevirecek bir Ricci katkısına izin vermez. Küresel hiperboliklik ve kompakt olmayan Cauchy yüzeyi ise bu yerel bilginin bütün nedensel yapı açısından sonuç vermesini sağlar. Bu üç parçayı birbirine eklemeden teoremin vardığı geodezik eksikliğe ulaşamayız.
 
-## 4. Güncel literatür haritası
+Bir benzetmeyle, bir araç için “frenine basılıyor” bilgisinden ne zaman ve nerede duracağını söylemek için yolun eğimi, sürtünme ve başlangıç hızı da gerekir. Benzetmedeki ayrıntılar teoremin kanıtı değildir; yalnızca yerel hareket bilgisinin neden ek varsayımlar gerektirdiğini hatırlatır.
 
-Güncel literatür taraması henüz yapılmadı. Kaynak uydurulmamıştır.
+## Kozmik sansür: iki farklı soru
 
-## 5. Araştırmacının not defteri
+**Zayıf kozmik sansür**, kabaca, uygun genel başlangıç verilerinden oluşan kütleçekimsel çöküşte tekil davranışın uzak gözlemcilere çıplak biçimde görünmemesi fikridir. Asimptotik düz uzayzamanlarda bu soru gelecekteki null sonsuzlukla nedensel bağlantı üzerinden keskinleştirilir. **Güçlü kozmik sansür** ise, yine uygun genel veriler için, maksimal küresel hiperbolik gelişimin belirli bir düzenlilik sınıfında daha ileri uzatılamamasıyla ilgilidir. Biri uzak gözlemcinin ne görebildiğini, diğeri klasik başlangıç verilerinin belirleyiciliğini sorgular [1, 3].
 
-Yeniden üretilebilir hesap adımları ve hata kontrolleri daha sonra eklenecek.
+“Genel” sözcüğünün hangi veri kümesinde ne anlama geldiği, madde modeli, kozmolojik sabit ve uzantının $C^0$, $C^2$ gibi düzenlilik sınıfı sonucu değiştirir. Bu nedenle kozmik sansürü her durumda kanıtlanmış bir yasa olarak sunmuyoruz. Bir **Cauchy ufku**, başlangıç yüzeyinin verileriyle tek başına belirlenen bölgenin sınırıdır; onun ardındaki olası uzantılar güçlü sansür tartışmasının örneklerindendir.
 
-## 6. Kaynakça, ileri okuma ve doğrulama kaydı
+### “Çıplak” neye göre?
 
-Kaynakça ve matematik/tarih doğrulaması henüz yapılmadı.
+Bir olayın geleceğinden uzaktaki gözlemciye ışık gönderilebiliyorsa, o olay gözlemci için prensipte erişilebilir olabilir. Asimptotik olarak düz modellerde bütün böyle uzak ışık gözlemcilerinin ideal sınırına gelecekteki null sonsuzluk, $\mathscr I^+$ denir. Kara delik bölgesi, oraya geleceğe yönelmiş nedensel bir sinyal gönderemeyen olaylardan oluşur. Bu tanım bütün uzayzamanın geleceğini kullanır; yalnız tek bir anda ölçülen yoğunluktan olay ufkunun konumunu her zaman çıkaramayız.
+
+Tekilliğin kendisi çoğu zaman manifoldun içindeki sıradan bir nokta olarak tanımlanmadığından, “tekillikten ışık çıkıyor” sözü dikkatli kullanılmalıdır. Kesin tanım seçilen uzayzamanın sınırı ve nedensel yapısı üzerinden kurulur [1, 3].
+
+## Yüklü ve dönen örnekler
+
+İdeal Reissner–Nordström çözümünde geometrik birimlerle $|Q|>M$ olduğunda ufuk kökü yoktur ve merkezdeki tekil sınır dışarıdan görülebilir. Benzer şekilde Kerr ailesinde $|a|>M$ aşırı dönme rejimidir. Fakat tam çözüm ailesinde çıplak tekil bir parametre seçebilmek, düzgün ve fiziksel olarak kabul edilebilir başlangıç verilerinin doğal evrimle o duruma ulaştığını tek başına kanıtlamaz. Kararlılık ve maddeyle geri tepki hesaba katılmalıdır.
+
+## Kaynakça
+
+1. David Tong, [*General Relativity*, §6](https://www.damtp.cam.ac.uk/user/tong/gr/grhtml/S6.html): koordinat uzantıları, tekillikler ve yüklü kara delikler.
+2. José M. M. Senovilla ve David Garfinkle, [“The 1965 Penrose singularity theorem”](https://arxiv.org/abs/1410.5226): hipotezler ve teoremin yorumu.
+3. Mihalis Dafermos ve Jonathan Luk, [“The interior of dynamical vacuum black holes I”](https://arxiv.org/abs/1710.01722): düzenliliğin güçlü sansür tartışmasındaki rolüne araştırma örneği.
 
 ## Ön koşullar ve konu bağlantıları
 

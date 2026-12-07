@@ -1,8 +1,8 @@
 ---
 title: "Genel görelilikte hareket ve gözlemciler"
-description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
+description: "Açıklamalar, örnekler ve kaynaklarla matematiksel fizik dersi."
 contentType: topic
-status: skeleton
+status: ready
 topicId: "D.04"
 groupCode: "D"
 prerequisites: ["D.01", "C.04"]
@@ -10,53 +10,69 @@ prerequisiteReview: mapped
 relatedTopics: ["C.04", "D.01"]
 scope: |
   Serbest düşme, geodezikler, test parçacığı varsayımı, geodezik Hamiltonian, dört-hız ve dört-ivme, gözlemcinin enerji ölçümü, tetrad ve fiziksel bileşenler, kütleçekimsel kırmızıya kayma, Doppler, etkin potansiyeller, geodezik sapma ve gelgit kuvvetleri. Kütleli ve kütlesiz hareketin ayrı koşulları.
-outline: ["0. Okuma rehberi", "1. Hikâye", "2. Kalem ve kâğıt", "3. Konunun alandaki yeri", "4. Güncel literatür haritası", "5. Araştırmacının not defteri", "6. Kaynakça ve doğrulama kaydı"]
+outline: ["Okuma rehberi", "Temel kavramlar", "Örnek ve hesap", "Kaynakça"]
 ---
 
 <div data-reading-tools data-record-id="D.04" data-record-type="topic"></div>
 
+## Okuma rehberi
 
-> **İçerik durumu: iskelet.** Bu kayıt konu başlığını ve planlanan kapsamı korur. Aşağıdaki bölümler yazılmış akademik anlatım, kaynak doğrulaması veya tamamlanmış türetim değildir.
+Bir uzayzamanda metrik verildiğinde bir saatin ne kadar süre işleyeceğini ve serbest bırakılan bir cismin hangi yolu izleyeceğini sorabiliriz. Fakat koordinatlarda görünen hız ile bir gözlemcinin gerçekten ölçtüğü hız aynı şey değildir. Bu bölüm bu ayrımı kurar [1, 2]. İşaret $(-,+,+,+)$, birimler $c=1$ olsun.
 
-## 0. Okuma rehberi
+## Serbest hareket ve dört-hız
 
-Aşağıdaki bağlantılar önerilen hazırlıktır, zorunlu okuma sırası değildir. Dosyada hatırlatılacak matematiksel ve fiziksel kavramlar, amaç ve teknik terimlerin İngilizce karşılıkları içerik yazımı sırasında eklenecek.
+**Test parçacığı**, kendi kütleçekiminin ve çevre üzerindeki geri etkisinin ihmal edildiği idealizasyonudur. Yüksüz, spinsiz ve başka kuvvet uygulanmayan böyle bir parçacık zamansı geodezik izler. Dünya çizgisi $x^\mu(\tau)$, öz zamanı $\tau$ ve dört-hızı $u^\mu=dx^\mu/d\tau$ olsun. O zaman
 
-## Planlanan akademik kapsam
+$$
+g_{\mu\nu}u^\mu u^\nu=-1,\qquad u^\nu\nabla_\nu u^\mu=0.
+$$
 
-Serbest düşme, geodezikler, test parçacığı varsayımı, geodezik Hamiltonian, dört-hız ve dört-ivme, gözlemcinin enerji ölçümü, tetrad ve fiziksel bileşenler, kütleçekimsel kırmızıya kayma, Doppler, etkin potansiyeller, geodezik sapma ve gelgit kuvvetleri. Kütleli ve kütlesiz hareketin ayrı koşulları.
+İkinci eşitlik, hızın yol boyunca paralel taşındığını söyler. Koordinatlarla yazınca $\ddot x^\mu+\Gamma^\mu{}_{\alpha\beta}\dot x^\alpha\dot x^\beta=0$ elde edilir; nokta $\tau$'ya göre türevdir. Kuvvet etkisindeki gözlemci için dört-ivme $a^\mu=u^\nu\nabla_\nu u^\mu$ sıfır olmak zorunda değildir. Normalizasyonun türevi $u_\mu a^\mu=0$ verir.
 
-## 1. Hikâye
+Işık için öz zaman parametre olamaz. Işıksı geodeziği afin parametre $\lambda$ ve $k^\mu=dx^\mu/d\lambda$ ile yazarız: $k^\mu k_\mu=0$, $k^\nu\nabla_\nu k^\mu=0$. Afin parametrenin ölçeği seçime bağlıdır; fiziksel foton momentumu ayrıca belirlenmelidir.
 
-Tarihsel bağlam ve kaynakları, içerik üretimi aşamasında araştırılacak.
+## Gözlemci ne ölçer?
 
-## 2. Kalem ve kâğıt
+Geleceğe yönelmiş birim dört-hızı $u$ olan gözlemcinin, dört-momentumu $p$ olan parçacık için ölçtüğü enerji
 
-Matematiksel tanımlar, notasyon, varsayımlar, türetimler, örnekler, sınır durumları ve fiziksel yorum bu başlık altında planlanacak.
+$$
+E_{\rm obs}=-p_\mu u^\mu
+$$
 
-### Temel okuma
+olur. Tek bir olayda yapılan bu ölçüm farklı gözlemciler için farklıdır. **Tetrad**, gözlemcinin zaman yönü $e_{(0)}=u$ ve üç dik uzaysal yönünden oluşan, $g(e_{(a)},e_{(b)})=\eta_{ab}$ koşulunu sağlayan yerel bazdır. Bu bazdaki bileşenler, koordinat isimlerinden bağımsız olarak yerel ölçümle ilişkilendirilebilir.
 
-Temel kavramlar ve gerekli hatırlatmalar henüz yazılmadı.
+## Kırmızıya kayma
 
-### İleri okuma
+Durağan bir uzayzamanda zaman ötelemesine karşılık gelen Killing alanı $\xi=\partial_t$ ve ışık momentumu $p$ için $-p\cdot\xi$ geodezik boyunca korunur. $g_{tt}<0$ olan bölgede, sabit uzaysal koordinatlarda duran gözlemcinin $u=\xi/\sqrt{-g_{tt}}$ olduğu kabulüyle
 
-İleri sonuçlar ve araştırma bağlantıları henüz planlanmadı.
+$$
+\frac{\nu_{\rm alıcı}}{\nu_{\rm kaynak}}=\sqrt{\frac{-g_{tt}(\mathrm{kaynak})}{-g_{tt}(\mathrm{alıcı})}}.
+$$
 
-## 3. Konunun alandaki yeri
+Bu sonuç kaynak ve alıcının bu durağan gözlemciler olması, aynı Killing alanıyla ilişkilendirilmesi ve ışığın aralarında serbest yayılması koşullarına bağlıdır. Hareketli kaynak ya da alıcıda Doppler etkisi de hesaba katılır. Sıklık $\nu$ ve foton enerjisi $E=h\nu$ ile ilişkilidir.
 
-Komşu konular ve yöntemlerin kullanım sınırları içerik yazımı sırasında açıklanacak.
+## Yörüngeyi potansiyelle okumak
 
-## 4. Güncel literatür haritası
+Schwarzschild dış bölgesinde $f(r)=1-2M/r$, $r>2M$, ekvator düzlemindeki birim kütleli geodezik için korunan enerji $E=f\,dt/d\tau$ ve açısal momentum $L=r^2d\varphi/d\tau$ olsun. Norm koşulundan
 
-Güncel literatür taraması henüz yapılmadı. Kaynak uydurulmamıştır.
+$$
+\left(\frac{dr}{d\tau}\right)^2+f(r)\left(1+\frac{L^2}{r^2}\right)=E^2
+$$
 
-## 5. Araştırmacının not defteri
+çıkar. İkinci terim **etkin potansiyeldir**: radyal hareketin ancak $E^2$ bu değerden küçük olmadığı yerlerde gerçekleşebileceğini gösterir. Bu grafik gerçek bir kuvvet potansiyelinin bütün anlamlarını otomatik olarak taşımaz; belirli korunan $L$ ve koordinatlar için radyal denklemin yeniden yazılmasıdır.
 
-Yeniden üretilebilir hesap adımları ve hata kontrolleri daha sonra eklenecek.
+![Komşu serbest düşme yollarının birbirine yaklaşmasını gösteren şema.](/illustrations/genel-gorelilik-gelgit.svg)
 
-## 6. Kaynakça, ileri okuma ve doğrulama kaydı
+Komşu geodezikler arasındaki $\xi^\mu$ ayrımı, $D^2\xi^\mu/d\tau^2=-R^\mu{}_{\nu\alpha\beta}u^\nu\xi^\alpha u^\beta$ ile gelişir. Burada eğrilik işareti önceki bölümdeki tanımla aynıdır. Bu **geodezik sapma** denklemi gelgit etkisini yerel olarak anlatır; $\xi$ komşu yolları karşılaştıran uygun ayrım alanıdır.
 
-Kaynakça ve matematik/tarih doğrulaması henüz yapılmadı.
+## Hamiltonyen bakış
+
+Kanonik momentum $p_\mu$ ile $H=\tfrac12g^{\mu\nu}p_\mu p_\nu$ seçilirse Hamilton denklemleri afin parametreli geodezikleri verir. Kütleli bir parçacık için $H=-m^2/2$, ışık için $H=0$ kütle-kabuğu koşuludur. Parametre seçimi ile fiziksel momentumun normalizasyonu birbirinden ayrılmalıdır.
+
+## Kaynakça
+
+1. David Tong, [*General Relativity*, §§1 ve 4](https://www.damtp.cam.ac.uk/user/tong/gr/grhtml/S1.html): geodezikler, gözlemciler ve korunan nicelikler.
+2. Sean Carroll, [*Lecture Notes on General Relativity*](https://arxiv.org/abs/gr-qc/9712019): geodezik sapma ve Schwarzschild yörüngeleri.
 
 ## Ön koşullar ve konu bağlantıları
 

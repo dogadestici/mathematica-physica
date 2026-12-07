@@ -1,8 +1,8 @@
 ---
 title: "Einstein–Hilbert eylemi ve alan denklemleri"
-description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
+description: "Açıklamalar, örnekler ve kaynaklarla matematiksel fizik dersi."
 contentType: topic
-status: skeleton
+status: ready
 topicId: "D.03"
 groupCode: "D"
 prerequisites: ["D.01", "D.02", "C.05"]
@@ -11,53 +11,81 @@ relatedTopics: ["C.05", "D.01", "D.02"]
 conceptIds: ["off-shell", "on-shell"]
 scope: |
   Genel kovaryans, eylem, metrik/ters metrik/determinant varyasyonları, Ricci skalerinin varyasyonu, Palatini özdeşliği, sınır terimleri, Gibbons–Hawking–York terimi ve sınır koşulları, kozmolojik sabit, Einstein denklemlerinin tam türetimi, Bianchi ve madde korunum ilişkisi, Newton limiti, vakum ve madde çözümleri. Standart eylemin ve madde tensörü tanımının işaret konvansiyonlarını belirt.
-outline: ["0. Okuma rehberi", "1. Hikâye", "2. Kalem ve kâğıt", "3. Konunun alandaki yeri", "4. Güncel literatür haritası", "5. Araştırmacının not defteri", "6. Kaynakça ve doğrulama kaydı"]
+outline: ["Okuma rehberi", "Temel kavramlar", "Örnek ve hesap", "Kaynakça"]
 ---
 
 <div data-reading-tools data-record-id="D.03" data-record-type="topic"></div>
 
+## Okuma rehberi
 
-> **İçerik durumu: iskelet.** Bu kayıt konu başlığını ve planlanan kapsamı korur. Aşağıdaki bölümler yazılmış akademik anlatım, kaynak doğrulaması veya tamamlanmış türetim değildir.
+Bir önceki bölümde, alanın hangi hareketi yapacağını eylemden bulduk. Şimdi aynı soruyu metriğe soralım: uzayzamanın geometrisi hangi denkleme uyar? Bu bölümde $(-,+,+,+)$ imzası, $c=1$ ve $R^\rho{}_{\sigma\mu\nu}v^\sigma=(\nabla_\mu\nabla_\nu-\nabla_\nu\nabla_\mu)v^\rho$ konvansiyonu kullanılır [1, 2].
 
-## 0. Okuma rehberi
+## Geometrinin eylemi
 
-Aşağıdaki bağlantılar önerilen hazırlıktır, zorunlu okuma sırası değildir. Dosyada hatırlatılacak matematiksel ve fiziksel kavramlar, amaç ve teknik terimlerin İngilizce karşılıkları içerik yazımı sırasında eklenecek.
+$g=\det(g_{\mu\nu})$, $R$ Ricci skaleri, $G$ Newton sabiti, $\Lambda$ kozmolojik sabit ve $S_m$ madde eylemi olsun. Einstein–Hilbert eyleminin hacim kısmı
 
-## Planlanan akademik kapsam
+$$
+S=\frac{1}{16\pi G}\int_M (R-2\Lambda)\sqrt{-g}\,d^4x+S_m
+$$
 
-Genel kovaryans, eylem, metrik/ters metrik/determinant varyasyonları, Ricci skalerinin varyasyonu, Palatini özdeşliği, sınır terimleri, Gibbons–Hawking–York terimi ve sınır koşulları, kozmolojik sabit, Einstein denklemlerinin tam türetimi, Bianchi ve madde korunum ilişkisi, Newton limiti, vakum ve madde çözümleri. Standart eylemin ve madde tensörü tanımının işaret konvansiyonlarını belirt.
+şeklindedir. $\sqrt{-g}\,d^4x$ koordinat dönüşümleri altında uygun değişen hacim elemanıdır. Eylemin koordinatlardan bağımsız yazılması **genel kovaryansın** bir ifadesidir; tek başına bu özellik Einstein denklemlerini zorunlu kılmaz.
 
-## 1. Hikâye
+## Hangi nicelikleri değiştiriyoruz?
 
-Tarihsel bağlam ve kaynakları, içerik üretimi aşamasında araştırılacak.
+Bağımsız değişken olarak ters metrik $g^{\mu\nu}$ seçelim. $g^{\mu\alpha}g_{\alpha\nu}=\delta^\mu{}_\nu$ eşitliğini değiştirince ve determinant özdeşliğini kullanınca
 
-## 2. Kalem ve kâğıt
+$$
+\delta g_{\mu\nu}=-g_{\mu\alpha}g_{\nu\beta}\delta g^{\alpha\beta},\qquad
+\delta\sqrt{-g}=-\frac12\sqrt{-g}\,g_{\mu\nu}\delta g^{\mu\nu}
+$$
 
-Matematiksel tanımlar, notasyon, varsayımlar, türetimler, örnekler, sınır durumları ve fiziksel yorum bu başlık altında planlanacak.
+bulunur. İlk formül, metriği ve tersini bağımsız değiştirmediğimizi hatırlatır. Ayrıca $R=g^{\mu\nu}R_{\mu\nu}$ olduğundan $\delta R=R_{\mu\nu}\delta g^{\mu\nu}+g^{\mu\nu}\delta R_{\mu\nu}$.
 
-### Temel okuma
+**Palatini özdeşliği**, Levi-Civita bağlantısının varyasyonu için
 
-Temel kavramlar ve gerekli hatırlatmalar henüz yazılmadı.
+$$
+\delta R_{\mu\nu}=\nabla_\alpha\delta\Gamma^\alpha{}_{\mu\nu}-\nabla_\nu\delta\Gamma^\alpha{}_{\mu\alpha}
+$$
 
-### İleri okuma
+şeklindedir. $\delta\Gamma$ iki bağlantının farkının sonsuz küçük karşılığı olduğu için tensör gibi dönüşür. Metrik uyumluluğuyla son iki terim toplam ıraksama olur; integrali sınır terimidir. Hacim içindeki katkı böylece
 
-İleri sonuçlar ve araştırma bağlantıları henüz planlanmadı.
+$$
+\delta S_g=\frac{1}{16\pi G}\int_M\sqrt{-g}\,(R_{\mu\nu}-\tfrac12Rg_{\mu\nu}+\Lambda g_{\mu\nu})\delta g^{\mu\nu}\,d^4x+\text{sınır terimi}
+$$
 
-## 3. Konunun alandaki yeri
+olur. Burada $-2\Lambda$'nın varyasyonu, hacim elemanından gelen $+\Lambda g_{\mu\nu}$ katkısını üretir.
 
-Komşu konular ve yöntemlerin kullanım sınırları içerik yazımı sırasında açıklanacak.
+## Sınır neden önemli?
 
-## 4. Güncel literatür haritası
+Sınırdaki metrik sabit tutulsa bile Einstein–Hilbert eyleminin varyasyonu normal türevler içerebilir. Zamansı veya uzaysı düzgün bir sınırda uygun işaretli Gibbons–Hawking–York sınır terimi, sabit indüklenmiş metrik için bu katkıyı iptal eder. İşaret; normalin yönüne, normuna ve dış eğrilik tanımına bağlıdır. Işıksı sınırlar ve köşeler ayrıca ele alınır. Alternatif olarak, hacim içindeki denklemi bulmak için sınırdan uzakta sıfır olan varyasyonlar kullanılabilir [1, 3].
 
-Güncel literatür taraması henüz yapılmadı. Kaynak uydurulmamıştır.
+## Madde ve Einstein denklemi
 
-## 5. Araştırmacının not defteri
+Madde alanları sabit tutulurken enerji-momentum tensörünü
 
-Yeniden üretilebilir hesap adımları ve hata kontrolleri daha sonra eklenecek.
+$$
+T_{\mu\nu}=-\frac{2}{\sqrt{-g}}\frac{\delta S_m}{\delta g^{\mu\nu}}
+$$
 
-## 6. Kaynakça, ileri okuma ve doğrulama kaydı
+ile tanımlayalım. Toplam eylemin her yerel metrik değişiminde durağan olması
 
-Kaynakça ve matematik/tarih doğrulaması henüz yapılmadı.
+$$
+G_{\mu\nu}+\Lambda g_{\mu\nu}=8\pi G\,T_{\mu\nu},\qquad G_{\mu\nu}=R_{\mu\nu}-\tfrac12Rg_{\mu\nu}
+$$
+
+sonucunu verir. $c$ geri konursa sağ tarafın katsayısı $8\pi G/c^4$ olur. **Büzülmüş Bianchi özdeşliği** $\nabla^\mu G_{\mu\nu}=0$ ve metrik uyumluluğu, denklem sağlandığında $\nabla^\mu T_{\mu\nu}=0$ gerektirir. Bu yerel korunumdur; genel bir eğri uzayzamanda otomatik olarak küresel, koordinattan bağımsız toplam enerji tanımı vermez.
+
+## Bir kontrol: Newton sınırı ve vakum
+
+$\Lambda=0$, zayıf durağan alan ve yavaş madde varsayalım. $g_{00}\simeq-(1+2\Phi/c^2)$ ve $T_{00}\simeq\rho c^2$ ile denklemlerin uygun izi ve $00$ bileşeni $\nabla^2\Phi=4\pi G\rho$ verir. Burada $\rho$ kütle yoğunluğudur. Bu eşleşme katsayıyı sınar; güçlü alanlar için bu yaklaşım kullanılamaz [1].
+
+$T_{\mu\nu}=0$ ve $\Lambda=0$ ise $R_{\mu\nu}=0$ olur. Ancak bu, tüm Riemann eğriliğinin sıfır olması demek değildir: madde dışındaki bir kara delik geometrisi buna örnektir.
+
+## Kaynakça
+
+1. David Tong, [*General Relativity*, §4](https://www.damtp.cam.ac.uk/user/tong/gr/grhtml/S4.html): eylem, varyasyon, madde ve Einstein denklemleri.
+2. Sean Carroll, [*Lecture Notes on General Relativity*](https://arxiv.org/abs/gr-qc/9712019): konvansiyonlar, eğrilik ve kütleçekimi.
+3. G. W. Gibbons ve S. W. Hawking, [“Action Integrals and Partition Functions in Quantum Gravity”](https://doi.org/10.1103/PhysRevD.15.2752), *Physical Review D* 15 (1977): sınır terimi.
 
 ## Ön koşullar ve konu bağlantıları
 
