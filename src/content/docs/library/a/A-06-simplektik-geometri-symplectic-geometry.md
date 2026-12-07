@@ -1,67 +1,119 @@
 ---
 title: "Simplektik geometri"
-description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
+description: "Faz uzayının kapalı, dejenere olmayan iki-formu ve Hamilton akışının geometrisi."
 contentType: topic
-status: skeleton
+status: ready
 topicId: "A.06"
 groupCode: "A"
 prerequisites: ["A.04", "A.05"]
 prerequisiteReview: mapped
-relatedTopics: ["A.04", "A.05"]
+relatedTopics: ["A.07", "A.08", "C.01", "C.06"]
 scope: |
-  Simplektik manifold, kapalı ve dejenere olmayan iki-form, kotanjant demeti, kanonik bir-form ve simplektik iki-form, Hamiltonyen vektör alanı, Darboux teoremi, Lagrangian altmanifoldlar, Poisson manifoldları, presimplektik yapılar. Hamilton denklemlerinin koordinattan bağımsız yapısı, faz akışı ve geometrik mekanik.
-outline: ["0. Okuma rehberi", "1. Hikâye", "2. Kalem ve kâğıt", "3. Konunun alandaki yeri", "4. Güncel literatür haritası", "5. Araştırmacının not defteri", "6. Kaynakça ve doğrulama kaydı"]
+  Simplektik manifold ve kanonik iki-form, Hamilton vektör alanı, Darboux teoremi, faz hacmi, Lagrange altmanifoldları ve Poisson yapıları.
+outline: ["Okuma rehberi", "Simplektik iki-form", "Kotanjant demeti", "Hamilton alanı", "Darboux ve hacim", "Altmanifoldlar ve genellemeler", "Kaynakça ve doğrulama"]
 ---
 
 <div data-reading-tools data-record-id="A.06" data-record-type="topic"></div>
 
+> Bu not yapay zekâ desteğiyle hazırlanmıştır. İşaret konvansiyonu ve kontrollerin kapsamı sayfanın sonunda belirtilmiştir.
 
-> **İçerik durumu: iskelet.** Bu kayıt konu başlığını ve planlanan kapsamı korur. Aşağıdaki bölümler yazılmış akademik anlatım, kaynak doğrulaması veya tamamlanmış türetim değildir.
+<a id="0-okuma-rehberi"></a>
+## Okuma rehberi
 
-## 0. Okuma rehberi
+Hamilton denklemleri belirli koordinatlarla yazılabilir; simplektik geometri ise bu denklemlerin arkasındaki yapıyı koordinattan bağımsız ele alır. Temel nesne, faz uzayındaki teğet vektör çiftlerine sayı atayan özel bir **iki-form**dur. Bu yapı bir uzaklık ölçüsü değildir: temel görevi Hamilton akışını ve kanonik dönüşümleri tanımlamaktır.
 
-Aşağıdaki bağlantılar önerilen hazırlıktır, zorunlu okuma sırası değildir. Dosyada hatırlatılacak matematiksel ve fiziksel kavramlar, amaç ve teknik terimlerin İngilizce karşılıkları içerik yazımı sırasında eklenecek.
+[Hamilton formalizmi](/library/a/a-04-hamilton-formalizmi/) ve [Poisson parantezleri](/library/a/a-05-poisson-parantezleri-ve-kanonik-donusumler/) ön bilgidir. Vektör alanı ve diferansiyel form kavramlarına ilk kez rastlayan okur tanımları kullanarak ilerleyebilir; daha sistematik gelişim [manifoldlar](/library/c/c-01-manifoldlar-ve-diferansiyellenebilir-yapilar/) ve [diferansiyel formlar](/library/c/c-06-diferansiyel-formlar-ve-cartan-formalizmi/) sayfalarındadır.
 
-## Planlanan akademik kapsam
+<a id="1-hikaye"></a>
+## Simplektik iki-form
 
-Simplektik manifold, kapalı ve dejenere olmayan iki-form, kotanjant demeti, kanonik bir-form ve simplektik iki-form, Hamiltonyen vektör alanı, Darboux teoremi, Lagrangian altmanifoldlar, Poisson manifoldları, presimplektik yapılar. Hamilton denklemlerinin koordinattan bağımsız yapısı, faz akışı ve geometrik mekanik.
+Bir $M$ düzgün manifoldu üzerindeki $\omega$ iki-formu, her noktada iki teğet vektöre antisimetrik ve doğrusal biçimde bir sayı atar. $(M,\omega)$ çiftine **simplektik manifold** denmesi için iki koşul gerekir [1]:
 
-## 1. Hikâye
+1. **Kapalılık:** $d\omega=0$.
+2. **Dejenere olmama:** Her noktada, bütün $w$ vektörleri için $\omega(v,w)=0$ ise $v=0$.
 
-Tarihsel bağlam ve kaynakları, içerik üretimi aşamasında araştırılacak.
+İkinci koşul, bir vektörün bütün vektörlerle eşleşmesi sıfır olduğunda kendisinin de sıfır olmasıdır; “formun her vektör çiftinde sıfırdan farklı olması” anlamına gelmez. Antisimetriklik nedeniyle zaten $\omega(v,v)=0$'dır. Sonlu boyutlu bir simplektik manifoldun boyutu çift sayıdır; $2n$ ile göstereceğiz.
 
-## 2. Kalem ve kâğıt
+Bu iki koşul farklıdır. Örneğin $\mathbb R^2$ üzerinde $\omega=x\,dx\wedge dy$ kapalıdır; fakat $x=0$ doğrusu üzerinde dejenere olduğu için bütün düzlemde simplektik değildir. Buna karşılık $x>0$ bölgesinde dejenere değildir.
 
-Matematiksel tanımlar, notasyon, varsayımlar, türetimler, örnekler, sınır durumları ve fiziksel yorum bu başlık altında planlanacak.
+<a id="2-kalem-ve-kagit"></a>
+## Kotanjant demeti ve kanonik yapı
 
-### Temel okuma
+Konfigürasyon manifoldu $Q$ üzerindeki kotanjant demeti $T^*Q$, her $q$ noktasına bir kovektör $p$ bağlar. Yerel koordinatlarda $(q^i,p_i)$ ile gösterilir. Kanonik bir-form ve bu notta kullanacağımız simplektik form
 
-Temel kavramlar ve gerekli hatırlatmalar henüz yazılmadı.
+$$
+\theta=\sum_i p_i\,dq^i,\qquad
+\omega=-d\theta=\sum_i dq^i\wedge dp_i
+$$
 
-### İleri okuma
+olarak seçilir [2]. $d^2=0$ olduğundan $d\omega=0$'dır. Tek serbestlik derecesinde $v=a\partial_q+b\partial_p$ ve $w=c\partial_q+d\partial_p$ için
 
-İleri sonuçlar ve araştırma bağlantıları henüz planlanmadı.
+$$
+\omega(v,w)=ad-bc.
+$$
 
-## 3. Konunun alandaki yeri
+Bu ifade bütün $w$'ler için sıfırsa önce $w=\partial_p$, sonra $w=\partial_q$ seçilerek $a=b=0$ bulunur; dolayısıyla form dejenere değildir. $\theta$ koordinatlardan bağımsız tanımlanır; yukarıdaki toplam onun yerel gösterimidir [2]. Bazı kaynaklarda $\omega=d\theta$ seçildiği için sonraki işaretler de değişir.
 
-Komşu konular ve yöntemlerin kullanım sınırları içerik yazımı sırasında açıklanacak.
+## Hamilton vektör alanı
 
-## 4. Güncel literatür haritası
+Bir $H:M\to\mathbb R$ fonksiyonu için $X_H$ vektör alanını
 
-Güncel literatür taraması henüz yapılmadı. Kaynak uydurulmamıştır.
+$$
+\iota_{X_H}\omega=dH
+$$
 
-## 5. Araştırmacının not defteri
+ile tanımlayalım. $\iota_X\omega$, ilk yerine $X$ konmuş bir-formdur. Dejenere olmama her noktada $X_H$'yi tek olarak belirler [1]. Kanonik koordinatlarda $X_H=A^i\partial_{q^i}+B_i\partial_{p_i}$ yazarsak
 
-Yeniden üretilebilir hesap adımları ve hata kontrolleri daha sonra eklenecek.
+$$
+\iota_{X_H}\omega=A^i\,dp_i-B_i\,dq^i=dH
+$$
 
-## 6. Kaynakça, ileri okuma ve doğrulama kaydı
+ve dolayısıyla
 
-Kaynakça ve matematik/tarih doğrulaması henüz yapılmadı.
+$$
+X_H=\frac{\partial H}{\partial p_i}\frac{\partial}{\partial q^i}
+-\frac{\partial H}{\partial q^i}\frac{\partial}{\partial p_i}.
+$$
 
-## Ön koşullar ve konu bağlantıları
+Bir integral eğrinin teğeti $X_H$ olduğundan $\dot q^i=\partial H/\partial p_i$, $\dot p_i=-\partial H/\partial q^i$ elde edilir. Böylece soyut tanım önceki bölümdeki Hamilton denklemlerini geri verir. Bu konvansiyonda $X_H(f)=\{f,H\}$'dır; burada parantez [önceki sayfadaki](/library/a/a-05-poisson-parantezleri-ve-kanonik-donusumler/) işaretle tanımlanmıştır.
 
-### Önerilen ön koşullar
-- [A.04 — Hamilton formalizmi](/library/a/a-04-hamilton-formalizmi/)
-- [A.05 — Poisson parantezleri ve kanonik dönüşümler](/library/a/a-05-poisson-parantezleri-ve-kanonik-donusumler/)
+## Darboux teoremi ve faz hacmi
+
+**Darboux teoremi**, her simplektik manifoldun her noktası çevresinde $\omega=\sum_i dq^i\wedge dp_i$ biçimini alan yerel koordinatlar bulunduğunu söyler [1]. Bu, bütün manifoldun tek bir kanonik koordinat sistemiyle kaplanabileceği ya da farklı simplektik manifoldların küresel olarak aynı olduğu anlamına gelmez. Yerel normal biçim ile küresel topoloji ayrı konulardır.
+
+$\omega$ dejenere olmadığından $\omega^n/n!$ bir hacim formudur. Zamandan bağımsız $H$ için Cartan özdeşliği ve $d\omega=0$ kullanılarak
+
+$$
+\mathcal L_{X_H}\omega=d(\iota_{X_H}\omega)+\iota_{X_H}(d\omega)=d(dH)=0
+$$
+
+bulunur. Bu nedenle Hamilton akışı $\omega$'yı ve onun hacim formunu korur [3]. Bu sonuç [Hamilton formalizmindeki](/library/a/a-04-hamilton-formalizmi/) faz hacmi hesabının koordinattan bağımsız karşılığıdır. Akışın var olduğu zaman aralığında geçerlidir; bütün vektör alanlarının her zaman için küresel akışı bulunduğu varsayılmaz.
+
+<a id="3-konunun-alandaki-yeri"></a>
+## Altmanifoldlar ve genellemeler
+
+$2n$ boyutlu bir simplektik manifoldun $n$ boyutlu bir $N$ altmanifolduna $\omega$'nın geri çekimi sıfırsa $N$ bir **Lagrange altmanifoldu**dur. Örneğin $T^*Q$ içinde $p_i=0$ ile verilen sıfır kesiti için teğet yönlerde $dp_i=0$ olduğundan $\omega$ sıfıra çekilir; boyutu $n$'dir. Bu terim, bir sayısal fonksiyon olan Lagrange fonksiyonuyla karıştırılmamalıdır.
+
+Bir **presimplektik** form kapalıdır ama dejenere olabilir. O durumda $\iota_X\omega=dH$ denkleminin çözümü her $H$ için mevcut veya tek olmak zorunda değildir; kısıtlı sistemlerde bu durum özellikle önemlidir. **Poisson manifoldları** ise fonksiyonlar üzerinde uygun cebirsel özellikleri sağlayan bir Poisson paranteziyle tanımlanır; simplektik yapı buna bir örnektir, ancak genel Poisson yapısı dejenere olabilir [4].
+
+<a id="4-guncel-literatur-haritasi"></a>
+## İleri okuma
+
+[Geometrik indirgeme ve momentum map](/library/a/a-08-geometrik-indirgeme-ve-momentum-map/) simetriler altında faz uzayının nasıl sadeleştirildiğini ele alacak. [Noether teoremi](/library/a/a-07-noether-teoremi-ve-simetri/) simetri ve korunum bağlantısını tamamlar. MIT'nin [manifold geometrisi notları](https://ocw.mit.edu/courses/18-966-geometry-of-manifolds-spring-2007/pages/lecture-notes/) kavramlar için ücretsiz bir kaynaktır [1, 3].
+
+<a id="5-arastirmacinin-not-defteri"></a>
+## Hesap kontrolü
+
+Önce $\omega$ ve $\iota_{X_H}\omega$ için işaret seçimini yazın. Formun hem kapalı hem dejenere olmayan bir yapı olup olmadığını ayrı sınayın. Hamilton alanını hesaplarken iç çarpımı açıkça yapıp Hamilton denklemlerine dönün; yerel koordinat sonucunu küresel bir iddiaya dönüştürmeden önce topolojiyi kontrol edin.
+
+<a id="6-kaynakca-ileri-okuma-ve-dogrulama-kaydi"></a>
+## Kaynakça ve doğrulama
+
+1. MIT OpenCourseWare, [*Symplectic Geometry*, Lecture 3](https://ocw.mit.edu/courses/18-966-geometry-of-manifolds-spring-2007/05a8f27da65e592f5c4ef8ff2d52ee0c_lect03.pdf). Simplektik manifold ve Darboux teoremi.
+2. Yakov Eliashberg, Stanford Üniversitesi, [*Eilenberg Lectures*, §3.3](https://math.stanford.edu/~eliash/Public/Site/Eilenberg_Lectures_files/stein7.pdf). Kotanjant demetinin kanonik formu.
+3. MIT OpenCourseWare, [*Symplectic Geometry*, Lecture 4](https://ocw.mit.edu/courses/18-966-geometry-of-manifolds-spring-2007/864a8cbd55d8d9696a717db38f8668a9_lect04.pdf). Hamilton vektör alanı ve akışın simplektik yapıyı koruması.
+4. MIT OpenCourseWare, [*Topics in Geometry: Dirac Geometry* notları](https://ocw.mit.edu/courses/18-969-topics-in-geometry-dirac-geometry-fall-2006/84ec6aea9629b385337e398d35974294_18_969_geometry.pdf). Simplektik ve Poisson yapıları.
+
+**Kontrolün kapsamı:** Kanonik formun işareti, iç çarpım, Hamilton denklemleri ve Cartan özdeşliğiyle korunum hesabı doğrudan kontrol edildi. Darboux teoremi ve boyut sonucu kaynaklı olarak sunuldu; bunların genel ispatı bu girişin kapsamı dışındadır.
 
 <a href="/downloads/topic/a-06.md" download="topic-a-06.md">Markdown olarak indir (.md)</a>

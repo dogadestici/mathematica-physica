@@ -1,72 +1,120 @@
 ---
 title: "Poisson parantezleri ve kanonik dönüşümler"
-description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
+description: "Faz uzayında gözlenebilirlerin evrimi, simetri ve kanonik koordinat dönüşümleri."
 contentType: topic
-status: skeleton
+status: ready
 topicId: "A.05"
 groupCode: "A"
 prerequisites: ["A.04"]
 prerequisiteReview: mapped
-relatedTopics: ["A.04"]
+relatedTopics: ["A.06", "A.07", "B.02", "B.03"]
 conceptIds: ["involution"]
 scope: |
-  Poisson parantezi, bilineerlik, antisimetri, Jacobi özdeşliği, Leibniz kuralı, Poisson cebiri, gözlenebilirlerin evrimi, ilk integraller, kanonik koordinatlar, kanonik dönüşümler, üreteç fonksiyonları, Poisson yapısının korunması, sonsuz küçük kanonik dönüşümler, kuantum komütatörleriyle ilişki ve bunun sınırları.
-outline: ["0. Okuma rehberi", "1. Hikâye", "2. Kalem ve kâğıt", "3. Konunun alandaki yeri", "4. Güncel literatür haritası", "5. Araştırmacının not defteri", "6. Kaynakça ve doğrulama kaydı"]
+  Kanonik Poisson parantezi, temel cebirsel özellikleri, zaman evrimi ve korunumu; kanonik dönüşümler, üreteçler ve uygulamalar.
+outline: ["Okuma rehberi", "Poisson parantezi", "Zaman evrimi", "Kanonik dönüşümler", "Üreteç fonksiyonları", "Kuantumla ilişki", "Kaynakça ve doğrulama"]
 ---
 
 <div data-reading-tools data-record-id="A.05" data-record-type="topic"></div>
 
+> Bu not yapay zekâ desteğiyle hazırlanmıştır. Hesap ve kaynak kontrollerinin kapsamı sayfanın sonunda belirtilmiştir.
 
-> **İçerik durumu: iskelet.** Bu kayıt konu başlığını ve planlanan kapsamı korur. Aşağıdaki bölümler yazılmış akademik anlatım, kaynak doğrulaması veya tamamlanmış türetim değildir.
+<a id="0-okuma-rehberi"></a>
+## Okuma rehberi
 
-## 0. Okuma rehberi
+Hamilton mekaniğinde bir gözlenebilir, faz uzayında konum ve momentumun bir fonksiyonudur. **Poisson parantezi** iki böyle fonksiyonu birleştirir; hareket denklemlerini ve korunumu tek bir gösterimle ifade eder. **Kanonik dönüşümler** ise bu yapıyı koruyan koordinat değişimleridir.
 
-Aşağıdaki bağlantılar önerilen hazırlıktır, zorunlu okuma sırası değildir. Dosyada hatırlatılacak matematiksel ve fiziksel kavramlar, amaç ve teknik terimlerin İngilizce karşılıkları içerik yazımı sırasında eklenecek.
+[Hamilton formalizmi](/library/a/a-04-hamilton-formalizmi/) ve kısmi türevler ön bilgidir. Tüm hesaplar yeterince düzgün fonksiyonlar ve yerel kanonik $(q^i,p_i)$ koordinatları için yapılır; tekrar eden indislerde toplam alınır.
 
-## Planlanan akademik kapsam
+<a id="1-hikaye"></a>
+## Poisson parantezi
 
-Poisson parantezi, bilineerlik, antisimetri, Jacobi özdeşliği, Leibniz kuralı, Poisson cebiri, gözlenebilirlerin evrimi, ilk integraller, kanonik koordinatlar, kanonik dönüşümler, üreteç fonksiyonları, Poisson yapısının korunması, sonsuz küçük kanonik dönüşümler, kuantum komütatörleriyle ilişki ve bunun sınırları.
+Faz uzayı fonksiyonları $f(q,p,t)$ ve $g(q,p,t)$ için
 
-## 1. Hikâye
+$$
+\{f,g\}=\sum_i\left(\frac{\partial f}{\partial q^i}\frac{\partial g}{\partial p_i}-\frac{\partial f}{\partial p_i}\frac{\partial g}{\partial q^i}\right).
+$$
 
-Tarihsel bağlam ve kaynakları, içerik üretimi aşamasında araştırılacak.
+Bu seçimde temel ilişkiler $\{q^i,q^j\}=0$, $\{p_i,p_j\}=0$ ve $\{q^i,p_j\}=\delta^i_j$ olur [1]. Ters sırada $\{p_j,q^i\}=-\delta^i_j$ olduğuna dikkat edin; bazı kaynaklar karşıt işaret konvansiyonu kullanır.
 
-## 2. Kalem ve kâğıt
+Parantez gerçek sabitler için doğrusal, antisimetrik ve çarpım bakımından türev gibidir:
 
-Matematiksel tanımlar, notasyon, varsayımlar, türetimler, örnekler, sınır durumları ve fiziksel yorum bu başlık altında planlanacak.
+$$
+\{af+bg,h\}=a\{f,h\}+b\{g,h\},\quad
+\{f,g\}=-\{g,f\},\quad
+\{f,gh\}=\{f,g\}h+g\{f,h\}.
+$$
 
-### Temel okuma
+Son bağıntı **Leibniz kuralı**dır. Ayrıca yeterince düzgün $f,g,h$ için **Jacobi özdeşliği**
 
-Temel kavramlar ve gerekli hatırlatmalar henüz yazılmadı.
+$$
+\{f,\{g,h\}\}+\{g,\{h,f\}\}+\{h,\{f,g\}\}=0
+$$
 
-### İleri okuma
+sağlanır [1]. Bu özellikler çarpım ve parantezle birlikte fonksiyonların bir Poisson cebiri oluşturmasını sağlar. Tanımdaki çapraz türevlerin eşitliği Jacobi özdeşliğinin koordinatla doğrulanmasında kullanılır.
 
-İleri sonuçlar ve araştırma bağlantıları henüz planlanmadı.
+<a id="2-kalem-ve-kagit"></a>
+## Zaman evrimi ve ilk integraller
 
-## 3. Konunun alandaki yeri
+Hamilton denklemlerini zincir kuralına uygularsak, bir yörünge boyunca
 
-Komşu konular ve yöntemlerin kullanım sınırları içerik yazımı sırasında açıklanacak.
+$$
+\frac{df}{dt}=\frac{\partial f}{\partial t}+\{f,H\}.
+$$
 
-## 4. Güncel literatür haritası
+Dolayısıyla $f$ açıkça zamana bağlı değilse, $\{f,H\}=0$ onun hareket boyunca korunması için yeterlidir; bu eşitlik ilgili faz uzayı bölgesinde sağlanıyorsa o bölgede bir **ilk integral** elde edilir. Yalnız tek bir yörüngede sıfır olmak, bütün bölgede sıfır olmakla aynı iddia değildir.
 
-Güncel literatür taraması henüz yapılmadı. Kaynak uydurulmamıştır.
+Bir boyutlu salınıcıda $H=p^2/(2m)+kq^2/2$ için $\{q,H\}=p/m$ ve $\{p,H\}=-kq$ bulunur; bunlar Hamilton denklemleridir. Ayrıca $\{H,H\}=0$'dır. Bununla birlikte $H$ açıkça zamana bağlıysa $dH/dt=\partial H/\partial t$ sıfır olmak zorunda değildir.
 
-## 5. Araştırmacının not defteri
+İki fonksiyonun parantezi sıfırsa **involüsyondadır** denir. İntegrallenebilirlikte, uygun bağımsızlık koşullarıyla birlikte involüsyondaki korunmuş niceliklerin sayısı önem taşır; tek başına iki niceliğin parantezinin sıfır olması sistemi otomatik olarak integrallenebilir yapmaz.
 
-Yeniden üretilebilir hesap adımları ve hata kontrolleri daha sonra eklenecek.
+## Kanonik dönüşümler
 
-## 6. Kaynakça, ileri okuma ve doğrulama kaydı
+Terslenebilir ve yeterince düzgün $(q,p)\mapsto(Q,P)$ dönüşümü, her sabit zamanda kanonik Poisson yapısını koruyorsa kanoniktir. Yerel olarak bunu
 
-Kaynakça ve matematik/tarih doğrulaması henüz yapılmadı.
+$$
+\{Q^i,Q^j\}=0,\qquad \{P_i,P_j\}=0,\qquad \{Q^i,P_j\}=\delta^i_j
+$$
 
-## Ön koşullar ve konu bağlantıları
+ilişkileriyle sınayabiliriz; parantezler eski koordinatlarla hesaplanır [1]. Bu koşullar, yeni değişkenler cinsinden genel parantezlerin de aynı biçimi almasını sağlar.
 
-### Önerilen ön koşullar
-- [A.04 — Hamilton formalizmi](/library/a/a-04-hamilton-formalizmi/)
+Örneğin bir boyutta $a\ne0$ sabit olmak üzere $Q=aq$ ve $P=p/a$ için $\{Q,P\}=1$'dir; dönüşüm kanoniktir. Buna karşılık $Q=2q$, $P=p$ seçimi $\{Q,P\}=2$ verdiğinden kanonik değildir. Eşit sayıda yeni ve eski değişken yazmak tek başına kanonikliği garantilemez.
 
-## Kaynaklar, araştırmacılar ve kavramlar
+## Üreteç fonksiyonu ve zamana bağlılık
 
-### Kavramlar
-- [Involution / Involution](/catalogs/glossary/#involution)
+Birinci tür olmayan, $F_2(q,P,t)$ biçimindeki üreteç için yerel olarak
+
+$$
+p_i=\frac{\partial F_2}{\partial q^i},\qquad Q^i=\frac{\partial F_2}{\partial P_i},\qquad
+K=H+\frac{\partial F_2}{\partial t}
+$$
+
+yazılır; son eşitlikte $H$ ve $\partial F_2/\partial t$ eski değişkenler $Q,P,t$ cinsine çevrilerek değerlendirilir [1]. Bu formüllerin kullanılabilmesi için dönüşümün gerekli yerel tersinirliği bulunmalıdır. Yeni Hamilton fonksiyonunu $K$ ile gösterdik; üreteç türüne göre işaretler değişebilir.
+
+Örneğin $F_2=(q-vt)P$ için $p=P$, $Q=q-vt$ ve $K=H-vP$ olur. Serbest parçacıkta $H=p^2/(2m)$ ise $K=P^2/(2m)-vP$. Dönüşüm zamana bağlı olduğunda yalnızca $q,p$ yerine $Q,P$ koymak yetmez; üretecin zaman türevi de hesaba katılır.
+
+Bir faz uzayı fonksiyonu $G$ için sonsuz küçük dönüşüm, seçtiğimiz işaretle $\delta f=\varepsilon\{f,G\}$ biçiminde tanımlanabilir. Örneğin $G=p$ sabitse $\delta q=\varepsilon$ ve $\delta p=0$: momentum uzaysal ötelemeyi üretir. Simetri ile korunumun genel bağlantısı [Noether teoremi](/library/a/a-07-noether-teoremi-ve-simetri/) bölümünde ele alınır.
+
+<a id="3-konunun-alandaki-yeri"></a>
+## Kuantumla ilişki ve sınırı
+
+Kanonik kuantumlaştırmada klasik $q,p$ değişkenleri uygun operatörlerle ilişkilendirilir ve temel klasik paranteze karşılık $[\hat q,\hat p]=i\hbar$ bağıntısı ortaya çıkar. Bu ilişki önemli bir yol göstericidir; ancak **her** klasik fonksiyonun parantezini tüm durumlarda doğrudan operatör komütatörüne çevirmek genel bir reçete değildir. Operatörlerin sırası ve tanım bölgeleri ayrıca incelenmelidir [1].
+
+<a id="4-guncel-literatur-haritasi"></a>
+## İleri okuma
+
+Poisson yapısının geometrik anlamı [simplektik geometri](/library/a/a-06-simplektik-geometri-symplectic-geometry/) bölümünde; involüsyon ve bağımsız ilk integraller [integrallenebilirlik](/library/b/b-02-integrallenebilirlik-nedir/) bölümünde geliştirilecektir.
+
+<a id="5-arastirmacinin-not-defteri"></a>
+## Hesap kontrolü
+
+Önce işaret konvansiyonunu ve hangi değişkenlerin bağımsız tutulduğunu yazın. Bir korunum iddiasında açık zaman türevini unutmayın. Dönüşümde hem tersinirliği hem temel parantezleri kontrol edin; zamana bağlı üreteçte yeni Hamilton fonksiyonunu ayrıca hesaplayın.
+
+<a id="6-kaynakca-ileri-okuma-ve-dogrulama-kaydi"></a>
+## Kaynakça ve doğrulama
+
+1. MIT OpenCourseWare, [*Canonical Transformations, Hamilton–Jacobi Equations, and Action–Angle Variables*](https://ocw.mit.edu/courses/8-09-classical-mechanics-iii-fall-2014/f00f7f68ac7ba346a0868efb7430582c_MIT8_09F14_Chapter_4.pdf), §4.1–4.2. Kanonik dönüşümler, üreteçler ve Poisson parantezleri.
+2. University of Maryland, [Klasik mekanik ders notları](https://physics.umd.edu/grt/taj/410a/410anotessupps.html). Zamana bağlı kanonik dönüşümler ve örnekler.
+
+**Kontrolün kapsamı:** Temel parantezler, salınıcının denklemleri, ölçek dönüşümü ve zamana bağlı üreteç doğrudan türev alınarak kontrol edildi. Jacobi özdeşliği ve genel kanoniklik ölçütü [1]'deki standart sonuçlar olarak kullanıldı; kuantumlaştırmanın genel matematiksel sorunları burada çözülmemiştir.
 
 <a href="/downloads/topic/a-05.md" download="topic-a-05.md">Markdown olarak indir (.md)</a>
