@@ -15,5 +15,6 @@
 		root.dataset.readingTheme = theme;
 		root.dataset.theme = theme === 'black' || theme === 'matte' ? 'dark' : 'light';
 		if (sidebarClosed) root.dataset.sidebarClosed = 'true';
+		try { if (localStorage.getItem('mathematica-physica-toc-closed') === 'true') root.dataset.tocClosed = 'true'; } catch { /* Keep the default. */ }
 	})();
 </script>

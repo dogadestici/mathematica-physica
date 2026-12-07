@@ -15,7 +15,6 @@ outline: ["Okuma rehberi", "Lagrange denklemleri", "Kuvvet ve momentum", "Merkez
 
 <div data-reading-tools data-record-id="A.03" data-record-type="topic"></div>
 
-> Bu not yapay zekâ desteğiyle hazırlanmıştır. Hesapların ve kaynak kontrollerinin kapsamı sayfanın sonunda belirtilmiştir.
 
 <a id="0-okuma-rehberi"></a>
 ## Okuma rehberi
@@ -165,6 +164,5 @@ Koordinatların bağımsızlığını ve kısıtları önce belirleyin; her kuvv
 2. MIT OpenCourseWare, [“Constraints and Degrees of Freedom”](https://ocw.mit.edu/courses/2-003j-dynamics-and-control-i-spring-2007/92a4d399be92cb47ad7b4849debbffb8_lec15.pdf). Sanal iş ve genelleştirilmiş kuvvetler.
 3. MIT OpenCourseWare, [*Advanced Classical Mechanics*](https://ocw.mit.edu/courses/8-09-classical-mechanics-iii-fall-2014/d9bac33f6c60b304dc0398e99b327102_MIT8_09F14_full.pdf). Korunum, çevrimsel koordinatlar ve Lagrange fonksiyonunun dönüşümleri.
 
-**Kontrolün kapsamı:** Polar hareket denklemleri, açısal momentum, etkin potansiyel ve Routh indirgemesi doğrudan türevle karşılaştırıldı; sürtünmeli sistemde enerji değişimi denkleme yerine koyularak kontrol edildi. Geometrik ve tekil sistemlere ilişkin açıklamalar giriş düzeyindedir; bu sayfa bütün kısıt teorisinin ispatını vermez.
 
 <a href="/downloads/topic/a-03.md" download="topic-a-03.md">Markdown olarak indir (.md)</a>

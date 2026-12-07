@@ -18,7 +18,6 @@ outline: ["Okuma rehberi", "Simetri ve eylem", "Noether yükünün türetimi", "
 
 <div data-reading-tools data-record-id="A.07" data-record-type="topic"></div>
 
-> Bu not yapay zekâ desteğiyle hazırlanmıştır. Türetimin varsayımları ve kaynak kontrolleri sayfanın sonunda belirtilmiştir.
 
 <a id="0-okuma-rehberi"></a>
 ## Okuma rehberi
@@ -134,6 +133,5 @@ Noether'in **ikinci teoremi**, keyfî fonksiyonlarla parametrelenen yerel simetr
 2. MIT OpenCourseWare, [Alan Guth, Noether teoremi ve akımlar ders notu](https://ocw.mit.edu/courses/8-251-string-theory-for-undergraduates-spring-2007/8bcc5630863d39204a0dcc8e3c6a1eba_8251test2review.pdf). Toplam türev ve korunmuş akımlar.
 3. MIT OpenCourseWare, [*Advanced Classical Mechanics*](https://ocw.mit.edu/courses/8-09-classical-mechanics-iii-fall-2014/d9bac33f6c60b304dc0398e99b327102_MIT8_09F14_full.pdf). Mekanikte simetri ve korunum örnekleri.
 
-**Kontrolün kapsamı:** Sabit-zamanlı yük zincir kuralıyla türetildi; öteleme, dönme ve Galile dönüşümü örneklerinde dönüşüm ve korunum doğrudan kontrol edildi. Zaman ötelemesi için enerji denklemi ayrıca türetildi. İkinci teorem ve alan akımları kaynaklı bir giriş özeti olarak verilmiştir; genel görelilikteki sınır yükleri burada türetilmemiştir.
 
 <a href="/downloads/topic/a-07.md" download="topic-a-07.md">Markdown olarak indir (.md)</a>

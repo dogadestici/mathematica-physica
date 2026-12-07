@@ -147,6 +147,25 @@ function makeButton(label: string, action: () => void | Promise<void>, className
 	return button;
 }
 
+function iconButton(button: HTMLButtonElement, icon: 'bookmark' | 'note', label: string): void {
+	button.classList.add('reading-icon-button');
+	button.textContent = '';
+	button.setAttribute('aria-label', label);
+	button.title = label;
+	const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+	svg.setAttribute('viewBox', '0 0 24 24');
+	svg.setAttribute('aria-hidden', 'true');
+	svg.setAttribute('fill', 'none');
+	svg.setAttribute('stroke', 'currentColor');
+	svg.setAttribute('stroke-width', '1.7');
+	svg.setAttribute('stroke-linecap', 'round');
+	svg.setAttribute('stroke-linejoin', 'round');
+	const path = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+	path.setAttribute('d', icon === 'bookmark' ? 'M6 4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18l-6-4-6 4z' : 'M5 3h11l3 3v15H5z M9 10h6 M9 14h6 M9 18h4');
+	svg.append(path);
+	button.append(svg);
+}
+
 function showMessage(root: HTMLElement, message: string, error = false): void {
 	let status = root.querySelector<HTMLElement>(':scope > [data-reading-message]');
 	if (!status) {
@@ -335,7 +354,9 @@ function renderNoteEditor(
 	recordId: string,
 	recordType: RecordType,
 	heading?: HTMLElement,
+	trigger?: HTMLButtonElement,
 ): void {
+	const close = () => { container.hidden = true; trigger?.setAttribute('aria-expanded', 'false'); };
 	container.replaceChildren();
 	container.dataset.readingUi = '';
 	void (async () => {
@@ -353,15 +374,15 @@ function renderNoteEditor(
 			if (!text) { showMessage(container, c.notePlaceholder, true); return; }
 			const now = new Date().toISOString();
 			await putRecord({ kind: 'note', key, ...makePageRecordBase(recordId, recordType, heading), text, createdAt: existing?.createdAt ?? now, updatedAt: now });
-			container.hidden = true;
+			close();
 			showMessage(container.parentElement ?? container, c.saved);
 		}, 'reading-button reading-button-primary'));
 		if (existing) actions.append(makeButton(c.deleteNote, async () => {
 			await deleteRecord(key);
-			container.hidden = true;
+			close();
 			showMessage(container.parentElement ?? container, c.saved);
 		}));
-		actions.append(makeButton(c.cancel, () => { container.hidden = true; }));
+		actions.append(makeButton(c.cancel, close));
 		container.append(textarea, actions);
 	})().catch((error: unknown) => showMessage(container, error instanceof Error ? error.message : String(error), true));
 }
@@ -468,8 +489,11 @@ async function renderPageTools(root: HTMLElement): Promise<void> {
 		void syncOfflineButton(offlineButton);
 		const pageNoteButton = makeButton(c.addNote, () => {
 			pageNote.hidden = !pageNote.hidden;
-			if (!pageNote.hidden) renderNoteEditor(pageNote, recordId, recordType);
+			pageNoteButton.setAttribute('aria-expanded', String(!pageNote.hidden));
+			if (!pageNote.hidden) renderNoteEditor(pageNote, recordId, recordType, undefined, pageNoteButton);
 		});
+		iconButton(pageNoteButton, 'note', c.addNote);
+		pageNoteButton.setAttribute('aria-expanded', 'false');
 		toolbar.append(pageNoteButton);
 		const highlightButton = makeButton(c.highlightSelection, async () => {
 			const selection = window.getSelection();
@@ -543,18 +567,23 @@ async function renderPageTools(root: HTMLElement): Promise<void> {
 				const now = new Date().toISOString();
 				await putRecord({ kind: 'bookmark', key, ...makePageRecordBase(recordId, recordType, heading), createdAt: now, updatedAt: now });
 			}
-			bookmark.textContent = existing ? c.bookmarkSection : c.removeBookmark;
+			iconButton(bookmark, 'bookmark', existing ? c.bookmarkSection : c.removeBookmark);
 			bookmark.setAttribute('aria-pressed', String(!existing));
 		});
 		void getRecord(readingKey.bookmark(recordId, heading.id)).then((saved) => {
-			if (saved) { bookmark.textContent = c.removeBookmark; bookmark.setAttribute('aria-pressed', 'true'); }
+			if (saved) { iconButton(bookmark, 'bookmark', c.removeBookmark); bookmark.setAttribute('aria-pressed', 'true'); }
 		}).catch((error: unknown) => showMessage(root, error instanceof Error ? error.message : String(error), true));
+		iconButton(bookmark, 'bookmark', c.bookmarkSection);
+		bookmark.setAttribute('aria-pressed', 'false');
 		const notePanel = element('div', undefined, 'reading-note-panel');
 		notePanel.hidden = true;
 		const noteButton = makeButton(c.addNote, () => {
 			notePanel.hidden = !notePanel.hidden;
-			if (!notePanel.hidden) renderNoteEditor(notePanel, recordId, recordType, heading);
+			noteButton.setAttribute('aria-expanded', String(!notePanel.hidden));
+			if (!notePanel.hidden) renderNoteEditor(notePanel, recordId, recordType, heading, noteButton);
 		});
+		iconButton(noteButton, 'note', c.addNote);
+		noteButton.setAttribute('aria-expanded', 'false');
 		control.append(bookmark, noteButton);
 		heading.append(control);
 		heading.insertAdjacentElement('afterend', notePanel);

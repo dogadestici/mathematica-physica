@@ -15,7 +15,6 @@ outline: ["Okuma rehberi", "Matematiksel fizik nedir?", "Bir modelin anatomisi",
 
 <div data-reading-tools data-record-id="0.02" data-record-type="topic"></div>
 
-> Bu not yapay zekâ desteğiyle hazırlanmıştır. Kaynak ve hesap kontrollerinin kapsamı sayfanın sonundadır.
 
 <a id="0-okuma-rehberi"></a>
 ## Okuma rehberi
@@ -129,7 +128,6 @@ Matematikten bu alanlara yönelen bir okur için iyi bir başlangıç; analiz, l
 3. arXiv, [Category Taxonomy](https://arxiv.org/category_taxonomy). Kategori adları ve kapsamları; erişim: 7 Aralık 2026.
 4. Emmy Noether, “Invariant Variation Problems,” 1918; İngilizce çeviri: M. A. Tavel, 1971. [arXiv:physics/0503066](https://arxiv.org/abs/physics/0503066).
 
-**Kontrolün kapsamı:** Yay örneğinde çözüm, başlangıç koşulları, enerji türevi ve frekansın boyutu doğrudan hesaplanmıştır. Alan açıklamaları genel yönlendirme amacı taşır; farklı kurum ve araştırmacıların sınıflandırmaları değişebilir. Ders notu ile özgün makale örnekleri birbirinden ayrılmıştır; bu sayfa kapsamlı veya güncel bir literatür taraması iddiasında bulunmaz.
 
 ## İlgili sayfalar
 

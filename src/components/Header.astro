@@ -4,14 +4,17 @@ import SiteTitle from '@astrojs/starlight/components/SiteTitle.astro';
 import SocialIcons from '@astrojs/starlight/components/SocialIcons.astro';
 import ThemeSelect from './ThemeSelect.astro';
 import FocusToggle from './FocusToggle.astro';
+import Sidebar from '@astrojs/starlight/components/Sidebar.astro';
+const { hasSidebar, toc } = Astro.locals.starlightRoute;
 ---
 
 <div class="site-header">
-	<div class="title-wrapper"><FocusToggle /><SiteTitle /></div>
+	<div class="title-wrapper">{hasSidebar ? <FocusToggle /> : <details class="home-nav"><summary aria-label="Kütüphane menüsü" title="Kütüphane menüsünü aç veya kapat"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M9 4v16"/></svg></summary><nav class="home-nav-panel" aria-label="Kütüphane menüsü"><Sidebar /></nav></details>}<SiteTitle /></div>
 	<div class="search-area">
 		<Search />
 	</div>
 	<div class="right-group">
+        {toc && <button type="button" class="toc-toggle" aria-label="Sayfa içeriğini kapat" aria-expanded="true" title="Sayfa içeriğini aç veya kapat"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M15 4v16"/></svg></button>}
 		<div class="social-icons"><SocialIcons /></div>
 		<div class="desktop-preferences"><ThemeSelect /></div>
 	</div>
@@ -20,8 +23,23 @@ import FocusToggle from './FocusToggle.astro';
 <script>
 	import { initReadingTools } from '../scripts/reading-tools';
 
-	void initReadingTools();
-	document.addEventListener('astro:page-load', () => { void initReadingTools(); });
+	const syncToc = () => {
+        const button = document.querySelector<HTMLButtonElement>('.toc-toggle');
+        const closed = document.documentElement.dataset.tocClosed === 'true';
+        button?.setAttribute('aria-expanded', String(!closed));
+        button?.setAttribute('aria-label', closed ? 'Sayfa içeriğini aç' : 'Sayfa içeriğini kapat');
+    };
+    document.addEventListener('click', (event) => {
+        if (!(event.target instanceof Element) || !event.target.closest('.toc-toggle')) return;
+        const root = document.documentElement;
+        const closed = root.dataset.tocClosed !== 'true';
+        if (closed) root.dataset.tocClosed = 'true'; else delete root.dataset.tocClosed;
+        try { localStorage.setItem('mathematica-physica-toc-closed', String(closed)); } catch { /* Use the current page only. */ }
+        syncToc();
+    });
+    syncToc();
+    void initReadingTools();
+	document.addEventListener('astro:page-load', () => { syncToc(); void initReadingTools(); });
 </script>
 
 <style>

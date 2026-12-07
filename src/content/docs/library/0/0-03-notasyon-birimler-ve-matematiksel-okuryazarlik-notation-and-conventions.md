@@ -15,7 +15,6 @@ outline: ["0. Okuma rehberi", "1. Hikâye", "2. Kalem ve kâğıt", "3. Konunun 
 
 <div data-reading-tools data-record-id="0.03" data-record-type="topic"></div>
 
-> Bu not yapay zekâ desteğiyle hazırlanmıştır. Kaynak ve hesap kontrollerinin kapsamı, sonunda verilen doğrulama kaydında belirtilmiştir.
 
 ## 0. Okuma rehberi
 
@@ -231,10 +230,7 @@ Bir matematiksel ispat, varsayımlarından sonucu gösterir. Fiziksel sezgi ise 
 
 [3] P. J. Mohr ve diğerleri, “CODATA recommended values of the fundamental physical constants: 2022”, *Reviews of Modern Physics* 97, 025002 (2025), Tablo XXXIII. [NIST üzerinden tam metin](https://physics.nist.gov/cuu/pdf/RevModPhys.97.025002.pdf). Planck uzunluğunun değeri ve belirsizliği.
 
-**Kaynak kontrolü — 6 Aralık 2026:** [1]'de toplam kuralı, metrik ve eğrilik/Ricci tanımları; [2]'de Ek A.1'deki çift Hodge yıldızı; [3]'te Tablo XXXIII'teki Planck uzunluğu karşılaştırıldı. Burada verilen kaynaklar bu açıklamaların dayanağıdır; tüm kütüphane için eksiksiz kaynakça oldukları iddia edilmez.
 
-**Matematik kontrolü — 6 Aralık 2026:** İndis toplamları açıldı; Minkowski örneğinde $-4+1=-3$, simetrizasyon örneğinde $(3+1)/2=2$ ve $(3-1)/2=1$ bulundu. Kutupsal bazın normu, $p=2,n=4,s=1$ için Hodge işareti ve (2.15)–(2.16)'daki boyutlar kontrol edildi. Kaynak karşılaştırması ve hesaplar bu dosyaya özgüdür; bağımsız uzman hakemliği yapılmamıştır.
 
-**Tarih ve görsel kontrolü:** Bu not tarihsel öncelik iddiası veya bilimsel görsel içermiyor. Ulaşılamayan kaynaklara dayanılarak doğrulama iddiasında bulunulmadı.
 
 <a href="/downloads/topic/0-03.md" download="topic-0-03.md">Markdown olarak indir (.md)</a>

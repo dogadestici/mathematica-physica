@@ -15,7 +15,6 @@ outline: ["Okuma rehberi", "Erken dönemler", "Hareketin matematiği", "Geometri
 
 <div data-reading-tools data-record-id="0.01" data-record-type="topic"></div>
 
-> Bu not yapay zekâ desteğiyle hazırlanmıştır. Tarihsel ve matematiksel kontrollerin kapsamı kaynakçadan sonra belirtilmiştir.
 
 <a id="0-okuma-rehberi"></a>
 ## Okuma rehberi
@@ -111,6 +110,5 @@ Bir tarihsel iddiayı değerlendirirken eserin özgün yayın tarihiyle kullanı
 9. Boğaziçi Üniversitesi Arşivleri, [Feza Gürsey dijital sergisi](https://bogaziciarsivleri.bogazici.edu.tr/sergi/gursey.php). Türkiye'deki seminer ve kurum bağlamı.
 10. ODTÜ Fen Edebiyat Fakültesi, [Fizik Bölümü tarihçesi](https://fef2.metu.edu.tr/node/71). Bölümdeki erken araştırma alanları.
 
-**Kontrolün kapsamı:** Kaynakçada açıkça verilen yayın tarihleri ve kaynaklara bağlanan seçilmiş tarihsel iddialar kontrol edildi; genel tarih özeti kapsamlı bir tarihçilik incelemesi değildir. Yörünge hesabı denklemlere yerine koyma ve boyut kontrolüyle doğrulandı. Bu metin seçilmiş bir giriş haritasıdır; bütün dönemleri, kişileri veya Türkiye'deki kurumları kapsayan tam bir bilim tarihi değildir.
 
 <a href="/downloads/topic/0-01.md" download="topic-0-01.md">Markdown olarak indir (.md)</a>

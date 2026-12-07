@@ -16,7 +16,6 @@ outline: ["Okuma rehberi", "Poisson parantezi", "Zaman evrimi", "Kanonik dönü�
 
 <div data-reading-tools data-record-id="A.05" data-record-type="topic"></div>
 
-> Bu not yapay zekâ desteğiyle hazırlanmıştır. Hesap ve kaynak kontrollerinin kapsamı sayfanın sonunda belirtilmiştir.
 
 <a id="0-okuma-rehberi"></a>
 ## Okuma rehberi
@@ -115,6 +114,5 @@ Poisson yapısının geometrik anlamı [simplektik geometri](/library/a/a-06-sim
 1. MIT OpenCourseWare, [*Canonical Transformations, Hamilton–Jacobi Equations, and Action–Angle Variables*](https://ocw.mit.edu/courses/8-09-classical-mechanics-iii-fall-2014/f00f7f68ac7ba346a0868efb7430582c_MIT8_09F14_Chapter_4.pdf), §4.1–4.2. Kanonik dönüşümler, üreteçler ve Poisson parantezleri.
 2. University of Maryland, [Klasik mekanik ders notları](https://physics.umd.edu/grt/taj/410a/410anotessupps.html). Zamana bağlı kanonik dönüşümler ve örnekler.
 
-**Kontrolün kapsamı:** Temel parantezler, salınıcının denklemleri, ölçek dönüşümü ve zamana bağlı üreteç doğrudan türev alınarak kontrol edildi. Jacobi özdeşliği ve genel kanoniklik ölçütü [1]'deki standart sonuçlar olarak kullanıldı; kuantumlaştırmanın genel matematiksel sorunları burada çözülmemiştir.
 
 <a href="/downloads/topic/a-05.md" download="topic-a-05.md">Markdown olarak indir (.md)</a>

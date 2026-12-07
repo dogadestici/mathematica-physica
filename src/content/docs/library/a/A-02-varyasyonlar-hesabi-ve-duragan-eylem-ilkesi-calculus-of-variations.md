@@ -15,7 +15,6 @@ outline: ["Okuma rehberi", "Fonksiyondan fonksiyonele", "Euler–Lagrange denkle
 
 <div data-reading-tools data-record-id="A.02" data-record-type="topic"></div>
 
-> Bu not yapay zekâ desteğiyle hazırlanmıştır. Türetim ve kaynak kontrollerinin kapsamı sayfanın sonunda belirtilmiştir.
 
 <a id="0-okuma-rehberi"></a>
 ## Okuma rehberi
@@ -157,6 +156,5 @@ Bir varyasyon hesabına başlarken hangi fonksiyonların karşılaştırıldığ
 2. MIT OpenCourseWare, [*A Review of Analytical Mechanics*, §1.5](https://ocw.mit.edu/courses/8-09-classical-mechanics-iii-fall-2014/04c9b750af0e52b90121e2fe00edf434_MIT8_09F14_Chapter_1.pdf). Varyasyonlar ve mekanikte eylem.
 3. MIT OpenCourseWare, [*Relativity*, varyasyonlar hesabı ders slaytları](https://ocw.mit.edu/courses/8-033-relativity-fall-2006/resources/lecture8_euler/). Brakistokron ve Euler–Lagrange örnekleri.
 
-**Kontrolün kapsamı:** Birinci varyasyon ve sınır terimi doğrudan kısmi integrasyonla, Newton örneği yerine koymayla kontrol edildi. Salınıcı karşı örneğinde sinüs ve kosinüs karelerinin integralinden fark ve işaretler hesaplandı. Jeodezik, optik ve alan teorisi bağlantıları giriş düzeyinde özetlenmiştir; kapsamlı ispatları burada verilmemiştir.
 
 <a href="/downloads/topic/a-02.md" download="topic-a-02.md">Markdown olarak indir (.md)</a>

@@ -15,7 +15,6 @@ outline: ["Okuma rehberi", "Hareketi tarif etmek", "Newton mekaniği", "Kısıtl
 
 <div data-reading-tools data-record-id="A.01" data-record-type="topic"></div>
 
-> Bu not yapay zekâ desteğiyle hazırlanmıştır. Kaynak ve hesap kontrollerinin kapsamı sayfanın sonunda belirtilmiştir.
 
 <a id="0-okuma-rehberi"></a>
 ## Okuma rehberi
@@ -143,6 +142,5 @@ Bir mekanik modeli kurarken önce çerçeveyi, serbestlik derecelerini ve kısı
 
 4. MIT OpenCourseWare, [*Classical Mechanics III* ders notları](https://ocw.mit.edu/courses/8-09-classical-mechanics-iii-fall-2014/d9bac33f6c60b304dc0398e99b327102_MIT8_09F14_full.pdf), ideal kısıtlar ve d’Alembert ilkesi.
 
-**Kontrolün kapsamı:** Sarkaç denklemi Newton'un teğetsel hareket yasasıyla bağımsız olarak karşılaştırıldı; hız, enerji işaretleri, küçük açı sınırı ve boyutlar kontrol edildi. Genel denklem ideal holonomik kısıtlar ve belirtilen potansiyel koşulları altında sunulmuştur. Holonomik olmayan kısıtların genel teorisi bu girişte türetilmemiştir.
 
 <a href="/downloads/topic/a-01.md" download="topic-a-01.md">Markdown olarak indir (.md)</a>

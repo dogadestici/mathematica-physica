@@ -15,7 +15,6 @@ outline: ["Okuma rehberi", "Simplektik iki-form", "Kotanjant demeti", "Hamilton 
 
 <div data-reading-tools data-record-id="A.06" data-record-type="topic"></div>
 
-> Bu not yapay zekâ desteğiyle hazırlanmıştır. İşaret konvansiyonu ve kontrollerin kapsamı sayfanın sonunda belirtilmiştir.
 
 <a id="0-okuma-rehberi"></a>
 ## Okuma rehberi
@@ -114,6 +113,5 @@ Bir **presimplektik** form kapalıdır ama dejenere olabilir. O durumda $\iota_X
 3. MIT OpenCourseWare, [*Symplectic Geometry*, Lecture 4](https://ocw.mit.edu/courses/18-966-geometry-of-manifolds-spring-2007/864a8cbd55d8d9696a717db38f8668a9_lect04.pdf). Hamilton vektör alanı ve akışın simplektik yapıyı koruması.
 4. MIT OpenCourseWare, [*Topics in Geometry: Dirac Geometry* notları](https://ocw.mit.edu/courses/18-969-topics-in-geometry-dirac-geometry-fall-2006/84ec6aea9629b385337e398d35974294_18_969_geometry.pdf). Simplektik ve Poisson yapıları.
 
-**Kontrolün kapsamı:** Kanonik formun işareti, iç çarpım, Hamilton denklemleri ve Cartan özdeşliğiyle korunum hesabı doğrudan kontrol edildi. Darboux teoremi ve boyut sonucu kaynaklı olarak sunuldu; bunların genel ispatı bu girişin kapsamı dışındadır.
 
 <a href="/downloads/topic/a-06.md" download="topic-a-06.md">Markdown olarak indir (.md)</a>

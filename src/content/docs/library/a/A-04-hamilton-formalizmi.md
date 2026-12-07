@@ -15,7 +15,6 @@ outline: ["Okuma rehberi", "Konum ve momentum", "Legendre dönüşümü", "Hamil
 
 <div data-reading-tools data-record-id="A.04" data-record-type="topic"></div>
 
-> Bu not yapay zekâ desteğiyle hazırlanmıştır. Matematik ve kaynak kontrollerinin kapsamı sayfanın sonunda belirtilmiştir.
 
 <a id="0-okuma-rehberi"></a>
 ## Okuma rehberi
@@ -153,6 +152,5 @@ $\det W=0$ olduğunda momentum tanımları hızları tümüyle belirlemeyebilir.
 2. University of Maryland, [mekanik ders kitabı](https://www.physics.umd.edu/dsat/docs/Book12Nov2019.pdf), §1.5. Momentum–hız dönüşümünün düzenliliği ve yerel tersinirlik.
 3. MIT OpenCourseWare, [*Classical Mechanics III* ders notları](https://ocw.mit.edu/courses/8-09-classical-mechanics-iii-fall-2014/pages/lecture-notes/). Faz uzayı, kanonik yapı ve Hamilton akışı.
 
-**Kontrolün kapsamı:** Hamilton denklemleri diferansiyel alınarak ve salınıcıda Newton denklemi geri elde edilerek doğrulandı. Hareketli koordinat örneği ve faz akışının diverjansı doğrudan hesaplandı. Kısıtlı sistemlerin genel çözümü ve küresel geometrik kanıtlar bu girişin kapsamı dışındadır.
 
 <a href="/downloads/topic/a-04.md" download="topic-a-04.md">Markdown olarak indir (.md)</a>
