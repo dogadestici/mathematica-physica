@@ -19,6 +19,8 @@ outline: ["Okuma rehberi", "Temel kavramlar", "Örnek ve hesap", "Kaynakça"]
 
 Bir haritayı fotokopi makinesinde büyüttüğümüzde uzunluklar değişir, fakat küçük açıların biçimi korunur. Elbette genel bir eğri uzayda ölçek noktadan noktaya değişebilir. **Konformal simetri**, metrik tam sabit kalmasa bile onun her noktada aynı yönde, ortak bir çarpanla değişmesini anlatır. Neden bu tür bir simetrinin özellikle ışık yollarıyla ilgili olduğunu adım adım göreceğiz [1, 2].
 
+1822’de Gauss, eğri yüzeylerin küçük bölgelerinin açıları koruyarak düzleme nasıl aktarılabileceğini araştırdı; Riemann’ın 1851 çalışması konformal gösterim sorununda yeni bir dönüm noktası oldu. [Konformal gösterim tarihçesi](https://mathshistory.st-andrews.ac.uk/Extras/Caratheodory_conformal/) bu gelişim çizgisini anlatır. Görelilikte uzaklıkların tam korunması ile ışık konilerinin yönlerinin korunması aynı koşul değildir. Konformal dönüşümler bu ayrımı geometrik biçimde ifade eder; [Carroll’ın ders notları](https://arxiv.org/abs/gr-qc/9712019), modern konformal yapı ve nedensellik bağlamını sunar. Bu kavramların bütün tarihini tek bir kişiye veya tarihe indirgemiyoruz.
+
 ## Uzunluk korunmasa da açı korunabilir
 
 Bir dönüşüm altında metrik $g$ yerine $\widetilde g=\Omega^2g$ gelsin; $\Omega$ düzgün ve pozitif bir fonksiyondur. Her $v,w$ için
@@ -84,6 +86,8 @@ $$
 olur. $\omega=x^2+y^2$ seçersek $\widetilde K=-4e^{-2(x^2+y^2)}$: başlangıçtaki düz metrikle konformal ilişkili olmasına rağmen eğrilik sıfır değildir. Bu, yerel pozitif çarpanın geometrik uzunluk ve eğrilik bilgisini değiştirebildiğini açıkça gösterir.
 
 Benzer şekilde, bir metriğin konformal simetrisi bulunması, o metriğin belirli madde modeliyle Einstein denklemlerini otomatik olarak çözdüğü anlamına gelmez. Alanlar ve kaynakların da dönüşüm altında nasıl davrandığı ayrıca incelenmelidir.
+
+Gray ve Kubizňák’ın [2024 çalışması](https://arxiv.org/abs/2401.03553), dönen kara delik geometrilerindeki alan pertürbasyonları için simetri operatörlerini inceliyor. Bu, konformal yapı ve dalga denklemleri arasındaki ilişkinin ileri bir araştırma bağlamıdır; her dalga denkleminin otomatik aynı simetriye sahip olduğu anlamına gelmez.
 
 ## Kaynakça
 

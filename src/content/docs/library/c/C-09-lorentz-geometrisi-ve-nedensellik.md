@@ -21,6 +21,8 @@ Bir olayın başka bir olayı etkileyebilmesi için aralarında yalnız mesafe d
 
 Bu bölümde önce tek bir noktadaki yönleri sınıflandıracağız. Sonra “gelecek” kavramının bütün uzayzamanda nasıl kurulduğunu ve bir başlangıç yüzeyinden geleceği belirleme sorusunu ele alacağız. [Metrik](/library/c/c-03-tensorler-ve-metrik-geometrisi/) ve [geodezikler](/library/c/c-04-baglantilar-paralel-tasima-ve-geodezikler/) ön bilgidir [1, 2].
 
+Minkowski'nin 1908'de sunduğu uzay-zaman yaklaşımı, özel göreliliğin olaylarını ve aralıklarını geometrik bir dilde birleştirmeye yardımcı oldu. Bugün kullanılan Penrose diyagramları ise çok daha sonra, küresel nedensellik sorularını incelemek için gelişti. Işık konisiyle başlayıp küresel yapıya giderken iki tarihsel adımı da birbirinden ayıralım. [Minkowski'nin konuşması](https://en.wikisource.org/wiki/Space_and_Time); [Penrose teoremi derlemesi](https://arxiv.org/abs/1410.5226).
+
 ## Işık konisi
 
 **Tanım — Lorentz manifoldu.** Her noktadaki metriği bir zaman ve diğer yönleri uzay işaretinde olan düzgün pseudo-Riemann manifoldudur. Bu bölümde $(-,+,+,+)$ imzasını ve yerel Minkowski ifadesinde
@@ -78,6 +80,8 @@ Penrose diyagramı bu yapının, çoğunlukla simetri yönleri bastırılarak ç
 Şeklin içindeki her nokta sonlu bir $(t,x)$ olayını temsil eder; sınır ise uzayzamanın sıradan bir iç noktası değildir. Üst köşe $i^+$ gelecekteki zamansı sonsuzluğu, alt köşe $i^-$ geçmişteki zamansı sonsuzluğu gösterir. Sağ ve sol köşeler $i^0$, iki uzaysal yöndeki sonsuzluklardır. Üst eğik kenarlar $\mathscr I^+$ gelecekteki ışık sonsuzluğu; alt kenarlar $\mathscr I^-$ geçmişteki ışık sonsuzluğudur. Gösterilen ok, sağa giden bir ışık yolunu temsil eder. Kesikli yatay çizgi $t=0$, düşey çizgi $x=0$'dır.
 
 Bu diyagram bir zaman ve **bir** uzay boyutlu Minkowski uzayı içindir. Dört boyutlu uzayzamanın küresel simetrisi kullanılarak çizilen radyal diyagramda $r\geq0$ olduğundan sol ve sağ yarılar aynı şekilde yorumlanmaz. Ayrıca burada çizilen şekil bir kara deliğin diyagramı değildir: örneğin Schwarzschild çözümünde olay ufku ve tekillik ayrıca gösterilir. Önemli olan önce hangi uzayın ve hangi boyutların çizildiğini okumaktır.
+
+Brook ve Stevens’ın [2025 ön baskısı](https://arxiv.org/abs/2504.04674), Kerr’in farklı uzantılarında küresel hiperboliklik varsayımının hangi bölgelerde sağlandığını tartışıyor. Işık konilerinin yerel şeklinin yanında bütün uzayzamanın nedensel düzeninin neden önemli olduğunu burada görebiliriz.
 
 ## Kaynakça
 

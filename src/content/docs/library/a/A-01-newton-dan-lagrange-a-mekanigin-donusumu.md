@@ -24,6 +24,8 @@ Bu bölümün sorusu şu: Bir cismin hareketini kuvvetlerle zaten yazabiliyorsak
 Okurdan temel türev, vektör ve trigonometrik fonksiyon bilgisi beklenir. [Notasyon rehberi](/library/0/0-03-notasyon-birimler-ve-matematiksel-okuryazarlik-notation-and-conventions/) yararlı bir başvurudur. Burada sonlu sayıda parçacıklı klasik sistemleri ve eylemsiz bir referans çerçevesini kullanacağız; görelilik ve kuantum mekaniği kapsam dışındadır.
 
 <a id="1-hikaye"></a>
+Newton’dan sonra soru değişmedi: Bir sistem nasıl hareket eder? Değişen, özellikle kısıtlı sistemlerde soruyu nasıl yazacağımızdı. Hamilton [1834 makalesinin](https://www.maths.tcd.ie/pub/HistMath/People/Hamilton/Dynamics/GenMeth.pdf) girişinde Lagrange’ın hareketi genel bir yöntemle kurmasının önemini anlatır. Böylece alttaki iki dilin farklı problemler değil, aynı harekete farklı girişler olduğunu görebiliriz.
+
 ## Hareketi tarif etmenin iki dili
 
 Newton'un 1687'de yayımlanan *Principia*'sı hareket yasalarıyla kütleçekimi ortak bir çerçevede ele aldı [1]. Bir yüzyıl sonra Joseph-Louis Lagrange'ın *Mécanique analytique* eseri 1788'de yayımlandı [2]. Aradaki gelişim tek bir kişinin yönteminin bir başkasınınkini geçersiz kılması değildi: d'Alembert, Euler ve başka araştırmacıların katkılarıyla mekanik, kısıtlar ve analiz aracılığıyla yeniden düzenlendi.
@@ -138,6 +140,8 @@ MIT'nin [Lagrange denklemleri ders notları](https://ocw.mit.edu/courses/16-07-d
 Bir mekanik modeli kurarken önce çerçeveyi, serbestlik derecelerini ve kısıtları yazın. Daha sonra potansiyelin işaretini ve sıfır düzeyini belirtin. Son denklemdeki her terimin boyutunu kontrol edin: sarkaçta hem $\ddot\theta$ hem $(g/\ell)\sin\theta$ ters zamanın karesi boyutundadır. Son olarak sınır durumunu deneyin: $\theta=0$, sarkacın aşağıdaki denge konumudur.
 
 <a id="6-kaynakca-ileri-okuma-ve-dogrulama-kaydi"></a>
+Bu yeniden yazma sorusu kapanmış değil. Shen ve Sun [2024 ön baskılarında](https://arxiv.org/abs/2411.15846), belirli ikinci mertebe denklemlerin ne zaman bir Lagrange fonksiyonundan geldiğini ve bu yapıdan sayısal yöntem kurulmasını inceliyor.
+
 ## Kaynakça ve doğrulama
 
 1. Royal Society, [Newton'un *Principia* eserinin katalog kaydı](https://catalogues.royalsociety.org/CalmView/Record.aspx?id=18577&src=CalmView.CatalogL), 1687.

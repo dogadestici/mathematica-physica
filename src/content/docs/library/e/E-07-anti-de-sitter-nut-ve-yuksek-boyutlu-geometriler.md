@@ -21,6 +21,8 @@ outline: ["Okuma rehberi", "Temel kavramlar", "Örnek ve hesap", "Kaynakça"]
 
 $G=c=1$, imza $(-,+,+,+)$ ve aşağıdaki yerlerde dört boyut kullanıyoruz; farklı boyuta geçtiğimizde bunu açıkça söyleyeceğiz.
 
+NUT geometrisinin küresel yorumunda Charles Misner’ın [1963 çalışması](https://doi.org/10.1063/1.1724310) önemli bir adımdır. Sonraki yüksek boyutlu kara delik çalışmaları ise dönme ve ufuk sorularını dört boyutun ötesine taşıdı; [Emparan ve Reall’ın derlemesi](https://arxiv.org/abs/0801.3471) bu ailelerin gelişimini anlatır.
+
 ## Boş uzay neden eğri olabilir?
 
 Madde yokken ve $\Lambda$ kozmolojik sabiti varken Einstein denklemi
@@ -75,6 +77,8 @@ $$
 $d\Omega_{D-2}^2$, $(D-2)$ boyutlu birim kürenin metriğidir; $r_0>0$ ufuk yarıçapını belirleyen parametredir. $D=4$ ve $r_0=2M$ koyunca bildiğimiz $1-2M/r$ fonksiyonu çıkar. $D=5$ için $1-(r_0/r)^2$ elde edilir: boyut değişince radyal düşüşün kuvveti de değişir. Fiziksel kütle ile $r_0$ arasındaki katsayı boyuta ve kürenin alanına bağlıdır [3].
 
 Dönen yüksek boyutlu vakum çözümlerinin önemli ailesi Myers–Perry'dir. Üçten fazla uzay boyutunda birbirinden bağımsız dönme düzlemleri olabildiği için birden fazla açısal momentum parametresi bulunabilir; dört boyuttaki tek $a$ parametresini olduğu gibi taşımak yeterli değildir [3]. Kerr–NUT–(A)dS ailesi dönme, kozmolojik sabit ve belirli NUT parametrelerini daha genel bir çerçevede birleştirir. Uygun varsayımlar altında asal konformal Killing–Yano tensörü, geodeziklerin ayrılabilirliğini açıklayan gizli simetriler üretir; ilgili yapının ayrıntılarını [gizli simetriler bölümünde](/library/f/f-07-kerrnut-a-ds-geometrileri-ve-geometrik-integrallenebilirlik/) ayrıca incelemek gerekir [4].
+
+Gray ve Kubizňák’ın [2024 çalışması](https://arxiv.org/abs/2401.03553), Kerr–NUT–AdS geometrilerinde alan pertürbasyonları için simetri operatörlerini inceliyor. Bu, aşağıdaki geometrileri bir dalga problemi bağlamında ele alan araştırma örneğidir.
 
 ## Kaynakça
 

@@ -19,6 +19,8 @@ outline: ["Okuma rehberi", "Temel kavramlar", "Örnek ve hesap", "Kaynakça"]
 
 Bir yüzeyi anlatmak için haritadaki mesafeleri verebiliriz. Başka bir yol, her noktaya küçük bir cetvel takıp cetvellerin komşu noktalarda nasıl döndüğünü söylemektir. Genel görelilikte de geometriyi metrik, bağlantı veya yerel dik bazlar üzerinden kurabiliriz. Bu bölümün sorusu şu: Hangi değişkenleri bağımsız seçersek aynı denklemlere ulaşırız; hangi değişiklikler gerçekten yeni fizik getirir? [1, 2]
 
+Cartan'ın 1920'lerdeki geometrisi eğriliğin yanında torsiyona da yer açıyordu. Daha sonra geliştirilen Einstein–Cartan yaklaşımında maddenin spin yoğunluğu torsiyonla ilişkilendirildi. Böylece “metrik ve bağlantı baştan aynı biçimde mi belirlenmeli?” sorusu yalnızca gösterim değişikliği olmaktan çıkıp farklı fiziksel varsayımları karşılaştırmanın yolu hâline geldi. [Trautman, Einstein–Cartan kuramı](https://arxiv.org/abs/gr-qc/0606062).
+
 ## Önce neyi ölçmek istiyoruz?
 
 Bir masanın üzerinde iki ok çizelim. Oklar aynı noktadaysa yönlerinin aynı olup olmadığını söylemek kolaydır. Şimdi oklardan birini bir kürenin kuzey kutbuna, diğerini ekvatora yerleştirelim. Birbirinden uzakta duran bu iki oku hangi kurala göre karşılaştıracağız? İşte bağlantı böyle bir soruya cevap verir: Bir vektörü bir eğri boyunca taşırken hangi değişimi “yönünü korumak” sayacağımızı belirtir.
@@ -81,6 +83,8 @@ $e^a$ ve $\omega^a{}_b$ formüllerindeki üst ve alt yerel indisler, cetvellerin
 Einstein–Cartan kuramında bağlantının torsiyon taşımasına izin verilir. Maddenin bağlantıya göre varyasyonu **spin yoğunluğu** adı verilen kaynağı verir. Standart en basit kuramda torsiyon denklemi cebirseldir: torsiyon, spin yoğunluğuyla yerel olarak ilişkilidir; bağımsız olarak yayılan bir dalga gibi ele alınmaz. Spin kaynağı yoksa uygun koşullarda torsiyon sıfırlanır ve olağan genel göreliliğe dönülür [2].
 
 Spin sözcüğü burada yalnızca dönen büyük bir cismin açısal momentumu değildir; alanın içsel Lorentz dönüşümüne ilişkin yoğunluktur. Ayrıntılı sonuçlar seçilen madde eylemine ve bağlantının kısıtlarına bağlıdır. Bu farklı formülasyonların sınırları ve genişletilmiş teoriler [ilgili ileri bölümde](/library/h/h-09-torsiyon-teleparallel-ve-metrik-afin-kutlecekim/) ayrıca incelenebilir.
+
+Nikodem Popławski’nin [2025 ön baskısı](https://arxiv.org/abs/2509.11468), belirli spin-akışkanı ve parçacık üretimi varsayımlarıyla Einstein–Cartan çöküş modelini inceliyor. Böyle bir modelde önerilen sıçrama, bütün tekilliklerden kaçışı kanıtlayan genel bir teorem veya deneysel olarak doğrulanmış sonuç değildir.
 
 ## Kaynakça
 

@@ -20,6 +20,8 @@ outline: ["Okuma rehberi", "Temel kavramlar", "Örnek ve hesap", "Kaynakça"]
 
 Küresel, dönmeyen bir cismin dışındaki boş uzayzamanı düşünelim. En basit vakum çözümü Schwarzschild geometrisidir. Burada “boş”, eğrilik yok demek değildir; bölgenin enerji-momentum tensörünün sıfır olduğunu söyler. Metriği kuracak, ufkun neden bir koordinat sorunu olmadığını ama $r=0$'ın neden farklı olduğunu görecek ve yörüngeleri hesaplayacağız [1, 2]. $G=c=1$, $M>0$ ve imza $(-,+,+,+)$ kullanıyoruz.
 
+Einstein’ın denklemleri 1915 sonunda yayımlandıktan kısa süre sonra Karl Schwarzschild, küresel simetrili vakum için [1916 tarihli çözümünü](https://arxiv.org/abs/physics/9905030) verdi. Çözüm ilk ortaya çıktığında, bugün kullandığımız olay ufku ve küresel uzantı yorumunun bütün ayrıntıları henüz kurulmuş değildi; denklemi ve daha sonra gelişen yorumunu ayıralım.
+
 ## Küresel simetriden metriğe
 
 $r$, kürelerin alanı $4\pi r^2$ olacak biçimde tanımlanan **alan yarıçapıdır**; mutlaka merkezden ölçülen öz uzaklık değildir. Yerel olarak durağan ve küresel simetrik vakum için önce
@@ -103,6 +105,8 @@ V_{\rm eff}''=\frac{2M(r-6M)}{r^3(r-3M)}
 $$
 
 bulunur. Payda $r>3M$ bölgesinde pozitiftir; işareti $r-6M$ belirler. Bu yüzden $6M$ kararlılık sınırıdır. $r=6M$'de ikinci türev sıfır olduğundan onu “kesinlikle kararlı” diye etiketlemek yerine sınırdaki yörünge olarak adlandırıyoruz.
+
+Ufku anlamak, koordinat seçiminin ötesinde küresel bir sorudur. Brook ve Stevens’ın [2025 ön baskısı](https://arxiv.org/abs/2504.04674), bu ayrımı Schwarzschild’de değil Kerr uzayzamanının farklı bölgelerinde ve geodezik eksikliği bağlamında inceliyor.
 
 ## Kaynakça
 

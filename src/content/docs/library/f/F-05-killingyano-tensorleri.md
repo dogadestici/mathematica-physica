@@ -19,6 +19,8 @@ outline: ["Okuma rehberi", "Temel kavramlar", "Örnek ve hesap", "Kaynakça"]
 
 Killing tensörü simetrikti: İki indisin yeri değişince değer aynı kalıyordu. Şimdi ters davranan bir nesneyle karşılaşacağız. İlk bakışta antisimetrik bir tensörün, simetrik bir hız çarpımıyla sıfırdan farklı bir şey vermesi zor görünür. Gerçekten de doğrudan $f_{\mu\nu}u^\mu u^\nu=0$ olur. Ama bu tensörü iki kez kullanınca yeni ve yararlı bir simetrik tensör elde edebiliriz. Killing–Yano fikrinin merkezinde bu gözlem vardır [1, 2].
 
+Kentaro Yano’nun [1952 makalesi](https://doi.org/10.2307/1969782), bugün Killing–Yano tensörleri diye adlandırılan yapıların tarihindeki temel kaynaklardan biridir. Walker ve Penrose’un [1970 çalışması](https://doi.org/10.1007/BF01649445) ise belirli uzayzamanlarda ikinci dereceden geodezik integrallere yeni bir bakış getirdi.
+
 ## Antisimetrik tensör nedir?
 
 Bir iki-form $f$ için $f_{\mu\nu}=-f_{\nu\mu}$'dur. Bu yüzden $f_{\mu\mu}=0$ ve iki vektörün sırası değişince $f(v,w)=-f(w,v)$. Düzlemde $dx\wedge dy$, yönlü alanı ölçen basit bir iki-formdur: iki vektörün oluşturduğu paralelkenarın yönünü ters çevirirsek işaret değişir.
@@ -73,6 +75,8 @@ Sonuç sıfırdır; çünkü Killing–Yano denklemiyle türev indisi ile $\nu$ 
 Kerr geometrisinin uygun Killing–Yano iki-formunun karesi, Carter korunumuyla ilişkili Killing tensörünü üretir [1, 2]. Schwarzschild limitinde simetri yapısı daha da özelleşir; koordinatlarda alınan limit ile kullanılan bazın düzenliliği birlikte değerlendirilmelidir.
 
 Spinli test cisimlerinde paralel taşınan yönler ve yaklaşık korunmuş nicelikler önem kazanır. Kuantum alanları için de Killing–Yano formları Dirac denkleminin bazı simetri operatörlerinin kurulmasında rol oynar. Bunlar, yukarıda ispatladığımız **spinsiz afin geodezik** korunumundan daha ileri sonuçlardır; spin-kuvveti olan her hareketin aynı $Kuu$ sabitine sahip olduğu sonucu doğrudan çıkmaz [1].
+
+Gray ve Kubizňák [2024 çalışmalarında](https://arxiv.org/abs/2401.03553), asal Killing–Yano yapısıyla ilişkili simetri operatörlerini dönen kara delik pertürbasyonları için ele alıyor. Bu dalga problemi, aşağıdaki spinsiz parçacık geodeziğiyle aynı problem değildir.
 
 ## Kaynakça
 

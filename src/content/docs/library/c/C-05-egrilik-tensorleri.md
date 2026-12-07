@@ -21,6 +21,8 @@ Bir kâğıdı silindir hâline getirelim. Dışarıdan bakınca eğrilmiş gör
 
 Bu bölümde **içsel eğriliği**, yani yüzeyin veya uzayın kendi geometrisinden anlaşılabilen eğriliği inceleyeceğiz. [Bağlantı ve paralel taşıma](/library/c/c-04-baglantilar-paralel-tasima-ve-geodezikler/) ön bilgisidir [1].
 
+Bir yüzeyde yaşayan birinin, dışarıdaki bir uzaya bakmadan yaşadığı yerin eğri olduğunu anlayıp anlayamayacağını düşünelim. Gauss'un yüzeylerin içsel geometrisine ilişkin çalışmaları bu tür soruları dönüştürdü; Riemann ve Christoffel sonraki yıllarda daha yüksek boyutlu diferansiyel geometrinin araçlarını geliştirdi. Eğrilik tensörü, bu tarihsel zincirin modern dildeki araçlarından biridir. [Gauss](https://mathshistory.st-andrews.ac.uk/Biographies/Gauss/), [Christoffel](https://mathshistory.st-andrews.ac.uk/Biographies/Christoffel/).
+
 ## Kapalı bir yol ve Riemann tensörü
 
 Bir kürenin üzerinde bir ok çizip oku yönünü yerel olarak değiştirmeden kapalı bir yol boyunca taşıdığımızı düşünelim. Başladığımız yere dönünce ok ilk yönünden farklı olabilir. Bu karşılaştırma paralel taşımayla yapılır; küçük kapalı yoldaki değişimin ilk anlamlı kısmı eğrilik tarafından belirlenir.
@@ -79,6 +81,8 @@ Riemann tensörünün Levi-Civita bağlantısında antisimetri, çift değiştir
 **Kesitsel eğrilik**, bir noktada seçilen iki boyutlu teğet düzleme atanan eğriliktir. Sabit kesitsel eğrilikli $n$ boyutlu bir uzayda $R_{ijkl}=K(g_{ik}g_{jl}-g_{il}g_{jk})$, $R_{ij}=(n-1)Kg_{ij}$ ve $R=n(n-1)K$ olur; bu formülde $R_{ijkl}=g(R(\partial_k,\partial_l)\partial_j,\partial_i)$ sıralaması kullanılır.
 
 Boyut en az dörtse **Weyl tensörü**, Riemann tensörünün izleri çıkarılmış kısmıdır. Ricci tensörünün sıfır olması bütün Riemann eğriliğinin sıfır olması anlamına gelmez. Bir diğer sayı olan **Kretschmann değişmezi** $R_{abcd}R^{abcd}$'dir. Bunlar koordinattan bağımsızdır; fakat Lorentz geometrisinde tek bir değişmezin sıfır olması bütün eğriliğin sıfır olduğunu her zaman göstermez [2].
+
+Hassler ve ortaklarının [2025 ön baskısı](https://arxiv.org/abs/2509.04595), genişletilmiş bir alan kuramında eğrilik ve torsiyon benzeri yapıları araştırıyor. Bu ileri örnekte kullanılan genelleştirilmiş tensörler, standart Riemann eğriliğiyle doğrudan özdeş sayılmamalı.
 
 ## Kaynakça
 

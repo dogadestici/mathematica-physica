@@ -35,6 +35,8 @@ $$
 işaret seçimi kullanılır. Eylem fonksiyonu $S$'nin birimi eylemdir; $\partial S/\partial q^i$ momentum, $\partial S/\partial t$ enerji birimindedir.
 
 <a id="1-hikaye"></a>
+Hamilton [1834’te](https://www.maths.tcd.ie/pub/HistMath/People/Hamilton/Dynamics/GenMeth.pdf) hareket problemini karakteristik bir fonksiyonla düzenlemeye çalıştı; Jacobi’nin sonraki katkıları yöntemin gelişmesinde ayrı bir yer tutar. Bu nedenle Hamilton–Jacobi adı, tek bir kişinin tek adımlık keşfinden daha uzun bir hikâyeyi özetler.
+
 ## Hamilton'ın karakteristik fonksiyonundan eyleme
 
 William Rowan Hamilton, 1834 tarihli dinamik makalesinde çok parçacıklı hareketi tek bir karakteristik fonksiyonun araştırılmasına indirgeme fikrini ortaya koydu [1]. 1835 tarihli ikinci makalesi, zamana açıkça bağlı bölümü **principal function** olarak ayırdı ve özelliklerini geliştirdi [2]. Bugün Hamilton–Jacobi denklemi dediğimiz çerçeve bu çalışmalardan doğdu; modern kanonik dönüşüm dili, tarihi metinlerde kullanılan gösterimle her ayrıntıda aynı değildir.
@@ -208,6 +210,8 @@ Bir Hamilton–Jacobi çözümünü kullanırken şu kontrolleri sırayla yapın
 Osilatör örneğinde $W$ eylem biriminde, $\partial_EW$ zaman birimindedir. Kepler örneğinde de açısal ayırma sabitlerinin momentum veya açısal momentum birimleri taşıması ve her radial denklem teriminin enerji birimine uyması gerekir.
 
 <a id="6-kaynakca"></a>
+Yöntemin farklı geometrik ortamlara uzatılması sürüyor. Azuaje ve Tempesta [2025 ön baskısında](https://arxiv.org/abs/2507.11715), sönümlü sistemlerle ilişkili yapılarda Hamilton–Jacobi ayrılmasını inceliyor; bu ileri çalışma, aşağıdaki klasik denklemin doğrudan bütün sönümlü sistemler için geçerli olduğu anlamına gelmez.
+
 ## Kaynakça
 
 1. William Rowan Hamilton, “On a General Method in Dynamics,” *Philosophical Transactions of the Royal Society of London*, Part II (1834), 247–308. [Trinity College Dublin açık metni](https://www.maths.tcd.ie/pub/HistMath/People/Hamilton/Dynamics/GenMeth.pdf) · [DOI: 10.1098/rstl.1834.0017](https://doi.org/10.1098/rstl.1834.0017). Karakteristik fonksiyon ve dinamiğin tek bir fonksiyon üzerinden ifadesi.

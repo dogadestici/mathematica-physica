@@ -21,6 +21,8 @@ outline: ["Okuma rehberi", "Temel kavramlar", "Örnek ve hesap", "Kaynakça"]
 
 $G=c=4\pi\epsilon_0=1$, imza $(-,+,+,+)$ olsun. $M$ kütle, $a=J/M$ dönme parametresi, $Q_{\rm e}$ kara deliğin elektrik yüküdür. Bir sonraki formüllerde $\mathcal Q$ ile göstereceğimiz Carter sabiti bu yükten farklıdır.
 
+Kerr’in dönme çözümünden sonra Newman ve çalışma arkadaşları [1965’te](https://doi.org/10.1063/1.1704351) dönme ile elektrik yükünü birleştiren bir metrik yayımladı. Bu nedenle aşağıdaki iki limit —yükü veya dönmeyi sıfırlamak— yalnızca cebir egzersizi değil, daha önce bilinen iki problemle bağlantıyı sınamanın yoludur.
+
 ## Geometri ve elektromanyetik alan
 
 Kerr'deki $\Sigma=r^2+a^2\cos^2\theta$ aynı kalır; fakat artık
@@ -91,6 +93,8 @@ olur. Bu denklemde $\mathcal Q$ Carter ayrılma sabitidir; $Q_{\rm e}$ kara deli
 ## Başka dönen çözümler neden var?
 
 Kerr–Sen gibi çözümlerde eyleme Einstein–Maxwell alanlarından başka skaler ve antisimetriye sahip alanlar da katılabilir. Bu alanların kaynakları ve bağlaşım kuralları değiştiği için bunları Kerr–Newman'a yalnızca farklı bir isim vermek gibi okumamalıyız. İki metriğin parametreleri benzer görünse bile eşitlik iddiası, kullanılan kuram ve parametre eşleştirmesi gösterilerek yapılmalıdır [3].
+
+Farklı yüklü ve dönen çözüm aileleri üzerine çalışmalar sürüyor. Joon-Hwi Kim’in [2024’te arşive sunduğu çalışma](https://arxiv.org/abs/2412.19611), Newman–Janis yaklaşımıyla Taub–NUT yapıları arasında belirli bir ilişki öneriyor. Çalışmanın modeli Einstein–Maxwell’deki her çözüm için otomatik bir üretim reçetesi değildir.
 
 ## Kaynakça
 

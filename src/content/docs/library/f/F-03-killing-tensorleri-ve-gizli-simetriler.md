@@ -19,6 +19,8 @@ outline: ["Okuma rehberi", "Temel kavramlar", "Örnek ve hesap", "Kaynakça"]
 
 Bir taşın hareketinde enerji korunuyorsa, her an yeniden ölçmek zorunda kalmadan hareket hakkında bilgi ediniriz. [Killing vektörleri](/library/f/f-01-killing-vektorleri/) bize momentuma göre doğrusal böyle nicelikler vermişti. Şimdi bir adım daha atalım: Hıza ya da momentuma göre **ikinci dereceden** bir nicelik de korunabilir mi? Cevap evet; bunu sağlayan geometrik nesnelerden biri Killing tensörüdür [1, 2].
 
+Walker ve Penrose [1970’te](https://doi.org/10.1007/BF01649445) belirli cebirsel tipteki uzayzamanlarda geodezikler için ikinci dereceden ilk integralleri inceledi. Carter’ın Kerr’de bulduğu ayrılma sabitinin geometrik karşılığını aramak, yalnızca görünür dönüşümlerle yetinmeyen bu yaklaşımın neden ilginç olduğunu gösterir.
+
 ## Açık ve gizli simetri
 
 Bir geometrinin zaman boyunca değişmemesi, uygun koordinatlarda zaman ötelemesiyle görülür. Ona karşılık gelen enerji $E=-p_t$, momentuma göre doğrusaldır. Fakat her korunmuş nicelik doğrudan uzayzamanın böyle bir noktasal dönüşümünden gelmez. Momentuma göre ikinci dereceden bir korunum, uzayzaman noktalarının görünür bir ötelemesi ya da dönmesiyle hemen okunamadığında çoğu zaman **gizli simetri** olarak adlandırılır.
@@ -89,6 +91,8 @@ koşuluna karşılık gelir. Böylece $I$, Hamilton akışı boyunca korunur. Ge
 ## Bir aday nasıl sınanır?
 
 Önce tensörün simetrisini ve $\nabla_{(\alpha}K_{\mu\nu)}=0$ denkleminin bütün bağımsız bileşenlerini kontrol ederiz. Bu denklem bir kısmi diferansiyel denklem sistemidir: Bir noktada sağlanması bütün bölgede çözüm olduğunu göstermez. Türevleri birbirinin yerine geçirince eğrilik içeren uyumluluk koşulları ortaya çıkar. Bir de ikinci dereceden formun özvektörlerine bakmak, uygun koordinatlarda Hamilton–Jacobi denkleminin ayrılması için yol gösterebilir; bunun yeterli olması için ayrıca uygun koşullar gerekir [2].
+
+He ve Li [2024 ön baskısında](https://arxiv.org/abs/2407.11178), alışılmış yönü tersine çevirerek önce bir Killing tensörü seçip ona uygun metrikleri arıyor. Aşağıdaki denklem böylece sadece verilmiş bir geometride test edilen bir koşul değil, geometri kurmak için de kullanılabiliyor.
 
 ## Kaynakça
 

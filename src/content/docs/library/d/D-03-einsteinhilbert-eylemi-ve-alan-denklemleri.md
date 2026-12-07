@@ -20,6 +20,8 @@ outline: ["Okuma rehberi", "Temel kavramlar", "Örnek ve hesap", "Kaynakça"]
 
 Bir önceki bölümde, alanın hangi hareketi yapacağını eylemden bulduk. Şimdi aynı soruyu metriğe soralım: uzayzamanın geometrisi hangi denkleme uyar? Bu bölümde $(-,+,+,+)$ imzası, $c=1$ ve $R^\rho{}_{\sigma\mu\nu}v^\sigma=(\nabla_\mu\nabla_\nu-\nabla_\nu\nabla_\mu)v^\rho$ konvansiyonu kullanılır [1, 2].
 
+Einstein ile Grossmann 1912–13'te metriği kütleçekim alanıyla ilişkilendiren denklemleri ararken hangi denklemlerin hem fiziksel ilkelere hem koordinat dönüşümlerine uyacağını araştırıyordu. 1913'te yayımladıkları *Entwurf* denklemleri nihai biçim değildi; Einstein genel kovaryant alan denklemlerine Kasım 1915'te ulaştı. Birazdan varyasyonla çıkaracağımız denklem, bu uzun arayışın modern anlatımıdır. [Einstein Papers Project araştırmasına dayanan tarihçe](https://physicstoday.aip.org/features/arch-and-scaffold-how-einstein-found-his-field-equations).
+
 ## Geometrinin eylemi
 
 $g=\det(g_{\mu\nu})$, $R$ Ricci skaleri, $G$ Newton sabiti, $\Lambda$ kozmolojik sabit ve $S_m$ madde eylemi olsun. Einstein–Hilbert eyleminin hacim kısmı
@@ -80,6 +82,8 @@ sonucunu verir. $c$ geri konursa sağ tarafın katsayısı $8\pi G/c^4$ olur. **
 $\Lambda=0$, zayıf durağan alan ve yavaş madde varsayalım. $g_{00}\simeq-(1+2\Phi/c^2)$ ve $T_{00}\simeq\rho c^2$ ile denklemlerin uygun izi ve $00$ bileşeni $\nabla^2\Phi=4\pi G\rho$ verir. Burada $\rho$ kütle yoğunluğudur. Bu eşleşme katsayıyı sınar; güçlü alanlar için bu yaklaşım kullanılamaz [1].
 
 $T_{\mu\nu}=0$ ve $\Lambda=0$ ise $R_{\mu\nu}=0$ olur. Ancak bu, tüm Riemann eğriliğinin sıfır olması demek değildir: madde dışındaki bir kara delik geometrisi buna örnektir.
+
+Einstein denklemlerinin yalnız türetilmesi değil, çözüme başlangıç verisi hazırlanması da aktif bir hesap problemidir. Mendes ve ortaklarının [2025 ön baskısı](https://arxiv.org/abs/2509.07291), kara delik çiftleri için kısıt denklemlerini sayısal olarak ele alıyor; bu çalışma sınır teriminin kendisine ilişkin yeni bir türetim iddiası değildir.
 
 ## Kaynakça
 

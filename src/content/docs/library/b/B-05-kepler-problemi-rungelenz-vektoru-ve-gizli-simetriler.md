@@ -19,6 +19,8 @@ outline: ["0. Okuma rehberi", "1. Hikâye", "2. Kalem ve kâğıt", "3. Konunun 
 
 Kepler problemi ters kare merkezî kuvvet altında hareketi ele alır. Açısal momentum yörünge düzlemini, Laplace–Runge–Lenz vektörü ise konik yörüngenin yönünü belirler. Aşağıda $m,k>0$ ve $r=|\mathbf r|>0$ alınır [1, 2].
 
+Bu vektörün adında Runge ve Lenz bulunsa da ilgili Kepler yörüngesi özelliklerinin daha eski tarihleri vardır. Laplace’a ve ondan önceki çalışmalara uzanan katkılar [Kepler probleminin tarihine değinen 2025 çalışmasının girişinde](https://arxiv.org/pdf/2507.11428) özetlenir; tek bir kişiye tartışmasız ilk keşif atfetmek yanıltıcı olur.
+
 ## Hamiltonyen ve korunan vektörler
 
 Güneş çevresindeki bir gezegeni düşünelim ve Güneş'i başlangıç noktası seçelim. Gezegenin konumu $\mathbf r$, momentumu $\mathbf p$ olsun. Kuvvet her an merkeze yöneldiği için gezegenin hareketi bir düzlemde kalır. Bu tanıdık sonucun arkasında açısal momentumun korunması vardır.
@@ -86,6 +88,8 @@ $$
 $$
 
 bağıntılarını verir. Sabit $H<0$ yüzeyinde $\mathbf A/\sqrt{-2mH}$ ile cebir $\mathfrak{so}(4)$ biçimine getirilir; $H>0$ için karşılık gelen yapı $\mathfrak{so}(3,1)$'dir. Altı bileşen iki bağıntıyla kısıtlıdır; $H$ ile birlikte genel bölgede beş bağımsız integral elde edilir. Bu üç serbestlik derecesinde maksimal süperintegrallenebilirliktir [2]. Kuantum Coulomb problemindeki ek enerji dejenerasyonu aynı simetriyle ilişkilidir; spektrum için operatörlerin tanım alanı ayrıca gerekir.
+
+Shen ve Sun [2024 ön baskılarında](https://arxiv.org/abs/2411.15846), Kepler problemini sayısal çözerken Runge–Lenz vektörünün davranışını da inceliyor. Soru, yalnız formülün kâğıt üzerinde korunması değil, ayrık hesapta bu geometrik bilginin nasıl değiştiğidir.
 
 ## Kaynakça
 

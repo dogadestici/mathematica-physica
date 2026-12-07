@@ -20,6 +20,8 @@ outline: ["Okuma rehberi", "Temel kavramlar", "Örnek ve hesap", "Kaynakça"]
 
 Önce Killing vektörünü gevşetip metrikte ortak bir ölçek değişimine izin vermiştik: Konformal Killing vektörü böyle ortaya çıkmıştı. Benzer bir genişletme antisimetrik Killing–Yano formları için de yapılabilir. Bu bölümde önce tanımı okuyacağız; ardından “kapalı” ve “asal” sıfatlarının ayrı ayrı ne eklediğini göreceğiz [1, 2].
 
+Konformal Killing–Yano fikri, Killing–Yano denkleminin bir genellemesi olarak gelişti; Tachibana ve Kashiwada’nın katkıları ile sonraki genellemeler [ilgili araştırmanın girişinde](https://arxiv.org/abs/1212.2163) özetlenir. Bugünkü asal tensör ve Killing kulesi dili, bu tarihsel adımların üzerine kurulur.
+
 ## İki-form için konformal Killing–Yano denklemi
 
 $D\ge3$ boyutlu bir metrik manifold ve antisimetrik $h_{ab}$ iki-formu olsun. Köşeli parantez $A_{[bc]}=(A_{bc}-A_{cb})/2$ ile normalleştirilmiş antisimetrikleştirmeyi göstersin. $h$ **kapalı konformal Killing–Yano iki-formu** ise $dh=0$ ve
@@ -58,6 +60,8 @@ Asal formun ıraksamasından tanımlanan $\xi$'nin Killing vektörü olması key
 ![İki-formdan gizli simetriye giden yapının şeması.](/illustrations/killing-kulesi.svg)
 
 Şemadaki oklar, belirtilen koşullar altında yapılan geometrik işlemleri gösterir; her ok tek başına fonksiyonel bağımsızlık teoremi değildir.
+
+Gray ve Kubizňák’ın [2024 çalışması](https://arxiv.org/abs/2401.03553), asal tensörün alan pertürbasyonlarında nasıl kullanılabileceğine bir örnektir. Öte yandan Frolov ve arkadaşlarının [2018 çalışması](https://doi.org/10.1103/PhysRevD.97.104071), Lorentz imzasında bazı null özdeğerli olasılıkların genel teklik iddialarında neden önemli olduğunu gösterir.
 
 ## Kaynakça
 

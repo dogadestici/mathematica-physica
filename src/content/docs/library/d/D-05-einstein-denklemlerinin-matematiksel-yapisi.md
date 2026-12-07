@@ -19,6 +19,8 @@ outline: ["Okuma rehberi", "Temel kavramlar", "Örnek ve hesap", "Kaynakça"]
 
 Bir ipin bugünkü şeklini ve hızını biliyorsak daha sonra ne olacağını hesaplamaya çalışabiliriz. Einstein denklemlerinde de benzer bir soru vardır: uzayın bir andaki geometrisini verirsek gelecekteki uzayzaman belirlenir mi? Yanıt “evet, fakat verilen başlangıç verileri bazı kısıtları sağlamalı ve koordinat serbestliği hesaba katılmalıdır” biçimindedir [1, 2]. Bu bölümde $c=G=1$ ve $(-,+,+,+)$ kullanılır.
 
+Einstein denklemleri verildiğinde şu matematiksel soruyu da sormamız gerekir: Uzayın bir andaki durumunu bilirsek sonrasını belirleyebilir miyiz? Yvonne Choquet-Bruhat 1952'de yerel başlangıç-değer problemine temel bir yanıt verdi; Choquet-Bruhat ve Geroch 1969'da küresel gelişim yapısını ele aldı. Bugünkü sayısal kara delik hesapları da ilk anda serbestçe seçilemeyen kısıtlarla uğraşır. [Başlangıç-değer problemine açık derleme](https://arxiv.org/abs/1304.1960); [Mendes ve ortaklarının 2025 sayısal başlangıç verileri çalışması](https://arxiv.org/abs/2509.07291).
+
 ## Neden sıradan bir dalga denklemi değil?
 
 Einstein denklemleri metrik ve onun ikinci türevlerini içerir. Bağlantı metrik ve ilk türevlerinden, eğrilik ise bağlantının türevi ve bağlantı çarpımlarından oluştuğundan denklemler genel olarak **doğrusal değildir**. Aynı geometrinin farklı koordinatlarla anlatılabilmesi denklemlerde **koordinat/gauge serbestliği** yaratır: farklı sayısal metrik bileşenleri aynı fiziksel çözümü temsil edebilir.
@@ -60,6 +62,8 @@ En basit kontrol: Minkowski uzayında sabit zaman dilimi için $h_{ij}=\delta_{i
 Bir problemin **iyi konulmuş** olması; uygun veri sınıfında çözümün varlığını, tekliğini ve verilere sürekli bağımlılığını gerektirir. Genel görelilikte teklik, koordinat dönüşümlerine karşılık gelen difeomorfizmler bakımından anlaşılır. Uygun düzgünlükte kısıtları sağlayan vakum başlangıç verileri, yerel bir uzayzaman gelişimi ve izometriye kadar tek bir maksimal küresel hiperbolik gelişim belirler. Yerel varlık tüm zamanlar boyunca düzgünlük, tekillik oluşmaması veya seçilen koordinatların her yerde geçerli kalması demek değildir [1, 3].
 
 Hiperbolik, eliptik ve parabolik sınıflandırma, bir PDE'nin baş türev yapısına ilişkindir. İyi seçilmiş evrim sistemi dalga denklemine benzer hiperbolik yapı gösterebilir; kısıtları çözmek için kullanılan yöntemlerde eliptik denklemler ortaya çıkabilir. Bunları tüm Einstein denklemlerine koşulsuz tek bir etiket yapıştırmak gibi okumamak gerekir.
+
+Mendes, Vu, Long, Pfeiffer ve Owen’ın [2025 ön baskısı](https://arxiv.org/abs/2509.07291), kara delik ikililerinin başlangıç verilerinde kısıtların sayısal çözümünü inceliyor. Soyut görünen Hamiltonyen ve momentum kısıtları, bu tür bir simülasyonda başlangıç geometrisini kurarken doğrudan karşımıza çıkar.
 
 ## Kaynakça
 

@@ -21,6 +21,8 @@ Bir sarkacı biraz çekip bıraktığımızda hareketini oldukça kolay tahmin e
 
 Burada “kaos”u kuralsızlık anlamında kullanmayacağız: hareket yine belirlenmiş diferansiyel denklemlere uyar. Sorun, başlangıç durumunu sınırlı doğrulukla bildiğimizde uzun süreli tahminin zorlaşmasıdır. [Hamilton formalizmi](/library/a/a-04-hamilton-formalizmi/) ve [integrallenebilirlik](/library/b/b-02-integrallenebilirlik-nedir/) yararlı ön bilgilerdir.
 
+Gök mekaniğinde Poincaré’nin integrallenemeyen hareket üzerine soruları, küçük bir pertürbasyonun yörüngeleri nasıl değiştirdiğini önemli hâle getirdi. Daha sonra Kolmogorov, Arnold ve Moser’in çalışmaları belirli koşullarda bazı değişmez torusların korunmasını anlamaya yardımcı oldu; bütün torusların korunduğunu söyleyen tek bir yasa değildir [1].
+
 ## Denge, kararlılık ve ayrılan yörüngeler
 
 Basit sarkaç için $H=p^2/(2m\ell^2)+mg\ell(1-\cos\theta)$ alalım. $\theta$ düşey aşağı yönden ölçülen açı, $p$ açısal momentumdur. Hamilton denklemleri
@@ -74,6 +76,8 @@ KAM, bütün torusların korunduğunu söylemez. Rezonans yakınlarında düzenl
 Poincaré kesiti ve sonlu zaman Lyapunov üssü bir modeli araştırmak için yararlıdır. Ancak bir hesapta pozitif görünen üs, tek başına sistemin seçilen fonksiyon sınıfında matematiksel olarak integrallenemez olduğunu kanıtlamaz. Süre, sayısal yöntem, enerji korunumu ve başlangıç koşulları kontrol edilmelidir.
 
 **Melnikov yöntemi**, uygun zayıf pertürbasyonlarda bir homoklinik bağlantının kararlı ve kararsız manifoldlarının ilk mertebede nasıl ayrıldığını ölçer. Uygun basit sıfır ve diğer varsayımlar varsa enine kesişim sonucu elde edilir; yöntem her sistemde otomatik uygulanmaz [1]. Üç cisim problemi veya pertürbe geodezik hareket gibi modellerde, hangi enerji ve parametre bölgesinin incelendiği bu nedenle önemlidir.
+
+Fernández-Mora, Haro ve Mondelo [2024/2025 çalışmalarında](https://arxiv.org/abs/2411.11772), belirli analitik Hamiltonyen sistemlerde yaklaşık toruslardan tam torusların varlığına ilişkin koşulları inceliyor. Hipotezler sağlanmadan bu sonucu rastgele pertürbasyonlara genelleyemeyiz.
 
 ## Kaynakça
 

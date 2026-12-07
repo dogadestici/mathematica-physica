@@ -21,6 +21,8 @@ Bir hava haritasında her noktaya bir ok çizildiğini düşünelim. Ok rüzgâr
 
 Bu resim, bir vektör alanı ile onun oluşturduğu hareket arasındaki ilişkiyi verir. Ardından iki farklı hareketin sırasını değiştirmenin ne anlama geldiğini ve bir geometrik nesnenin hareket boyunca nasıl değiştiğini inceleyeceğiz [1, 2].
 
+Sophus Lie, 19. yüzyılın ikinci yarısında diferansiyel denklemleri incelemek için sürekli dönüşümlere yöneldi. Bir çözümü başka bir çözüme taşıyan dönüşümleri bilmek, denklemin yapısını anlamaya yardımcı oluyordu. Birazdan tanımlayacağımız akış ve Lie türevi, bu sürekli değişimi bugünkü geometrik dille incelememizi sağlayacak. [Lie'ın çalışmaları](https://mathshistory.st-andrews.ac.uk/Biographies/Lie/).
+
 ## Alanlar ve integral eğrileri
 
 **Tanım — Vektör alanı.** $M$ manifoldunun her $p$ noktasına $T_pM$ uzayından düzgün biçimde bir $X_p$ vektörü atayan kurala düzgün vektör alanı denir. Yerel koordinatlarda $X=X^i(x)\partial_i$ yazılır. Bir düzgün fonksiyon üzerindeki etkisi $X(f)=X^i\partial_i f$ yönlü türevidir.
@@ -69,6 +71,8 @@ Bir metrik için $\mathcal L_Xg=0$ ise $X$ bir **Killing vektör alanıdır**: y
 Her noktada teğet uzayının belirli boyutlu bir altuzayını seçelim; düzgün ve sabit ranklı böyle bir seçime **dağılım** denir. Örneğin düzlemde her noktada yatay yönlerin seçilmesi bir boyutlu dağılımdır. Yatay doğruların teğetleri bu yönlerdir; dolayısıyla dağılım eğrilerle gerçekleştirilebilir.
 
 Frobenius teoremi, düzgün sabit ranklı bir dağılımın yerel olarak böyle altmanifoldların teğet uzaylarından oluşması için, dağılıma teğet her iki düzgün alanın Lie parantezinin yine dağılıma teğet olmasının gerekli ve yeterli olduğunu söyler. Bu koşula **involütiflik** denir [1]. Burada sözü edilen Lie parantezidir; faz uzayı fonksiyonlarının Poisson involüsyonuyla aynı işlem değildir.
+
+Song He ve Yi Li’nin [2024 ön baskısı](https://arxiv.org/abs/2407.11178), belirli gizli simetrilerle uyumlu metrikleri ve geodezikleri inceliyor. Bu, Lie türevinin doğrudan yeni bir uygulaması olarak değil, görünür dönüşüm simetrileriyle daha genel korunumların nasıl ayrıldığını gösteren ileri bir bağlantı olarak okunmalı.
 
 ## Kaynakça
 

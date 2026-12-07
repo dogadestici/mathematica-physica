@@ -26,6 +26,8 @@ Lagrange formalizmi, bir mekanik sistemin hareketini seçilen **genelleştirilmi
 [Varyasyonlar hesabı](/library/a/a-02-varyasyonlar-hesabi-ve-duragan-eylem-ilkesi-calculus-of-variations/) sayfasındaki Euler–Lagrange türetimi ve [mekaniğe giriş](/library/a/a-01-newton-dan-lagrange-a-mekanigin-donusumu/) sayfasındaki kısıt kavramı bu bölümün ön bilgisidir. Sonlu sayıda serbestlik derecesi ve yeterince düzgün fonksiyonlar kullanacağız.
 
 <a id="1-hikaye"></a>
+Lagrange’ın [1788 tarihli Mécanique analytique’i](https://catalogue.bnf.fr/ark:/12148/cb307191158), mekanik problemlerini ortak bir analitik çerçevede kurmanın önemli adımlarındandı. Kısıt kuvvetlerini her seferinde tek tek izlemek yerine hareketi uygun koordinatlarla ifade etmek, aşağıdaki yöntemin neden değerli olduğunu açıklar.
+
 ## Hareket denklemini kurmak
 
 Bağımsız genelleştirilmiş koordinatları $q^1,\ldots,q^n$, hızları $\dot q^1,\ldots,\dot q^n$ olsun. Lagrange fonksiyonu $L(q,\dot q,t)$ verildiğinde ve eylem sabit uçlu varyasyonlara göre durağanken her koordinat için
@@ -162,6 +164,8 @@ MIT'nin [Lagrange denklemleri ders notları](https://ocw.mit.edu/courses/16-07-d
 Koordinatların bağımsızlığını ve kısıtları önce belirleyin; her kuvvetin potansiyelde mi sağ tarafta mı temsil edildiğini kaydedin. Türevleri alırken $q$ ile $\dot q$'yu ayrı değişken sayın. Korunum iddiasında ilgili koordinatın veya zamanın **açıkça** bulunup bulunmadığını ve dış kuvvetin etkisini kontrol edin. Sonuçları bilinen bir özel durumla ve boyut analiziyle karşılaştırın.
 
 <a id="6-kaynakca-ileri-okuma-ve-dogrulama-kaydi"></a>
+Ters soru bugün de araştırılıyor: Verilen her hareket denklemi bir Lagrange fonksiyonundan gelir mi? Shen ve Sun [2024 ön baskılarında](https://arxiv.org/abs/2411.15846) belirli ikinci mertebe sistem sınıflarında bu soruyu ve bunun sayısal integratörlerle ilişkisini inceliyor.
+
 ## Kaynakça ve doğrulama
 
 1. MIT OpenCourseWare, [“Energy Methods: Lagrange's Equations”](https://ocw.mit.edu/courses/16-07-dynamics-fall-2009/resources/mit16_07f09_lec20/). Koordinatlar ve Euler–Lagrange örnekleri.

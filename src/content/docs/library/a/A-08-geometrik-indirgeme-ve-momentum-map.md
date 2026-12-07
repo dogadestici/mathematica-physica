@@ -28,6 +28,8 @@ Bir mekanik sistemin simetrisi çoğu zaman bir korunmuş nicelik verir. **Tanı
 Bu bölümün sonunda okur, bir grup etkisinin Hamiltonyen olup olmadığını tanıyabilir, momentum haritasını kurabilir, indirgenmiş uzayın hangi varsayımlarla simplektik olduğunu belirtebilir ve merkezî kuvvet örneğinde serbestlik derecesinin nasıl azaldığını hesaplayabilir.
 
 <a id="1-hikaye"></a>
+Geometrik indirgeme, korunan simetriyi belirledikten sonra gerçekten farklı hareketleri ayıklama sorusundan doğar. Marsden–Weinstein ve Meyer çalışmalarının modern çerçevesi ve varsayımları [Ortega ile Ratiu’nun derlemesinde](https://arxiv.org/abs/math/0501098) anlatılır; belirli momentum değerinde hangi grubun bölen olarak kullanılacağı önemlidir.
+
 ## Simetriden indirgemeye
 
 Bu bölümde aynı harfin büyük ve küçük yazılması farklı şeylere işaret ediyor. Önce onları tanıyalım: $P$, sistemin bütün mümkün konum ve momentum durumlarından oluşan **faz uzayıdır**. Küçük $p$ bir momentum bileşeni olabilir; $P$ ise uzayın tamamıdır. $z\in P$ yazdığımızda faz uzayının tek bir noktasını, yani sistemin o andaki bir durumunu seçeriz. Bu noktada $J(z)$, momentum haritasının o duruma atadığı değerdir. Örneğin $J(q,p)=p$ ise konumu 2, momentumu 3 olan durumda $J(2,3)=3$ olur.
@@ -189,6 +191,8 @@ Bir indirgeme hesabında şu sırayı izleyin:
 Merkezî kuvvet örneğinde çapraz çarpım türevi sıfır olmalı, $p_r$ momentumunun birimi momentum olmalı ve her terimin enerji birimi taşıdığı görülmelidir. $\ell=0$ sınırına geçerken serbest grup etkisi varsayımını yeniden inceleyin; sıfır momentum düzeyi, $\ell\ne0$ için kullanılan düzgün iki-boyutlu indirgenmiş manifoldla aynı tekil-yapısız duruma sahip değildir.
 
 <a id="6-kaynakca-ileri-okuma-ve-dogrulama-kaydi"></a>
+Bu soru alan teorilerinde daha zorlaşır. Diez ve Rudolph [2024 ön baskılarında](https://arxiv.org/abs/2409.05829) sonsuz boyutlu ve tekil simplektik indirgemeyi Yang–Mills gibi örneklerle inceliyor; sonlu boyutta kullandığımız her aracı koşulsuz taşımıyorlar.
+
 ## Kaynakça
 
 1. Jerrold E. Marsden ve Alan Weinstein, “Reduction of Symplectic Manifolds with Symmetry,” *Reports on Mathematical Physics* **5**(1), 121–130 (1974). [Yayınevi kaydı ve DOI](https://doi.org/10.1016/0034-4877(74)90021-4) · [Weinstein'ın 2011 tarihli sunumu](https://www.mathtube.org/sites/default/files/slides/IntroMarsdenSymmetry_2011-07-20_Weinstein.pdf) (özgün makalenin kendisi değil, makaleden bir özeti de içeren sunum). İndirgeme teoreminin açık anlatımı için [2]'ye bakın.

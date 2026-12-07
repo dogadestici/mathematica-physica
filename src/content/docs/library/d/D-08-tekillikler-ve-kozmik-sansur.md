@@ -19,6 +19,8 @@ outline: ["Okuma rehberi", "Temel kavramlar", "Örnek ve hesap", "Kaynakça"]
 
 Bir koordinat formülünde sonsuzluk görürsek hemen uzayzamanın bittiğine karar vermemeliyiz. Dünya'nın kutbunda boylamın belirsizleşmesi, yüzeyin orada delik olduğu anlamına gelmez. Genel görelilikte de önce koordinat sorunu ile uzatılamayan geodeziği ayırırız. Sonra, tekillik teoremlerinin neyi kanıtladığını ve kozmik sansürün neyi hâlâ sorduğunu ele alırız [1, 2].
 
+Penrose'un 1965'teki teoremi tekilliği ele alırken “bir eğrilik sayısı mutlaka sonsuz olur” demek yerine, bazı ışık geodeziklerinin sonlu afin parametrede uzatılamamasına odaklandı. 2025'te Jonathan Brook ve Chris Stevens, Kerr uzayzamanının farklı uzantılarında teoremin varsayımlarını ve eğrilik skalerleriyle geodezik eksikliğinin ayrımını yeniden inceledi. Bu çalışma bir ön baskıdır; sonucu, bütün Kerr uzantılarının teoremin koşullarını sağladığı diye okumamalıyız. [Penrose'un makalesi](https://doi.org/10.1103/PhysRevLett.14.57); [Brook–Stevens ön baskısı](https://arxiv.org/abs/2504.04674).
+
 ## Koordinat sorunu mu, geometri sorunu mu?
 
 Schwarzschild koordinatlarında $r=2M$ noktasında metrik bileşenlerinden biri ıraksar. Fakat başka bir koordinat sistemiyle bu yüzey düzgünce geçilebilir. Buna karşılık $r=0$ yaklaşımında eğrilik skalerlerinden Kretschmann değişmezi
@@ -66,6 +68,8 @@ Tekilliğin kendisi çoğu zaman manifoldun içindeki sıradan bir nokta olarak 
 ## Yüklü ve dönen örnekler
 
 İdeal Reissner–Nordström çözümünde geometrik birimlerle $|Q|>M$ olduğunda ufuk kökü yoktur ve merkezdeki tekil sınır dışarıdan görülebilir. Benzer şekilde Kerr ailesinde $|a|>M$ aşırı dönme rejimidir. Fakat tam çözüm ailesinde çıplak tekil bir parametre seçebilmek, düzgün ve fiziksel olarak kabul edilebilir başlangıç verilerinin doğal evrimle o duruma ulaştığını tek başına kanıtlamaz. Kararlılık ve maddeyle geri tepki hesaba katılmalıdır.
+
+Jonathan Brook ve Chris Stevens’ın [2025 ön baskısı](https://arxiv.org/abs/2504.04674), Kerr’in farklı uzantılarında teoremin varsayımlarını ve eğrilik skalerleriyle geodezik eksikliğinin ayrımını inceliyor. Bu çalışma kozmik sansürün bütün biçimlerini çözmüş değildir.
 
 ## Kaynakça
 

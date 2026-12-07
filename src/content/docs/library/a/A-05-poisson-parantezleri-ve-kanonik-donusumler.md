@@ -25,6 +25,8 @@ outline: ["Okuma rehberi", "Poisson parantezi", "Zaman evrimi", "Kanonik dönü�
 [Hamilton formalizmi](/library/a/a-04-hamilton-formalizmi/) ve kısmi türevler ön bilgidir. Tüm hesaplar yeterince düzgün fonksiyonlar ve yerel kanonik $(q^i,p_i)$ koordinatları için yapılır; tekrar eden indislerde toplam alınır.
 
 <a id="1-hikaye"></a>
+Poisson parantezlerinin kökü, yörünge problemlerindeki değişim ve korunum hesaplarını ortak bir dile oturtma arayışına uzanır. Siméon Denis Poisson, 1809’daki sabitlerin değişimi üzerine çalışmasında bugün onun adını taşıyan işlemin bir biçimini kullandı; [tarihsel inceleme](https://arxiv.org/abs/0902.0685) bu adımı Lagrange’ın öncül çalışmalarından ayırarak anlatır. Bugün yazdığımız $\{f,g\}$ işaretinin anlamını yalnız adına bakarak değil, alttaki tanım ve kullanılan işaret konvansiyonuyla belirlemek gerekir; [mekanik ders notları](https://ocw.mit.edu/courses/8-09-classical-mechanics-iii-fall-2014/f00f7f68ac7ba346a0868efb7430582c_MIT8_09F14_Chapter_4.pdf) bu modern hesabı açıklar.
+
 ## Poisson parantezi
 
 **Tanım — Poisson parantezi.** Faz uzayı fonksiyonları $f(q,p,t)$ ve $g(q,p,t)$ için bu işlem
@@ -111,6 +113,8 @@ Poisson yapısının geometrik anlamı [simplektik geometri](/library/a/a-06-sim
 Önce işaret konvansiyonunu ve hangi değişkenlerin bağımsız tutulduğunu yazın. Bir korunum iddiasında açık zaman türevini unutmayın. Dönüşümde hem tersinirliği hem temel parantezleri kontrol edin; zamana bağlı üreteçte yeni Hamilton fonksiyonunu ayrıca hesaplayın.
 
 <a id="6-kaynakca-ileri-okuma-ve-dogrulama-kaydi"></a>
+Parantez yalnızca kısa gösterim değildir: Escobar-Ruiz ve arkadaşları [2025 ön baskısında](https://arxiv.org/abs/2506.17519), iki boyutlu süperintegrallenebilir sistemlerde korunumların oluşturduğu Poisson cebirlerini inceliyor.
+
 ## Kaynakça ve doğrulama
 
 1. MIT OpenCourseWare, [*Canonical Transformations, Hamilton–Jacobi Equations, and Action–Angle Variables*](https://ocw.mit.edu/courses/8-09-classical-mechanics-iii-fall-2014/f00f7f68ac7ba346a0868efb7430582c_MIT8_09F14_Chapter_4.pdf), §4.1–4.2. Kanonik dönüşümler, üreteçler ve Poisson parantezleri.

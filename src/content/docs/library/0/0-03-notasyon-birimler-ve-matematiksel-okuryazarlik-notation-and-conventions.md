@@ -22,6 +22,8 @@ Bu notun amacı, matematiksel fizikte sık karşılaşılan gösterimleri bir s�
 
 Okurdan cebirsel işlemlere, matris çarpımına ve vektör bileşenlerine aşinalık beklenir. Diferansiyel geometri veya genel görelilik bilgisi başlangıç için gerekli değildir. Bir vektörün ve bir lineer fonksiyonun soyut tanımları ileride genişletilecek; burada bileşenlerle yapılan işlemleri açıkça göstermekle yetineceğiz. Temel terimlerin İngilizceleri ilk kullanıldıkları yerde parantez içinde verilmiştir.
 
+Birim seçiminin de bir tarihi var. Ölçüler ve Ağırlıklar Genel Konferansı [2018’de SI tanımlarını yeniden düzenledi](https://www.bipm.org/en/committees/cg/cgpm/26-2018/resolution-1); yeni tanımlar 20 Mayıs 2019’da yürürlüğe girdi. Bir büyüklüğün birimini tanımlamakla onun değerini bir deneyde ölçmek farklı işlerdir.
+
 ## 1. Gösterim neden önemlidir?
 
 Bir denklem, üzerinde anlaşılmış kurallarla okunur. Aynı metrik, farklı yazarlar tarafından $(-,+,+,+)$ veya $(+,-,-,-)$ imzasıyla yazılabilir. Bu tercih tek başına bir fiziksel çelişki değildir; fakat başka bir kaynaktan alınan bağıntı, işaretleri dönüştürülmeden kullanılırsa hesap yanlış görünebilir. Benzer biçimde, bir indis bazen tek bir bileşeni, bazen de bütün bileşenler üzerinden yapılacak toplamı gösterir.
@@ -223,6 +225,8 @@ Bu gösterimler kütüphanenin ortak dilidir. İndisler ve metrik, tensörlerle 
 Bir hesap veya makale okunurken önce indis aralıklarını, koordinatları ve kullanılan bazı yazın. Sonra metrik imzasını, eğrilik tensörünün hangi sırayla tanımlandığını ve Ricci daraltmasını karşılaştırın. Yönelim ve Hodge işareti önemliyse ikisini de belirtin. Son olarak $c$, $G$ ve $\hbar$ için hangi birimlerin kullanıldığını kontrol edin; örnek bir denklemin her iki yanının boyutunu ve seçilen basit bir limiti sınayın. Bir kaynakla işaret uyuşmuyorsa fiziksel bir farklılık olduğu sonucuna varmadan önce bu seçimleri dönüştürün.
 
 Bir matematiksel ispat, varsayımlarından sonucu gösterir. Fiziksel sezgi ise hangi modelin veya yaklaşımın yararlı olabileceğini açıklayabilir, fakat tek başına o sonucun kanıtı değildir. Bu ayrım özellikle koordinat bağımlı ifadelerde ve yalnızca belirli bölgede geçerli yaklaşık çözümlerde önemlidir.
+
+Güncel hesaplarda $c=1$ yazılması, SI’daki ışık hızı tanımını değiştiren yeni bir fizik yasası değildir: zaman ve uzunluğu ilişkilendiren uygun birim seçimini anlatır. [BIPM’nin 2018 kararı](https://www.bipm.org/en/committees/cg/cgpm/26-2018/resolution-1), sabitlere dayanan SI tanımlarının kendisini okumak için birincil kaynaktır.
 
 ## 6. Kaynakça ve doğrulama kaydı
 

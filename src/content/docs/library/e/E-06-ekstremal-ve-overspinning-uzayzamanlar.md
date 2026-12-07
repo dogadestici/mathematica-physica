@@ -20,6 +20,8 @@ outline: ["Okuma rehberi", "Temel kavramlar", "Örnek ve hesap", "Kaynakça"]
 
 Bir kara deliğin dönmesini veya yükünü artırdığımızı hayal edelim. Ufuk hep var kalır mı? Önce “ekstremal” sözcüğünün ne anlama geldiğini matematikten çıkaracağız. Sonra bir parçacık atarak sınırın aşılabileceğini iddia eden düşünce deneylerinin hangi adımlara bağlı olduğunu göreceğiz. Burada $G=c=1$, $M>0$ kullanıyoruz [1, 2].
 
+Wald [1974’te](https://doi.org/10.1016/0003-4916%2874%2990125-0) şu düşünce deneyini inceledi: Ekstremal bir kara deliğe parçacık atarak ufku ortadan kaldırabilir miyiz? Yalnız son kütle ve açısal momentumu toplamak yetmez; parçacığın ufku geçebilmesi de gerekir. Aşağıdaki basit hesap bu ayrımı gösterir.
+
 ## Bir karekökün anlattığı
 
 Kerr–Newman ailesinde ufuk yarıçapları
@@ -67,6 +69,8 @@ $$
 Fakat parçacığın ufka gerçekten girebilmesi de gerekir. Geleceğe yönelmiş uygun test parçacığı için ufukta $E-\Omega_H L\ge0$ koşulu vardır; ekstremal Kerr'de $\Omega_H=1/(2M)$. $E>0$ ve aynı yönlü $L>0$ altında bu, $L\le2ME$ demektir. İki eşitsizlik birlikte sağlanamaz. Demek ki bu özel ilk modelde sınırı aşmaya yetecek $L/E$ oranına sahip parçacık ufuktan geçemez [2].
 
 Bu hesap parçacığın ufka ulaşmasını $E,L$ ile ifade eden koşula ve test yaklaşımına dayanır; her olası madde modeli veya başlangıç verisi için genel bir kanıt değildir. Ekstremale yakın durumda birinci mertebeden hesapta yanıltıcı aralıklar ortaya çıkabilir. **Geri tepki**, parçacığın alan ve geometri üzerindeki etkisini; **öz-kuvvet**, parçacığın kendi pertürbasyonuyla etkileşimini anlatır. Sorce–Wald analizi belirli varsayımlarda ikinci mertebe katkıları sistematik biçimde hesaba katar [3]. Kozmik sansürün kapsamı için hangi madde koşullarının ve dinamik varsayımların kullanıldığı açıkça söylenmelidir.
+
+Sorce ve Wald [2017’de](https://arxiv.org/abs/1707.05862) belirli enerji ve pertürbasyon varsayımları altında ikinci mertebe katkıları ele aldı. [2025 tarihli başka bir ön baskı](https://arxiv.org/abs/2509.05087) farklı kütleçekim modellerindeki benzer düşünce deneylerini araştırıyor; bunlar genel görelilikte kozmik sansürün bütün biçimlerine ilişkin nihai kanıt değildir.
 
 ## Kaynakça
 

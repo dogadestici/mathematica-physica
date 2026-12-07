@@ -19,6 +19,8 @@ outline: ["Okuma rehberi", "Temel kavramlar", "Örnek ve hesap", "Kaynakça"]
 
 Elimize yeni bir metrik verildiğini düşünelim. Önceki bölümlerdeki Kerr sabitine benzeyen başka bir korunum var mı? “Benziyor” diye varsaymak yeterli değildir. Bu bölüm, bir adayı bulmaktan onun gerçekten korunduğunu göstermeye kadar izlenebilecek bir araştırma yoludur [1, 2].
 
+Carter’ın [1968 Kerr çalışmasında](https://doi.org/10.1103/PhysRev.174.1559) beklenmedik bir ayrılma sabiti bulunması, sonraki araştırmalara şu soruyu bıraktı: Başka geometrilerde de benzer bir yapı var mı? Bu bölümde aşağıdaki adımları o soruyu sınamak için kullanacağız.
+
 ## Önce geometriyi tanıyın
 
 Metriğin koordinatlarını, imzasını, parametrelerini ve hangi bölgede terslenebilir olduğunu yazın. Bir bileşende görülen ıraksama koordinat sorunundan kaynaklanabilir; koordinat değişmezleri ve uygun başka yamalar incelenmelidir. Metrik katsayıları bir koordinata bağlı değilse karşılık gelen koordinat vektörü yerel bir Killing adayıdır. Fakat yalnız bu yöntemle, seçilmiş koordinatlarda açık görünmeyen bütün simetrileri bulduğunuzu iddia edemezsiniz.
@@ -58,6 +60,8 @@ Bir $g_\epsilon=g_0+\epsilon h+O(\epsilon^2)$ pertürbasyonunda aday $I_\epsilon
 ## Sembolik hesap nasıl kontrol edilir?
 
 Bir bilgisayar cebiri sistemi metrik tersini, bağlantıyı, kovaryant türevleri ve parantezleri hesaplayabilir. Önce indis konumları ile bağlantı konvansiyonunu sabitleyin; sonra sistemin döndürdüğü **her bağımsız denklem bileşenini** yerine koyup sadeleştirin. İkinci bir kontrol olarak bilinen düz uzay veya Kerr limitine, boyutlara ve farklı düzenli koordinatlardaki tensörel sonuca bakın. Sayısal birkaç örnek hata yakalamaya yardımcıdır; sıfır olduğunu sembolik ispatlamaz. Çalışılan aralığı, kullanılan yazılımı ve varsayımları araştırma notuna kaydetmek sonucu yeniden üretilebilir kılar.
+
+Song He ve Yi Li [2024 ön baskılarında](https://arxiv.org/abs/2407.11178) ters yönden de ilerliyor: Önce bir Killing tensörü belirleyip onunla uyumlu metrikler için diferansiyel denklemleri çözüyorlar. Bu, aşağıdaki “verilen metriğin simetrisini bul” yönteminin tamamlayıcı bir araştırma yoludur.
 
 ## Kaynakça
 

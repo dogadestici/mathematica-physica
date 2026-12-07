@@ -20,6 +20,8 @@ outline: ["0. Okuma rehberi", "1. Hikâye", "2. Kalem ve kâğıt", "3. Konunun 
 
 Liouville–Arnold teoremi, yeterli sayıda bağımsız korunum yasasının geometrik sonucunu açıklar. Sonuç, belirli bir ortak seviye kümesinin çevresinde hareketi torus üzerindeki doğrusal akışa dönüştürür. [İntegrallenebilirlik](/library/b/b-02-integrallenebilirlik-nedir/) ve [simplektik geometri](/library/a/a-06-simplektik-geometri-symplectic-geometry/) ön bilgidir.
 
+Liouville’in [1853’te sunduğu, 1855’te yayımlanan not](https://www.numdam.org/item/JMPA_1855_1_20__137_0/) bu gelişimin tarihsel basamaklarından biridir. Modern Liouville–Arnold biçimindeki düzenlilik, kompaktlık ve bağlantılılık şartları daha sonraki geometrik anlatının parçalarıdır.
+
 ## Tanımlar ve teorem
 
 Bir sistemin bütün hareketini tek seferde görmek güç olabilir. Önce daha basit bir soru soralım: Hareket sırasında hangi sayılar değişmeden kalıyor? Örneğin sürtünmesiz bir sarkaçta enerji sabittir. Başlangıçtaki enerjiyi seçtiğimiz anda, sarkaç faz uzayındaki bütün noktalara gidemez; yalnız o enerjiye karşılık gelen eğri üzerinde kalır.
@@ -65,6 +67,8 @@ Bir yay-kütle sisteminin faz düzlemini düşünelim. Konum yatay, momentum dü
 İki bağımsız harmonik osilatör için $H_i=p_i^2/(2m)+m\omega_i^2q_i^2/2$, $H=H_1+H_2$ alınsın. $\{H_1,H_2\}=0$; $H_1=E_1>0$, $H_2=E_2>0$ düzeyi iki çemberin çarpımıdır. $I_i=E_i/\omega_i$ ve $H=\omega_1I_1+\omega_2I_2$ olur. Frekans oranı rasyonelse bütün bu torustaki yörüngeler kapalıdır; irrasyonelse her biri torusta yoğundur. Enerjilerden biri sıfır olduğunda düzenlilik kaybolur ve teorem aynı düzeye doğrudan uygulanamaz.
 
 Teorem bir torusun **komşuluğu** içindir. Kritik seviyeler veya torusların küresel olarak birbirine bağlanma biçimi, bütün faz uzayında tek eylem-açı sistemi kurulmasını engelleyebilir; bu tür bir engel Hamiltonyen monodromidir [3]. Kompakt olmayan seviyelerde torus sonucu kendiliğinden çıkmaz.
+
+Değişmez toruslar güncel araştırmada da karşımıza çıkar. Fernández-Mora, Haro ve Mondelo [2024’te sundukları çalışmada](https://arxiv.org/abs/2411.11772), belirli analitiklik ve hata koşulları altında yaklaşık toruslardan tam torusların varlığına giden bilgisayar destekli yöntemleri inceliyor.
 
 ## Kaynakça
 

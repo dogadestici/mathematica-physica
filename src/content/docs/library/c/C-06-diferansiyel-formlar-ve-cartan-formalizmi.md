@@ -22,6 +22,8 @@ Bir nehirde suyun hızını her noktada bir okla gösterebiliriz. Fakat bazen is
 
 Önce bir-form ve iki-formların neye etki ettiğini örnekleyeceğiz. Ardından dış türevin farklı integral teoremlerini nasıl birleştirdiğini ve aynı dilin bağlantı ile eğriliği nasıl yazdığını göreceğiz. [Tensörler](/library/c/c-03-tensorler-ve-metrik-geometrisi/) ve [bağlantılar](/library/c/c-04-baglantilar-paralel-tasima-ve-geodezikler/) yararlı ön bilgilerdir [1, 2].
 
+Élie Cartan, hareketli çerçeveler ve dış diferansiyel yöntemlerini kullanarak bağlantı ve eğrilik arasındaki ilişkileri incelemenin güçlü bir yolunu geliştirdi. Diferansiyel formların bütün tarihi tek bir kişiye indirgenemez; fakat Cartan'ın 1923 tarihli bağlantı çalışması, birazdan karşılaşacağımız geometrik bakışın önemli adımlarındandır. [Cartan'ın özgün makalesi](https://numdam.org/articles/10.24033/asens.751/).
+
 ## Formlar ve wedge çarpımı
 
 **Tanım — $p$-form.** Bir $p$-form, her noktada $p$ teğet vektör alıp dönüşümlü, çoklu doğrusal bir sayı veren düzgün tensör alanıdır. Sıfır-form düzgün fonksiyondur; bir-form kovektör alanıdır. İki-form iki vektör alır ve sıraları değiştirilince işareti değişir. $n$ boyutlu bir uzayda $p>n$ için $p$-form sıfırdır.
@@ -84,6 +86,8 @@ $$
 olur. $T^a$ torsiyon iki-formu, $\Omega^a{}_b$ eğrilik iki-formudur. Levi-Civita bağlantısında $T^a=0$'dır. Çerçeve değişirken bağlantı bir-formu da değişir; eğrilik ise uygun geometrik dönüşüm kuralına uyar [2].
 
 Örneğin düzlemde $e^1=dr$, $e^2=r\,d\phi$ seçelim. $r>0$ için $\omega^1{}_2=-d\phi$, $\omega^2{}_1=d\phi$ seçimi torsiyonu sıfırlar. Ayrıca $d(d\phi)=0$ olduğundan bu bölgede eğrilik iki-formu sıfırdır. Kutupsal bazın değişmesi, düzlemin eğri olması demek değildir.
+
+Cartan’ın araçlarının ileri uygulamaları sürüyor: Hassler, Osten ve Swash’ın [2025 ön baskısı](https://arxiv.org/abs/2509.04595), Cartan-geometrik yapıları genişletilmiş alan teorisine taşıyor. Bu, yukarıdaki diferansiyel form hesabının kendisinden daha kapsamlı bir kuramsal modeldir.
 
 ## Kaynakça
 

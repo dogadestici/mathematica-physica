@@ -19,6 +19,8 @@ outline: ["Okuma rehberi", "Temel kavramlar", "Örnek ve hesap", "Kaynakça"]
 
 Farklı bir kara delik metriği gördüğümüzde her denklemle sıfırdan uğraşmak zorunda mıyız? Bazı geometriler, dönme, kozmolojik sabit ve NUT parametreleri değişse bile ortak bir gizli simetri yapısı taşır. Kerr–NUT–(A)dS ailesi bunun önemli bir örneğidir. Bu bölümde önce dört boyutlu somut bir metrik yazacağız; ardından bu yapıların yüksek boyutlarda neyi garanti ettiğini ve hangi koşulların gerektiğini açıklayacağız [1, 2].
 
+Krtouš, Frolov ve Kubizňák [2008’de](https://arxiv.org/abs/0804.4705), asal konformal Killing–Yano yapısı ile kanonik geometri ve geodezik integrallenebilirliği arasındaki ilişkiyi araştırdı. Daha sonra bulunan Lorentz imzalı özel olasılıklar, bu tür sonuçların varsayımlarının önemini ayrıca gösterdi.
+
 ## Önce bir koordinat seçimi
 
 Dört boyutta $\Sigma=r^2+y^2$ ve yalnızca gösterilen değişkene bağlı iki fonksiyon $\Delta_r(r)$, $\Delta_y(y)$ alalım. Uygun Lorentz işaretli yerel bölgede şu **kanonik metrik** yazılabilir:
@@ -76,6 +78,8 @@ Biri hakkında kanıt, bağlam ve varsayımlar belirtilmeden diğerlerinin hepsi
 ## Tek ve çift boyutlar
 
 $D=2n$ çift boyutta kanonik yapı $n$ özdeğer yönü ve $n$ ilişkili simetri koordinatıyla düzenlenir. $D=2n+1$ tek boyutta ise yapıya fazladan bir yön eklenir; tek boyutlu formülü, çift boyutlu ifadeye sadece bir koordinat daha ekleyerek yazmak doğru değildir. Ayrıntılı genel metrik ve kule inşası [1]'de verilir. Bu bölümde somut katsayılarını yalnızca dört boyutta yazdık; yüksek boyutlu sonuçları kullanılan düzenlilik ve imza koşullarıyla birlikte okumak gerekir.
+
+Bu geometrilerde yalnız parçacık yolları değil, alan denklemleri de inceleniyor. Gray ve Kubizňák’ın [2024 çalışması](https://arxiv.org/abs/2401.03553), dört boyutlu dönen geometrilerde pertürbasyonlar için simetri operatörlerine odaklanır; bu, geodezik integrallenebilirliğinden ayrı bir problemdir.
 
 ## Kaynakça
 

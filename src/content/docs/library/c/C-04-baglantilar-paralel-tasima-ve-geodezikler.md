@@ -21,6 +21,8 @@ Bir vektörün değişip değişmediğini anlamak için önce iki vektörü kar�
 
 Bir **bağlantı** bu soruya yerel bir karşılaştırma kuralı verir. Önce neden sıradan türevin yeterli olmadığını göreceğiz; sonra paralel taşımayı ve geodezikleri bu kuralla kuracağız. [Manifoldlar](/library/c/c-01-manifoldlar-ve-diferansiyellenebilir-yapilar/) ile [metrik geometrisi](/library/c/c-03-tensorler-ve-metrik-geometrisi/) ön bilgidir [1, 2].
 
+Eğri bir yüzeyde birbirinden uzak iki oku karşılaştırmaya kalkışınca “aynı yön” ifadesinin açıklanması gerekir. Levi-Civita'nın paralel taşıma fikri bu soruya geometrik bir yanıt verdi; Schouten da bağlantıyla ilgili sonuçları bağımsız geliştirdi. Şimdi tanımlayacağımız bağlantı, karşılaştırmanın hangi kuralla yapılacağını söyler. [Schouten biyografisi](https://mathshistory.st-andrews.ac.uk/Biographies/Schouten/).
+
 ## Koordinat bazının da değiştiğini unutmayalım
 
 Düzlemde orijinden uzaklaşırken yönü her yerde aynı olan bir ok düşünelim. Kartezyen bazda bileşenleri sabit olabilir. Kutupsal koordinatlarda ise $\partial_r$ ve $\partial_\phi$ baz yönleri bulunduğumuz noktaya göre değişir. Bu nedenle yalnız bileşenlerin türevini almak, okun gerçek geometrik değişimini tek başına vermez: bazın değişimini de hesaba katmalıyız.
@@ -116,6 +118,8 @@ olur. İkinci denklem $\frac{d}{dt}(r^2\dot\phi)=0$ diye de yazılır. Buradaki 
 Bir noktadan verilen başlangıç hızıyla çıkan geodeziği belirli bir süre izlemek, uygun yerel bölgede **üstel dönüşümü** tanımlar. Bu dönüşümün verdiği normal koordinatlarda seçilen noktada Levi-Civita katsayıları sıfır yapılabilir. Bu, eğriliğin o noktada mutlaka sıfır olduğu anlamına gelmez: bağlantının türevleri ve eğrilik kalabilir [1].
 
 Birbirine yakın geodeziklerin ayrılmasının eğrilikle ilişkisi **geodezik sapma** denkleminde incelenir. Bu, bağlantının tek bir yol üzerindeki etkisinden yol ailesinin davranışına geçiştir; eğrilik tensörünün işaret konvansiyonu seçilmeden sapma formülünün işareti karşılaştırılmamalıdır.
+
+Brook ve Stevens [2025 ön baskılarında](https://arxiv.org/abs/2504.04674), Kerr geometrisinde null geodeziklerin uzatılabilirliği ile eğrilik skalerlerinin davranışını karşılaştırıyor. Bu, bir yolun yerel denklemi ile bütün uzayzamandaki kaderinin farklı sorular olduğunu somutlaştırır.
 
 ## Kaynakça
 

@@ -20,6 +20,8 @@ outline: ["Okuma rehberi", "Temel kavramlar", "Örnek ve hesap", "Kaynakça"]
 
 Bir düzlemin üzerindeki bütün noktaları aynı yönde bir metre kaydıralım. İki nokta arasındaki uzaklık değişmez. Düzlemi bir açı kadar döndürsek de değişmez. Bu işlemlerin her biri geometrinin simetrisidir. Şimdi bu gündelik fikri eğri uzaylara taşıyacağız: Önce noktaları hareket ettireceğiz, sonra hareketin metriği koruyup korumadığını soracağız [1, 2].
 
+Kerr’de iki açık geometrik simetri, enerji ve eksenel açısal momentum için sabit verir. Carter [1968’de](https://doi.org/10.1103/PhysRev.174.1559), bunların yanında Hamilton–Jacobi ayrımından başka bir sabit daha bulunduğunu gösterdi. Bu, aşağıda kuracağımız görünür Killing simetrisi ile daha sonra ele alacağımız gizli simetriyi ayırmak için iyi bir tarihsel örnektir.
+
 ## Simetri ve akış
 
 Bir $M$ manifoldu üzerinde $\Phi_s:M\to M$ düzgün dönüşüm ailesi düşünelim; $s$ gerçek bir parametredir, $\Phi_0$ özdeşliktir ve uygun yerlerde $\Phi_{s+t}=\Phi_s\circ\Phi_t$ sağlanır. Bu aile bir **akış**tır. Her noktanın $s$ değişirken izlediği yolun başlangıç hızı
@@ -92,6 +94,8 @@ Minkowski uzayındaki zaman ve uzay ötelemeleri, dönmeler ve Lorentz boost'lar
 Killing alanlarının Lie parantezi yine Killing alanıdır; böylece alanlar bir **Lie cebiri** oluşturur. $n$ boyutlu bağlantılı pseudo-Riemann manifoldunun yerel Killing alanları için üst sınır $n(n+1)/2$'dir; bu üst sınıra ulaşan maksimal simetrik uzayların eğriliği sabittir. Küresel topoloji veya seçilen bölge, yerel alanların tüm uzaya uzanmasını engelleyebilir [1].
 
 Killing denklemini bir kez daha türevleyip kovaryant türevleri yer değiştirince ikinci türevler eğrilik ve $\xi$ ile ilişkilendirilir. Böyle **integrallenebilirlik koşulları**, bir noktada seçilen aday başlangıç verilerinin geometriyle uyuşup uyuşmadığını sınar; yalnızca bir noktada denklem sağlamak bütün bölgede çözüm bulmak için yeterli değildir.
+
+He ve Li’nin [2024 ön baskısı](https://arxiv.org/abs/2407.11178), bir Killing tensöründen hareketle uyumlu metrikleri araştırıyor. Bu çalışma, burada incelenen vektörle üretilen açık simetrilerden daha genel faz uzayı korunumlarına geçişi örnekler.
 
 ## Kaynakça
 

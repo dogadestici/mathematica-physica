@@ -24,6 +24,8 @@ Matematiksel fizik, fiziksel soruları matematiksel yapılar aracılığıyla in
 Temel cebir ve türev bilgisi örneği izlemek için yeterlidir; alanların tanıtımı için ileri fizik bilgisi gerekmez. Gösterimlerle ilgili bir başvuru olarak [Notasyon, birimler ve matematiksel okuryazarlık](/library/0/0-03-notasyon-birimler-ve-matematiksel-okuryazarlik-notation-and-conventions/) sayfasına dönülebilir.
 
 <a id="1-hikaye"></a>
+Araştırma haritasını anlamak için tarihteki bir geçişe bakalım. Lagrange’ın hareketi genel koordinatlarla kurmasından sonra Hamilton, [1834 çalışmasında](https://www.maths.tcd.ie/pub/HistMath/People/Hamilton/Dynamics/GenMeth.pdf) çok cisimli hareketi karakteristik bir fonksiyon üzerinden incelemeye yöneldi. Fiziksel soru aynı kalırken soruya giriş yolu değişebiliyordu.
+
 ## Matematiksel fizik nedir?
 
 Bir fiziksel problemi ele alırken genellikle şu adımları ayırt edebiliriz: ilgilenilen olguyu seçmek, onu bir modelle temsil etmek, modelin matematiksel sonuçlarını çıkarmak ve uygun olduğunda bu sonuçları deney veya gözlemle karşılaştırmak. Matematiksel fizik bu zincirin özellikle modelin yapısı ve sonuçlarıyla ilgilenir; ancak uygulamalarında deney ve gözlemden bağımsız bir ada değildir.
@@ -125,6 +127,8 @@ Bir araştırma makalesine geçerken şu sırayı izlemek yararlıdır:
 Matematikten bu alanlara yönelen bir okur için iyi bir başlangıç; analiz, lineer cebir ve diferansiyel denklemleri mekanik veya alan teorisinden bir örnekle birlikte çalışmaktır. Geometriye ilgi duyan biri manifold ve tensörlerden göreliliğe; analize ilgi duyan biri diferansiyel denklemler ve dinamik sistemlerden ilerleyebilir. Araştırma yönü, alan adı seçmekten çok hangi soruları ve yöntemleri çalışmak istediğini belirledikçe netleşir.
 
 <a id="6-kaynakca-ileri-okuma-ve-dogrulama-kaydi"></a>
+Bunun bugünkü bir örneğinde Shen ve Sun [2024 ön baskılarında](https://arxiv.org/abs/2411.15846) Lagrange fonksiyonları, varyasyonlu sayısal yöntemler ve Kepler yörüngelerini bir arada inceliyor. Makale, bir problemi analitik mekanik ve sayısal analiz arasında nasıl taşıyabileceğimizi gösteriyor.
+
 ## Kaynakça ve doğrulama
 
 1. Kathryn M. Olesko, “The Königsberg Mathematico-Physical Seminar,” *IAMP News Bulletin*, Ocak 2024. [Açık erişimli bülten](https://www.iamp.org/bulletins/IAMP-Bulletin-January2024-screen.pdf). Alan adının tarihsel kullanımındaki değişim için.

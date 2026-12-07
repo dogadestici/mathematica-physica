@@ -24,6 +24,8 @@ Lagrange formalizminde hareketi $q$ konumları ve $\dot q$ hızlarıyla betimled
 [Lagrange formalizmi](/library/a/a-03-lagrange-formalizmi/) sayfasındaki genelleştirilmiş momentum ve Euler–Lagrange denklemleri ön bilgidir. Tüm türetimde sonlu sayıda serbestlik derecesi, yeterince düzgün fonksiyonlar ve bir kanonik koordinat bölgesi kullanılır.
 
 <a id="1-hikaye"></a>
+Hamilton [1834’te](https://www.maths.tcd.ie/pub/HistMath/People/Hamilton/Dynamics/GenMeth.pdf), çok cisimli hareketi karakteristik bir fonksiyon yardımıyla düzenlemeye çalışıyordu. Bugünkü faz uzayı ve simplektik geometri dili sonradan gelişti; modern formülleri özgün makalenin bütün gösterimiyle aynı sanmamak gerekir.
+
 ## Konfigürasyon uzayından faz uzayına
 
 **Tanım — Faz uzayı.** Bir sistemin anlık durumlarını bir araya getiren uzay faz uzayıdır; Hamilton mekaniğinde bir durum, konum ve eşlenik momentum çiftini $(q,p)$ içerir. $n$ serbestlik derecesinde kanonik koordinatlar $2n$ boyut verir. Eşlenik momentumlar
@@ -152,6 +154,8 @@ $\det W=0$ olduğunda momentum tanımları hızları tümüyle belirlemeyebilir.
 Önce $p_i=\partial L/\partial\dot q^i$ bağıntısını ve hız Hessianını hesaplayın. $H$'yi yazdıktan sonra sağ tarafta çözülmemiş hız kalmadığını kontrol edin. Hamilton denklemlerinden başlangıçtaki Lagrange denklemini geri elde edin. Son olarak açık zaman bağımlılığını ve kullanılan koordinatların fiziksel enerji yorumunu ayrı değerlendirin.
 
 <a id="6-kaynakca-ileri-okuma-ve-dogrulama-kaydi"></a>
+Sayısal hesapta da geometrik yapıyı koruma sorusu sürüyor. Mei, Wu ve Jiang [2025 ön baskılarında](https://arxiv.org/abs/2504.12567) ayrılmayan Hamiltonyen sistemler için simplektik integratörler öneriyor; sonuçların kapsamı makaledeki genişletilmiş faz uzayı ve yöntem varsayımlarıyla birlikte okunmalı.
+
 ## Kaynakça ve doğrulama
 
 1. MIT OpenCourseWare, [*Advanced Classical Mechanics*, Hamilton mekaniğine giriş](https://ocw.mit.edu/courses/8-09-classical-mechanics-iii-fall-2014/d9bac33f6c60b304dc0398e99b327102_MIT8_09F14_full.pdf). Legendre dönüşümü ve Hamilton denklemleri.

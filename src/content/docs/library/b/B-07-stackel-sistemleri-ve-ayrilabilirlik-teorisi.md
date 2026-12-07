@@ -22,6 +22,8 @@ Bir problemi çözmeye çalışırken bazen bütün değişkenler birbirine kar�
 
 Bu bölümde bu fikri Hamilton–Jacobi denklemine uygulayacağız. Önce bir örnek çözecek, sonra Stäckel matrisinin neyi düzenlediğini göreceğiz. [Hamilton–Jacobi teorisi](/library/b/b-01-hamiltonjacobi-teorisi/) ve [integrallenebilirlik](/library/b/b-02-integrallenebilirlik-nedir/) yararlı ön bilgilerdir. Diferansiyel geometriyi henüz bilmiyorsanız geometrik bölümü bir sonraki okuma için bırakabilirsiniz.
 
+Hamilton–Jacobi denklemi hangi geometrilerde ortogonal koordinatlarla ayrılabilir? Paul Stäckel 1890’larda bu soruya belirli bir matris yapısı kullanarak yanıt aradı; [Ibort, Magri ve Marmo’nun çalışması](https://www.sciencedirect.com/science/article/pii/S0393044099000510) bu tarihsel adımı ve sonrasındaki geometrik yorumu açıklar. Stäckel sistemleri bu soruyu belirli bir geometrik ve cebirsel yapı altında düzenler. Aşağıdaki koşulları, “her integrallenebilir sistem her koordinatta ayrılır” gibi daha geniş bir iddiayla karıştırmamalıyız [1].
+
 ## Değişkenleri ayırmak
 
 Bir parçacığın düzlemdeki Hamiltonyeni $H=(p_x^2+p_y^2)/(2m)+V_x(x)+V_y(y)$ olsun. Potansiyel iki parçaya ayrılmıştır: ilki yalnız $x$'e, ikincisi yalnız $y$'ye bağlıdır. Enerjiyi $E$ ile gösterirsek zamandan bağımsız Hamilton–Jacobi denklemi
@@ -76,6 +78,8 @@ Levi-Civita koşulları ayrılabilirliği diferansiyel denklemler üzerinden sı
 Klasik Hamilton–Jacobi denkleminin ayrılması, kuantum Schrödinger denkleminin her gösterimde otomatik ayrılması demek değildir. Kuantum denkleminde metrikten gelen diferansiyel operatör ve seçilen operatör sıralaması hesaba katılır. **Robertson koşulu**, belirli ortogonal durumlarda kuantum ayrılabilirliğine ilişkin geometrik bir koşuldur; kesin sonuç seçilen operatör ve varsayımlara bağlıdır [4].
 
 Bir problemde önce koordinatların tanımlı olduğu bölgeyi, sonra $W$ için ayrılma biçimini ve sabitlerin bağımsızlığını kontrol edin. Küresel ayrılabilirlik ayrıca topolojiye ve koordinat tekilliklerine bağlı olabilir: yerel bir çözüm bütün uzayı tek bir formülle kapsamayabilir.
+
+Kress ve Matveev’in [2025 çalışması](https://arxiv.org/abs/2501.18082), Stäckel sistemlerinden gelen belirli kuadratik Hamiltonyenleri kuantum operatörlerine taşırken komütasyon ve ayrılma sorunlarını inceliyor. Klasik ayrılmadan kuantum ayrılmasına geçişin neden ayrıca kanıt gerektirdiğine somut bir örnek.
 
 ## Kaynakça
 

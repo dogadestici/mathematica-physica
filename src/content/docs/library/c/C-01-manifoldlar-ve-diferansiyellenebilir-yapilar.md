@@ -21,6 +21,8 @@ Dünya üzerindeki bir yeri enlem ve boylamla gösterebiliriz. Fakat kutuplarda 
 
 Manifold fikri bu gözlemden başlar: Bütün uzay karmaşık olabilir, ama her noktanın yeterince küçük çevresini bildiğimiz bir Öklid uzayının açık bölgesi gibi görebiliriz. Bu bölümde koordinatları geometrik uzayın kendisinden ayıracağız [1, 2].
 
+Riemann, 1854'te Göttingen'deki dersinde şu soruyu soruyordu: Geometriyi, bildiğimiz yüzeylerle sınırlamadan çok boyutlu uzaylar için nasıl kurabiliriz? Bugün manifold dediğimiz yapının gelişiminde bu soru önemliydi. Yalnız dikkat: Aşağıda vereceğimiz modern tanım Riemann'ın tek başına o gün bugünkü biçimde sunduğu bir aksiyom listesi değildir; daha sonraki gelişmeleri de içerir. [Riemann'ın dersinin tarihsel basımı](https://www.maths.tcd.ie/pub/HistMath/People/Riemann/Geom/).
+
 ## Bir haritadan atlasa
 
 **Tanım — Topolojik manifold.** $n$ boyutlu bir topolojik manifold, her noktası açık bir çevresinde $\mathbb R^n$'in açık bir kümesine homeomorf olan; ayrıca Hausdorff ve ikinci sayılabilirlik koşullarını sağlayan bir topolojik uzaydır. Homeomorfizma, iki yönü de sürekli ve bire bir bir eşlemedir. Hausdorff koşulu farklı noktaların ayrık açık çevrelerle ayrılabilmesini ister. İkinci sayılabilirlik, bütün açık kümeleri oluşturmak için sayılabilir bir açık küme tabanı bulunmasıdır [1].
@@ -70,6 +72,8 @@ $F:M\to N$ dönüşümü koordinat haritalarında düzgün fonksiyonlarla ifade 
 $N$ içindeki düzgün bir $M$ altmanifoldu, her noktası yakınında uygun koordinatlarla son koordinatları sıfır olan bir küme gibi görünür. Örneğin $S^1=\{(x,y):x^2+y^2=1\}$ düzlemde düzgün bir altmanifolddur: $F(x,y)=x^2+y^2-1$ için gradyan çember üzerinde hiç sıfır olmaz.
 
 **İmmersiyon**, diferansiyeli her noktada bire bir olan düzgün dönüşümdür. **Gömme** (*embedding*) ise buna ek olarak görüntüsü üzerinde altuzay topolojisiyle homeomorf olan immersiyondur. İmmersiyon yerel düzgünlüğü, gömme ise görüntüye yerleşmenin küresel tutarlılığını da ister [1]. Bu ayrımı öğrenmek için çemberin düzleme olağan yerleşimi iyi bir ilk örnektir.
+
+Bu geometrik dilin bir uygulaması, Mendes ve çalışma arkadaşlarının [2025 ön baskısında](https://arxiv.org/abs/2509.07291) kara delik ikilileri için başlangıç dilimlerinde kısıt denklemlerini çözmesidir. Çalışma manifold tanımının kendisini değil, belirli bir sayısal genel görelilik problemini ele alır.
 
 ## Kaynakça
 

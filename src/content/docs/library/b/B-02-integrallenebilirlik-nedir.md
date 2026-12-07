@@ -36,6 +36,8 @@ $$
 Bu tanımla $H$'nin akışı boyunca bir $F$ niceliğinin değişim hızı $\dot F=\{F,H\}$ olur.
 
 <a id="1-ilk-integral-ve-bagimsizlik"></a>
+Liouville dinamik denklemlerinin integrasyonu üzerine notunu 1853’te sundu; [not 1855’te yayımlandı](https://www.numdam.org/item/JMPA_1855_1_20__137_0/). Bugün kullandığımız kompakt torus ve etki–açı değişkenleriyle ifade edilen kuramı bu kısa tarihsel nota aynen yüklememek gerekir.
+
 ## İlk integral ve fonksiyonel bağımsızlık
 
 **Tanım — İlk integral.** Hamilton akışı boyunca sabit kalan faz uzayı fonksiyonu $F$'ye ilk integral denir:
@@ -158,6 +160,8 @@ Bir integrallenebilirlik iddiası için:
 İki osilatörde $H_i$ enerji birimi taşır ve $\{H_1,H_2\}=0$ doğrudan değişken kümelerinin ayrılığından çıkar. Denge noktalarında birinci türevler sıfırlanabildiği için bağımsızlık kaybını açıkça işaretleyin. Bu denetim, düzenli torusla kritik sınırdaki çember/nokta fiberlerini birbirine karıştırmayı önler.
 
 <a id="6-kaynakca"></a>
+İntegrallenebilirlikle koordinatlarda ayrılmayı ayırmak bugün de önemlidir. Šnobl’un [2024 ön baskısı](https://arxiv.org/abs/2408.04457), belirli bir üç boyutlu örnekte kuadratik integraller bulunmasına rağmen Hamilton–Jacobi denkleminin hiçbir ortogonal koordinat sisteminde ayrılmamasını inceliyor.
+
 ## Kaynakça
 
 1. Joseph Liouville, “Note sur l'intégration des équations différentielles de la Dynamique, présentée au Bureau des Longitudes le 29 juin 1853,” *Journal de Mathématiques Pures et Appliquées*, Série 1, **20** (1855), 137–138. [Numdam açık taraması ve künyesi](https://www.numdam.org/item/JMPA_1855_1_20__137_0/). Liouville'in dinamik denklemlerinin integrasyonu üzerine kısa tarihsel notu; modern Liouville–Arnold teoreminin bugünkü bütün topolojik biçimini tek başına bu nota atfetmemek gerekir.

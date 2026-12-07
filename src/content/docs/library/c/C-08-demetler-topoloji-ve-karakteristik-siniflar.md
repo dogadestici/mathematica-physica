@@ -21,6 +21,8 @@ Bir manifoldun her noktasına bir vektör uzayı iliştirdiğimizi düşünelim.
 
 Bu yapı, alanların yalnız yerel formüllerle değil, farklı koordinat bölgelerinde nasıl birbirine bağlandığıyla da ilgilenir. [Diferansiyel formlar](/library/c/c-06-diferansiyel-formlar-ve-cartan-formalizmi/) ve [Lie grupları](/library/c/c-07-lie-gruplari-ve-lie-cebirleri/) ön bilgidir [1, 2].
 
+Bir yüzey üzerindeki her noktaya bir vektör uzayı iliştirdiğimizi düşünelim. Bu uzayları yerel olarak yan yana koymak kolay olabilir; onları bütün yüzey üzerinde tutarlı biçimde birleştirmekse topolojik bir soruya dönüşebilir. Modern demet kuramı, Whitney ve Ehresmann dâhil pek çok matematikçinin çalışmalarında gelişti. [Whitney biyografisi](https://mathshistory.st-andrews.ac.uk/Biographies/Whitney/); [Hatcher'ın açık ders notları](https://pi.math.cornell.edu/~hatcher/VBKT/VBpage.html).
+
 ## Lif ve yerel çarpım
 
 **Tanım — Lif demeti.** $\pi:E\to M$ izdüşümüyle verilen bir demette $M$ taban, $E$ toplam uzay, $\pi^{-1}(p)$ ise $p$ üzerindeki liftir. Her $p$ yakınında $\pi^{-1}(U)$, izdüşümle uyumlu biçimde $U\times F$ çarpımına benzer; buna **yerel trivializasyon** denir. Bu yerel çarpımlar bütün tabanda tek bir çarpıma birleşmek zorunda değildir [1].
@@ -60,6 +62,8 @@ Bu bölüm gösterimini okumak için parçalarına ayıralım: $\Omega^p$, $M$ �
 Bazı demetlerin küresel olarak nasıl büküldüğünü, taban uzayın kohomolojisindeki sınıflarla ayırt edebiliriz. Bunlara **karakteristik sınıflar** denir. Chern sınıfları karmaşık vektör demetleri, Pontryagin sınıfları gerçek vektör demetleri, Euler sınıfı ise uygun yönlendirilmiş gerçek demetler için örneklerdir. Tanımları ve hangi sınıfların mevcut olduğu demetin türüne bağlıdır [3].
 
 Chern–Weil kuramında bağlantının eğriliğinden kurulan uygun invariant polinomlar kapalı formlar verir; bunların de Rham kohomoloji sınıfı bağlantı seçimine bağlı değildir. Yerel formüller bağlantıya bağlı olsa da sınıf küresel demet bilgisini taşır. Chern–Simons formları bu kapalı formlarla yerel türev ilişkileri kurar; küresel tanımları ve normalizasyonları ayrıca ele alınmalıdır. Bu kısa açıklama tam sınıflandırma veya her karakteristik sınıfın de Rham verisiyle eksiksiz saptandığı iddiası değildir; torsiyon bilgisi reel kohomolojide kaybolabilir.
+
+Hassler ve ortaklarının [2025 ön baskısında](https://arxiv.org/abs/2509.04595) genişletilmiş teğet demeti ve yerel simetri yapıları kullanılır. Bu, yukarıdaki vektör demeti tanımının bir araştırma bağlamına nasıl uzandığını gösteren ileri bir örnektir; aynı nesneler oldukları anlamına gelmez.
 
 ## Kaynakça
 

@@ -21,6 +21,8 @@ Bir cismin kütlesini bilmek kütleçekimini anlatmak için her zaman yeterli de
 
 $(-,+,+,+)$ işareti ve $c=1$ kullanacağız. $\varepsilon$ bir gözlemcinin yerel ölçtüğü **enerji yoğunluğu**, $p$ basınçtır; ikisi aynı birimdedir. Durgun kütle yoğunluğu ile enerji yoğunluğu eşanlamlı değildir: Yalnızca durgun kütle katkısı varsa SI birimlerinde enerji yoğunluğu $\rho_{\rm kütle}c^2$ olur.
 
+Bu tablonun bir geçmişi var. James Clerk Maxwell, 1865’te [elektromanyetik alanın dinamik teorisini](https://doi.org/10.1098/rstl.1865.0008) geliştirirken alanın kuvvet ve enerjiyle ilişkisini ele aldı. Genel görelilikte Einstein’ın alan denklemleri ise madde ve alan katkılarını uzayzaman geometrisiyle birlikte düşünmeyi gerektirdi. Bugünkü tensör dili bu gelişmelerin üzerine kurulur; Maxwell’in özgün metnini modern dört-boyutlu gösterimle bire bir aynı sanmamalıyız.
+
 ## Enerji yoğunluğu, akı ve gerilme
 
 Bir kutunun birim hacmindeki enerji, enerji yoğunluğudur. Bir yüzeyden birim zamanda geçen enerji, **enerji akısıdır**. Momentum yoğunluğu, birim hacimdeki momentum; gerilme ise yönlere göre momentumun yüzeyden taşınmasıyla ilgilidir. Basınç, uygun yerel çerçevede gerilmenin yüzeye dik bileşenidir. Kayma gerilmesi, yüzeye teğetsel momentum aktarımıdır. Aynı fiziksel durumu farklı hızlarla gözleyenler, enerji ve momentumun değerlerini farklı bulabilir.
@@ -80,6 +82,8 @@ Burada $q_\mu u^\mu=0$, $\pi_{\mu\nu}u^\nu=0$ ve $\pi^\mu{}_{\mu}=0$. Bu ayrım 
 ## Korunum ne söylüyor?
 
 Kütleçekimle tutarlı madde denklemleri için $\nabla_\mu T^{\mu\nu}=0$ yerel enerji-momentum korunumu verir. Düz uzayda $\partial_\mu T^{\mu\nu}=0$ biçimi enerji ve momentum için süreklilik denklemlerine ayrılır. Eğri uzayda bağlantı terimleri, koordinat hacmi ve baz değişiminin etkisini taşır. Yerel korunum tek başına her eğri uzayzamanda tek bir küresel toplam enerji tanımı kurmaz [1].
+
+Bu ayrıştırma güncel çalışmalarda da bir hesap aracıdır. L. M. Becerra ve çalışma arkadaşlarının [2025 ön baskısı](https://arxiv.org/abs/2512.19825), yönlere bağlı gerilmeleri farklı nötron yıldızı modellerine yerleştirip kararlılıklarını karşılaştırıyor. Burada enerji-momentum tensörünün hangi bileşenlerinin seçildiği, yalnız bir gösterim tercihi değil, modelin vereceği sonucu değiştiren fiziksel bir varsayımdır.
 
 ## Kaynakça
 

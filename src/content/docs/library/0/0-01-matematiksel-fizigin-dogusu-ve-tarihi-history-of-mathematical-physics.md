@@ -24,6 +24,8 @@ Matematiksel fiziğin tek bir doğum tarihi yoktur. Doğayı sayılar, geometrik
 Okuma için fizik ön bilgisi zorunlu değildir. Denklem örneği temel cebir kullanır ve bağımsız okunabilir. Alanın bugünkü kapsamı için [Matematiksel fizik nedir?](/library/0/0-02-matematiksel-fizik-nedir-arastirma-haritasi-research-landscape/) sayfasına bakılabilir.
 
 <a id="1-hikaye"></a>
+Tarih, tek bir zincir gibi değil, birbirinden öğrenen ve bazen birbirinden bağımsız gelişen gelenekler üzerinden okunmalı. Örneğin Lagrange 1788’de [Mécanique analytique’i](https://catalogue.bnf.fr/ark:/12148/cb307191158) yayımladı; Hamilton ise 1834’te [karakteristik fonksiyon yöntemini](https://www.maths.tcd.ie/pub/HistMath/People/Hamilton/Dynamics/GenMeth.pdf) geliştirdi. Aynı hareket problemi yeni bir matematik diliyle yeniden kuruluyordu.
+
 ## Erken dönemler: geometri, gökyüzü ve ışık
 
 Antik dünyada astronomi ve mekanik üzerine çalışanlar gökyüzündeki hareketleri ve denge problemlerini geometrik modellerle araştırdılar. Bu çalışmaları bugünkü anlamıyla doğrudan “matematiksel fizik” diye adlandırmak tarihsel olarak yanıltıcı olabilir; yine de nicel doğa araştırmalarının önemli örnekleridir.
@@ -99,6 +101,8 @@ Bu özetin devamında [araştırma haritası](/library/0/0-02-matematiksel-fizik
 Bir tarihsel iddiayı değerlendirirken eserin özgün yayın tarihiyle kullanılan çeviri veya arşiv sürümünün tarihini ayırın. Yazarın kullandığı kavramı bugünkü anlamına otomatik olarak eşitlemeyin; mümkünse özgün metne ve tarihçilerin yorumlarına birlikte başvurun. Hesaplarda ise kullanılan modern notasyonu, idealizasyonları ve sonucun hangi koşullarda geçerli olduğunu açıkça yazın.
 
 <a id="6-kaynakca-ileri-okuma-ve-dogrulama-kaydi"></a>
+Bu çizgi bugünkü hesaplara da uzanır: Yihan Shen ve Yajuan Sun’ın [2024 ön baskısı](https://arxiv.org/abs/2411.15846), varyasyon ilkelerinden sayısal yöntem kurup bunları Kepler problemi ve Runge–Lenz vektörüne uygular. Tek bir makale bütün alanı temsil etmez; eski bir gök mekaniği sorusunun sayısal analizle bugün nasıl karşılaşabildiğini gösterir.
+
 ## Kaynakça ve doğrulama
 
 1. Stanford Encyclopedia of Philosophy, [“Medieval Skepticism”](https://plato.stanford.edu/entries/skepticism-medieval/). İbnü'l-Heysem'in optiği ve sonraki okurları.

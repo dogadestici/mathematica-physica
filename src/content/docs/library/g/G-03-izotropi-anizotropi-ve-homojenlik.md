@@ -32,6 +32,10 @@ $G=c=1$, $(-,+,+,+)$; $\varepsilon$ enerji yoğunluğu, $p_r$ radyal, $p_t$ teğ
 
 Merkezden seçilen bir noktaya uzanan yön radyal, küre yüzeyine değen yön teğetseldir. Şema basınçların sayısal büyüklüğünü göstermiyor.
 
+Dönmelerin koruduğu bir yıldız modelinde basınçların farklı olabileceğini bir denklemde görmek, konuya tarihsel olarak da yeni bir kapı açtı. Richard Bowers ve Edison Liang, 1974’te yayımladıkları [çalışmada](https://adsabs.harvard.edu/pdf/1974ApJ...188..657B), genel görelilikte küresel yıldızların denge hesabına yönlere bağlı basıncı açıkça kattılar. Sordukları soru şuydu: Radyal ve teğetsel gerilmeler eşit olmak zorunda değilse, kütle ve yarıçap için bildiğimiz sonuçlar nasıl değişir? Anizotropi fikrinin kendisini bu makaleye mal etmiyoruz; burada söz konusu olan, onun relativistik küresel yıldız modellerindeki etkisinin incelenmesidir.
+
+Bunu düşünürken bir kürenin yüzeyindeki bir noktayı seçelim. Küreyi kendi merkezi çevresinde döndürmek o noktadaki radyal yönü yeni noktadaki radyal yöne taşır; radyali teğetsel bir yöne çevirmesi gerekmez. Dolayısıyla simetri, iki teğetsel basıncı birbirine eşitlerken radyal basıncı onlardan ayrı bırakabilir. Şimdi bu fikri bir tensöre dönüştürelim.
+
 ## Tensörü sıfırdan kuralım
 
 $u^\mu$ akışkanın birim zamansı dört-hızı, $s^\mu$ ise ona dik birim radyal vektör olsun:
@@ -84,6 +88,8 @@ elde edilir: bu **anizotropik TOV denklemi**dir. İlk terim izotropik TOV'daki �
 $2\Delta/r$ terimi nedeniyle $r\to0$ davranışı dikkatle incelenmelidir. Düzenli ve düzgün küresel simetrik bir merkezde seçkin radyal yön bulunmadığından basınçlar merkezde eşit olmalıdır; düzgün modellerde farkın merkeze yaklaşırken uygun hızla sıfıra gitmesi gerekir. Bu şartı yalnızca $r=0$ noktasına değer atayarak geçiştiremeyiz.
 
 Yönlü gerilmeler manyetik alan, viskozite veya başka madde yapılarından kaynaklanabilir; belirli bir manyetik alan yönü bütün bir yıldızda küresel simetriyi bozabilir. Dolayısıyla “manyetik alan var” demek, yukarıdaki küresel simetrik tensörün otomatik olarak geçerli olduğunu göstermez. Geometri ve madde simetrileri model içinde birlikte kontrol edilmelidir.
+
+Bu soru hâlâ araştırılıyor. Örneğin L. M. Becerra ve çalışma arkadaşları [2025 tarihli ön baskılarında](https://arxiv.org/abs/2512.19825), çeşitli anizotropi modelleri ve durum denklemleriyle kurulan nötron yıldızlarının kararlılığını sayısal olarak karşılaştırdı. Bazı modellerde kararsızlık sınırı, basitçe en büyük kütlenin bulunduğu noktaya denk gelmiyor. Bu, bütün nötron yıldızlarının anizotropik olduğunun gözlemsel kanıtı değildir; seçilen madde ve anizotropi modelleri altında hangi sonuçların değişebileceğini gösteren bir araştırma örneğidir.
 
 ## Kaynakça
 

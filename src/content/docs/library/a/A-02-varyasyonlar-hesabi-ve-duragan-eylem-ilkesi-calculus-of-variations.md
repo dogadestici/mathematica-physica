@@ -24,6 +24,8 @@ Bir fonksiyonun en küçük değerini ararken değişkeni biraz değiştiririz. 
 Tek değişkenli türev, integral ve kısmi türev bilgisi beklenir. [Newton'dan Lagrange'a](/library/a/a-01-newton-dan-lagrange-a-mekanigin-donusumu/) sayfası hareket denklemleri ve genelleştirilmiş koordinatlara hazırlık sağlar. Burada yeterince düzgün fonksiyonlarla, sonlu bir zaman aralığında çalışacağız.
 
 <a id="1-hikaye"></a>
+Bir eğrinin kendisini bilinmeyen almak, 18. yüzyılda en kısa ya da en hızlı yol gibi sorularla gelişti. Genç Lagrange 1756’da Euler’e varyasyon yöntemine ilişkin sonuçlarını iletti; Euler’in katkılarıyla yöntem genişledi. Bu öykünün daha ayrıntılı kaynakları için [Lagrange’ın yaşamı ve çalışmaları](https://mathshistory.st-andrews.ac.uk/Biographies/Lagrange/) okunabilir.
+
 ## Fonksiyondan fonksiyonele
 
 Bir $f(x)$ fonksiyonu sayıya sayı atar. **Tanım — Fonksiyonel.** Bir fonksiyonel, uygun bir fonksiyonu veya yolu alıp ona bir sayı atayan kuraldır. Mekanikte $L(q,\dot q,t)$, konum, hız ve zamanı bir sayıya gönderen **Lagrange fonksiyonu**; bu fonksiyonun zamana göre integrali ise yolun **eylemidir**:
@@ -154,6 +156,8 @@ MIT'nin [varyasyonlar hesabı ders notları](https://ocw.mit.edu/courses/18-s096
 Bir varyasyon hesabına başlarken hangi fonksiyonların karşılaştırıldığını, uçların sabit olup olmadığını ve fonksiyonelin hangi türevlere bağlı olduğunu yazın. Kısmi integrasyondan çıkan sınır terimini gösterin; onu yalnızca uygun koşullar altında sıfırlayın. Son olarak elde edilen diferansiyel denklemde işaretleri, boyutları ve bilinen basit bir sınır durumunu denetleyin.
 
 <a id="6-kaynakca-ileri-okuma-ve-dogrulama-kaydi"></a>
+Bugün bu fikir bilgisayara da taşınıyor. Shen ve Sun [2024 ön baskılarında](https://arxiv.org/abs/2411.15846) eylemi ayrıklaştırarak yöntemler kuruyor ve Kepler hesabındaki korunum davranışını inceliyor. Bu, her sayısal yöntemin bütün korunan nicelikleri tam koruduğu anlamına gelmez.
+
 ## Kaynakça ve doğrulama
 
 1. MIT OpenCourseWare, [*Calculus of Variations* ders notları](https://live.ocw.mit.edu/courses/18-s096-matrix-calculus-for-machine-learning-and-beyond-january-iap-2023/mit18_s096iap23_lec10.pdf). Fonksiyoneller ve sabit uçlu Euler–Lagrange türetimi.

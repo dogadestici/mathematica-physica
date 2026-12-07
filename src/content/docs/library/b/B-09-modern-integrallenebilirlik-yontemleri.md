@@ -21,6 +21,8 @@ Bir hareket denklemine bakıp hangi niceliklerin korunacağını her zaman hemen
 
 Son bölümde ters yönde bir soruya geçeceğiz: Bir sistemin, belirli türden yeterli sayıda korunum niceliğine sahip olamayacağını nasıl kanıtlayabiliriz? Buradaki amaç ileri yöntemleri kullanabilmekten önce, her yöntemin hangi soruyu cevapladığını anlamaktır. [Hamilton formalizmi](/library/a/a-04-hamilton-formalizmi/) ve [integrallenebilirlik](/library/b/b-02-integrallenebilirlik-nedir/) yararlı ön bilgilerdir.
 
+Peter Lax [1968’de](https://doi.org/10.1002/cpa.3160210503), doğrusal olmayan evrim denklemlerinin bazı korunmuş niceliklerini operatörlerin spektral yapısıyla ilişkilendiren yöntemi geliştirdi. Bu, solitonlar veya KdV üzerine bütün önceki çalışmaları tek bir makaleye indirgemek demek değildir.
+
 ## Değişen matrisin değişmeyen sayıları
 
 Bir kare matris düşünelim. **Özdeğer**, sıfırdan farklı bir $v$ vektörü için $Lv=\lambda v$ eşitliğini sağlayan $\lambda$ sayısıdır. Matrisin bütün özdeğerlerine, çokluklarıyla birlikte, **spektrum** denir. Matrisin elemanları zamanla değişse bile spektrumu sabit kalabilir; bu tür değişime **izospektral evrim** denir.
@@ -103,6 +105,8 @@ Morales–Ramis yaklaşımında karmaşık analitik bir Hamiltonyen sistem, dura
 Bu sonuç bir **gerekli koşuldur**. Gruptaki birim bileşenin değişmeli olmadığını göstermek, belirtilen meromorfik integrallenebilirlik türünü dışlayabilir. Değişmeli olması ise tek başına yeterli sayıda ilk integral bulunduğunu kanıtlamaz. Aynı nedenle sonlu süreli kaotik görünen sayısal bir yörünge de bu teoremin yerine geçmez. Ziglin'in monodromi yaklaşımı ve daha yüksek mertebe varyasyon denklemleri bu araştırma çizgisindeki diğer araçlardır [4].
 
 Bi-Hamiltonyen yöntemlerde ise aynı evrim iki uyumlu Poisson yapısı üzerinden yazılır; uygun ek koşullarda bu yapı korunum yasaları dizisi üretmeye yardımcı olur. Birden fazla gösterim bulunması kendi başına bütün integrallerin bağımsızlığını garanti etmez [2].
+
+Antonopoulou ve Kamvissis’in [2026 ön baskısı](https://arxiv.org/abs/2603.09224), Lax çiftleri ve KdV başlangıç/sınır değer problemlerindeki yöntemleri yeniden ele alıyor. Bir Lax çifti bulmak, her olası sınır koşulunun otomatik olarak çözüldüğü anlamına gelmez.
 
 ## Kaynakça
 

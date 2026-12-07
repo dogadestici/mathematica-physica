@@ -21,6 +21,8 @@ Bir masanın uzunluğunu metreyle veya santimetreyle yazabiliriz. Sayı değişi
 
 Önce bir vektörle onu ölçen kovektör arasındaki ilişkiyi hatırlayacağız. Sonra iki vektöre bir sayı atayan metrik yardımıyla uzunluk, açı ve uzayzaman aralığını tanımlayacağız. [Manifoldlar ve teğet uzaylar](/library/c/c-01-manifoldlar-ve-diferansiyellenebilir-yapilar/) ön bilgidir [1].
 
+Farklı koordinatlarla hesap yapan iki araştırmacının aynı geometriden söz ettiğini nasıl anlayacağız? Ricci-Curbastro, 19. yüzyılın sonunda bu tür sorular için mutlak diferansiyel hesabı geliştirdi; Levi-Civita ile 1900'deki çalışması yöntemi sistemli biçimde ortaya koydu. Burada göreceğimiz tensör bileşenleri değişebilir, fakat onların dönüşüm kuralları geometrik bilginin izini sürmemizi sağlar. [Levi-Civita'nın tarihsel önsözü](https://mathshistory.st-andrews.ac.uk/Extras/Levi-Civita_Lezioni/).
+
 ## Tensör nedir?
 
 Bir kovektör $\alpha$, bir teğet vektörü $v$ alır ve $\alpha(v)$ sayısını verir. Şimdi birden çok girdi alan ve her girdisinde ayrı ayrı doğrusal olan işlemleri düşünelim. **Tanım — Tensör.** Bir noktada $(r,s)$ tipinde tensör, $r$ kovektör ve $s$ vektör alıp çoklu doğrusal biçimde sayı üreten nesnedir. Örneğin bir metrik $(0,2)$ tipindedir: iki vektör alır. Bir vektör $(1,0)$, bir kovektör $(0,1)$ tipindedir [1].
@@ -70,6 +72,8 @@ Riemann metriğinde iki sıfırdan farklı vektörün açısı $\cos\theta=g(v,w
 **İzometri**, $F^*g=g$ koşuluyla metriği koruyan difeomorfizmadır. Düzlemde öteleme ve dönme örnektir. **Konformal dönüşüm** ise $F^*g=\Omega^2g$ koşulunu sağlar; burada $\Omega$ pozitif bir fonksiyondur. Açılar uygun Riemann bağlamında korunur ama uzunluklar genel olarak değişir.
 
 Bir uzayda izometri grubu herhangi bir noktayı diğerine taşıyabiliyorsa uzay **homojendir**. Bir noktayı sabit tutan izometriler o noktadaki uygun yönler arasında geçiş sağlayabiliyorsa orada **izotropidir**. İki kavram farklı soruları cevaplar: biri noktalar, diğeri aynı noktadaki yönler hakkındadır [2].
+
+Hassler, Osten ve Swash [2025 ön baskısında](https://arxiv.org/abs/2509.04595), genişletilmiş alan teorisinde bağlantı, torsiyon ve eğrilik için daha genel bir çerçeve kuruyor. Bu araştırma, burada tanımladığımız sıradan metrik tensörle tamamen aynı fiziksel model değildir.
 
 ## Kaynakça
 

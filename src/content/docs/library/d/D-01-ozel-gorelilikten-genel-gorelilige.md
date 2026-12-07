@@ -19,6 +19,8 @@ outline: ["Okuma rehberi", "Temel kavramlar", "Örnek ve hesap", "Kaynakça"]
 
 Yere bıraktığımız bir taş düşer; Dünya çevresindeki bir uydu ise sürekli düşmesine rağmen yere ulaşmaz. Bu iki hareketi tek bir fikirle anlatabilir miyiz? Genel göreliliğe giden yol, önce uzay ve zaman ölçümlerinin gözlemciye bağlı olduğunu, sonra da serbest düşmenin uzayzaman geometrisiyle anlatılabileceğini fark etmekten geçer. Bu bölümde $(-,+,+,+)$ işaretini kullanacağız; $c$ boşluktaki ışık hızıdır [1, 2].
 
+Einstein 1905'te özel göreliliği kurarken zamanı ve uzaklığı farklı hareket eden gözlemcilerin nasıl ölçtüğünü sorguluyordu. Kütleçekimini bu çerçeveye katma çabası daha sonra geldi; 1912–13 yıllarında Marcel Grossmann'ın yardımıyla diferansiyel geometrinin araçlarına yöneldi. Bu yolun ilk durağında, birlikte düştüğümüz bir laboratuvarda ne ölçtüğümüzü soracağız. [1905 makalesi](https://sites.pitt.edu/~jdnorton/teaching/Einstein_graduate/pdfs/Einstein_STR_1905_English_reset.pdf); [Einstein–Grossmann çalışmasının tarihçesi](https://physicstoday.aip.org/features/arch-and-scaffold-how-einstein-found-his-field-equations).
+
 ## İki olay arasındaki aralık
 
 Bir **olay**, belirli bir yerde ve belirli bir zamanda gerçekleşen şeydir. İki yakın olay arasındaki Minkowski aralığı
@@ -68,6 +70,8 @@ $$
 olur. Sabit $\rho$ gözlemcileri ivmelidir; metriğin alışılmadık görünmesi tek başına eğrilik olduğunu göstermez. Aslında bu uzayzaman hâlâ düzdür [1].
 
 Zayıf ve durağan bir alanda, potansiyel $\Phi$ için $|\Phi|/c^2\ll1$ iken duran bir saatin süresi yaklaşık $d\tau\simeq(1+\Phi/c^2)dt$ olur. Daha yüksek potansiyelde duran saat, aynı koordinat zamanı aralığında daha fazla öz zaman kaydeder. Bu karşılaştırma seçilen durağan gözlemciler için geçerlidir.
+
+Bu kuramın modern hesap uygulamalarından birinde Mendes ve ortakları [2025 ön baskılarında](https://arxiv.org/abs/2509.07291), kara delik çiftleri için Einstein denklemlerinin kısıtlarını sağlayan başlangıç verileri araştırıyor. Bu, eşdeğerlik ilkesinin yeni bir deneysel testi değil, denklemlerin sayısal kullanımına örnektir.
 
 ## Kaynakça ve devam
 

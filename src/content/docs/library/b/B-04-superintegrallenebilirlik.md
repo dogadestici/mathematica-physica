@@ -19,6 +19,8 @@ outline: ["0. Okuma rehberi", "1. Hikâye", "2. Kalem ve kâğıt", "3. Konunun 
 
 Liouville integrallenebilirliği $n$ serbestlik derecesi için $n$ bağımsız ve involüsyonda ilk integral ister. Bazı sistemlerde bunlardan daha fazla bağımsız korunum niceliği vardır. Bu bölümde ek niceliklerin yörüngeyi nasıl kısıtladığını inceliyoruz [1].
 
+Kepler gibi örneklerin daha eski kökleri bulunmakla birlikte, Smorodinsky, Winternitz ve çalışma arkadaşları 1960’larda çoklu ayrılabilir sistemlerin modern incelemesine önemli katkılar verdi; [konuya ilişkin derleme](https://arxiv.org/abs/1309.2694) bu gelişimi ele alır. İntegrallenebilirlik için yeterli sayıda sabit bulduktan sonra doğal olarak şu soru çıkar: Daha fazlası varsa yörünge nasıl kısıtlanır? Süperintegrallenebilirlik bu soruyu sistematikleştirir; tanımın kapsamı ve boyut sayımı [konuya ilişkin derlemede](https://arxiv.org/abs/1309.2694) açıklanır.
+
 ## Tanım ve boyut sınırı
 
 Bir harita üzerinde nerede olduğumuzu bulmaya çalıştığımızı düşünelim. Yalnızca “deniz seviyesinden yüksekliğin 100 metre” olduğunu bilirsek birçok noktada olabiliriz. Bir de başka bir bağımsız bilgi verirsek olasılıklar azalır. Korunan nicelikler de hareketin gidebileceği faz uzayı noktalarını benzer biçimde sınırlar.
@@ -59,6 +61,8 @@ $$
 ## Klasikten kuantuma
 
 Klasikte ilk integraller Poisson paranteziyle, kuantumda simetri operatörleri Hamiltonyenle komütatörleri üzerinden incelenir. Kuantum simetrileri enerji seviyelerindeki dejenerasyonu açıklamaya yardım edebilir; operatör sıralaması, tanım alanı ve sınır koşulları ayrıca belirlenmelidir. İntegraller momentumlarda ikinci veya daha yüksek dereceli olabilir; bunların cebiri sıklıkla polinom bağıntılarla kapanır [1].
+
+Escobar-Ruiz, Azuaje ve Gordiano [2025 ön baskılarında](https://arxiv.org/abs/2506.17519), iki boyutlu örneklerde üç bağımsız integralin Poisson cebirini inceliyor. Bu, fazladan bir integralin yalnızca daha fazla sayıda denklem değil, yeni bir cebirsel yapı da getirebildiğini gösterir.
 
 ## Kaynakça
 

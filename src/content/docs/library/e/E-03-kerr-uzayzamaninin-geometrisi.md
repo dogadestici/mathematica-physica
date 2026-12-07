@@ -24,6 +24,8 @@ Dönmeyen, küresel simetrik bir kara deliğin dışında yönlerin hepsi eşde�
 
 Burada $G=c=1$ ve metrik işareti $(-,+,+,+)$ kullanacağız. $M>0$ kütle, $J$ açısal momentum ve $a=J/M$ dönme parametresidir. $a$ bir açısal hız değildir; bu birimlerde uzunluk boyutundadır. Sıklıkla $a/M=J/M^2$ boyutsuz oranı kullanılır. İlk okumada [Schwarzschild çözümü](/library/e/e-01-schwarzschild-uzayzamani/) iyi bir başlangıçtır.
 
+Roy Kerr [1963 makalesinde](https://doi.org/10.1103/PhysRevLett.11.237) dönen bir kütleyle ilişkili yeni bir vakum çözümü sundu. Küresel simetrinin yerine dönme ekseninin seçilmesi, birazdan göreceğimiz ufuk ve ergobölge ayrımına giden yolu açar; modern gözlemsel yorumları özgün makaleye geriye doğru yüklemeyelim.
+
 ## Zamana göre değişmemek ve dönmemek
 
 Bir geometrinin **durağan** olması, uygun zaman ötelemesinin metriği değiştirmemesi demektir. Bir geometrinin **statik** olması daha güçlüdür: uygun koşullarda zaman yönü uzaysal dilimlere dik seçilebilir. Kerr durağandır ve dönme ekseni çevresinde simetriktir; $a\ne0$ iken genel olarak statik değildir. Bir şeyin zamana göre değişmemesi, onun dönmediği anlamına gelmez.
@@ -86,6 +88,8 @@ Bu nicelik $d\varphi/dt$ koordinat açısal hızıdır. İsimdeki “sıfır aç
 ## Halka ve özel ışık yönleri
 
 $\Sigma=0$ ancak $r=0$, $\theta=\pi/2$ için gerçekleşebilir. Dönen çözümün analitik uzantısındaki eğrilik tekilliği bu nedenle halka biçiminde anılır; $r=0$ koordinat ifadesinin her noktasını otomatik olarak tekillik ilan etmek doğru değildir. Kerr'in Weyl eğrilik tensörü **Petrov D tipindedir**: cebirsel sınıflandırmada iki tekrarlı asal null yön bulunur. Bu yönler, eğriliğin yapısıyla uyumlu özel ışık doğrultularıdır; rastgele her null geodezik değildir [2, 3].
+
+Song He ve Yi Li’nin [2024 ön baskısı](https://arxiv.org/abs/2407.11178), bu kez ters soruyu ele alıyor: Bir Killing tensörünü önceden seçersek onunla uyumlu hangi metrikler bulunabilir? Çalışma belirli uzayzaman modellerini inceler; Kerr’in doğrudan gözlemsel testi değildir.
 
 ## Kaynakça
 

@@ -22,6 +22,8 @@ outline: ["Okuma rehberi", "Temel kavramlar", "Örnek ve hesap", "Kaynakça"]
 
 Bir parçacığın konumunu öğrenmek için her anda birkaç sayı yeterlidir. Bir göldeki su yüksekliğini betimlemek içinse her yerdeki yüksekliği söylememiz gerekir. **Alan** fikri bu ikinci tür betimlemedir: uzayzamanın her olayına bir değer ya da geometrik nesne atar. Burada alanları klasik, yani kuantumlaştırılmamış olarak ele alacağız [1, 2]. $c=1$ ve metrik imzası $(-,+,+,+)$ olsun.
 
+Maxwell, 1865 tarihli çalışmasında elektromanyetik olguları uzayda ve zamanda değişen bir alanın dinamiğiyle ele aldı. Bugün alıştığımız kısa tensör ve eylem gösterimi daha sonraki matematiksel dilin ürünüdür. Bununla birlikte sorunun özü tanıdıktır: Bir noktadaki alan değeri, komşu noktalardaki alanla nasıl ilişkilidir? [Maxwell'in özgün makalesi](https://doi.org/10.1098/rstl.1865.0008).
+
 ## Alandan denkleme
 
 Bir **skaler alan** $\phi(x)$ her olaya bir sayı atar; sıcaklık basit bir örnektir. Vektör alanı bir vektör, tensör alanı ise daha genel bir geometrik nesne atar. Alan, her konumda bağımsız değişebildiğinden sistemin sonsuz sayıda serbestlik derecesi vardır.
@@ -71,6 +73,8 @@ Minimal bağlaşımda $\eta$ yerine $g$, hacim elemanı yerine $\sqrt{-g}\,d^4x$
 ![Bir skaler alanın konuma göre değişimini gösteren örnek eğri.](/illustrations/skaler-alan.svg)
 
 Eğri örnek bir andaki tek boyutlu alan profilidir; alanın zamanla nasıl değiştiği, başlangıç verileri ve hareket denklemiyle belirlenir.
+
+Kerr uzayzamanında alanların nasıl yayıldığı da araştırılmaya devam ediyor. Wardell ve Kavanagh’ın [2021 çalışması, 2024 revizyonu](https://arxiv.org/abs/2011.03548), dönen kara delik çevresindeki elektromanyetik pertürbasyonları inceliyor. Buradaki klasik Maxwell alanı ile bu özel eğri geometrideki araştırma arasında bir bağ kurabiliriz.
 
 ## Kaynakça
 

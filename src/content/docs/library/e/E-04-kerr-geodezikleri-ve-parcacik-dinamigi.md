@@ -21,6 +21,8 @@ Bir kara deliğin geometrisini bilmek, onun çevresine bırakılan her cismin yo
 
 $G=c=1$, $(-,+,+,+)$ ve [önceki bölümdeki](/library/e/e-03-kerr-uzayzamaninin-geometrisi/) $\Sigma$, $\Delta$ tanımları geçerlidir. Arka plan üzerindeki bir test parçacığını ele alıyoruz: kendi kütleçekimini, spinini ve radyasyonla geri tepkisini ihmal ediyoruz.
 
+Carter [1968’de](https://doi.org/10.1103/PhysRev.174.1559), Kerr ailesinde iki görünür simetrinin verdiği sabitlerin yanında Hamilton–Jacobi denkleminin beklenmedik biçimde ayrıldığını gösterdi. Ek sabitin önemi şuydu: Ekvator düzlemine hapsolmayan genel hareket de bu yeni nicelik yardımıyla incelenebiliyordu.
+
 ## Önce korunan nicelikler
 
 Bir geodeziğin teğet momentumu $p_\mu$ olsun. Durağanlık ve eksenel simetri sayesinde
@@ -90,6 +92,8 @@ $ds=\Sigma\,d\lambda$ ile yeni bir parametre tanımlayalım. $\lambda$ **Mino za
 ![Olası bir radyal fonksiyonun pozitif bölgesi ve dönüş noktaları.](/illustrations/kerr-radyal.svg)
 
 Şekilde $M=1$, $a=0{,}5$, $E=0{,}96$, $L_z=3{,}5$, $\mathcal Q=2$ ve $\mu=1$ için $R(r)/r^4$ çizilmiştir. $r>0$ olduğundan $r^4$ ile bölmek kökleri ve işareti değiştirmez; yatay eksenle kesişimlerin hangi bölgede ve hangi parçacık için fiziksel olduğunu belirlemek yine ayrı koşullar gerektirir. Bazı integraller uygun değişkenlerle eliptik integrallere indirgenebilir; frekanslar ve rezonanslar, örneğin kara delik çevresindeki bağlı yörüngelerin uzun süreli evriminde kullanılır [2].
+
+He ve Li’nin [2024 ön baskısında](https://arxiv.org/abs/2407.11178), belirli gizli simetrilere sahip geometriler için null geodezikler ve foton bölgeleri araştırılıyor. Bu, Kerr’deki sorunun başka metriklerde yeniden nasıl sorulabildiğine bir örnek; her metrikte aynı sabitin bulunduğunu söylemez.
 
 ## Kaynakça
 

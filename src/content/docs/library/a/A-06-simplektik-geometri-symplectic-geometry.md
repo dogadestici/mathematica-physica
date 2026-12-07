@@ -24,6 +24,8 @@ Hamilton denklemleri belirli koordinatlarla yazılabilir; simplektik geometri is
 [Hamilton formalizmi](/library/a/a-04-hamilton-formalizmi/) ve [Poisson parantezleri](/library/a/a-05-poisson-parantezleri-ve-kanonik-donusumler/) ön bilgidir. Vektör alanı ve diferansiyel form kavramlarına ilk kez rastlayan okur tanımları kullanarak ilerleyebilir; daha sistematik gelişim [manifoldlar](/library/c/c-01-manifoldlar-ve-diferansiyellenebilir-yapilar/) ve [diferansiyel formlar](/library/c/c-06-diferansiyel-formlar-ve-cartan-formalizmi/) sayfalarındadır.
 
 <a id="1-hikaye"></a>
+Hamilton’ın hareket denklemleri, sonradan simplektik geometri diye adlandırılan yapının tarihsel öncüllerindendir. Ancak Hamilton’ın [1834 makalesini](https://www.maths.tcd.ie/pub/HistMath/People/Hamilton/Dynamics/GenMeth.pdf) bugünkü manifold tanımlarıyla aynı metin gibi okumamalıyız; soyut geometrik dil daha sonra biçimlendi.
+
 ## Simplektik iki-form
 
 **Tanım — Manifold.** Düzgün bir manifold, her noktasının çevresinde açık bir $\mathbb R^m$ bölgesiyle koordinatlandırılabilen ve koordinat geçişleri düzgün olan uzaydır; bütün uzayın tek bir koordinat sistemiyle örtülmesi gerekmez.
@@ -112,6 +114,8 @@ Bir **presimplektik** form kapalıdır ama dejenere olabilir. O durumda $\iota_X
 Önce $\omega$ ve $\iota_{X_H}\omega$ için işaret seçimini yazın. Formun hem kapalı hem dejenere olmayan bir yapı olup olmadığını ayrı sınayın. Hamilton alanını hesaplarken iç çarpımı açıkça yapıp Hamilton denklemlerine dönün; yerel koordinat sonucunu küresel bir iddiaya dönüştürmeden önce topolojiyi kontrol edin.
 
 <a id="6-kaynakca-ileri-okuma-ve-dogrulama-kaydi"></a>
+Güncel bir örnekte Gay-Balmaz ve Wu [2024 ön baskılarında](https://arxiv.org/abs/2412.19368), Lie gruplarındaki stokastik Hamiltonyen sistemler için geometrik yapıyı koruyan ayrık yöntemler geliştiriyor. Bu sonuç belirli yöntem ve varsayımlar içindir.
+
 ## Kaynakça ve doğrulama
 
 1. MIT OpenCourseWare, [*Symplectic Geometry*, Lecture 3](https://ocw.mit.edu/courses/18-966-geometry-of-manifolds-spring-2007/05a8f27da65e592f5c4ef8ff2d52ee0c_lect03.pdf). Simplektik manifold ve Darboux teoremi.

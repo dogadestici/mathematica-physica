@@ -19,6 +19,8 @@ outline: ["Okuma rehberi", "Temel kavramlar", "Örnek ve hesap", "Kaynakça"]
 
 Einstein denklemlerinde bilinmeyen şey tek bir sayı değil, uzayzamanın metriğidir. Üstelik denklemler doğrusal değildir. Bu yüzden bütün çözümleri tek seferde yazmak yerine önce belirli bir simetri veya geometrik yapı seçer, sonra denklemlerin bu koşullarla hangi çözümlere izin verdiğini sorarız. Bu bölüm, bu araştırmanın başlıca araçlarını birbirinden ayırmak için bir haritadır [1, 2].
 
+Durağan ve eksenel vakum denklemlerini çözmek zor olduğu için, Frederick Ernst [1968’de](https://doi.org/10.1103/PhysRev.167.1175) problemi karmaşık bir potansiyel üzerinden yeniden yazdı. Amaç çözümü adlandırmak değil, birbirine bağlı denklemleri daha yönetilebilir bir yapıya taşımaktı.
+
 ## Kesin çözüm ne demek?
 
 Bir **kesin çözüm**, belirtilmiş alan denklemlerini ve gerekli koşulları, kullanılan ifade alanında tam olarak sağlayan geometridir. “Kesin” olması onun her yerde düzgün, her yerde fiziksel veya doğada gözlenmiş olduğu anlamına gelmez. Bir metrik koordinatlarda basit yazılmasa da kesin çözüm olabilir. Ayrıca aynı geometri farklı koordinatlarda farklı metrik bileşenlerine sahip olabilir.
@@ -69,6 +71,8 @@ Plebański–Demiański ailesi belirli dört boyutlu tip D çözümleri ortak bi
 ## Bir çözümle karşılaşınca
 
 Önce hangi alan denkleminin çözüldüğünü ve parametrelerin anlamını belirleyin. Ardından metriğin hangi koordinat bölgesinde kullanıldığını, eğrilik değişmezlerini, ufuk ve olası sınırları kontrol edin. Bilinen bir çözüme dönüşüm öne sürülüyorsa yalnızca benzer görünen katsayılar değil, geçerli bir koordinat eşlemesi ve geometrik değişmezler de incelenmelidir.
+
+Joon-Hwi Kim’in [2024’te arşive sunduğu çalışma](https://arxiv.org/abs/2412.19611), Newman–Janis yöntemiyle Taub–NUT yapıları arasındaki belirli bir bağlantıyı inceliyor. Üretilen bir adayın alan denklemlerini ve sınır koşullarını karşılayıp karşılamadığı ayrıca denetlenmelidir.
 
 ## Kaynakça
 

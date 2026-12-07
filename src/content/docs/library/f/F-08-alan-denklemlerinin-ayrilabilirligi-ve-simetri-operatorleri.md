@@ -20,6 +20,8 @@ outline: ["Okuma rehberi", "Temel kavramlar", "Örnek ve hesap", "Kaynakça"]
 
 Bir parçacığın yörüngesini bulmakla o uzayzamanda yayılan bir dalgayı bulmak akraba problemlerdir; ama aynı problem değildir. Parçacık için bir yol, dalga için her noktada değer alan bir fonksiyon ararız. Önce bir dalga denklemini basit bir örnekte değişkenlerine ayıracağız. Sonra simetri operatörlerinin bu işte neden yardımcı olduğunu ve klasik bir korunumu dalga denklemine taşırken nelerin değiştiğini göreceğiz [1, 2].
 
+Kerr çevresinde parçacık denklemlerinin ayrılması sorusundan sonra, elektromanyetik ve kütleçekim pertürbasyonlarının denklemlerinin ayrılması da araştırıldı. Teukolsky’nin çalışmaları bu gelişimde önemli bir adımdı; [Wardell ve Kavanagh](https://arxiv.org/abs/2011.03548), elektromanyetik alan açısından bu çizgiyi ve sonraki yöntemleri açıklar.
+
 ## Operatör ve komütatör
 
 Bir **diferansiyel operatör**, bir fonksiyona türev ve katsayılar aracılığıyla yeni bir fonksiyon karşılık getirir. Örneğin $A=\partial_x$ ve $B=x$ (fonksiyonu $x$ ile çarpma işlemi) olsun. Her düzgün $f$ için
@@ -71,6 +73,8 @@ $$
 operatörüdür. Ancak türevler değişken katsayılarla farklı sıralarda yerleştirildiğinde alt mertebe terimleri farklı olur. $K$'nın Killing tensörü olması, keyfî bir geometride ve keyfî dalga operatörü için $[\Box_g,\widehat K]=0$ sonucunu tek başına garanti etmez. Eğrilikle ilişkili ek koşullar veya düzeltmeler gerekebilir; bu başarısızlık bazen **kuantum anomalisi** diye anılır. Öte yandan Kerr–NUT–(A)dS gibi özel geometrilerde uygun simetri operatörleri ve ayrılabilirlik sonuçları vardır [1].
 
 Schrödinger denkleminde de potansiyelin biçimi ve sınır koşulları ayrılmayı etkiler. Maxwell ve Dirac alanları skalerden farklı olarak sırasıyla vektör/gauge ve spinor yapısı taşır; yalnızca skaler denklemi ayırmış olmak bunları otomatik çözmez. Kerr üzerindeki Teukolsky yaklaşımında belirli alan ve kütleçekim pertürbasyonu bileşenleri, uygun arka plan ve tetrad seçimiyle ayrılabilir denklemlere indirgenir [2].
+
+Gray ve Kubizňák’ın [2024 çalışması](https://arxiv.org/abs/2401.03553), Kerr–NUT–AdS üzerinde skaler, vektör ve tensör pertürbasyonları için simetri operatörlerini inceliyor. Kullanılan alan, geometri ve sınır koşulları belirtilmeden her alanın aynı biçimde ayrıldığı söylenemez.
 
 ## Kaynakça
 

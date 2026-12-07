@@ -24,6 +24,8 @@ Kerr kara deliği çevresinde bir parçacığın enerjisini ve dönme ekseni etr
 
 $G=c=1$, $(-,+,+,+)$ kullanıyoruz. $M$ kara deliğin kütlesi, $a=J/M$ dönme parametresi ve $\Delta=r^2-2Mr+a^2$, $\Sigma=r^2+a^2\cos^2\theta$ olsun. $\mathcal Q$ **elektrik yükü değildir**.
 
+Carter [1968’de](https://doi.org/10.1103/PhysRev.174.1559), Kerr ailesinde Hamilton–Jacobi denkleminin ayrıldığını gösterdiğinde, enerjiden ve eksenel açısal momentumdan farklı bir sabit ortaya çıktı. Soru, bu sabitin nereden geldiği ve genel eğimli yörüngelerin hangi enlemlere ulaşabileceğiydi.
+
 ## İki görünür simetri, bir ek sabit
 
 Kerr metriği uygun koordinatlarda $t$ ve $\varphi$'ye açıkça bağlı değildir. Bu iki simetri için kanonik momentumlardan
@@ -89,6 +91,8 @@ Carter'ın ayrılma sabiti, uygun bir ikinci mertebe Killing tensörünün momen
 Dört boyutlu uzayzamanın kotanjant faz uzayı $T^*M$ **sekiz boyutludur**: dört konum ve dört momentum bileşeni vardır. Geodezik Hamiltonyen sistem için $H,E,L_z,K$, genel düzenli bölgelerde fonksiyonel olarak bağımsız ve çiftler hâlinde Poisson parantezleri sıfır olan dört integraldir. Bu, dört serbestlik dereceli sistem için Liouville integrallenebilirliği sağlar. Belirli bir kütle kabuğunu seçmek ve yeniden parametreleme serbestliğini ele almak ayrı adımlardır; bunları baştan yapıp faz uzayının boyutunu açıklamasız değiştirmiyoruz [3]. Özel yörüngelerde bağımsızlık kaybolabileceğinden “her noktada” demiyoruz.
 
 Tam integrallenebilirlik bir yörüngenin mutlaka kapalı olduğu veya bütün integrallerin başlangıçtan beri bilindiği anlamına gelmez. Kerr'den farklı bir pertürbe metrikte de Carter benzeri bir sabidin sürüp sürmediği ayrıca denetlenmelidir; yalnızca metriğin Kerr'e yakın olması exact bir Killing tensörünü garanti etmez.
+
+He ve Li’nin [2024 ön baskısı](https://arxiv.org/abs/2407.11178), belirli başka metriklerde gizli simetriler, null yörüngeler ve foton bölgelerini inceliyor. Bu, Carter’ın sorusunun genelleştirilmesidir; her alternatif geometride Kerr’deki aynı sabitin bulunduğu iddiası değildir.
 
 ## Kaynakça
 

@@ -19,6 +19,8 @@ outline: ["Okuma rehberi", "Temel kavramlar", "Örnek ve hesap", "Kaynakça"]
 
 Bir yolcunun tek başına hangi yolu izlediğini geodezik denklemi söyler. Yan yana yola çıkan yolcuların birbirine yaklaşıp yaklaşmadığını anlamak içinse bütün bir yol demetine bakmamız gerekir. **Kongrüans**, uzayzamanın bir bölgesini, her noktadan yerel olarak bir eğri geçecek biçimde dolduran böyle bir eğri ailesidir. Raychaudhuri denklemi bu ailenin genişleme hızını eğrilik ve şekil değişimiyle ilişkilendirir [1, 2].
 
+Amal Kumar Raychaudhuri'nin 1955 tarihli çalışmasının arkasındaki sorulardan biri, madde hareketini belirli bir yüksek simetrili kozmolojiye baştan bağlamadan inceleyebilmekti. Denklem tek bir parçacığın yerine komşu geodeziklerden oluşan bir demetin nasıl genişlediğini izler. Bu fikir daha sonra tekillik teoremlerinin önemli araçlarından biri oldu. [Raychaudhuri'nin özgün makalesi](https://doi.org/10.1103/PhysRev.98.1123); [Penrose teoremi derlemesi](https://arxiv.org/abs/1410.5226).
+
 ## Birbirine yakın yolcular
 
 Düz bir yolda yan yana yürüyen iki kişi düşünelim. Yönlerini ve aralarındaki uzaklığı değiştirmiyorlarsa oluşturdukları küçük demet ne genişler ne de daralır. Şimdi bu kişileri bir kürenin ekvatoruna yerleştirip her birine kuzeye doğru aynı şekilde yürümesini söyleyelim. Her biri kendi açısından en düz yolu izler; yine de meridyenler kutba yaklaştıkça aralarındaki mesafe küçülür. Tek tek düzgün hareket eden yolların birbirine yaklaşabilmesi konunun özüdür.
@@ -86,6 +88,8 @@ Einstein denkleminde $k^\mu k_\mu=0$ olduğu için $R_{\mu\nu}k^\mu k^\nu=8\pi G
 ## Tuzaklanmış yüzey ve sınırlar
 
 Kapalı uzaysı iki yüzeyden geleceğe doğru iki bağımsız dik ışık ailesi çıkar. Her ikisinin genişlemesi negatifse yüzey **geleceğe tuzaklanmıştır**. Dışarı yönelmiş diye adlandırılan ışığın bile alanı küçülüyorsa bu bir sürprizdir. Böyle yüzeyler, ek küresel varsayımlarla tekillik teoremlerinde kullanılır; yalnız yerel bir odaklanma hesabı bir olay ufkunun varlığını veya tekilliğin gözlenebilirliğini tek başına göstermez. Solucan deliği boğazlarında ışınların yeniden genişleyebilmesi için hangi enerji koşullarının ihlal edilmesi gerektiği ayrıca model ve varsayımlara bağlıdır.
+
+Raychaudhuri denklemi kozmolojik modellerde de araştırılıyor. Madhukrishna ve Subenoy Chakraborty’nin [2024 ön baskısı](https://arxiv.org/abs/2402.17800), farklı kütleçekim kuramlarında genişleme ve kozmik evrimle ilgili soruları ele alıyor. Kullanılan enerji koşulları değiştirildiğinde odaklanma sonucunun da ayrıca değerlendirilmesi gerekir.
 
 ## Kaynakça
 

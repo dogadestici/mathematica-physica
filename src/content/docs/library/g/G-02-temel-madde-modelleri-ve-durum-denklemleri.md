@@ -21,6 +21,8 @@ Kütleçekim denklemi, maddenin uzayzamana nasıl etki ettiğini söyler. Fakat 
 
 Bu bölümde $c=G=1$, imza $(-,+,+,+)$; $\varepsilon$ yerel enerji yoğunluğu, $p$ basınç ve $u^\mu u_\mu=-1$ kullanılır.
 
+Bir yıldızın kendi kütleçekimi altında çökmeden nasıl dengede kaldığı sorusu, bu modellerin gelişimini anlamak için iyi bir başlangıçtır. 1939’da J. Robert Oppenheimer ve George Volkoff [yoğun nötron maddesinden oluşan yıldızları](https://doi.org/10.1103/PhysRev.55.374) genel görelilik altında incelediler. Bir denge denklemini çözmek için basıncın yoğunluğa nasıl bağlı olduğunu da belirtmek gerektiği böylece somut bir hesapta karşımıza çıkar. Bu makale, bütün durum denklemlerini veya bugün kullanılan bütün yıldız modellerini içermez.
+
 ## Toz ve mükemmel akışkan
 
 Basınç ve yerel enerji akısı ihmal edilen **toz** için $T^{\mu\nu}=\varepsilon u^\mu u^\nu$ olur. Bu, tek tek parçacıkların mutlaka sıfır sıcaklıklı olduğu iddiasından ziyade basınç katkısının seçilen ölçek ve problemde ihmal edildiği bir idealizasyondur. Bir tozun karşılıklı çarpışmalarla basınç ürettiği ya da farklı akımların kesiştiği bölgelerde tek dört-hızlı model yetersiz olabilir.
@@ -73,6 +75,8 @@ $$
 $$
 
 olur. Bu Tolman–Oppenheimer–Volkoff (TOV) denklemi, uygun bölgede $r>2m$ ve $\Lambda=0$ varsayımlarıyla verilmiştir. Tek başına çözüm için yetmez: Bir durum denklemi, merkez koşulları ve yüzey/dış geometri eşleştirmesi gerekir. Bir sonraki bölüm yönlü basınçların farklı olduğu durumda denklemin nasıl değiştiğini türetir.
+
+Nötron yıldızlarının içindeki maddenin durum denklemi hâlâ araştırılıyor. Örneğin Zhihao Yang ve Dehua Wen’in [2024 çalışması](https://arxiv.org/abs/2409.02147), belirli anizotropi modellerini PSR J0740+6620 için kullanılan gözlemsel bilgilerle birlikte ele alıyor ve basınç varsayımının çıkarılan merkez yoğunluğunu nasıl değiştirebildiğini inceliyor. Bu sonuçlar kullanılan modellere bağlıdır; maddenin tek bir denklemle kesin olarak belirlendiği anlamına gelmez.
 
 ## Kaynakça
 

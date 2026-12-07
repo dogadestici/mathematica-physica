@@ -21,6 +21,8 @@ Bir çemberi merkezi etrafında döndürdüğümüzde yine aynı çemberi görü
 
 Sürekli dönüşümlerin tamamıyla uğraşmak bazen zordur. Bunları özdeşlik dönüşümüne çok yakınken incelemek, yani sonsuz küçük üreteçlerine bakmak hesabı kolaylaştırır. Lie cebiri bu yerel bilgiyi toplar [1, 2].
 
+Denklemleri tek tek çözmeden, çözümlerini birbirine taşıyan dönüşümlerden yararlanabilir miyiz? Lie'ın sürekli dönüşüm grupları üzerine çalışmaları bu soruyla yakından ilişkiliydi. Birazdan göreceğimiz Lie cebiri, bu sürekli dönüşümlerin sonsuz küçük davranışını ve birbirleriyle nasıl birleştiğini anlatır. [Sophus Lie biyografisi](https://mathshistory.st-andrews.ac.uk/Biographies/Lie/).
+
 ## Grup ve düzgünlük
 
 **Tanım — Grup.** Bir $G$ kümesi üzerinde birleşmeli bir çarpım, birim eleman ve her eleman için ters varsa $G$ bir gruptur. Dönüşümleri çarpmak onları art arda uygulamak demektir; işlem sırası genel olarak önemlidir. Her iki eleman için $gh=hg$ ise grup **abelyendir**.
@@ -68,6 +70,8 @@ $SO(n)$ gerçek $n$ boyutlu Öklid uzayında yönelimi ve iç çarpımı koruyan
 **Temsil**, grup elemanlarını bir vektör uzayının terslenebilir doğrusal dönüşümleriyle, çarpımı koruyacak şekilde eşleştirmektir. Örneğin $SO(3)$'ün üç boyutlu vektörler üzerindeki olağan etkisi bir temsildir. **Casimir elemanı**, uygun cebirsel anlamda bütün üreteçlerle komüt eden özel bir elemandır; dönmeler için açısal momentumun karesi $J_1^2+J_2^2+J_3^2$ temel örnektir. Temsil seçildiğinde bu eleman bir operatör olur ve kuantum durumlarını sınıflandırmaya yardım eder [2].
 
 Grup ve cebir tam olarak aynı bilgi değildir. Cebir özdeşlik çevresindeki yerel yapıyı verir; farklı küresel topolojiye sahip gruplar aynı Lie cebirini paylaşabilir. Örneğin $SU(2)$, $SO(3)$'ün iki katlı örtüsüdür; bu ayrım spinorları tartışırken önem kazanır [2].
+
+Gay-Balmaz ve Wu [2024 ön baskılarında](https://arxiv.org/abs/2412.19368), Lie grupları üzerindeki stokastik Hamiltonyen sistemler için yapıyı koruyan sayısal yöntemleri inceliyor. Sürekli simetri dili böylece yalnızca soyut dönüşümlerde değil, bir hesabın ayrık adımlarında neyin korunacağını sormakta da kullanılıyor.
 
 ## Kaynakça
 

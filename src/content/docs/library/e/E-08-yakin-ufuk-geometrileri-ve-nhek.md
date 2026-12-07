@@ -21,6 +21,8 @@ Bir haritada bir kentin tamamını, daha ayrıntılı bir haritada ise tek bir s
 
 Kerr kütlesi $M>0$, dönme parametresi $a=J/M$ olsun. $G=c=1$ ve $(-,+,+,+)$ kullanıyoruz. [Ekstremal Kerr'de](/library/e/e-06-ekstremal-ve-overspinning-uzayzamanlar/) $a=M$ ve iç/dış ufuk yarıçapları $r=M$'de birleşir. Açısal yönü $a>0$ olacak şekilde seçiyoruz.
 
+Bardeen ve Horowitz [1999’da](https://arxiv.org/abs/hep-th/9905099) ekstremal Kerr ufkunun yakınında uygun bir limit alındığında ortaya çıkan geometriyi inceledi. Yaklaşık on yıl sonra Guica ve arkadaşları [Kerr/CFT önerisini](https://arxiv.org/abs/0809.4266) bu yakın-ufuk yapısıyla ilişkilendirdi; öneri ile tam olarak kanıtlanmış bir genel eşdeğerliği ayrı tutacağız.
+
 ## Yakın bölgeyi nasıl ayırırız?
 
 Boyer–Lindquist koordinatları $(t,r,\theta,\varphi)$ ve küçük, pozitif, boyutsuz $\varepsilon$ ile yeni koordinatlar kuralım:
@@ -76,6 +78,8 @@ Bir sistemin integrallenebilir veya süperintegrallenebilir olduğunu iddia etme
 ## NHEK ne işe yarar?
 
 Yakın ufuktaki yörüngeleri ve dalgaları, tam Kerr denklemlerine göre daha simetrik bir arka planda incelemeye yarar. Kerr/CFT yaklaşımı, uygun sınır koşulları altında bu yakın-ufuk simetrilerini iki boyutlu bir konformal kuramla ilişkilendirir. Bu ilişki, sınır koşulları ve kuantum yorumu gerektiren bir araştırma çerçevesidir; klasik NHEK metriğini yazmak tek başına holografik eşdeğerliğin bütün ayrıntılarını kanıtlamaz [4].
+
+Rakić, Rangamani ve Turiaci’nin [2024 çalışması](https://arxiv.org/abs/2310.04532), ekstremale yakın Kerr kara deliklerinin düşük sıcaklık termodinamiğini kuantum kütleçekimi yaklaşımında inceliyor. Sonuçlar kullanılan yaklaşım ve sınır koşullarıyla birlikte değerlendirilmelidir.
 
 ## Kaynakça
 

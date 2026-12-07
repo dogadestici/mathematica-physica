@@ -19,6 +19,8 @@ outline: ["Okuma rehberi", "Temel kavramlar", "Örnek ve hesap", "Kaynakça"]
 
 Bir uzayzamanda metrik verildiğinde bir saatin ne kadar süre işleyeceğini ve serbest bırakılan bir cismin hangi yolu izleyeceğini sorabiliriz. Fakat koordinatlarda görünen hız ile bir gözlemcinin gerçekten ölçtüğü hız aynı şey değildir. Bu bölüm bu ayrımı kurar [1, 2]. İşaret $(-,+,+,+)$, birimler $c=1$ olsun.
 
+Einstein ve Grossmann'ın 1913'teki çalışmasında, kütleçekim alanında hareketin koordinatlardan bağımsız biçimde ifade edilmesi önemli bir sorundu. Serbest parçacığın hareketi ile maddenin enerji-momentum denklemleri arasındaki ilişki ise ayrıca incelendi. Geodezik denklemine bakarken “koordinat ivmesi” ile yerel gözlemcinin ölçtüğü ivmenin neden ayrı olduğunu göreceğiz. [Einstein çalışmalarının tarihsel incelemesi](https://link.springer.com/article/10.1007/s13194-020-00332-7).
+
 ## Serbest hareket ve dört-hız
 
 **Test parçacığı**, kendi kütleçekiminin ve çevre üzerindeki geri etkisinin ihmal edildiği idealizasyonudur. Yüksüz, spinsiz ve başka kuvvet uygulanmayan böyle bir parçacık zamansı geodezik izler. Dünya çizgisi $x^\mu(\tau)$, öz zamanı $\tau$ ve dört-hızı $u^\mu=dx^\mu/d\tau$ olsun. O zaman
@@ -68,6 +70,8 @@ Komşu geodezikler arasındaki $\xi^\mu$ ayrımı, $D^2\xi^\mu/d\tau^2=-R^\mu{}_
 ## Hamiltonyen bakış
 
 Kanonik momentum $p_\mu$ ile $H=\tfrac12g^{\mu\nu}p_\mu p_\nu$ seçilirse Hamilton denklemleri afin parametreli geodezikleri verir. Kütleli bir parçacık için $H=-m^2/2$, ışık için $H=0$ kütle-kabuğu koşuludur. Parametre seçimi ile fiziksel momentumun normalizasyonu birbirinden ayrılmalıdır.
+
+Brook ve Stevens’ın [2025 ön baskısı](https://arxiv.org/abs/2504.04674), Kerr geodeziklerinin uzatılabilirliğini farklı uzayzaman bölgelerinde inceliyor. Böylece yerel hareket denklemini bilmenin, yolun küresel olarak ne kadar sürdüğünü cevaplamak için neden tek başına yeterli olmadığını görüyoruz.
 
 ## Kaynakça
 

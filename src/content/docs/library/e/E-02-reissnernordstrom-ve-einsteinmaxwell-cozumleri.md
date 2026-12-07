@@ -19,6 +19,8 @@ outline: ["Okuma rehberi", "Temel kavramlar", "Örnek ve hesap", "Kaynakça"]
 
 Elektrik yüklü bir cisim yalnızca kütlesiyle değil, çevresindeki elektromanyetik alanın enerjisiyle de uzayzaman geometrisini etkiler. Reissner–Nordström çözümü, küresel simetrik, dönmeyen ve elektrik yüklü ideal bir durumun Einstein–Maxwell denklemlerindeki karşılığıdır. Uzayzamanın bu örneğinde iki farklı ufkun ortaya çıkabileceğini göreceğiz [1, 2].
 
+Genel göreliliğin hemen ardından şu soru geldi: Küresel bir kütlenin elektrik yükü de varsa geometri nasıl değişir? Reissner ve Nordström’ün 1916–18 dönemindeki ayrı katkıları yüklü küresel çözümün gelişiminde yer aldı; [Adamo ve Newman’ın incelemesi](https://arxiv.org/abs/1410.6626) bu tarihsel çizgiyi Kerr–Newman’a kadar izler.
+
 ## Alan denklemleri ve çözüm
 
 Bu bölümde $G=c=4\pi\epsilon_0=1$ kullanıyoruz; $M$ ve $Q$ geometrik birimlerde kütle ve elektrik yükü parametreleridir. $F=dA$ elektromanyetik alan iki-formu, $T_{\mu\nu}$ onun enerji-momentum tensörü olsun. Yüklü kaynağın dışındaki bölgede
@@ -90,6 +92,8 @@ Burada $u$ birim zamansı dört-hızdır. Test yaklaşımı parçacığın kendi
 ### Bir işaret kontrolü
 
 Alan denklemindeki $qF^\mu{}_{\nu}u^\nu$ kuvveti, hızla diktir. Gerçekten, $u_\mu F^\mu{}_{\nu}u^\nu=F_{\mu\nu}u^\mu u^\nu$ büzülmesinde $F$ antisimetrik, $u^\mu u^\nu$ ise simetriktir; dolayısıyla sonuç sıfırdır. Bu nedenle Lorentz kuvveti $u_\mu u^\mu=-1$ normalizasyonuyla uyumludur. Kuvvetin sıfır olması için $q=0$ yeterlidir; ama özel alan ve hız seçimlerinde $q\ne0$ iken de belirli bir olayda kuvvet sıfır çıkabilir.
+
+İç ufkun pertürbasyonlara duyarlılığı hâlâ inceleniyor. Nihar Ranjan Ghosh ve Malay K. Nandy’nin [2024 ön baskısı](https://arxiv.org/abs/2401.11220), belirli kütleli skaler alanlı modelde iç ufuk çevresindeki kütle fonksiyonunun davranışını ele alıyor. Bu sonuç seçilen modele aittir; bütün yüklü kara delikler için koşulsuz bir hüküm değildir.
 
 ## Kaynakça
 

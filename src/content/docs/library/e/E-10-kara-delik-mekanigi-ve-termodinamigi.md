@@ -21,6 +21,8 @@ Bir kara deliğe enerji verirsek kütlesi değişir. Dönen bir kara delikten en
 
 Önce $G=c=1$ kullanalım. $M$ kütle, $J$ açısal momentum, $Q$ elektrik yükü; $A$ olay ufkunun kesit alanı, $\kappa$ yüzey kütleçekimi, $\Omega_H$ ufkun açısal hızı ve $\Phi_H$ ufuktaki uygun normalize elektrik potansiyelidir.
 
+Bardeen, Carter ve Hawking [1973’te](https://doi.org/10.1007/BF01645742) kara delik mekaniğinin dört klasik yasasını formüle etti. Hawking’in [1975 kuantum alanı hesabı](https://doi.org/10.1007/BF02345020) ise ışıma ve sıcaklık yorumuna ayrı bir dayanak sağladı. Bu iki adımı aynı varsayımlarla elde edilmiş tek sonuç gibi okumayacağız.
+
 ## Ufuk için dört klasik yasa
 
 **Sıfırıncı yasa:** Uygun durağanlık ve madde koşulları altında bir Killing ufkunun $\kappa$ değeri ufuk boyunca sabittir. Bir **Killing ufku**, belirli bir Killing vektörünün ufuk üzerinde null olduğu yüzeydir. Sabitlik her hareketli uzayzaman veya her ufuk için koşulsuz söylenmez.
@@ -78,6 +80,8 @@ Dalga saçılmasında da uygun bosonik dalgalar için, mod frekansı $\omega$ ve
 ## Daha ileriye bakış
 
 Öklidyen yaklaşımda zamanı uygun biçimde karmaşıklaştırıp ufuk yakınında düzgünlük istemek, termal periyodiklikle bağlantı kurar; küresel durum ve kuantum hâli önemlidir. Einstein dışındaki genel difeomorfizma değişmez kuramlarda entropi alanın dörtte biri olmak zorunda değildir: **Wald entropisi**, uygun koşullar altında eylemin eğrilik bağımlılığına bağlı Noether yüküyle hesaplanır. Negatif kozmolojik sabitin basınç gibi ele alındığı genişletilmiş termodinamikte ilave değişkenler ve faz geçişleri araştırılır [3, 4].
+
+Rakić, Rangamani ve Turiaci’nin [2024 çalışması](https://arxiv.org/abs/2310.04532), ekstremale yakın Kerr termodinamiğinde kuantum düzeltmelerini araştırıyor. Bu, klasik birinci yasanın tek başına cevaplamadığı düşük sıcaklık sorularına örnektir.
 
 ## Kaynakça
 

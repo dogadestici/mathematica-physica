@@ -27,6 +27,8 @@ Noether teoremi, uygun bir eylemin **sürekli simetrilerini** hareket boyunca ko
 [Varyasyonlar hesabı](/library/a/a-02-varyasyonlar-hesabi-ve-duragan-eylem-ilkesi-calculus-of-variations/) ve [Lagrange formalizmi](/library/a/a-03-lagrange-formalizmi/) ön bilgidir. Önce zamanı değiştirmeyen, tek parametreli dönüşümleri türeteceğiz; zaman ötelemesi ve alan teorisini ayrıca ele alacağız.
 
 <a id="1-hikaye"></a>
+Emmy Noether’in [1918 makalesindeki](https://arxiv.org/abs/physics/0503066) temel soru, eylemin sürekli simetrileriyle korunum yasalarının nasıl ilişkili olduğuydu. Aşağıdaki hesap, bu genel fikrin mekanikteki basit bir örneğidir; teoremin alan kuramındaki kapsamını bu tek örnekle sınırlamıyoruz.
+
 ## Emmy Noether ve simetri
 
 Emmy Noether'in 1918 tarihli *Invariante Variationsprobleme* çalışması, varyasyon problemlerinin sürekli dönüşüm grupları ile diferansiyel denklemleri arasındaki ilişkileri sistematik olarak ortaya koydu [1]. Kaynakçada verilen arXiv metni, özgün makalenin M. A. Tavel tarafından yapılmış İngilizce çevirisidir; arşive yüklenme tarihi 1918'deki özgün yayın tarihi değildir.
@@ -129,6 +131,8 @@ Noether'in **ikinci teoremi**, keyfî fonksiyonlarla parametrelenen yerel simetr
 Önce dönüşümün sürekli olup olmadığını, zamanı değiştirip değiştirmediğini ve hangi sistemin simetrisi olduğunu belirtin. $\delta L$'yi hesaplayıp sıfır mı yoksa $dB/dt$ mi olduğunu kontrol edin. Yükü bulduktan sonra türevini hareket denklemleriyle sıfıra indirgeyin. Alan teorisinde yerel akım denklemiyle sınır koşullarına bağlı toplam yük korunumunu ayırın.
 
 <a id="6-kaynakca-ileri-okuma-ve-dogrulama-kaydi"></a>
+Bir hesap bilgisayarda adım adım yürütüldüğünde simetri korunacak mı? Gay-Balmaz ve Wu [2024 ön baskılarında](https://arxiv.org/abs/2412.19368) belirli stokastik/geometrik integratörler için ayrık bir Noether bağıntısını inceliyor. Korunma, kullanılan yöntemin yapısına bağlıdır.
+
 ## Kaynakça ve doğrulama
 
 1. Emmy Noether, “Invariant Variation Problems”, özgün yayın 1918; İngilizce çeviri M. A. Tavel, 1971, [arXiv:physics/0503066](https://arxiv.org/abs/physics/0503066). Birinci ve ikinci teoremlerin özgün bağlamı.

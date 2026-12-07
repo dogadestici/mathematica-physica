@@ -19,6 +19,8 @@ outline: ["0. Okuma rehberi", "1. Hikâye", "2. Kalem ve kâğıt", "3. Konunun 
 
 Bir sistemi süperintegrallenebilir olarak tanımak, bütün böyle sistemleri sınıflandırmakla aynı problem değildir. Sınıflandırma için önce konfigürasyon uzayı, Hamiltonyenin biçimi, aranan integrallerin derecesi ve hangi dönüşümlerle iki sistemin eşdeğer sayılacağı belirtilir [1].
 
+1960’larda Smorodinsky, Winternitz ve çalışma arkadaşlarının çoklu ayrılabilir sistemleri incelemesinden sonra, daha geniş süperintegrallenebilir ailelerin hangi koşullarla sınıflandırılabileceği sorusu gelişti. Bir sistem ailesini sınıflandırırken hangi boyuta, potansiyele ve integral derecesine izin verdiğimizi baştan söylemek gerekir. Süperintegrallenebilirlik üzerine [araştırma derlemesi](https://arxiv.org/abs/1309.2694), bilinen örneklerin ve sınıflandırma sorularının çerçevesini sunar.
+
 ## Sınıflandırmanın verileri
 
 Bir kütüphanedeki kitapları düşünelim: Yalnızca “kitap” demek hangi rafta arayacağımızı söylemez. Süperintegrallenebilir sistemlerde de önce hangi uzayda çalıştığımızı ve ne tür korunum yasaları aradığımızı seçmemiz gerekir. Düzlemde bir parçacık ile küre üzerinde hareket eden bir parçacığın mümkün hareketleri farklıdır; dolayısıyla sınıflandırmaları da farklı sorulardır.
@@ -79,6 +81,8 @@ Düzlemde ikinci dereceli integral koşullarının $W$ için uyumluluğu, potans
 **Tanım — Stäckel dönüşümü.** Uygun bir potansiyel bileşenini kullanarak Hamiltonyen ailesi ile enerji ve bağlaşım parametrelerini birbirine bağlayan dönüşümdür. Bu yöntem bazı süperintegrallenebilir aileleri ilişkilendirir; terslenebilirlik ve potansiyelin sıfır olmadığı bölge ayrıca belirtilmelidir [1]. TTW gibi sistemler, rasyonel parametre değerlerinde yüksek mertebeli ek integrallerin ortaya çıkabildiğini gösterir [2].
 
 Kuantum durumda integralin yerini diferansiyel operatör, Poisson parantezinin yerini komütatör alır. Klasik formülün doğrudan operatöre dönüştürülmesinde sıralama ve eğrilik düzeltmeleri gerekebilir. Korunum operatörü bulmak ile spektrumun dejenerasyonunu sınır koşullarıyla hesaplamak ayrı adımlardır.
+
+Bu koşulların neden önemli olduğunu Šnobl’un [2024 ön baskısı](https://arxiv.org/abs/2408.04457) gösteriyor: ele alınan üç boyutlu sistem, kuadratik korunumlar taşımasına rağmen hiçbir ortogonal koordinat sisteminde beklenen türde ayrılmıyor. Sonuç, bütün sınıflandırmaların yanlışlığı değil, varsayımların açıkça yazılması gerektiğidir.
 
 ## Kaynakça
 
