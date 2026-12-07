@@ -1,5 +1,16 @@
 # Değişiklik günlüğü
 
+## 2026-12-07
+
+- B.01 Hamilton–Jacobi teorisi ve B.02 İntegrallenebilirlik nedir? iskeletten kaynaklı konu metinlerine dönüştürüldü; serbest parçacık, harmonik osilatör ve düzenli kompakt torus örnekleri eklendi.
+- Hamilton, Liouville, MIT Press açık ders kitabı ve Cambridge ders notlarıyla altı kaynak kaydı; dört tanımlı kavram B.01/B.02 sayfalarına bağlandı.
+- Bilimsel kaynak ve türetim kontrolleri docs/b-01-b-02-kaynak-arastirmasi.md dosyasında kaydedildi.
+- A.08 geometrik indirgeme sayfası iskeletten kaynaklı konu metnine dönüştürüldü; momentum haritası, Marsden–Weinstein indirgemesi, merkezî kuvvet örneği ve Poisson/singular indirgeme eklendi.
+- Yedi bibliyografik kayıt ve üç kaynaklı kavram A.08 ile karşılıklı bağlandı; araştırma kaynak notu eklendi.
+- Akademik metin boyutu masaüstünde 1.2rem, küçük ekranda 1.15rem olarak büyütüldü; satır aralığı 1.8 yapıldı.
+- 0.03 ve A.01–A.08/B.01–B.02 arasındaki temel matematiksel ve fiziksel kavramlar ilk kullanıldıkları yerde açık “Tanım” satırlarıyla belirtildi; faz uzayı, simplektik manifold, Hamiltonyen etki, momentum haritası ve indirgenmiş faz uzayı gibi kavramların varsayımları netleştirildi.
+- Tanım ve işaret konvansiyonu denetimi, ücretsiz birincil/açık ders kaynaklarının sayfa ve denklem konumlarıyla `docs/temel-kavramlar-kaynak-arastirmasi.md` dosyasına kaydedildi.
+
 ## 2026-12-06
 
 - Aşama 7 prototipi: splash düzeninde, SVG/CSS ile çizilmiş özgün kara delik giriş sahnesi; atlanabilir gezinme, reduced-motion desteği ve sanatsal temsil notu eklendi.

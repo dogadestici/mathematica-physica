@@ -56,7 +56,7 @@ function renderPeople(personIds: string[] = []) {
 			{references.map((reference) => (
 				<li id={reference.id} class="research-record">
 					<h3>{reference.title}</h3>
-					<p>{reference.authors.join(', ')} · {reference.year} · {reference.kind === 'primary' ? 'Birincil yayın kaydı' : 'Tarihsel biyografi'}</p>
+					<p>{reference.authors.join(', ') || 'Yazarı belirtilmemiş'}{reference.year && <> · {reference.year}</>} · {reference.kind === 'primary' ? 'Birincil araştırma yayını' : reference.kind === 'biography' ? 'Tarihsel biyografi' : 'Ders ve başvuru kaynağı'}</p>
 					<p>{reference.publication}</p>
 					<p>{reference.note}</p>
 					<ul>
@@ -161,7 +161,7 @@ function renderPeople(personIds: string[] = []) {
 				<li id={concept.id} class="research-record">
 					<h3>{concept.label} <span class="concept-english">{concept.english}</span></h3>
 					<p><strong>Arama terimleri:</strong> {concept.aliases.join(' · ')}</p>
-					<p>Tanım ve kaynaklandırma bekliyor.</p>
+					{concept.definition ? <p>{concept.definition}</p> : <p>Tanım ve kaynaklandırma bekliyor.</p>}
 					{concept.topicIds.length ? (
 						<ul>{renderTopics(concept.topicIds).map((topic) => <li><a href={topic.href}>{topic.title}</a></li>)}</ul>
 					) : <p>İlgili konu eşleştirmesi bekliyor.</p>}

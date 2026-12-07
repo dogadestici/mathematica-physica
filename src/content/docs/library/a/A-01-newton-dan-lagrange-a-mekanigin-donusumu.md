@@ -52,7 +52,7 @@ hareket boyunca sabittir. Çünkü $dE/dt=\dot{\mathbf r}\cdot(m\ddot{\mathbf r}
 
 ## Kısıtlar ve genelleştirilmiş koordinatlar
 
-Bir **kısıt**, sistemin alabileceği konumları veya hızları sınırlar. Örneğin düzlemde sabit uzunluklu $\ell$ bir ipin ucundaki kütle için
+**Tanım — Kısıt.** Mekanikte kısıt, sistemin izin verilen konumlarını, hızlarını ya da ikisini birlikte sınırlayan koşuldur. Örneğin düzlemde sabit uzunluklu $\ell$ bir ipin ucundaki kütle için
 
 $$
 x^2+y^2=\ell^2.
@@ -60,7 +60,7 @@ $$
 
 Bu, konumlar arasında eşitlik veren bir **holonomik kısıttır**. İpin her zaman gergin ve kütlesiz olduğunu varsayıyoruz. Bir açı $\theta$ seçerek $x=\ell\sin\theta$, $y=-\ell\cos\theta$ yazabiliriz. Böylece kısıt otomatik sağlanır ve iki Kartezyen koordinat yerine tek bir bağımsız koordinat kullanılır. Açının periyodik olduğunu unutmamak gerekir: $\theta$ ile $\theta+2\pi$ aynı konumu gösterir.
 
-Bir sistemin mümkün konumlarının oluşturduğu uzaya **konfigürasyon uzayı** denir. Sarkacın konfigürasyon uzayı çemberdir; $\theta$ onun için kullanışlı bir açısal koordinattır. Genel durumda bağımsız koordinatlara $q^1,\ldots,q^n$ deriz; bunların her biri uzunluk olmak zorunda değildir, açı da olabilir. Koordinat seçimi fiziksel sistemi değiştirmez, hesabın ifade biçimini değiştirir.
+**Tanım — Konfigürasyon uzayı ve genelleştirilmiş koordinatlar.** Sistemin kısıtlarını sağlayan mümkün konumların uzayını $Q$ ile gösteririz. Düzgün bir koordinat bölgesinde $Q$'nun boyutu, yani bağımsız koordinat sayısı, sistemin serbestlik derecesidir. Basit sarkacın konfigürasyon uzayı $Q=S^1$ çemberidir; $\theta$ onun için kullanışlı bir açısal koordinattır. Kısıtlar uygulandıktan sonra konfigürasyonu belirleyen $q^1,\ldots,q^n$ bağımsız yerel koordinatlara **genelleştirilmiş koordinatlar** denir. Bunların her biri uzunluk olmak zorunda değildir, açı da olabilir. Koordinat seçimi fiziksel sistemi değiştirmez, hesabın ifade biçimini değiştirir [3].
 
 Bazı kısıtlar konumlar ve zaman arasında bir eşitliğe indirgenemeyen hız koşullarıyla ifade edilir; bunlara **holonomik olmayan** kısıtlar denir. Kaymadan yuvarlanma koşulları sistemin ayrıntılarına bağlı olarak böyle bir örnek verebilir. Bu tür kısıtlar aşağıdaki basit Euler–Lagrange denklemlerine gelişigüzel yerleştirilemez; uygulanacak yöntem kısıtın niteliğine göre ayrıca belirlenmelidir [3].
 

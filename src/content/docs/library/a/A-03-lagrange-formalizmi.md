@@ -21,6 +21,8 @@ outline: ["Okuma rehberi", "Lagrange denklemleri", "Kuvvet ve momentum", "Merkez
 
 Lagrange formalizmi, bir mekanik sistemin hareketini seçilen **genelleştirilmiş koordinatlar** cinsinden kurar. Bu koordinatlar Kartezyen konumlar, açılar ya da sistemin izin verilen hareketini tanımlayan başka değişkenler olabilir. Uygun bir koordinat seçimi kısıtları kendiliğinden sağlayabilir ve simetrileri görünür kılabilir.
 
+**Tanım — Genelleştirilmiş koordinatlar.** Kısıtlar uygulandıktan sonra sistemin her izin verilen konumunu yerel olarak belirleyen bağımsız değişkenler $q^1,\ldots,q^n$'dir. Düzenli durumda koordinat sayısı $n$, konfigürasyon uzayının boyutuna ve sistemin serbestlik derecesine eşittir. Bu bölümde $L(q,\dot q,t)$, bu koordinatlar ve hızları üzerinde tanımlı Lagrange fonksiyonudur [1, 2].
+
 [Varyasyonlar hesabı](/library/a/a-02-varyasyonlar-hesabi-ve-duragan-eylem-ilkesi-calculus-of-variations/) sayfasındaki Euler–Lagrange türetimi ve [mekaniğe giriş](/library/a/a-01-newton-dan-lagrange-a-mekanigin-donusumu/) sayfasındaki kısıt kavramı bu bölümün ön bilgisidir. Sonlu sayıda serbestlik derecesi ve yeterince düzgün fonksiyonlar kullanacağız.
 
 <a id="1-hikaye"></a>

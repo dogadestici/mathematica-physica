@@ -20,14 +20,14 @@ outline: ["Okuma rehberi", "Poisson parantezi", "Zaman evrimi", "Kanonik dönü�
 <a id="0-okuma-rehberi"></a>
 ## Okuma rehberi
 
-Hamilton mekaniğinde bir gözlenebilir, faz uzayında konum ve momentumun bir fonksiyonudur. **Poisson parantezi** iki böyle fonksiyonu birleştirir; hareket denklemlerini ve korunumu tek bir gösterimle ifade eder. **Kanonik dönüşümler** ise bu yapıyı koruyan koordinat değişimleridir.
+**Tanım — Gözlenebilir.** Hamilton mekaniğinde bir gözlenebilir, faz uzayındaki durumdan bir sayı üreten düzgün bir fonksiyondur. **Poisson parantezi**, iki gözlenebiliri birleştirip hareket denklemlerini ve korunumu ifade eden işlemdir. **Kanonik dönüşüm**, bu parantez yapısını koruyan koordinat değişimidir.
 
 [Hamilton formalizmi](/library/a/a-04-hamilton-formalizmi/) ve kısmi türevler ön bilgidir. Tüm hesaplar yeterince düzgün fonksiyonlar ve yerel kanonik $(q^i,p_i)$ koordinatları için yapılır; tekrar eden indislerde toplam alınır.
 
 <a id="1-hikaye"></a>
 ## Poisson parantezi
 
-Faz uzayı fonksiyonları $f(q,p,t)$ ve $g(q,p,t)$ için
+**Tanım — Poisson parantezi.** Faz uzayı fonksiyonları $f(q,p,t)$ ve $g(q,p,t)$ için bu işlem
 
 $$
 \{f,g\}=\sum_i\left(\frac{\partial f}{\partial q^i}\frac{\partial g}{\partial p_i}-\frac{\partial f}{\partial p_i}\frac{\partial g}{\partial q^i}\right).
@@ -60,15 +60,15 @@ $$
 \frac{df}{dt}=\frac{\partial f}{\partial t}+\{f,H\}.
 $$
 
-Dolayısıyla $f$ açıkça zamana bağlı değilse, $\{f,H\}=0$ onun hareket boyunca korunması için yeterlidir; bu eşitlik ilgili faz uzayı bölgesinde sağlanıyorsa o bölgede bir **ilk integral** elde edilir. Yalnız tek bir yörüngede sıfır olmak, bütün bölgede sıfır olmakla aynı iddia değildir.
+Dolayısıyla $f$ açıkça zamana bağlı değilse, $\{f,H\}=0$ onun hareket boyunca korunması için yeterlidir. **Tanım — İlk integral.** Bu eşitlik bir faz uzayı bölgesinde sağlanıyorsa $f$, o bölgede bir ilk integraldir; tek bir yörüngede korunması, bütün bölgede ilk integral olduğunu tek başına göstermez.
 
 Bir boyutlu salınıcıda $H=p^2/(2m)+kq^2/2$ için $\{q,H\}=p/m$ ve $\{p,H\}=-kq$ bulunur; bunlar Hamilton denklemleridir. Ayrıca $\{H,H\}=0$'dır. Bununla birlikte $H$ açıkça zamana bağlıysa $dH/dt=\partial H/\partial t$ sıfır olmak zorunda değildir.
 
-İki fonksiyonun parantezi sıfırsa **involüsyondadır** denir. İntegrallenebilirlikte, uygun bağımsızlık koşullarıyla birlikte involüsyondaki korunmuş niceliklerin sayısı önem taşır; tek başına iki niceliğin parantezinin sıfır olması sistemi otomatik olarak integrallenebilir yapmaz.
+**Tanım — Poisson involüsyonu.** İki fonksiyonun Poisson parantezi sıfırsa bu ikili involüsyondadır; bir fonksiyon ailesi için koşul bütün çiftlerde $\{F_i,F_j\}=0$ olmasıdır. İntegrallenebilirlikte bu koşul bağımsızlıkla birlikte önem taşır; tek başına bir çiftin komütatif olması sistemi integrallenebilir yapmaz.
 
 ## Kanonik dönüşümler
 
-Terslenebilir ve yeterince düzgün $(q,p)\mapsto(Q,P)$ dönüşümü, her sabit zamanda kanonik Poisson yapısını koruyorsa kanoniktir. Yerel olarak bunu
+**Tanım — Kanonik dönüşüm.** Terslenebilir ve yeterince düzgün $(q,p)\mapsto(Q,P)$ dönüşümü, her sabit zamanda kanonik Poisson yapısını koruyorsa kanoniktir. Yerel olarak bunu
 
 $$
 \{Q^i,Q^j\}=0,\qquad \{P_i,P_j\}=0,\qquad \{Q^i,P_j\}=\delta^i_j

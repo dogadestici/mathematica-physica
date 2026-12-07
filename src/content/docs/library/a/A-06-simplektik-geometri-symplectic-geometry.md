@@ -26,7 +26,11 @@ Hamilton denklemleri belirli koordinatlarla yazılabilir; simplektik geometri is
 <a id="1-hikaye"></a>
 ## Simplektik iki-form
 
-Bir $M$ düzgün manifoldu üzerindeki $\omega$ iki-formu, her noktada iki teğet vektöre antisimetrik ve doğrusal biçimde bir sayı atar. $(M,\omega)$ çiftine **simplektik manifold** denmesi için iki koşul gerekir [1]:
+**Tanım — Manifold.** Düzgün bir manifold, her noktasının çevresinde açık bir $\mathbb R^m$ bölgesiyle koordinatlandırılabilen ve koordinat geçişleri düzgün olan uzaydır; bütün uzayın tek bir koordinat sistemiyle örtülmesi gerekmez.
+
+**Tanım — İki-form.** Bir $\omega$ iki-formu, her $x\in M$ noktasında iki teğet vektörü alıp antisimetrik ve her girdisinde doğrusal bir sayı veren düzgün bir yapıdır.
+
+**Tanım — Simplektik manifold.** $(M,\omega)$ çiftine, eğer iki-form kapalı ve dejenere değilse, simplektik manifold denir [1]:
 
 1. **Kapalılık:** $d\omega=0$.
 2. **Dejenere olmama:** Her noktada, bütün $w$ vektörleri için $\omega(v,w)=0$ ise $v=0$.
@@ -38,7 +42,7 @@ Bu iki koşul farklıdır. Örneğin $\mathbb R^2$ üzerinde $\omega=x\,dx\wedge
 <a id="2-kalem-ve-kagit"></a>
 ## Kotanjant demeti ve kanonik yapı
 
-Konfigürasyon manifoldu $Q$ üzerindeki kotanjant demeti $T^*Q$, her $q$ noktasına bir kovektör $p$ bağlar. Yerel koordinatlarda $(q^i,p_i)$ ile gösterilir. Kanonik bir-form ve bu notta kullanacağımız simplektik form
+**Tanım — Kotanjant demeti.** $T^*Q$, her $q\in Q$ noktasına $T_qQ$ üzerindeki doğrusal fonksiyonlar olan kovektörleri bağlayan uzayların birleşimidir; yani $T^*Q=\bigcup_{q\in Q}T_q^*Q$. Yerel koordinatlarda bir kovektörün bileşenleri $p_i$, koordinatlar ise $q^i$ olarak yazılır. Kanonik bir-form ve bu notta kullanacağımız simplektik form
 
 $$
 \theta=\sum_i p_i\,dq^i,\qquad
@@ -55,13 +59,13 @@ Bu ifade bütün $w$'ler için sıfırsa önce $w=\partial_p$, sonra $w=\partial
 
 ## Hamilton vektör alanı
 
-Bir $H:M\to\mathbb R$ fonksiyonu için $X_H$ vektör alanını
+**Tanım — Hamilton vektör alanı.** Bu sayfadaki işaret seçimine göre, her $H:M\to\mathbb R$ Hamiltonyenine
 
 $$
 \iota_{X_H}\omega=dH
 $$
 
-ile tanımlayalım. $\iota_X\omega$, ilk yerine $X$ konmuş bir-formdur. Dejenere olmama her noktada $X_H$'yi tek olarak belirler [1]. Kanonik koordinatlarda $X_H=A^i\partial_{q^i}+B_i\partial_{p_i}$ yazarsak
+bağıntısını sağlayan tek $X_H$ vektör alanı karşılık gelir. Burada $\iota_X\omega$, iki-formun ilk girdisine $X$ konmasıyla elde edilen bir-formdur. Dejenere olmama, bu bağıntının her noktada tek bir $X_H$ belirlemesini sağlar [1]. Kanonik koordinatlarda $X_H=A^i\partial_{q^i}+B_i\partial_{p_i}$ yazarsak
 
 $$
 \iota_{X_H}\omega=A^i\,dp_i-B_i\,dq^i=dH
@@ -91,7 +95,7 @@ bulunur. Bu nedenle Hamilton akışı $\omega$'yı ve onun hacim formunu korur [
 <a id="3-konunun-alandaki-yeri"></a>
 ## Altmanifoldlar ve genellemeler
 
-$2n$ boyutlu bir simplektik manifoldun $n$ boyutlu bir $N$ altmanifolduna $\omega$'nın geri çekimi sıfırsa $N$ bir **Lagrange altmanifoldu**dur. Örneğin $T^*Q$ içinde $p_i=0$ ile verilen sıfır kesiti için teğet yönlerde $dp_i=0$ olduğundan $\omega$ sıfıra çekilir; boyutu $n$'dir. Bu terim, bir sayısal fonksiyon olan Lagrange fonksiyonuyla karıştırılmamalıdır.
+**Tanım — Lagrange altmanifoldu.** $2n$ boyutlu bir simplektik manifoldun $n$ boyutlu bir $N$ altmanifolduna $\omega$'nın geri çekimi sıfırsa $N$ Lagrange altmanifoldudur. Örneğin $T^*Q$ içindeki $p_i=0$ sıfır kesitinde teğet yönlerde $dp_i=0$ olduğundan $\omega$ sıfıra çekilir; boyutu $n$'dir. Bu terim, sayısal bir fonksiyon olan Lagrange fonksiyonuyla karıştırılmamalıdır.
 
 Bir **presimplektik** form kapalıdır ama dejenere olabilir. O durumda $\iota_X\omega=dH$ denkleminin çözümü her $H$ için mevcut veya tek olmak zorunda değildir; kısıtlı sistemlerde bu durum özellikle önemlidir. **Poisson manifoldları** ise fonksiyonlar üzerinde uygun cebirsel özellikleri sağlayan bir Poisson paranteziyle tanımlanır; simplektik yapı buna bir örnektir, ancak genel Poisson yapısı dejenere olabilir [4].
 

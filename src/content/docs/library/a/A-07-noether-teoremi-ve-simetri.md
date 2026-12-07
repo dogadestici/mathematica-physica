@@ -31,7 +31,7 @@ Noether teoremi, uygun bir eylemin **sürekli simetrilerini** hareket boyunca ko
 
 Emmy Noether'in 1918 tarihli *Invariante Variationsprobleme* çalışması, varyasyon problemlerinin sürekli dönüşüm grupları ile diferansiyel denklemleri arasındaki ilişkileri sistematik olarak ortaya koydu [1]. Kaynakçada verilen arXiv metni, özgün makalenin M. A. Tavel tarafından yapılmış İngilizce çevirisidir; arşive yüklenme tarihi 1918'deki özgün yayın tarihi değildir.
 
-Sürekli bir simetri, dönüşüm parametresinin sıfıra yaklaştırılabildiği bir aile oluşturur; örneğin keyfî küçük açılarla dönme. Bir kez yapılan ayna yansıması gibi kesikli simetriler de önemli olabilir, ancak bu sayfada türetilecek sürekli-parametre teoremi onlara doğrudan uygulanmaz.
+**Tanım — Sürekli varyasyonel simetri.** Bu sayfada, sıfır çevresindeki bir parametreyle düzgün değişen ve Lagrange fonksiyonunu en fazla bir tam zaman türevi kadar değiştiren dönüşüm ailesine sürekli varyasyonel simetri diyeceğiz. Böyle bir sınır terimi eylemi uç katkısı dışında korur ve Noether yükünün türetimini sağlar [1, 2]. Örneğin dönme açısı sürekli değişebilir. Ayna yansıması gibi kesikli simetriler de önemlidir; ancak bu sayfadaki teorem onlara doğrudan uygulanmaz.
 
 <a id="2-kalem-ve-kagit"></a>
 ## Sabit zamanda Noether yükü
@@ -64,7 +64,7 @@ $$
 \boxed{Q=\sum_i p_i\xi^i-B.}
 $$
 
-Bu $Q$ korunan **Noether yükü**dür [1, 2]. Sonuç hareket denklemlerini sağlayan yörüngelerde geçerlidir; türetimde $B=0$ varsayılmamıştır. Buradaki biçim zamanı değiştirmeyen dönüşümler içindir; daha genel zaman dönüşümlerinde ek terimler bulunur.
+Bu $Q$, **Noether yükü** denilen ve hareket denklemlerini sağlayan yörüngelerde sabit kalan niceliktir [1, 2]. Sonuç yalnızca bu yörüngelerde geçerlidir; türetimde $B=0$ varsayılmamıştır. Buradaki biçim zamanı değiştirmeyen dönüşümler içindir; daha genel zaman dönüşümlerinde ek terimler bulunur.
 
 ## Öteleme ve momentum
 

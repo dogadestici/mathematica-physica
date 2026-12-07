@@ -26,13 +26,13 @@ Lagrange formalizminde hareketi $q$ konumları ve $\dot q$ hızlarıyla betimled
 <a id="1-hikaye"></a>
 ## Konfigürasyon uzayından faz uzayına
 
-$n$ bağımsız koordinatlı bir sistemin konfigürasyonu $q^1,\ldots,q^n$ ile belirtilir. Eşlenik momentumlar
+**Tanım — Faz uzayı.** Bir sistemin anlık durumlarını bir araya getiren uzay faz uzayıdır; Hamilton mekaniğinde bir durum, konum ve eşlenik momentum çiftini $(q,p)$ içerir. $n$ serbestlik derecesinde kanonik koordinatlar $2n$ boyut verir. Eşlenik momentumlar
 
 $$
 p_i=\frac{\partial L}{\partial\dot q^i}
 $$
 
-olarak tanımlanır. Düzenli bir sistemde $(q^i,p_i)$, yerel olarak $2n$ boyutlu **faz uzayının** kanonik koordinatlarıdır. Her nokta sistemin bir anlık durumunu temsil eder; hareket bir eğri oluşturur. Genel geometrik tanımda konfigürasyon uzayı $Q$ ise kanonik faz uzayı onun kotanjant demeti $T^*Q$'dur. Momentum, her koordinat seçiminde kütle ile hızın basit çarpımı değildir [1].
+olarak tanımlanır. Konfigürasyon uzayı $Q$ ise standart kanonik faz uzayı, her $q\in Q$ noktasına o noktadaki kovektörleri bağlayan **kotanjant demeti** $T^*Q$'dur. Bir kovektör $p\in T_q^*Q$, $q$'daki teğet vektörlere doğrusal biçimde sayı atar; yerel koordinatlarda faz uzayı $(q^i,p_i)$ ile yazılır ve $\dim T^*Q=2n$ olur. Her nokta anlık bir durumu, Hamilton hareketi ise bu uzayda bir eğriyi temsil eder. Daha genel Hamiltonyen kuramda faz uzayı herhangi bir $2n$ boyutlu simplektik manifold olabilir; $T^*Q$ kanonik mekaniğin standart örneğidir. Momentum, her koordinat seçiminde kütle ile hızın basit çarpımı değildir [1].
 
 Hamilton yaklaşımı fiziksel sistemi değiştirmez: Legendre dönüşümünün terslenebildiği bölgede Lagrange denklemlerinin farklı bir gösterimini verir.
 
@@ -52,6 +52,8 @@ H(q,p,t)=\sum_i p_i\dot q^i-L(q,\dot q,t)
 $$
 
 olarak tanımlanır; sağdaki hızlar momentum cinsinden ifade edilmelidir. Bu değişken dönüşümü Legendre dönüşümüdür.
+
+**Tanım — Hamiltonyen.** Legendre dönüşümünden elde edilen $H$, faz uzayında tanımlı ve Hamilton denklemleri aracılığıyla hareketi üreten fonksiyondur. $H$ çoğu basit otonom sistemde fiziksel toplam enerjiye eşittir; zamana bağlı koordinatlarda veya daha genel modellerde bu özdeşlik ayrıca sınanmalıdır [1].
 
 ## Hamilton denklemlerinin türetimi
 

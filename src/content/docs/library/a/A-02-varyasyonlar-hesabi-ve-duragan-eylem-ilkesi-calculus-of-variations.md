@@ -26,13 +26,13 @@ Tek değişkenli türev, integral ve kısmi türev bilgisi beklenir. [Newton'dan
 <a id="1-hikaye"></a>
 ## Fonksiyondan fonksiyonele
 
-Bir $f(x)$ fonksiyonu sayıya sayı atar. Bir **fonksiyonel** ise uygun bir fonksiyona sayı atar. Örneğin verilen $q(t)$ yolu için
+Bir $f(x)$ fonksiyonu sayıya sayı atar. **Tanım — Fonksiyonel.** Bir fonksiyonel, uygun bir fonksiyonu veya yolu alıp ona bir sayı atayan kuraldır. Mekanikte $L(q,\dot q,t)$, konum, hız ve zamanı bir sayıya gönderen **Lagrange fonksiyonu**; bu fonksiyonun zamana göre integrali ise yolun **eylemidir**:
 
 $$
 S[q]=\int_{t_1}^{t_2}L(q(t),\dot q(t),t)\,dt
 $$
 
-bir fonksiyoneldir. Mekanikte $S$'ye **eylem**, $L$'ye **Lagrange fonksiyonu** denir. İki farklı yol genellikle farklı eylem değerleri verir. $L$'nin enerji boyutu taşıması durumunda eylemin boyutu enerji × zamandır.
+$S[q]$ her uygun $q(t)$ yoluna bir sayı atar. İki farklı yol genellikle farklı eylem değerleri verir. Basit, korunumlu mekanik sistemlerde çoğu kez $L=T-V$ seçilir; bu biçim bütün etkileşimler için zorunlu değildir. $L$ enerji boyutu taşıyorsa eylemin boyutu enerji × zamandır [1].
 
 Seçilmiş $q(t)$ yoluna yakın yolları $q_\varepsilon(t)=q(t)+\varepsilon\eta(t)$ ile tanımlayalım. $\varepsilon$ küçük gerçek bir parametre, $\eta(t)$ ise değişimin biçimidir. Başlangıç ve bitiş konumları sabit tutuluyorsa
 
@@ -40,13 +40,13 @@ $$
 \eta(t_1)=\eta(t_2)=0.
 $$
 
-**Birinci varyasyon**, eylemin bu yol ailesi boyunca $\varepsilon=0$ noktasındaki türevidir:
+**Tanım — Birinci varyasyon.** Eylemin seçilen yol ailesi boyunca $\varepsilon=0$ noktasındaki türevi, eylemin bu yöndeki birinci varyasyonudur:
 
 $$
 \delta S[q;\eta]=\left.\frac{d}{d\varepsilon}S[q+\varepsilon\eta]\right|_{\varepsilon=0}.
 $$
 
-Durağanlık, izin verilen **her** $\eta$ için $\delta S=0$ demektir. Bu, eylemin bütün yollar arasında en küçük değerini aldığı sonucunu tek başına vermez [1].
+Bir yol **durağan** ise izin verilen her $\eta$ için $\delta S=0$ olur. Bu koşul, eylemin bütün yollar arasında en küçük değerini aldığı sonucunu tek başına vermez [1].
 
 <a id="2-kalem-ve-kagit"></a>
 ## Euler–Lagrange denkleminin türetimi

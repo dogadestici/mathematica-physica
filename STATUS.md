@@ -4,19 +4,14 @@
 
 **Durum: Ana sayfaya prototip eklendi; kullanıcı görsel değerlendirmesi bekleniyor.** M87*/Sgr A* referansları kaldırıldı. Giriş, dış varlık veya bağımlılık kullanmadan SVG/CSS ile çizilen özgün bir kara delik sahnesi gösteriyor. Birikim diski, ışık halkası ve az sayıda yıldız hafifçe hareket ediyor; `prefers-reduced-motion` açıkken duruyor. Kütüphaneye giriş/atlama bağlantıları hemen kullanılabiliyor. Görsel sanatsal temsil olarak etiketlendi, fiziksel simülasyon iddiası taşımıyor.
 
-## Aşama 6 — Özel erişim ve çevrimdışı okuma
+## Aşama 6 — GitHub Pages ve yerel okuma verileri
 
-**Durum: Kaynak depo private olarak GitHub'a gönderildi; site henüz yayınlanmadı.** `dogadestici/mathematica-physica` private. GitHub Pages ayarları, mevcut hesapta private depodan Pages açmak için planı yükseltmek veya depoyu public yapmak gerektiğini gösteriyor. Depo private kalacak. Kullanıcı public siteyi istiyor; uygun yayın yolunu seçmesi bekleniyor.
+**Durum: Yayında.** Site, kullanıcının açık onayıyla public yapılan `dogadestici/mathematica-physica` deposundan GitHub Actions ile yayımlanıyor: [dogadestici.github.io/mathematica-physica](https://dogadestici.github.io/mathematica-physica/).
 
-- Üretim Worker'ı fail-closed: Access kimliği ve `ACCESS_ALLOWED_EMAIL` secret'ındaki tek e-posta eşleşmeden varlık sunmuyor. Secret eksikse 503, Access kimliği/izinli kişi yoksa 403. Yerel istisna yalnız `local` Wrangler env'inde ve loopback URL'de çalışıyor.
-- Tüm site rotaları Worker denetiminden geçiyor; production cache header'ları `private, no-store`. Preview URL'leri kapalı.
-- Konu/lab sayfalarında kullanıcının seçimine bağlı çevrimdışı kaydet/kaldır; çalışma alanında listeleme/tekil silme/tüm offline kopyaları temizleme eklendi. Cache allowlist'i yalnız topic/lab detay rotaları ve aynı-kökenli görünüm varlıkları; notlar, çalışma alanı, indirme ve Access yanıtı hariç.
-- Çevrimdışı içerik aynı cihazda, Access oturumu sona erdikten sonra da açılabilir; bu sınır arayüzde açıklanıyor. Temizleme denetimi var.
-- Tasarım ve uygulama planı: `docs/superpowers/specs/2026-12-06-private-access-offline-design.md`, `docs/superpowers/plans/2026-12-06-private-access-offline.md`; dashboard yönergesi `docs/cloudflare-access.md`.
-- GitHub Pages build'i `/mathematica-physica/` alt yolu için hazırlandı; authored iç bağlantıları bu tabana göre düzeltiliyor, ham `.md` indirmeleri çıkarılıyor. Kişisel notlar tarayıcıda kalır.
-- GitHub Pages build'i yerelde hazır: 256 HTML sayfası, 23 MB toplam çıktı, ham `.md` dosyası yok. Çıktı yalnız derlenmiş, public site içeriğidir; kaynak depo ve çalışma belgeleri private depoda kalır.
-- Public output-only repo taslağı daha önce iptal edildi; `mathematica-physica` kaynak deposu private olarak oluşturuldu ve push tamamlandı. İkinci bir public repo henüz oluşturulmadı.
-- Sonraki adım: kullanıcı onaylarsa ayrı, yalnız derlenmiş site çıktısını içeren public repo oluşturmak; alternatif olarak GitHub plan yükseltmesi veya başka hosting seçmek. Kaynak deposu public'e çevrilmeyecek.
+- GitHub Pages dağıtımı `/mathematica-physica/` alt yolunu kullanır. Kaynak depo da public olduğundan içerik ve repository belgeleri anonim ziyaretçilere açıktır.
+- Daha önce geliştirilen Cloudflare Access Worker'ı ve özel erişim planı GitHub Pages yayınının parçası değildir. Pages şu an public statik yayındır.
+- İlerleme, yer imleri, okuma konumu ve notlar ziyaretçinin tarayıcısında kalır; site bunları sunucuya göndermez ve cihazlar arasında eşitlemez.
+- Konu/lab indirmeleri ham Markdown yerine yayıma uygun statik çıktıyla korunur.
 
 ## Aşama 5 — Kişisel çalışma araçları
 
@@ -153,3 +148,29 @@ Aşama 6'nın kalan işi özel site yayını için sağlayıcı ve hedef reposit
 Konu ve laboratuvar başlıklarında görünen kodlar kaldırıldı, rotalar ve kayıt kimlikleri korundu. Sol menü anlamlı grup adlarıyla yeniden düzenlendi; masaüstünde menüyü açıp kapatan düğme, mobilde mevcut menü denetimi kullanılır. Dil seçici geçici olarak gizlendi, İngilizce rotalar silinmedi. Metin seçiminin yanında işaretleme düğmesi açılır; mevcut işaretleme deposu kullanılır. Başlık rengi griye ve metin fontu Palatino ailesine ayarlandı.
 
 Doğrulama: müfredat, aşama 4 ve aşama 5 doğrulayıcıları, 15 aşama 6 testi ve GitHub Pages derlemesi başarılı. Yerel tarayıcıda masaüstü menüsü açılıp kapatıldı, seçimden işaretleme ekleme ve silme denendi; 390 piksel mobil yerleşim görsel kontrol edildi. Fiziksel cihazda dokunmatik seçim ayrıca denenmedi. Değişiklikler canlıya gönderilmedi.
+
+## A.08 içeriği ve yazı ölçüsü — 7 Aralık 2026
+
+A.08 “Geometrik indirgeme ve momentum map” `ready` durumunda tamamlandı. Metin; momentum haritası ve eşdeğişimlilik, Marsden–Weinstein koşulları, açısal momentumla merkezî kuvvet indirgemesi, Poisson indirgemesi, tekil bölüm uzayları ve geodezik simetriler konularını içeriyor. Yedi bibliyografik kayıt ve üç kavram kaynak dizinine bağlandı; iddia/konum notu `docs/a-08-kaynak-arastirmasi.md` içinde.
+
+Akademik gövde yazısı masaüstünde 1.2rem, 36rem altındaki ekranda 1.15rem; satır yüksekliği 1.8. GitHub Pages'e gönderilmedi.
+
+## B.01 ve B.02 içerikleri — 7 Aralık 2026
+
+B.01 “Hamilton–Jacobi teorisi” ile B.02 “İntegrallenebilirlik nedir?” iskeletten çıkarılıp yayıma hazır konu metinleri olarak düzenlendi. B.01; kanonik dönüşümden Hamilton–Jacobi denkleminin türetimini, tam integralin rank koşulunu, serbest parçacık ve harmonik osilatör çözümlerini, Kepler problemindeki değişkenlerine ayırmayı ve yerel/geometrik sınırları içeriyor. B.02; bağımsız ilk integral ile involüsyon koşullarını, Liouville tanımını, Liouville–Arnold teoreminin düzenli/bağlı/kompakt seviye varsayımlarını, eylem-açı hareketini ve iki osilatör örneğini açıklıyor.
+
+Altı bibliyografik kayıt iki konuya bağlandı; Hamilton–Jacobi denklemi, tam integral, Liouville integrallenebilirliği ve Poisson involüsyonu kavramları tanımlandı. Kaynakların ve matematiksel türetimlerin konum notu [docs/b-01-b-02-kaynak-arastirmasi.md](docs/b-01-b-02-kaynak-arastirmasi.md) dosyasına eklendi.
+
+İki sayfa yerel Astro önizlemesinde açılarak içerik ve kaynakça bağlantıları kontrol edildi. `pnpm validate:curriculum`, `pnpm validate:stage4`, `pnpm check` ve `pnpm build` başarılı; derlemede 256 HTML sayfası üretildi. Astro denetimi sıfır hata ve sıfır uyarı verdi; `scripts/prepare-github-pages.mjs:27` satırında kullanılmayan parametre için bir ipucu kaldı. Derleme, projedeki `/404` rota çakışması ve Astro `site` ayarı olmadığından sitemap'in atlanması uyarılarını verdi. Henüz GitHub Pages'e gönderilmedi.
+
+## Temel tanımlar — 7 Aralık 2026
+
+0.03 ile A.01–A.08 ve B.01–B.02 sayfalarında, okurun terimle ilk karşılaştığı yerde açık tanım satırları eklendi veya netleştirildi. Kapsam; indis ve metrikten kısıt/konfigürasyon uzayına, fonksiyonel ve durağan eylemden faz uzayı ve Hamiltonyene, Poisson parantezi ve simplektik manifolddan Noether simetrisi, momentum haritası, simplektik/Hamiltonyen grup etkisi ve indirgenmiş faz uzayına; oradan Hamilton–Jacobi denklemi ve Liouville integrallenebilirliğine uzanıyor. Düzenlilik, kompaktlık ve işaret konvansiyonları ilgili tanımların yanında açıkça tutuldu.
+
+Tanım ve kaynak konumlarının denetimi [docs/temel-kavramlar-kaynak-arastirmasi.md](docs/temel-kavramlar-kaynak-arastirmasi.md) içinde kaydedildi. Kaynaklar ücretsiz açık ders notları ve açık erişimli birincil çalışmalardır.
+
+- `git diff --check` — başarılı.
+- `node scripts/validate-curriculum.mjs` — başarılı: 100 konu, 10 laboratuvar ve 5 katalog.
+- `node scripts/validate-stage4.mjs` — başarılı: 100 konu, 10 laboratuvar, 18 kaynak, 3 kişi, 3 zaman çizelgesi olayı ve 24 kavram.
+- `pnpm check` — 0 hata, 0 uyarı; `scripts/prepare-github-pages.mjs:27` için mevcut bir kullanılmayan-parametre ipucu.
+- `pnpm build` — başarılı: 256 sayfa. Var olan `/404` rota çakışması ve Astro `site` ayarı olmadığı için sitemap'in atlanması uyarıları sürüyor.

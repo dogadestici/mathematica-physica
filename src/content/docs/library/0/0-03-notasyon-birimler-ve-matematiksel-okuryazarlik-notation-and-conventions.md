@@ -38,7 +38,7 @@ Kısaca $V^\mu$ yazmak, $\mu$ yerine izin verilen değerlerden biri konduğunda 
 
 ### 2.2. Einstein toplam kuralı
 
-**Einstein toplam kuralında** (Einstein summation convention), bir terimde aynı indis bir kez üstte ve bir kez altta tekrar ederse, aksi belirtilmedikçe o indisin bütün değerleri üzerinden toplam alınır. Örneğin $A_\mu$ alt indisli bir nicelik ve $V^\mu$ bir vektörün bileşenleri olsun. Dört boyutta
+**Tanım — Einstein toplam kuralı.** Bir terimde aynı indis bir kez üstte ve bir kez altta tekrar ederse, aksi belirtilmedikçe o indisin bütün değerleri üzerinden toplam alınır. Örneğin $A_\mu$ alt indisli bir nicelik ve $V^\mu$ bir vektörün bileşenleri olsun. Dört boyutta
 
 $$
 A_\mu V^\mu
@@ -47,11 +47,11 @@ A_\mu V^\mu
 \tag{2.1}
 $$
 
-Sağ tarafta $\mu$ yerine aynı aralıktaki başka bir harf yazılması toplamı değiştirmez: $A_\mu V^\mu=A_\nu V^\nu$. Böyle toplanıp sonuçta serbest kalmayan indise **kukla indis** (dummy index) denir. Seçtiğimiz isim değil, aynı terimdeki eşleşme ve aralık önemlidir. Örneğin $A_\mu=(1,2,0,0)$ ve $V^\mu=(3,4,0,0)$ ise toplam $1\cdot3+2\cdot4=11$ olur. Toplam kuralının aynı kullanımı [1, §1, denklem (1.9)] içinde de görülebilir.
+Sağ tarafta $\mu$ yerine aynı aralıktaki başka bir harf yazılması toplamı değiştirmez: $A_\mu V^\mu=A_\nu V^\nu$. **Tanım — Kukla indis.** Bir terimde üzerinden toplanan ve sonuçta serbest kalmayan indise kukla indis (dummy index) denir. Seçtiğimiz isim değil, aynı terimdeki eşleşme ve aralık önemlidir. Örneğin $A_\mu=(1,2,0,0)$ ve $V^\mu=(3,4,0,0)$ ise toplam $1\cdot3+2\cdot4=11$ olur. Toplam kuralının aynı kullanımı [1, §1, denklem (1.9)] içinde de görülebilir.
 
 ### 2.3. Serbest ve kukla indisler
 
-Her indis toplanmak zorunda değildir. Bir eşitliğin her teriminde aynı konumda, yani üstte veya altta, bir kez görünen indis **serbest indis**tir (free index). Örneğin
+Her indis toplanmak zorunda değildir. **Tanım — Serbest indis.** Bir eşitliğin her teriminde aynı konumda, yani üstte veya altta, bir kez görünen ve üzerinde toplam alınmayan indis serbest indistir (free index). Örneğin
 
 $$
 B_\mu = M_{\mu\nu}V^\nu
@@ -69,7 +69,7 @@ $$
 
 ### 2.4. Metrik ve indis indirme
 
-Bir metrik, vektör çiftlerine sayı atayan simetrik ve terslenebilir bir yapıdır. Koordinat bazındaki bileşenlerini $g_{\mu\nu}$ ile gösterelim. Metrik yardımıyla $V^\nu$ vektöründen alt indisli bileşenler
+**Tanım — Metrik.** Bir metrik, vektör çiftlerine sayı atayan simetrik ve terslenebilir bir tensördür. Koordinat bazındaki bileşenlerini $g_{\mu\nu}$ ile gösterelim. Metrik yardımıyla $V^\nu$ vektöründen alt indisli bileşenler
 
 $$
 V_\mu=g_{\mu\nu}V^\nu
