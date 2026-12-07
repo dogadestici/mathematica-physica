@@ -1,8 +1,8 @@
 ---
 title: "Torsiyon, teleparallel ve metrik-afin kütleçekim"
-description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
+description: "Tanımlar, örnek hesaplar ve kaynaklarla matematiksel fizik dersi."
 contentType: topic
-status: skeleton
+status: ready
 topicId: "H.09"
 groupCode: "H"
 prerequisites: ["H.01", "C.04"]
@@ -10,53 +10,62 @@ prerequisiteReview: mapped
 relatedTopics: ["C.04", "H.01"]
 scope: |
   Eğrilik, torsiyon, nonmetricity, Einstein–Cartan ve spin, Weitzenböck bağlantısı, TEGR, torsion scalar, f(T), symmetric teleparallel, nonmetricity scalar, f(Q), geometrik kütleçekim üçlüsü, metrik/torsiyon/nonmetricity karşılaştırması ve eşdeğerlik sınırları. Torsiyon skalerini enerji-momentum iziyle karıştırma.
-outline: ["0. Okuma rehberi", "1. Hikâye", "2. Kalem ve kâğıt", "3. Konunun alandaki yeri", "4. Güncel literatür haritası", "5. Araştırmacının not defteri", "6. Kaynakça ve doğrulama kaydı"]
+outline: ["Okuma rehberi", "Temel kavramlar", "Örnek ve hesap", "Kaynakça"]
 ---
 
 <div data-reading-tools data-record-id="H.09" data-record-type="topic"></div>
 
+## Okuma rehberi
 
-> **İçerik durumu: iskelet.** Bu kayıt konu başlığını ve planlanan kapsamı korur. Aşağıdaki bölümler yazılmış akademik anlatım, kaynak doğrulaması veya tamamlanmış türetim değildir.
+Bir paralel taşıma işleminin sonucu seçtiğimiz yola bağlı olabilir. Ama bir bağlantıyı tanımlayan tek özellik eğrilik değildir: taşımanın yerel simetrisizliği olan torsiyon ve metriğin bağlantıya göre değişimi olan metrik-uyumsuzluk da incelenebilir. Bu üç kavramı birbiriyle özdeşleştirmemek, alternatif geometrik kütleçekim kuramlarını anlamanın ilk adımıdır.
 
-## 0. Okuma rehberi
+Einstein 1915’te metriğin Levi-Civita bağlantısıyla kurulan genel göreliliği geliştirdi. Cartan 1920’lerde torsiyonlu geometriyi ve spinin kaynak olabileceği yapıları ele aldı; Einstein 1928’de uzak paralellik yaklaşımını araştırdı [1, 2]. Bugün kullanılan teleparallel ve simetrik teleparallel eylemler bu tarihsel araştırmalarla ilişkilidir, ancak tarih boyunca yazılan her model aynı modern kuram değildir.
 
-Aşağıdaki bağlantılar önerilen hazırlıktır, zorunlu okuma sırası değildir. Dosyada hatırlatılacak matematiksel ve fiziksel kavramlar, amaç ve teknik terimlerin İngilizce karşılıkları içerik yazımı sırasında eklenecek.
+## Üç geometrik nicelik
 
-## Planlanan akademik kapsam
+Bir afin bağlantının katsayılarını $\Gamma^\rho{}_{\mu\nu}$, metriği $g_{\mu\nu}$ ile gösterelim. Bu bölümde $\nabla_\mu v^\rho=\partial_\mu v^\rho+\Gamma^\rho{}_{\mu\nu}v^\nu$ seçiyoruz: ilk alt indis türev yönüdür. Torsiyon ve metrik-uyumsuzluk
 
-Eğrilik, torsiyon, nonmetricity, Einstein–Cartan ve spin, Weitzenböck bağlantısı, TEGR, torsion scalar, f(T), symmetric teleparallel, nonmetricity scalar, f(Q), geometrik kütleçekim üçlüsü, metrik/torsiyon/nonmetricity karşılaştırması ve eşdeğerlik sınırları. Torsiyon skalerini enerji-momentum iziyle karıştırma.
+$$
+T^\rho{}_{\mu\nu}=\Gamma^\rho{}_{\mu\nu}-\Gamma^\rho{}_{\nu\mu},\qquad
+Q_{\alpha\mu\nu}=\nabla_\alpha g_{\mu\nu}
+$$
 
-## 1. Hikâye
+olsun. $R^\rho{}_{\sigma\mu\nu}(\Gamma)$ ise aynı bağlantının eğrilik tensörüdür. Bazı kaynaklar $Q$ için ters işaret kullanır. Levi-Civita bağlantısı $\mathring\Gamma$, verilen metriğin torsiyonsuz ve metrikle uyumlu bağlantısıdır; eğriliği genel olarak sıfır değildir.
 
-Tarihsel bağlam ve kaynakları, içerik üretimi aşamasında araştırılacak.
+![Üç geometrik anlatımın bağlantı koşulları.](/illustrations/geometrik-uclu.svg)
 
-## 2. Kalem ve kâğıt
+## Aynı Einstein denklemleri, farklı anlatımlar
 
-Matematiksel tanımlar, notasyon, varsayımlar, türetimler, örnekler, sınır durumları ve fiziksel yorum bu başlık altında planlanacak.
+**TEGR**, genel göreliliğin teleparallel eşdeğeridir: uygun düz ($R^\rho{}_{\sigma\mu\nu}(\Gamma)=0$), metrik uyumlu bağlantı kullanılır ve torsiyon sıfır olmak zorunda değildir. Uygun işaret seçiminde Levi-Civita Ricci skaleri ile torsiyon skaleri $\mathbb T$ arasında
 
-### Temel okuma
+$$
+\mathring R=-\mathbb T+\mathcal B
+$$
 
-Temel kavramlar ve gerekli hatırlatmalar henüz yazılmadı.
+özdeşliği vardır [3]. Burada $\mathcal B$ torsiyon izinden kurulan bir toplam diverjanstır; tanımındaki işaretler bağlantı ve torsiyon konvansiyonuna bağlıdır. İlgili sınır koşulları ve madde bağlaşımları tutarlı seçildiğinde iki eylem aynı yerel metrik dinamiğini verir. Düz olan teleparallel bağlantıdır; bu, aynı metriğin Levi-Civita eğriliğinin de sıfır olduğu anlamına gelmez.
 
-### İleri okuma
+**Simetrik teleparallel** yaklaşımda seçilen afin bağlantının eğriliği ve torsiyonu sıfır, metrik-uyumsuzluğu genel olarak sıfırdan farklıdır. Uygun kuadratik $\mathbb Q$ skaleriyle kurulan eşdeğer eylem de Einstein–Hilbert eyleminden bir sınır terimi kadar ayrılır [4]. Bağlantı, koordinat seçimi, sınırlar ve maddeye bağlaşım açıkça belirtildiğinde bu eşdeğerlik anlaşılır; her genelleştirme eşdeğer değildir.
 
-İleri sonuçlar ve araştırma bağlantıları henüz planlanmadı.
+## Doğrusal olmayan fonksiyon neyi değiştirir?
 
-## 3. Konunun alandaki yeri
+$f(\mathbb T)$, torsiyon skalerinin doğrusal olmayan bir fonksiyonunu; $f(\mathbb Q)$ ise metrik-uyumsuzluk skalerinin bir fonksiyonunu eyleme koyar. $f(\mathbb T)=\mathbb T$ eşdeğer kuramın özel bir seçimidir, fakat örneğin $f(\mathbb T)=\mathbb T+\alpha\mathbb T^2$ için sınır terimi doğrusal olmayan fonksiyonun içine girdiğinden otomatik olarak $f(\mathring R)$ kuramı elde edilmez. Bağlantı veya tetrad ve spin bağlantısının tutarlı seçimi önemlidir.
 
-Komşu konular ve yöntemlerin kullanım sınırları içerik yazımı sırasında açıklanacak.
+H.05’teki $f(R,T)$ içindeki $T$ **enerji-momentum iziydi**; buradaki $\mathbb T$ torsiyon skaleridir. Aynı harfin yaygın kullanılması bunları aynı nesne yapmaz.
 
-## 4. Güncel literatür haritası
+## Einstein–Cartan ve metrik-afin yapı
 
-Güncel literatür taraması henüz yapılmadı. Kaynak uydurulmamıştır.
+Einstein–Cartan kuramında metrik uyumlu bağlantının torsiyonuna izin verilir. En basit biçiminde maddenin içsel spin yoğunluğu torsiyonu cebirsel olarak kaynaklar; bu, torsiyonun her modelde bağımsız yayılan bir dalga olduğu anlamına gelmez [1]. **Metrik-afin** yaklaşımda metrik ve bağlantı bağımsız ele alınır; hangi torsiyon, eğrilik veya metrik-uyumsuzluk bileşenlerinin dinamik olduğu eyleme ve kısıtlara bağlıdır.
 
-## 5. Araştırmacının not defteri
+2023’te yayımlanan metrik-afin kuramlar üzerine bir araştırma [5], eğrilik skalerinin hacim ve sınır katkıları üzerinden farklı formülasyonları ortak bir çerçevede inceler. 2024’te $f(Q)$ kuramının Hamiltonyen yapısı üzerine yapılan çalışma [6], kısıt analizinin teknik güçlüklerini tartışır. Bu çalışmalar, tüm $f(Q)$ modellerinin aynı sayıda sağlıklı kip taşıdığını kanıtlamaz.
 
-Yeniden üretilebilir hesap adımları ve hata kontrolleri daha sonra eklenecek.
+## Kaynakça
 
-## 6. Kaynakça, ileri okuma ve doğrulama kaydı
-
-Kaynakça ve matematik/tarih doğrulaması henüz yapılmadı.
+1. Hehl, F. W. ve ark. (1976), [General Relativity with Spin and Torsion: Foundations and Prospects](https://doi.org/10.1103/RevModPhys.48.393).
+2. Sauer, T. (2006), [Field equations in teleparallel spacetime: Einstein’s Fernparallelismus approach toward unified field theory](https://arxiv.org/abs/physics/0405142).
+3. Aldrovandi, R. ve Pereira, J. G. (2013), [Teleparallel Gravity: An Introduction](https://doi.org/10.1007/978-94-007-5143-9).
+4. Jiménez, J. B., Heisenberg, L. ve Koivisto, T. (2018), [Coincident General Relativity](https://arxiv.org/abs/1710.03116).
+5. [Modified gravity: A unified approach to metric-affine models](https://doi.org/10.1063/5.0150038) (2023).
+6. [Hamiltonian Analysis of f(Q) Gravity and the Failure of the Dirac–Bergmann Algorithm for Teleparallel Theories of Gravity](https://doi.org/10.1002/prop.202300185) (2024).
 
 ## Ön koşullar ve konu bağlantıları
 

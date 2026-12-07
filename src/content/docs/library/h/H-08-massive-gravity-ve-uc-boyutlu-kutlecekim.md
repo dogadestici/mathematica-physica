@@ -1,8 +1,8 @@
 ---
 title: "Massive gravity ve üç boyutlu kütleçekim"
-description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
+description: "Tanımlar, örnek hesaplar ve kaynaklarla matematiksel fizik dersi."
 contentType: topic
-status: skeleton
+status: ready
 topicId: "H.08"
 groupCode: "H"
 prerequisites: ["H.01", "C.07"]
@@ -10,53 +10,59 @@ prerequisiteReview: mapped
 relatedTopics: ["C.07", "H.01"]
 scope: |
   Kütlesiz/kütleli spin-2, Fierz–Pauli, graviton, serbestlik derecesi sayımı, vDVZ, Vainshtein, Boulware–Deser ghost, dRGT, bimetric, New Massive Gravity, Minimal Massive Gravity, General Massive Gravity, 3D teorilerin yapısı, BTZ, kütle spektrumu, kritik noktalar, chiral gravity ve sınır teorileri.
-outline: ["0. Okuma rehberi", "1. Hikâye", "2. Kalem ve kâğıt", "3. Konunun alandaki yeri", "4. Güncel literatür haritası", "5. Araştırmacının not defteri", "6. Kaynakça ve doğrulama kaydı"]
+outline: ["Okuma rehberi", "Temel kavramlar", "Örnek ve hesap", "Kaynakça"]
 ---
 
 <div data-reading-tools data-record-id="H.08" data-record-type="topic"></div>
 
+## Okuma rehberi
 
-> **İçerik durumu: iskelet.** Bu kayıt konu başlığını ve planlanan kapsamı korur. Aşağıdaki bölümler yazılmış akademik anlatım, kaynak doğrulaması veya tamamlanmış türetim değildir.
+Işığın kütlesi yokken bazı alan kuantalarının kütlesi vardır. Kütleçekim dalgalarının kuantumu olarak düşünülen **graviton** için de böyle bir kütle tasarlanabilir mi? Bunun cevabı yalnızca bir denkleme $m^2$ eklemek değildir: kütle, alanın hangi bağımsız kutuplanmaları taşıdığını ve kısıtların nasıl çalıştığını değiştirir. Bu bölümde gözlenmiş olanın klasik kütleçekim dalgaları olduğunu, tek tek gravitonların doğrudan gözlenmediğini akılda tutalım.
 
-## 0. Okuma rehberi
+Fierz ve Pauli 1939’da düz uzayda serbest kütleli spin-2 alanı için özel kütle terimini buldu [1]. 1970’lerde van Dam–Veltman–Zakharov süreksizliği ve Vainshtein mekanizması, kütle sıfıra giderken doğrusal yaklaşımla doğrusal olmayan çözümlerin neden farklı sonuçlar verebileceğini gösterdi [2, 3]. Boulware ve Deser daha sonra genel doğrusal olmayan tamamlamalarda istenmeyen ek kipi ortaya koydu [4].
 
-Aşağıdaki bağlantılar önerilen hazırlıktır, zorunlu okuma sırası değildir. Dosyada hatırlatılacak matematiksel ve fiziksel kavramlar, amaç ve teknik terimlerin İngilizce karşılıkları içerik yazımı sırasında eklenecek.
+## Beş serbestlik derecesi nereden geliyor?
 
-## Planlanan akademik kapsam
+Dört boyutlu Minkowski uzayında $h_{\mu\nu}=h_{\nu\mu}$ simetrik alanın on bileşeni vardır. $h=\eta^{\mu\nu}h_{\mu\nu}$ izi ve $m>0$ iken özel Fierz–Pauli kütle birleşimi
 
-Kütlesiz/kütleli spin-2, Fierz–Pauli, graviton, serbestlik derecesi sayımı, vDVZ, Vainshtein, Boulware–Deser ghost, dRGT, bimetric, New Massive Gravity, Minimal Massive Gravity, General Massive Gravity, 3D teorilerin yapısı, BTZ, kütle spektrumu, kritik noktalar, chiral gravity ve sınır teorileri.
+$$
+\mathcal L_{\rm mass}=-\frac{m^2}{4}(h_{\mu\nu}h^{\mu\nu}-h^2)
+$$
 
-## 1. Hikâye
+olarak seçilir; genel eylemde buna uygun işaretli kütlesiz spin-2 kinetik terimi eklenir. Boşluk alan denkleminin diverjansı $\partial^\mu h_{\mu\nu}=\partial_\nu h$ kısıtını verir. Alan denkleminin iziyle birlikte $h=0$ ve dolayısıyla $\partial^\mu h_{\mu\nu}=0$ bulunur [1, 5]. İyi tanımlı kütleli düz-uzay çözümünde kalan sayı $10-4-1=5$'tir. Bunlar beş bağımsız kutuplanmadır; kütlesiz dört boyutlu genel görelilikte iki yerel kutuplanma bulunur.
 
-Tarihsel bağlam ve kaynakları, içerik üretimi aşamasında araştırılacak.
+Bu sayım boşluktaki doğrusal, $m\ne0$ kuram içindir. İz teriminin katsayısını keyfî değiştirdiğimizde aynı kısıt otomatik olarak korunmaz; ek sağlıksız skaler kip ortaya çıkabilir.
 
-## 2. Kalem ve kâğıt
+![Kütlesiz ve kütleli spin-2 alanlarının dört boyutta kutuplanmaları.](/illustrations/spin2-kutuplanma.svg)
 
-Matematiksel tanımlar, notasyon, varsayımlar, türetimler, örnekler, sınır durumları ve fiziksel yorum bu başlık altında planlanacak.
+## Sıfır kütle limiti neden hassas?
 
-### Temel okuma
+Doğrusal Fierz–Pauli kuramında kaynaklar arasındaki etkileşimin $m\to0$ limiti, belirli varsayımlar altında genel göreliliğin doğrusal sonucuyla tam çakışmaz: buna vDVZ süreksizliği denir [2]. Vainshtein, kütle küçülürken bir kaynağın yakınında doğrusal olmayan terimlerin önemli olabileceğini gösterdi [3]. Bu yüzden limit ile doğrusallaştırmanın sırası önemlidir; perdelemenin her çözümde başarılı olduğu ayrıca gösterilmelidir.
 
-Temel kavramlar ve gerekli hatırlatmalar henüz yazılmadı.
+## dRGT ve diğer kütleli kuramlar
 
-### İleri okuma
+de Rham, Gabadadze ve Tolley’in dRGT kuramı, özel doğrusal olmayan potansiyeliyle Boulware–Deser adlı altıncı ghost kipini ortadan kaldırmak üzere kuruldu [6]. Bu sonuç, belirli eylem ve kısıt yapısına ilişkindir; her arka planda bütün kararsızlıkların dışlandığı anlamına gelmez. İki metriğin de dinamik olduğu bimetric modeller ilişkili ama ayrı kuramlardır.
 
-İleri sonuçlar ve araştırma bağlantıları henüz planlanmadı.
+Üç boyutta saf Einstein kütleçekiminde yerel yayılan graviton yoktur. Bununla birlikte **New Massive Gravity** özel eğrilik kareleriyle kütleli kipler taşır [7]; TMG ise Chern–Simons terimiyle farklı bir kütleli kuramdır. Minimal Massive Gravity ve General Massive Gravity adları da farklı eylem ve alan denklemlerine karşılık gelir. BTZ gibi küresel çözümlerin varlığı, yerel kip sayısıyla aynı soru değildir.
 
-## 3. Konunun alandaki yeri
+## Gözlem neyi sınar?
 
-Komşu konular ve yöntemlerin kullanım sınırları içerik yazımı sırasında açıklanacak.
+Kütleli bir dalganın yayılma ilişkisi düz uzayda $E^2=p^2+m^2$ biçimindedir ($c=\hbar=1$). Örneğin frekansa bağlı yayılma, belirli varsayımlarla kütleçekim dalgası sinyalinin fazını değiştirebilir. LIGO–Virgo–KAGRA’nın GWTC-3 analizi [8] bu tür sapmaları sınamıştır; sonuç kullanılan dalga modeli ve yayılma varsayımları altında yorumlanır ve gravitonun doğrudan tekil parçacık olarak gözlendiğini göstermez.
 
-## 4. Güncel literatür haritası
+Kozmolojik ölçümler farklı kütleçekim modellerinin etkilerini de sınar. DESI işbirliğinin 2025 analizi [9] belirli değiştirilmiş kütleçekim parametrelerini verilerle karşılaştırdı; bu analiz özel bir kütleli graviton kütlesi ölçümü olarak yorumlanmamalıdır.
 
-Güncel literatür taraması henüz yapılmadı. Kaynak uydurulmamıştır.
+## Kaynakça
 
-## 5. Araştırmacının not defteri
+1. Fierz, M. ve Pauli, W. (1939), [On relativistic wave equations for particles of arbitrary spin in an electromagnetic field](https://doi.org/10.1098/rspa.1939.0140).
+2. van Dam, H. ve Veltman, M. (1970), [Massive and massless Yang–Mills and gravitational fields](https://doi.org/10.1016/0550-3213(70)90416-5); Zakharov, V. I. (1970), [Linearized gravitation theory and the graviton mass](https://www.jetp.ras.ru/cgi-bin/dn/e_012_02_0312.pdf).
+3. Vainshtein, A. I. (1972), [To the problem of nonvanishing gravitation mass](https://doi.org/10.1016/0370-2693(72)90147-5).
+4. Boulware, D. G. ve Deser, S. (1972), [Can gravitation have a finite range?](https://doi.org/10.1103/PhysRevD.6.3368).
+5. Hinterbichler, K. (2012), [Theoretical Aspects of Massive Gravity](https://arxiv.org/abs/1105.3735).
+6. de Rham, C., Gabadadze, G. ve Tolley, A. J. (2011), [Resummation of Massive Gravity](https://arxiv.org/abs/1011.1232).
+7. Bergshoeff, E. A., Hohm, O. ve Townsend, P. K. (2009), [Massive Gravity in Three Dimensions](https://arxiv.org/abs/0901.1766).
+8. LIGO–Virgo–KAGRA Collaboration, [Tests of General Relativity with GWTC-3](https://arxiv.org/abs/2112.06861), 2021 ön baskısı.
 
-Yeniden üretilebilir hesap adımları ve hata kontrolleri daha sonra eklenecek.
-
-## 6. Kaynakça, ileri okuma ve doğrulama kaydı
-
-Kaynakça ve matematik/tarih doğrulaması henüz yapılmadı.
+9. Ishak ve ark. (DESI Collaboration, 2025), [Modified Gravity Constraints from the Full Shape Modeling of Clustering Measurements from DESI 2024](https://arxiv.org/abs/2411.12026).
 
 ## Ön koşullar ve konu bağlantıları
 

@@ -1,8 +1,8 @@
 ---
 title: "f(R) kütleçekimi"
-description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
+description: "Tanımlar, örnek hesaplar ve kaynaklarla matematiksel fizik dersi."
 contentType: topic
-status: skeleton
+status: ready
 topicId: "H.04"
 groupCode: "H"
 prerequisites: ["H.01", "D.03"]
@@ -10,53 +10,66 @@ prerequisiteReview: mapped
 relatedTopics: ["D.03", "H.01"]
 scope: |
   Fonksiyonel genelleştirme, metrik ve Palatini f(R), alan ve iz denklemlerinin türetimi, scalaron, skaler serbestlik derecesi, skaler-tensör eşdeğerliği ve koşulları, Jordan/Einstein çerçeveleri, Starobinsky, sabit eğrilikli çözümler, kara delik/kozmoloji, fiziksel geçerlilik ve kararlılık.
-outline: ["0. Okuma rehberi", "1. Hikâye", "2. Kalem ve kâğıt", "3. Konunun alandaki yeri", "4. Güncel literatür haritası", "5. Araştırmacının not defteri", "6. Kaynakça ve doğrulama kaydı"]
+outline: ["Okuma rehberi", "Temel kavramlar", "Örnek ve hesap", "Kaynakça"]
 ---
 
 <div data-reading-tools data-record-id="H.04" data-record-type="topic"></div>
 
+## Okuma rehberi
 
-> **İçerik durumu: iskelet.** Bu kayıt konu başlığını ve planlanan kapsamı korur. Aşağıdaki bölümler yazılmış akademik anlatım, kaynak doğrulaması veya tamamlanmış türetim değildir.
+Einstein–Hilbert eyleminde $R$ eğrilik skalerini olduğu gibi kullanırız. Onun yerine bir $f(R)$ fonksiyonu yazarsak ne olur? İlk bakışta yalnızca bir harf ekledik; gerçekte metrik denklemlerine yeni bir dinamik skaler kip girebilir. Bu bölümün amacı bunu bir iddia olarak bırakmayıp iz denkleminde görmektir.
 
-## 0. Okuma rehberi
+Eğrilik karesi içeren kozmolojik bir model Starobinsky’nin 1980 çalışmasıyla erken evren araştırmalarında önemli bir yer kazandı [1]. Daha sonra $f(R)$ modelleri kozmolojik hızlanma ve alternatif kütleçekim bağlamlarında da sistematik biçimde araştırıldı [2]. Bu modellerin her seçimi gözlemlerle uyumlu değildir; bir fonksiyon yazmak, onun başarılı bir fizik modeli olduğunu göstermeye yetmez.
 
-Aşağıdaki bağlantılar önerilen hazırlıktır, zorunlu okuma sırası değildir. Dosyada hatırlatılacak matematiksel ve fiziksel kavramlar, amaç ve teknik terimlerin İngilizce karşılıkları içerik yazımı sırasında eklenecek.
+## Eylem ve varyasyon
 
-## Planlanan akademik kapsam
+$(-,+,+,+)$, $c=1$ ile ve bağlantının metrikten türetildiği **metrik formülasyonda**
 
-Fonksiyonel genelleştirme, metrik ve Palatini f(R), alan ve iz denklemlerinin türetimi, scalaron, skaler serbestlik derecesi, skaler-tensör eşdeğerliği ve koşulları, Jordan/Einstein çerçeveleri, Starobinsky, sabit eğrilikli çözümler, kara delik/kozmoloji, fiziksel geçerlilik ve kararlılık.
+$$
+S=\frac1{16\pi G}\int d^4x\sqrt{-g}\,f(R)+S_m[g,\psi]
+$$
 
-## 1. Hikâye
+alalım. $g$ metrik determinantı, $\psi$ madde alanları, $f_R=df/dR$ olsun. Sınırdaki uygun varyasyon koşulları ve sınır terimleri varsayıldığında $\delta\sqrt{-g}=-\frac12\sqrt{-g}g_{\mu\nu}\delta g^{\mu\nu}$ ve $\delta f=f_R\delta R$. $\delta R$ içindeki bağlantı varyasyonunu iki kez parçalı integre ettiğimizde
 
-Tarihsel bağlam ve kaynakları, içerik üretimi aşamasında araştırılacak.
+$$
+f_RR_{\mu\nu}-\frac12fg_{\mu\nu}
++(g_{\mu\nu}\Box-\nabla_\mu\nabla_\nu)f_R=8\pi G T_{\mu\nu}
+$$
 
-## 2. Kalem ve kâğıt
+bulunur [2]. $\Box=\nabla_\alpha\nabla^\alpha$. Bu türetimde sınır terimlerinin gerçekten ihmal edilebilir olması için sınır değer problemi uygun kurulmalıdır.
 
-Matematiksel tanımlar, notasyon, varsayımlar, türetimler, örnekler, sınır durumları ve fiziksel yorum bu başlık altında planlanacak.
+## İzi alalım: yeni kip nerede?
 
-### Temel okuma
+Dört boyutta $g^{\mu\nu}g_{\mu\nu}=4$ olduğundan denklemin izi
 
-Temel kavramlar ve gerekli hatırlatmalar henüz yazılmadı.
+$$
+3\Box f_R+f_RR-2f=8\pi G T
+$$
 
-### İleri okuma
+olur; $T=g^{\mu\nu}T_{\mu\nu}$. Genel görelilikte $f=R-2\Lambda$ ve $f_R=1$: türev terimi kaybolur, $-R+4\Lambda=8\pi GT$ cebirsel ilişkisini buluruz. Oysa doğrusal olmayan $f$ için $f_R$ dinamik olabilir.
 
-İleri sonuçlar ve araştırma bağlantıları henüz planlanmadı.
+Örneğin $f=R+\alpha R^2$, $T=0$ seçelim. Yerine koyduğumuzda $6\alpha\Box R-R=0$. $\alpha>0$ için düz uzay çevresinde $m^2=1/(6\alpha)$ kütle karesine sahip skaler kip ortaya çıkar. $\alpha=0$ limitinde bu hesabı $\alpha$'ya bölerek kullanamayız: o noktada ek denklemin yapısı değişir.
 
-## 3. Konunun alandaki yeri
+## Sabit eğrilik ve çerçeveler
 
-Komşu konular ve yöntemlerin kullanım sınırları içerik yazımı sırasında açıklanacak.
+Boşlukta $R=R_0$ sabitse $\Box f_R=0$ ve $f_R(R_0)R_0-2f(R_0)=0$. $f=R+\alpha R^2-2\Lambda$ için bu koşul $R_0=4\Lambda$ verir. Ancak sabit eğrilik izi sağlaması, her sabit skaler eğrilikli metriğin bütün tensörel alan denklemlerini sağladığı anlamına gelmez; diğer bileşenler de kontrol edilmelidir.
 
-## 4. Güncel literatür haritası
+$f_{RR}\ne0$ olan bir bölgede yardımcı $\chi$ alanı tanımlayarak $\phi=f_R(\chi)$ ve $V(\phi)=\chi\phi-f(\chi)$ yazılabilir. Böylece eylemin kütleçekim kısmı $\phi R-V(\phi)$ olur. $\chi$ varyasyonu $f_{RR}(R-\chi)=0$ verir; tersinirlik varsayımıyla $\chi=R$ elde edilir. Buna skaler–tensör eşdeğerliği denir. Uygun pozitif $\phi$ bölgesinde konformal metrik dönüşümüyle Einstein çerçevesine geçilebilir; madde bağlaşımı da dönüşür. Sıfır veya işaret değiştiren $\phi$ için aynı dönüşüm sorgusuz uygulanamaz.
 
-Güncel literatür taraması henüz yapılmadı. Kaynak uydurulmamıştır.
+## Metrik ve Palatini farkı
 
-## 5. Araştırmacının not defteri
+Palatini yaklaşımında metrik ve bağlantı bağımsız değişkenlerdir. Bağlantı eylemdeki eğriliği tanımlar; madde bağlantıya doğrudan bağlanmıyorsa elde edilen denklemler metrik formülasyondan farklıdır. Özellikle iz ilişkisi genellikle $f_R\mathcal R-2f=8\pi GT$ biçiminde cebirseldir; $\mathcal R$ bağımsız bağlantının eğrilik skaleridir [2]. Bu nedenle iki formülasyona aynı dinamik skaler kipleri otomatik olarak atfetmeyelim.
 
-Yeniden üretilebilir hesap adımları ve hata kontrolleri daha sonra eklenecek.
+Kumar ve çalışma arkadaşları 2025’te [5], geç zaman kozmolojisine ait belirli $f(R)$ parametrizasyonlarını gözlemlerle karşılaştırdı. Model ve veri seçimine bağlı bu sonuçları, erken evrende kullanılan $R+R^2$ modeliyle veya bütün $f(R)$ ailesiyle özdeşleştirmemeliyiz.
 
-## 6. Kaynakça, ileri okuma ve doğrulama kaydı
+## Kaynakça
 
-Kaynakça ve matematik/tarih doğrulaması henüz yapılmadı.
+1. Starobinsky, A. A. (1980), [A new type of isotropic cosmological models without singularity](https://doi.org/10.1016/0370-2693(80)90670-X).
+2. Sotiriou, T. P. ve Faraoni, V. (2010), [f(R) theories of gravity](https://arxiv.org/abs/0805.1726).
+3. De Felice, A. ve Tsujikawa, S. (2010), [f(R) theories](https://arxiv.org/abs/1002.4928).
+4. Planck Collaboration (2020), [Planck 2018 results X: Constraints on inflation](https://arxiv.org/abs/1807.06211).
+
+5. Kumar ve ark. (2025), [Joint Analysis of Constraints on f(R) Parametrization from Recent Cosmological Observations](https://arxiv.org/abs/2504.04118).
 
 ## Ön koşullar ve konu bağlantıları
 

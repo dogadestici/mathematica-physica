@@ -1,8 +1,8 @@
 ---
 title: "Kozmolojinin matematiksel temelleri"
-description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
+description: "Tanımlar, örnek hesaplar ve kaynaklarla matematiksel fizik dersi."
 contentType: topic
-status: skeleton
+status: ready
 topicId: "G.05"
 groupCode: "G"
 prerequisites: ["D.01", "G.01"]
@@ -10,53 +10,65 @@ prerequisiteReview: mapped
 relatedTopics: ["D.01", "G.01"]
 scope: |
   Kozmolojik ilke, homojen/izotropik geometri, FLRW, ölçek faktörü, Friedmann denklemleri, Hubble parametresi, kırmızıya kayma, kozmik zaman, radyasyon/madde egemenliği, karanlık enerji, kozmolojik sabit problemi, kozmolojik ufuklar, enflasyonun yapısı, tekillikler, bounce ve alternatif kozmolojiler.
-outline: ["0. Okuma rehberi", "1. Hikâye", "2. Kalem ve kâğıt", "3. Konunun alandaki yeri", "4. Güncel literatür haritası", "5. Araştırmacının not defteri", "6. Kaynakça ve doğrulama kaydı"]
+outline: ["Okuma rehberi", "Temel kavramlar", "Örnek ve hesap", "Kaynakça"]
 ---
 
 <div data-reading-tools data-record-id="G.05" data-record-type="topic"></div>
 
+## Okuma rehberi
 
-> **İçerik durumu: iskelet.** Bu kayıt konu başlığını ve planlanan kapsamı korur. Aşağıdaki bölümler yazılmış akademik anlatım, kaynak doğrulaması veya tamamlanmış türetim değildir.
+Bir üzümlü kekin kabardığını düşünelim. Bir üzümden bakınca diğer bütün üzümler uzaklaşır; bu gözlem, kekin içinde seçilmiş bir merkez olduğunu söylemez. Benzetme yalnızca uzaklıkların değişmesini anlatır: evrenin dışarıdaki bir fırına ihtiyacı olduğu sonucunu çıkaramayız. Amacımız genişlemeyi tanımlamak, ardından Einstein denklemlerinin bu genişlemeye ne söylediğini anlamak.
 
-## 0. Okuma rehberi
+Einstein 1917’de durağan bir evren modeli ararken kozmolojik sabiti kullandı. Friedmann 1922’de genel görelilikte zamanla değişen homojen evren çözümlerini buldu; Lemaître 1927’de genişleyen evreni galaksilerin uzaklaşmasıyla ilişkilendirdi [1–3]. Hubble’ın 1929 gözlemleri uzaklık ile dikine hız arasındaki ilişkiye güçlü ampirik dayanak sağladı [4]. Bu hikâye tek bir kişinin anlık keşfinden çok, matematik ile gözlemin karşılaşmasıdır.
 
-Aşağıdaki bağlantılar önerilen hazırlıktır, zorunlu okuma sırası değildir. Dosyada hatırlatılacak matematiksel ve fiziksel kavramlar, amaç ve teknik terimlerin İngilizce karşılıkları içerik yazımı sırasında eklenecek.
+## Evreni modellemek
 
-## Planlanan akademik kapsam
+**Homojenlik**, aynı kozmik zamanda konumların; **izotropi** ise her noktada yönlerin eşdeğer olmasıdır. Bunlar ortalama büyük ölçekli bir modele ait varsayımlardır; bir gezegenin çevresinin homojen olduğunu söylemez. Bu simetriler altında Friedmann–Lemaître–Robertson–Walker (FLRW) metriği, $c=1$ seçimiyle,
 
-Kozmolojik ilke, homojen/izotropik geometri, FLRW, ölçek faktörü, Friedmann denklemleri, Hubble parametresi, kırmızıya kayma, kozmik zaman, radyasyon/madde egemenliği, karanlık enerji, kozmolojik sabit problemi, kozmolojik ufuklar, enflasyonun yapısı, tekillikler, bounce ve alternatif kozmolojiler.
+$$
+ds^2=-dt^2+a(t)^2\left[\frac{dr^2}{1-kr^2}+r^2d\Omega^2\right]
+$$
 
-## 1. Hikâye
+şeklindedir. $t$ eşlik eden gözlemcilerin kozmik zamanı, $a(t)>0$ ölçek faktörü, $k=0,\pm1$ ise bu normalizasyonda uzaysal eğrilik işaretidir. $d\Omega^2=d\theta^2+\sin^2\theta\,d\phi^2$. Sabit koordinatlarda duran iki yakın gözlemci arasındaki fiziksel uzaklık $a$ ile orantılıdır. **Hubble parametresi** $H=\dot a/a$ bu uzaklığın o andaki göreli değişim hızıdır; birimi ters zamandır.
 
-Tarihsel bağlam ve kaynakları, içerik üretimi aşamasında araştırılacak.
+![Ölçek faktörü artarken eşlik eden gözlemciler arasındaki uzaklık.](/illustrations/kozmik-genisleme.svg)
 
-## 2. Kalem ve kâğıt
+## Denklemler ne söylüyor?
 
-Matematiksel tanımlar, notasyon, varsayımlar, türetimler, örnekler, sınır durumları ve fiziksel yorum bu başlık altında planlanacak.
+İdeal akışkanın enerji yoğunluğu $\rho$, basıncı $p$ ve kozmolojik sabit $\Lambda$ olsun. Einstein denklemleri [5]
 
-### Temel okuma
+$$
+H^2=\frac{8\pi G}{3}\rho-\frac{k}{a^2}+\frac{\Lambda}{3},\qquad
+\frac{\ddot a}{a}=-\frac{4\pi G}{3}(\rho+3p)+\frac{\Lambda}{3}
+$$
 
-Temel kavramlar ve gerekli hatırlatmalar henüz yazılmadı.
+verir. Burada $\rho$ kütle/enerji yoğunluğu $c=1$ birimlerindedir. İlk denklem genişleme hızının içerik ve eğrilikle ilişkisini, ikincisi ivmeyi anlatır. Yerel enerji korunumu ise
 
-### İleri okuma
+$$
+\dot\rho+3H(\rho+p)=0
+$$
 
-İleri sonuçlar ve araştırma bağlantıları henüz planlanmadı.
+şeklindedir. Bunu birim eşlik eden hacim $V\propto a^3$ için $d(\rho V)=-p\,dV$ ifadesinden görebiliriz: $\dot V/V=3H$. Basınç sıfırsa $d\ln\rho=-3d\ln a$, dolayısıyla $\rho\propto a^{-3}$. Işınım için $p=\rho/3$ ve aynı işlem $\rho\propto a^{-4}$ verir; fazladan $a^{-1}$ fotonların kırmızıya kaymasıyla ilişkilidir.
 
-## 3. Konunun alandaki yeri
+## Bir çözümü kendimiz bulalım
 
-Komşu konular ve yöntemlerin kullanım sınırları içerik yazımı sırasında açıklanacak.
+Düz ($k=0$), basınçsız, $\Lambda=0$ ve genişleyen bir evren alalım. $\rho=\rho_0(a/a_0)^{-3}$ olduğundan $\dot a/a=C a^{-3/2}$, yani $\dot a=C a^{-1/2}$; $C>0$ sabittir. İntegral $a^{3/2}\propto t-t_B$ verir. Başlangıç zamanı $t_B=0$ seçilirse $a\propto t^{2/3}$ ve $H=2/(3t)$. Bu sonuç tüm evren tarihi için değil, yalnızca seçtiğimiz madde ve eğrilik varsayımları altında geçerlidir.
 
-## 4. Güncel literatür haritası
+Işığın dalga boyunun gözlem ve yayılma anları arasındaki oranı $1+z=a(t_0)/a(t_e)$'dir. Buradaki $z$ kırmızıya kayma; $t_e$ yayılma, $t_0$ gözlem zamanıdır. Bu ilişki ile ışık yolları ve model denklemleri birlikte kullanılarak uzaklıklar hesaplanır. Gözlenen $z$'yi tek başına sıradan özel görelilik Doppler hızı gibi yorumlamak her uzaklıkta doğru değildir.
 
-Güncel literatür taraması henüz yapılmadı. Kaynak uydurulmamıştır.
+## Gözlem neyi sınar?
 
-## 5. Araştırmacının not defteri
+Planck işbirliğinin 2018 kozmolojik parametre analizi, kozmik mikrodalga arka planını belirli bir $\Lambda$CDM modeliyle karşılaştırır [6]. 2024 DESI işbirliği ise baryon akustik salınımları üzerinden genişleme tarihini sınadı [7]. Bu sonuçlar, parametrelerin kullanılan modele ve başka verilerle kurulan birleşime bağlı olduğunu hatırlatır; bir uyum veya gerilim kendi başına yeni bir fiziksel mekanizmanın keşfi değildir.
 
-Yeniden üretilebilir hesap adımları ve hata kontrolleri daha sonra eklenecek.
+## Kaynakça
 
-## 6. Kaynakça, ileri okuma ve doğrulama kaydı
-
-Kaynakça ve matematik/tarih doğrulaması henüz yapılmadı.
+1. Einstein, A. (1917), [Cosmological Considerations in the General Theory of Relativity](https://einsteinpapers.press.princeton.edu/vol6-trans/433).
+2. Friedmann, A. (1922), [Über die Krümmung des Raumes](https://doi.org/10.1007/BF01332580).
+3. Lemaître, G. (1927; İngilizce çeviri 1931), [A homogeneous Universe of constant mass and increasing radius](https://doi.org/10.1093/mnras/91.5.483).
+4. Hubble, E. (1929), [A relation between distance and radial velocity among extra-galactic nebulae](https://doi.org/10.1073/pnas.15.3.168).
+5. Carroll, S., [Lecture Notes on General Relativity](https://arxiv.org/abs/gr-qc/9712019), kozmoloji bölümü.
+6. Planck Collaboration (2020), [Planck 2018 results VI: Cosmological parameters](https://arxiv.org/abs/1807.06209).
+7. DESI Collaboration (2024), [DESI 2024 VI: Cosmological Constraints from the Measurements of Baryon Acoustic Oscillations](https://arxiv.org/abs/2404.03002).
 
 ## Ön koşullar ve konu bağlantıları
 

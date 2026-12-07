@@ -1,8 +1,8 @@
 ---
 title: "Bir kütleçekim teorisi nasıl değerlendirilir?"
-description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
+description: "Tanımlar, örnek hesaplar ve kaynaklarla matematiksel fizik dersi."
 contentType: topic
-status: skeleton
+status: ready
 topicId: "H.10"
 groupCode: "H"
 prerequisites: ["H.01", "D.03"]
@@ -10,53 +10,62 @@ prerequisiteReview: mapped
 relatedTopics: ["D.03", "H.01"]
 scope: |
   Eylem, alan içeriği, simetri, diferansiyel denklem mertebesi, gauge ve kısıtlar, serbestlik dereceleri, vakum ve maksimal simetrik arka plan, lineerleştirilmiş spektrum, ghost/tachyon, nedensellik, iyi konulmuşluk, Newton/GR limitleri, enerji koşulları, korunmuş yükler, gözlemsel kısıtlar, EFT geçerlilik aralığı. Araştırma yönlerinin bilinçli karşılaştırılması için yöntem dosyası.
-outline: ["0. Okuma rehberi", "1. Hikâye", "2. Kalem ve kâğıt", "3. Konunun alandaki yeri", "4. Güncel literatür haritası", "5. Araştırmacının not defteri", "6. Kaynakça ve doğrulama kaydı"]
+outline: ["Okuma rehberi", "Temel kavramlar", "Örnek ve hesap", "Kaynakça"]
 ---
 
 <div data-reading-tools data-record-id="H.10" data-record-type="topic"></div>
 
+## Okuma rehberi
 
-> **İçerik durumu: iskelet.** Bu kayıt konu başlığını ve planlanan kapsamı korur. Aşağıdaki bölümler yazılmış akademik anlatım, kaynak doğrulaması veya tamamlanmış türetim değildir.
+Yeni bir kütleçekim makalesi okurken bir kara delik metriği veya kozmolojik ölçek faktörü görmek heyecan vericidir. Fakat güzel bir çözüm tek başına kuramı değerlendirmeye yetmez. Hangi alanlar var, denklemler neyi belirliyor, çözüm küçük değişikliklere dayanıyor mu ve aynı model deneylerle uyumlu mu? Bu bölüm, önceki kuramları karşılaştırmak için bir çalışma yöntemi sunar.
 
-## 0. Okuma rehberi
+Tarih bu ihtiyacı açıkça gösterir. Fierz–Pauli’nin 1939 doğrusal kütleli spin-2 kuramı ile Boulware–Deser’in 1972’de doğrusal olmayan tamamlamalardaki ek kip incelemesi aynı şeyin iki aşamasıdır [1, 2]. Bir düz arka plan hesabının başarılı olması, doğrusal olmayan bütün çözümlerin sağlıklı olacağını garanti etmez.
 
-Aşağıdaki bağlantılar önerilen hazırlıktır, zorunlu okuma sırası değildir. Dosyada hatırlatılacak matematiksel ve fiziksel kavramlar, amaç ve teknik terimlerin İngilizce karşılıkları içerik yazımı sırasında eklenecek.
+## 1. Önce kuramın ne olduğunu yaz
 
-## Planlanan akademik kapsam
+Eylemi, bağımsız alanları, uzayzaman boyutunu, imzayı ve madde bağlaşımını belirle. Metrik ve bağlantı bağımsız mı? Skaler alan var mı? İlgili sınır terimleri ve sınır koşulları ne? Tek bir alan denklemini kopyalamak, bu soruların cevapları olmadan kuramı yeniden üretmeye yetmez.
 
-Eylem, alan içeriği, simetri, diferansiyel denklem mertebesi, gauge ve kısıtlar, serbestlik dereceleri, vakum ve maksimal simetrik arka plan, lineerleştirilmiş spektrum, ghost/tachyon, nedensellik, iyi konulmuşluk, Newton/GR limitleri, enerji koşulları, korunmuş yükler, gözlemsel kısıtlar, EFT geçerlilik aralığı. Araştırma yönlerinin bilinçli karşılaştırılması için yöntem dosyası.
+Eylemin hangi dönüşümlerde değişmediği de önemlidir. **Ayar simetrisi**, aynı fiziksel durumun birden fazla matematiksel temsilidir; tüm alan bileşenlerini bağımsız gözlenebilir saymamızı engeller. Bu nedenle «metriğin on bileşeni var, öyleyse on fiziksel kip var» çıkarımı doğru değildir.
 
-## 1. Hikâye
+## 2. Arka planı gerçekten çözüm olarak kontrol et
 
-Tarihsel bağlam ve kaynakları, içerik üretimi aşamasında araştırılacak.
+Minkowski, de Sitter veya bir kara delik metriğini seçmeden önce tam denklemlerde yerine koy. Örneğin metrik $f(R)$ için boşlukta sabit eğrilikli bir adayın izi
 
-## 2. Kalem ve kâğıt
+$$
+f_R(R_0)R_0-2f(R_0)=0
+$$
 
-Matematiksel tanımlar, notasyon, varsayımlar, türetimler, örnekler, sınır durumları ve fiziksel yorum bu başlık altında planlanacak.
+koşulunu sağlamalıdır. $f(R)=R-2\Lambda+\alpha R^2$ seçimi $R_0=4\Lambda$ verir. Bu gerekli koşul tek başına bütün tensörel bileşenleri çözmez. Arka plan denklemlerini sağlamazsa onun çevresindeki pertürbasyon hesabı yanlış bir başlangıçtan yapılmış olur.
 
-### Temel okuma
+## 3. Kipleri ve kararlılığı ayır
 
-Temel kavramlar ve gerekli hatırlatmalar henüz yazılmadı.
+Alanları $g_{\mu\nu}=\bar g_{\mu\nu}+h_{\mu\nu}$ gibi arka plan artı küçük pertürbasyon olarak yaz. Eylemi ikinci mertebeye kadar aç, kısıtları ve ayar özgürlüğünü işle, ardından bağımsız kipleri belirle. **Ghost**, uygun fiziksel kipin kinetik terimindeki yanlış işaretle ilişkili sorundur. **Takyonik kararsızlık**, etkili kütle karesinin uygun koşullarda negatif olmasına bağlı büyümedir. Gradyan kararsızlığı ise uzaysal türev terimlerinin işaretleriyle ilişkili olabilir. Bunlar farklı sınamalardır.
 
-### İleri okuma
+Örneğin $f(R)=R+\alpha R^2$ modelinde düz boşluk çevresinde iz denklemi $(\Box-m^2)R=0$ ve $m^2=1/(6\alpha)$ verir. $\alpha>0$ iken bu kütle karesi pozitiftir; ancak bu tek hesap bütün arka planlar, sınırlar ve madde türleri için tam kararlılık kanıtı değildir.
 
-İleri sonuçlar ve araştırma bağlantıları henüz planlanmadı.
+## 4. Denklem sistemi ve gözlem
 
-## 3. Konunun alandaki yeri
+Bir başlangıç değer probleminin **iyi konulmuş** olması; uygun başlangıç verisi için çözümün varlığını, tekliğini ve veriye sürekli bağımlılığını gerektirir. Denklemlerin görünürde ikinci mertebeden olması bunu tek başına kanıtlamaz. Sınır koşulları ve nedensel yayılım da incelenmelidir.
 
-Komşu konular ve yöntemlerin kullanım sınırları içerik yazımı sırasında açıklanacak.
+Ardından aynı parametrelerle Newton limiti, Güneş Sistemi ölçümleri, ikili sistemler, kütleçekim dalgaları ve kozmoloji sınanır. Enerji koşulları, korunmuş yükler ve termodinamik ancak belirtilen teori ve sınır koşulları altında kullanılır. **Etkin alan kuramı** ise yalnız belli enerji ve eğrilik aralığında güvenilir olabilir; sınırının dışındaki tahminler aynı kesinlikle sunulmamalıdır [3].
 
-## 4. Güncel literatür haritası
+## 5. Bir ölçümü bir kurama dönüştürmeyelim
 
-Güncel literatür taraması henüz yapılmadı. Kaynak uydurulmamıştır.
+2026’da Chung ve Yunes belirli eğrilik-bağlı alanlar için kara delik sönüm sinyallerinden üst sınırlar çıkardı [4]. Bir model parametresinin kısıtlanması, bütün alternatiflerin çürütülmesi değildir. Aynı şekilde bir veri kümesine iyi uyum, bağımsız gözlemleri veya modelin matematiksel sağlığını otomatik olarak garanti etmez.
 
-## 5. Araştırmacının not defteri
+Bir makaleyi bitirdiğinde kendi notuna şu beş cevabı yaz: **Eylem ve alanlar ne? Arka plan hangi denklemi çözüyor? Kaç fiziksel kip var? Kararlılık hangi pertürbasyonlar için gösterildi? Hangi gözlem hangi parametreyi sınırlıyor?** Bir cevap makalede yoksa tahmin etmek yerine «bu çalışmada gösterilmiyor» yazmak daha iyi bilimdir.
 
-Yeniden üretilebilir hesap adımları ve hata kontrolleri daha sonra eklenecek.
+2025’te yayımlanan DESI işbirliği analizi [6], gökada kümelenmesini belirli değiştirilmiş kütleçekim parametreleriyle karşılaştırdı ve incelediği parametreler için genel görelilikle uyum buldu. Bu, kullanılan veri birleşimi ve model ailesi içinde bir sonuçtur.
 
-## 6. Kaynakça, ileri okuma ve doğrulama kaydı
+## Kaynakça
 
-Kaynakça ve matematik/tarih doğrulaması henüz yapılmadı.
+1. Fierz, M. ve Pauli, W. (1939), [On relativistic wave equations for particles of arbitrary spin](https://doi.org/10.1098/rspa.1939.0140).
+2. Boulware, D. G. ve Deser, S. (1972), [Can gravitation have a finite range?](https://doi.org/10.1103/PhysRevD.6.3368).
+3. Burgess, C. P. (2004), [Quantum Gravity in Everyday Life: General Relativity as an Effective Field Theory](https://arxiv.org/abs/gr-qc/0311082).
+4. Chung, A. K.-W. ve Yunes, N. (2026), [Black hole ringdown spectroscopy of curvature-coupled scalar and pseudoscalar fields](https://arxiv.org/abs/2506.14695).
+5. LIGO–Virgo–KAGRA Collaboration, [Tests of General Relativity with GWTC-3](https://arxiv.org/abs/2112.06861), 2021 ön baskısı.
+
+6. Ishak ve ark. (DESI Collaboration, 2025), [Modified Gravity Constraints from the Full Shape Modeling of Clustering Measurements from DESI 2024](https://arxiv.org/abs/2411.12026).
 
 ## Ön koşullar ve konu bağlantıları
 
