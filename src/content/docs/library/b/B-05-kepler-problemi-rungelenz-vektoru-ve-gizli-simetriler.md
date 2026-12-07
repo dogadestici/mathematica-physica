@@ -1,8 +1,8 @@
 ---
 title: "Kepler problemi, Runge–Lenz vektörü ve gizli simetriler"
-description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
+description: "Kepler hareketi ve Laplace–Runge–Lenz korunum yasası."
 contentType: topic
-status: skeleton
+status: ready
 topicId: "B.05"
 groupCode: "B"
 prerequisites: ["A.04", "A.05"]
@@ -15,53 +15,68 @@ outline: ["0. Okuma rehberi", "1. Hikâye", "2. Kalem ve kâğıt", "3. Konunun 
 
 <div data-reading-tools data-record-id="B.05" data-record-type="topic"></div>
 
+## Okuma rehberi
 
-> **İçerik durumu: iskelet.** Bu kayıt konu başlığını ve planlanan kapsamı korur. Aşağıdaki bölümler yazılmış akademik anlatım, kaynak doğrulaması veya tamamlanmış türetim değildir.
+Kepler problemi ters kare merkezî kuvvet altında hareketi ele alır. Açısal momentum yörünge düzlemini, Laplace–Runge–Lenz vektörü ise konik yörüngenin yönünü belirler. Aşağıda $m,k>0$ ve $r=|\mathbf r|>0$ alınır [1, 2].
 
-## 0. Okuma rehberi
+## Hamiltonyen ve korunan vektörler
 
-Aşağıdaki bağlantılar önerilen hazırlıktır, zorunlu okuma sırası değildir. Dosyada hatırlatılacak matematiksel ve fiziksel kavramlar, amaç ve teknik terimlerin İngilizce karşılıkları içerik yazımı sırasında eklenecek.
+Güneş çevresindeki bir gezegeni düşünelim ve Güneş'i başlangıç noktası seçelim. Gezegenin konumu $\mathbf r$, momentumu $\mathbf p$ olsun. Kuvvet her an merkeze yöneldiği için gezegenin hareketi bir düzlemde kalır. Bu tanıdık sonucun arkasında açısal momentumun korunması vardır.
 
-## Planlanan akademik kapsam
+Kepler probleminde bundan fazlası da olur: yörüngenin uzaydaki yönünü gösteren başka bir vektör daha sabittir. Aşağıdaki ifadede $k$ çekimin şiddetini belirleyen pozitif sabittir; $H$ toplam enerji, $\mathbf L$ açısal momentum ve $\mathbf A$ aradığımız ek vektördür.
 
-Merkezî kuvvet, Kepler yörüngeleri, açısal momentum, Laplace–Runge–Lenz vektörünün türetimi ve korunumu, yörüngenin geometrik belirlenmesi, bağlı/bağsız hareket, Bertrand teoremi, izotropik harmonik osilatör, dinamik SO(3), SO(4), SO(3,1) simetrileri ve enerjiye bağlı yapı, hidrojen atomundaki dejenerasyon, Killing tensörleriyle bağlantı.
+$$
+H=\frac{|\mathbf p|^2}{2m}-\frac{k}{r},\qquad
+\mathbf L=\mathbf r\times\mathbf p,\qquad
+\mathbf A=\mathbf p\times\mathbf L-mk\frac{\mathbf r}{r}.
+$$
 
-## 1. Hikâye
+Bu üç ifade aynı işi yapmaz. $H$ hareketin enerji düzeyini belirler. $\mathbf L$ yörüngenin düzlemine diktir; yönü değişmiyorsa düzlem de değişmez. $\mathbf A$ ise yörünge düzleminin içindedir ve sıfırdan farklı olduğunda merkeze en yakın noktanın yönünü gösterir. Şimdi son iddianın dayandığı korunumu hesaplayalım.
 
-Tarihsel bağlam ve kaynakları, içerik üretimi aşamasında araştırılacak.
+**Tanım — Laplace–Runge–Lenz vektörü.** Yukarıdaki $\mathbf A$, Kepler probleminde büyüklüğü ve yönü hareket boyunca sabit kalan vektördür. Hamilton denklemleri $\dot{\mathbf r}=\mathbf p/m$, $\dot{\mathbf p}=-k\mathbf r/r^3$ verir. Kuvvet radyal olduğu için $\dot{\mathbf L}=0$. Ayrıca
 
-## 2. Kalem ve kâğıt
+$$
+\dot{\mathbf p}\times\mathbf L
+=\frac{k}{r^3}\left(r^2\mathbf p-\mathbf r(\mathbf r\cdot\mathbf p)\right)
+=mk\frac{d}{dt}\left(\frac{\mathbf r}{r}\right),
+$$
 
-Matematiksel tanımlar, notasyon, varsayımlar, türetimler, örnekler, sınır durumları ve fiziksel yorum bu başlık altında planlanacak.
+ve böylece $\dot{\mathbf A}=0$ bulunur. Hesap $r=0$ çarpışma noktasının dışında geçerlidir.
 
-### Temel okuma
+## Yörüngenin biçimi
 
-Temel kavramlar ve gerekli hatırlatmalar henüz yazılmadı.
+Şimdi korunmuş bir vektörün bize gerçekten ne kazandırdığını görelim. Elipsin uzun ekseni rastgele dönseydi gezegen her turda farklı bir elips çizerdi. $\mathbf A$'nın yönü sabit olduğundan, ideal Kepler probleminde elipsin merkeze en yakın noktası da sabit bir yön gösterir. $\mathbf A=0$ olduğunda bu özel yön seçilemez; karşılığı çembersel yörüngedir.
 
-### İleri okuma
+$\mathbf L\ne0$ olduğunda hareket $\mathbf L$'ye dik düzlemdedir. $\mathbf A\cdot\mathbf r=L^2-mkr$ olduğundan, $\phi$ açısını $\mathbf A$ yönünden ölçersek
 
-İleri sonuçlar ve araştırma bağlantıları henüz planlanmadı.
+$$
+r(\phi)=\frac{L^2/(mk)}{1+e\cos\phi},\qquad e=\frac{|\mathbf A|}{mk}.
+$$
 
-## 3. Konunun alandaki yeri
+**Tanım — Dışmerkezlik.** $e$ koniğin biçimini belirleyen boyutsuz sayıdır. $e<1$ elips, $e=1$ parabol, $e>1$ hiperbol verir; $e=0$ çemberdir. Ayrıca
 
-Komşu konular ve yöntemlerin kullanım sınırları içerik yazımı sırasında açıklanacak.
+$$
+\mathbf A\cdot\mathbf L=0,\qquad A^2=m^2k^2+2mHL^2.
+$$
 
-## 4. Güncel literatür haritası
+Dolayısıyla $L\ne0$ için negatif enerji bağlı elipse, sıfır enerji parabole, pozitif enerji hiperbole karşılık gelir. $L=0$ radyal hareketi ve çarpışma ayrıca ele alınmalıdır [1].
 
-Güncel literatür taraması henüz yapılmadı. Kaynak uydurulmamıştır.
+## Gizli simetri ve sınırları
 
-## 5. Araştırmacının not defteri
+Kanonik Poisson parantezleri
 
-Yeniden üretilebilir hesap adımları ve hata kontrolleri daha sonra eklenecek.
+$$
+\{L_i,L_j\}=\epsilon_{ijk}L_k,\quad
+\{L_i,A_j\}=\epsilon_{ijk}A_k,\quad
+\{A_i,A_j\}=-2mH\epsilon_{ijk}L_k
+$$
 
-## 6. Kaynakça, ileri okuma ve doğrulama kaydı
+bağıntılarını verir. Sabit $H<0$ yüzeyinde $\mathbf A/\sqrt{-2mH}$ ile cebir $\mathfrak{so}(4)$ biçimine getirilir; $H>0$ için karşılık gelen yapı $\mathfrak{so}(3,1)$'dir. Altı bileşen iki bağıntıyla kısıtlıdır; $H$ ile birlikte genel bölgede beş bağımsız integral elde edilir. Bu üç serbestlik derecesinde maksimal süperintegrallenebilirliktir [2]. Kuantum Coulomb problemindeki ek enerji dejenerasyonu aynı simetriyle ilişkilidir; spektrum için operatörlerin tanım alanı ayrıca gerekir.
 
-Kaynakça ve matematik/tarih doğrulaması henüz yapılmadı.
+## Kaynakça
 
-## Ön koşullar ve konu bağlantıları
+1. MIT OpenCourseWare, *Classical Mechanics II*, Lecture 8, “Kepler’s laws.” [Açık ders notu](https://ocw.mit.edu/courses/8-223-classical-mechanics-ii-january-iap-2017/9875b46d4a49c3e6bd50f00aac768fef_MIT8_223IAP17_Lec8.pdf).
+2. W. Miller Jr., S. Post ve P. Winternitz, “Classical and quantum superintegrability with applications” (2013). [Açık makale](https://arxiv.org/abs/1309.2694).
 
-### Önerilen ön koşullar
-- [A.04 — Hamilton formalizmi](/library/a/a-04-hamilton-formalizmi/)
-- [A.05 — Poisson parantezleri ve kanonik dönüşümler](/library/a/a-05-poisson-parantezleri-ve-kanonik-donusumler/)
 
 <a href="/downloads/topic/b-05.md" download="topic-b-05.md">Markdown olarak indir (.md)</a>
