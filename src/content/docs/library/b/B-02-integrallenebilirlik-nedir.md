@@ -54,6 +54,8 @@ $$
 
 olmasıyla ifade edilir. Yerel koordinatlarda bu, $dF_i$ satırlarından oluşan Jacobian matrisinin rankının $k$ olmasıdır. Rankın düştüğü noktalar kritik noktalardır; oralarda seviye kümesinin boyutu veya biçimi değişebilir.
 
+Bağımsızlığı basit bir örnekle görelim. Düzlemde $F_1(x,y)=x$ ve $F_2(x,y)=y$ için $dF_1=dx$, $dF_2=dy$ bağımsızdır: $x$ değişirken $y$ sabit tutulabilir. Buna karşılık $F_1=x$ ve $G=2x$ alırsak $dG=2dF_1$ olur; $G$'nin değeri $F_1$ bilindiğinde zaten bellidir. İki farklı yazılış, iki ayrı bilgi anlamına gelmez. $dF_1\wedge dF_2\ne0$ ifadesi, diferansiyel formlar dilinde tam da bu yerel bağımsızlığı kaydeder.
+
 **Tanım — Poisson involüsyonu.** Bir fonksiyon ailesi, bütün çiftlerinde Poisson parantezi sıfırsa involüsyondadır:
 
 $$
@@ -77,7 +79,7 @@ $$
 F_1=H,\quad F_2,\ldots,F_n
 $$
 
-fonksiyonları tanımlı, fonksiyonel bağımsız ve ikişer ikişer involüsyonda ise sistem o bölgede **Liouville anlamında integrallenebilirdir** [2]. Daha genel eşdeğer tanımlarda $H$'nin bu komütatif aileden düzgün bir fonksiyon olması istenir; düzenli bölgede aile yeniden seçilerek $H$ ilk sıraya alınabilir.
+fonksiyonları tanımlı, fonksiyonel bağımsız ve ikişer ikişer involüsyonda ise sistem o bölgede **Liouville anlamında integrallenebilirdir** [2]. Daha genel bir tanımda $H$'nin bağımsız komütatif integrallerin düzgün bir fonksiyonu olması istenir. $dH\ne0$ olan uygun yerel bir bölgede aile yeniden seçilerek $H$ ilk sıraya alınabilir. $dH=0$ noktasında ise $H$ bağımsız ailenin üyesi olamaz; o noktayı bu yerel değişimle kapsadığımızı varsaymamalıyız.
 
 $n$ sayısının nedeni geometriktir. Simplektik $2n$ boyutlu bir uzayda, birbirleriyle involüsyondaki bağımsız fonksiyon ailesi en çok $n$ üyeye ulaşabilir. Bir düzenli $c=(c_1,\ldots,c_n)$ değeri için ortak seviye
 

@@ -43,15 +43,29 @@ $$
 
 ve böylece $\dot{\mathbf A}=0$ bulunur. Hesap $r=0$ çarpışma noktasının dışında geçerlidir.
 
+Son adımı açıkça yazalım. $\mathbf A$'nın türevinde çarpım kuralı
+
+$$
+\dot{\mathbf A}=\dot{\mathbf p}\times\mathbf L+\mathbf p\times\dot{\mathbf L}-mk\frac{d}{dt}\left(\frac{\mathbf r}{r}\right)
+$$
+
+verir. Ortadaki terim $\dot{\mathbf L}=0$ olduğu için sıfırdır. Üstte hesapladığımız ilk terim de son terimi tam olarak götürür. Yani korunumu “formüle bakarak” değil, hareket denklemini kullanarak bulduk. Üstelik korunan yalnız $|\mathbf A|$ büyüklüğü değildir; bütün vektör sabit kaldığından yönü de sabittir.
+
 ## Yörüngenin biçimi
 
 Şimdi korunmuş bir vektörün bize gerçekten ne kazandırdığını görelim. Elipsin uzun ekseni rastgele dönseydi gezegen her turda farklı bir elips çizerdi. $\mathbf A$'nın yönü sabit olduğundan, ideal Kepler probleminde elipsin merkeze en yakın noktası da sabit bir yön gösterir. $\mathbf A=0$ olduğunda bu özel yön seçilemez; karşılığı çembersel yörüngedir.
+
+![Kepler elipsinde çekim merkezi bir odaktadır; konum vektörü odaktan gezegene, Runge–Lenz vektörünün yönü en yakın noktaya uzanır.](/illustrations/kepler-elips.svg)
+
+Elipsin geometrik merkezi ile çekim merkezinin bulunduğu odak farklı noktalardır. $\mathbf r$ odaktan gezegene uzanır; $\phi$ açısını, odaktan en yakın noktaya giden doğrultuyla $\mathbf r$ arasında ölçüyoruz. Şemadaki $\mathbf A$ oku yalnız yönü anlatır, büyüklüğü ölçekli çizilmemiştir. Bu resim bağlı eliptik hareket içindir; aşağıdaki bağıntı uygun koşullarla parabolik ve hiperbolik hareketi de kapsar.
 
 $\mathbf L\ne0$ olduğunda hareket $\mathbf L$'ye dik düzlemdedir. $\mathbf A\cdot\mathbf r=L^2-mkr$ olduğundan, $\phi$ açısını $\mathbf A$ yönünden ölçersek
 
 $$
 r(\phi)=\frac{L^2/(mk)}{1+e\cos\phi},\qquad e=\frac{|\mathbf A|}{mk}.
 $$
+
+Bu formülün nasıl çıktığını da görelim. $\mathbf A\cdot\mathbf r=|\mathbf A|r\cos\phi$ olduğundan $|\mathbf A|r\cos\phi=L^2-mkr$. $r$ içeren terimleri bir araya getirip $mk$'ye bölersek $r(1+|\mathbf A|\cos\phi/(mk))=L^2/(mk)$ bulunur. Yukarıdaki $e$ tanımını koymak yeterlidir. Paydadaki $1+e\cos\phi$ fiziksel yörünge üzerinde pozitif olan aralıkta alınır.
 
 **Tanım — Dışmerkezlik.** $e$ koniğin biçimini belirleyen boyutsuz sayıdır. $e<1$ elips, $e=1$ parabol, $e>1$ hiperbol verir; $e=0$ çemberdir. Ayrıca
 

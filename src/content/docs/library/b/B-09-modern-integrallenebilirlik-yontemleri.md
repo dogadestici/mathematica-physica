@@ -62,16 +62,16 @@ verir. Önce doğrudan bir şey fark edelim: iki momentumun türevlerini toplad�
 
 $$
 L=\begin{pmatrix}b_1&a\\a&b_2\end{pmatrix},\qquad
-M=\begin{pmatrix}0&-a\\a&0\end{pmatrix}
+M=\begin{pmatrix}0&a\\-a&0\end{pmatrix}
 $$
 
 seçelim. Yukarıdaki hareket denklemlerinden $\dot b_1=2a^2$, $\dot b_2=-2a^2$ ve $\dot a=a(b_2-b_1)$ çıkar. Gerçekten
 
 $$
-[M,L]=\begin{pmatrix}-2a^2&a(b_1-b_2)\\a(b_1-b_2)&2a^2\end{pmatrix}.
+[M,L]=\begin{pmatrix}2a^2&a(b_2-b_1)\\a(b_2-b_1)&-2a^2\end{pmatrix}=\dot L.
 $$
 
-Bu son matrisin işareti türevlerden elde ettiğimizin tersidir; dolayısıyla bu seçimle doğru Lax denklemi $\dot L=[L,M]$'dir. İstersek $M$ yerine $-M$ koyarak önceki $\dot L=[M,L]$ biçimini kullanırız. İşaret seçimini açık tutmak önemlidir.
+Köşegendeki iki eleman sırasıyla $\dot b_1$ ve $\dot b_2$; köşegen dışındakiler ise $\dot a$'dır. Böylece dört matris elemanının her biri, ilk başta bulduğumuz hareket denklemleriyle uyuşur. Bazı kaynaklar komütatörü $[L,M]$ sırasıyla yazar; orada aynı hareketi elde etmek için $M$'nin işareti de buna göre seçilmelidir.
 
 İzler tanıdık nicelikleri verir:
 

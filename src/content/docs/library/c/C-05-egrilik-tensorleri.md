@@ -1,8 +1,8 @@
 ---
 title: "Eğrilik tensörleri"
-description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
+description: "Riemann eğriliği, Ricci tensörü ve geometrik değişmezler."
 contentType: topic
-status: skeleton
+status: ready
 topicId: "C.05"
 groupCode: "C"
 prerequisites: ["C.04"]
@@ -10,57 +10,80 @@ prerequisiteReview: mapped
 relatedTopics: ["C.04"]
 scope: |
   İçsel ve dışsal eğrilik, Gauss eğriliği, paralel taşıma ve Riemann tensörü, kovaryant türev komütatörü, tensör simetrileri, Ricci, skaler eğrilik, Einstein ve Weyl tensörleri, kesitsel eğrilik, cebirsel/diferansiyel Bianchi özdeşlikleri, sabit eğrilikli uzaylar, Kretschmann ve diğer eğrilik değişmezleri.
-outline: ["0. Okuma rehberi", "1. Hikâye", "2. Kalem ve kâğıt", "3. Konunun alandaki yeri", "4. Güncel literatür haritası", "5. Araştırmacının not defteri", "6. Kaynakça ve doğrulama kaydı"]
+outline: ["Okuma rehberi", "Temel kavramlar", "Örnek ve hesap", "İleri bağlantılar", "Kaynakça"]
 ---
 
 <div data-reading-tools data-record-id="C.05" data-record-type="topic"></div>
 
+## Okuma rehberi
 
-> **İçerik durumu: iskelet.** Bu kayıt konu başlığını ve planlanan kapsamı korur. Aşağıdaki bölümler yazılmış akademik anlatım, kaynak doğrulaması veya tamamlanmış türetim değildir.
+Bir kâğıdı silindir hâline getirelim. Dışarıdan bakınca eğrilmiş görünür; yine de kâğıt üzerinde ölçülen uzaklıkları değiştirmeden onu tekrar düzleyebiliriz. Bir küre yüzeyiniyse yırtmadan ve esnetmeden düzleme açamayız. İlk gözlem dışarıdaki uzaya nasıl yerleştiğimizle, ikincisi yüzeyin kendi içinde yapılan ölçümlerle ilgilidir.
 
-## 0. Okuma rehberi
+Bu bölümde **içsel eğriliği**, yani yüzeyin veya uzayın kendi geometrisinden anlaşılabilen eğriliği inceleyeceğiz. [Bağlantı ve paralel taşıma](/library/c/c-04-baglantilar-paralel-tasima-ve-geodezikler/) ön bilgisidir [1].
 
-Aşağıdaki bağlantılar önerilen hazırlıktır, zorunlu okuma sırası değildir. Dosyada hatırlatılacak matematiksel ve fiziksel kavramlar, amaç ve teknik terimlerin İngilizce karşılıkları içerik yazımı sırasında eklenecek.
+## Kapalı bir yol ve Riemann tensörü
 
-## Planlanan akademik kapsam
+Bir kürenin üzerinde bir ok çizip oku yönünü yerel olarak değiştirmeden kapalı bir yol boyunca taşıdığımızı düşünelim. Başladığımız yere dönünce ok ilk yönünden farklı olabilir. Bu karşılaştırma paralel taşımayla yapılır; küçük kapalı yoldaki değişimin ilk anlamlı kısmı eğrilik tarafından belirlenir.
 
-İçsel ve dışsal eğrilik, Gauss eğriliği, paralel taşıma ve Riemann tensörü, kovaryant türev komütatörü, tensör simetrileri, Ricci, skaler eğrilik, Einstein ve Weyl tensörleri, kesitsel eğrilik, cebirsel/diferansiyel Bianchi özdeşlikleri, sabit eğrilikli uzaylar, Kretschmann ve diğer eğrilik değişmezleri.
+**Tanım — Riemann eğriliği.** Bu sayfada bağlantının eğrilik işlemini
 
-## 1. Hikâye
+$$
+R(X,Y)Z=\nabla_X\nabla_YZ-\nabla_Y\nabla_XZ-\nabla_{[X,Y]}Z
+$$
 
-Tarihsel bağlam ve kaynakları, içerik üretimi aşamasında araştırılacak.
+olarak seçiyoruz. Son terim, vektör alanlarının kendilerinin komüt etmeyebilmesini düzeltir. Bu seçimle $R(\partial_i,\partial_j)\partial_l=R^k{}_{lij}\partial_k$ ve
 
-## 2. Kalem ve kâğıt
+$$
+R^k{}_{lij}=\partial_i\Gamma^k{}_{jl}-\partial_j\Gamma^k{}_{il}
++\Gamma^k{}_{im}\Gamma^m{}_{jl}-\Gamma^k{}_{jm}\Gamma^m{}_{il}.
+$$
 
-Matematiksel tanımlar, notasyon, varsayımlar, türetimler, örnekler, sınır durumları ve fiziksel yorum bu başlık altında planlanacak.
+Bu uzun ifadedeki indisleri tek tek okuyalım. $\partial_i$, $i$'inci koordinata göre kısmi türev; $\Gamma^k{}_{ij}$ ise önceki bölümde tanımlanan bağlantı katsayısıdır. $i,j$, küçük kapalı yolu oluşturan iki yönü; $l$, taşıdığımız vektörün başlangıçtaki baz yönünü; $k$ ise çıkan değişimin hangi bileşenini okuduğumuzu belirtir. Tekrarlanan $m$ indisi üzerinden toplam alınır. Farklı kaynaklar bu dört indisi farklı sırada yazabildiğinden yalnız sembole değil, bu tanıma da bakmak gerekir.
 
-### Temel okuma
+Başka kaynaklar $R$ için eksi işareti kullanabilir; tek bir formülü işaret seçimini karşılaştırmadan aktarmamalıyız. Koordinat bazında $[\nabla_i,\nabla_j]V^k=R^k{}_{lij}V^l$ olur. Burada bağlantı vektör alanı üzerinde uygulanmıştır; torsiyonlu bağlantıda farklı biçimde yazılan bileşen komütatörlerinde ek torsiyon terimleri ortaya çıkabilir [1].
 
-Temel kavramlar ve gerekli hatırlatmalar henüz yazılmadı.
+## Kürenin eğriliği
 
-### İleri okuma
+Yarıçapı $a>0$ olan kürenin metriği $ds^2=a^2(d\theta^2+\sin^2\theta\,d\phi^2)$ olsun. Koordinatlar kutuplarda tekildir; hesabı $0<\theta<\pi$ bölgesinde yapıyoruz. Levi-Civita katsayılarından
 
-İleri sonuçlar ve araştırma bağlantıları henüz planlanmadı.
+$$
+\Gamma^\theta{}_{\phi\phi}=-\sin\theta\cos\theta,\qquad
+\Gamma^\phi{}_{\theta\phi}=\cot\theta
+$$
 
-## 3. Konunun alandaki yeri
+ve simetriden $\Gamma^\phi{}_{\phi\theta}=\cot\theta$ elde edilir. Formüle yerleştirelim:
 
-Komşu konular ve yöntemlerin kullanım sınırları içerik yazımı sırasında açıklanacak.
+$$
+R^\theta{}_{\phi\theta\phi}
+=\partial_\theta(-\sin\theta\cos\theta)
+-\Gamma^\theta{}_{\phi\phi}\Gamma^\phi{}_{\theta\phi}
+=\sin^2\theta.
+$$
 
-## 4. Güncel literatür haritası
+Dolayısıyla $R_{\theta\phi\theta\phi}=a^2\sin^2\theta$. Gauss eğriliği, iki boyutta teğet düzlemin içsel eğrilik sayısıdır; burada $K=R_{\theta\phi\theta\phi}/\det g=1/a^2$ bulunur. Koordinatların kutupta tekil olması kürenin eğriliğinin orada sonsuz olduğu anlamına gelmez.
 
-Güncel literatür taraması henüz yapılmadı. Kaynak uydurulmamıştır.
+Oranı açıkça hesaplayalım: $g_{\theta\theta}=a^2$, $g_{\phi\phi}=a^2\sin^2\theta$ ve çapraz katsayı sıfırdır. Bu yüzden $\det g=a^4\sin^2\theta$. Payı bu ifadeye böldüğümüzde $\sin^2\theta$ sadeleşir ve $K=1/a^2$ kalır. Daha büyük yarıçaplı bir kürede eğrilik daha küçüktür; düzlem sınırına yaklaştığımız $a\to\infty$ durumunda bu sayı sıfıra yaklaşır.
 
-## 5. Araştırmacının not defteri
+## Riemann'dan Ricci'ye
 
-Yeniden üretilebilir hesap adımları ve hata kontrolleri daha sonra eklenecek.
+**Ricci tensörü**, bu sayfadaki indis sırasıyla $R_{lj}=R^k{}_{lkj}$ kontraksiyonudur. Bir kez daha metrikle toplarsak **skaler eğrilik** $R=g^{lj}R_{lj}$ elde edilir. Kürede $R_{ij}=a^{-2}g_{ij}$ ve $R=2/a^2$'dır. Simetrik **Einstein tensörü**
 
-## 6. Kaynakça, ileri okuma ve doğrulama kaydı
+$$
+G_{ij}=R_{ij}-\tfrac12Rg_{ij}
+$$
 
-Kaynakça ve matematik/tarih doğrulaması henüz yapılmadı.
+olarak tanımlanır. Levi-Civita bağlantısı için daraltılmış Bianchi özdeşliği $\nabla^iG_{ij}=0$'dır. Bu, Einstein denklemlerinde enerji-momentumun kovaryant korunmasıyla ilişkilidir [1, 2].
 
-## Ön koşullar ve konu bağlantıları
+Riemann tensörünün Levi-Civita bağlantısında antisimetri, çift değiştirme simetrisi ve cebirsel Bianchi özdeşliği vardır; diferansiyel Bianchi özdeşliği $\nabla_{[m}R^k{}_{|l|ij]}=0$ biçimindedir. Bu bağıntılar keyfî torsiyonlu bağlantılar için aynı biçimde varsayılmamalıdır.
 
-### Önerilen ön koşullar
-- [C.04 — Bağlantılar, paralel taşıma ve geodezikler](/library/c/c-04-baglantilar-paralel-tasima-ve-geodezikler/)
+**Kesitsel eğrilik**, bir noktada seçilen iki boyutlu teğet düzleme atanan eğriliktir. Sabit kesitsel eğrilikli $n$ boyutlu bir uzayda $R_{ijkl}=K(g_{ik}g_{jl}-g_{il}g_{jk})$, $R_{ij}=(n-1)Kg_{ij}$ ve $R=n(n-1)K$ olur; bu formülde $R_{ijkl}=g(R(\partial_k,\partial_l)\partial_j,\partial_i)$ sıralaması kullanılır.
+
+Boyut en az dörtse **Weyl tensörü**, Riemann tensörünün izleri çıkarılmış kısmıdır. Ricci tensörünün sıfır olması bütün Riemann eğriliğinin sıfır olması anlamına gelmez. Bir diğer sayı olan **Kretschmann değişmezi** $R_{abcd}R^{abcd}$'dir. Bunlar koordinattan bağımsızdır; fakat Lorentz geometrisinde tek bir değişmezin sıfır olması bütün eğriliğin sıfır olduğunu her zaman göstermez [2].
+
+## Kaynakça
+
+1. David Tong, *General Relativity*, Bölüm 3, eğrilik ve Bianchi özdeşlikleri. [Açık ders notu](https://www.damtp.cam.ac.uk/user/tong/gr/grhtml/S3.html).
+2. Sean M. Carroll, *Lecture Notes on General Relativity*, Bölüm 3. [Açık ders notu](https://arxiv.org/abs/gr-qc/9712019). İşaret ve indis sırası kaynakla karşılaştırılmalıdır.
+
 
 <a href="/downloads/topic/c-05.md" download="topic-c-05.md">Markdown olarak indir (.md)</a>

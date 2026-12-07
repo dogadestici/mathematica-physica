@@ -40,6 +40,10 @@ $$
 \eta(t_1)=\eta(t_2)=0.
 $$
 
+![Aynı iki uç noktayı birleştiren bir yol ve ona yakın iki varyasyon.](/illustrations/parametreli-yollar.svg)
+
+Şekilde yatay eksen zaman, düşey eksen konumdur. Koyu eğri seçtiğimiz $q(t)$ yolunu; kesikli eğriler ise $\varepsilon$'ın farklı değerleriyle elde edilen yakın yolları temsil eder. İki uç aynı kalır: $\eta$'nın uçlarda sıfır olması tam olarak bunu sağlar. Yolun arada nasıl değişeceğini $\eta(t)$ belirler. Eylemin durağan olmasını istediğimizde yalnız şekle çizilmiş iki yolu değil, koşullara uyan bütün küçük değişimleri düşünürüz.
+
 **Tanım — Birinci varyasyon.** Eylemin seçilen yol ailesi boyunca $\varepsilon=0$ noktasındaki türevi, eylemin bu yöndeki birinci varyasyonudur:
 
 $$

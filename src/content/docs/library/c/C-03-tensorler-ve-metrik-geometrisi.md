@@ -29,6 +29,8 @@ Koordinat bazında tensör bileşenleri üst ve alt indislerle gösterilir. Koor
 
 **Tensör çarpımı**, daha basit tensörlerden daha çok girdili bir tensör kurar. İki kovektör için $(\alpha\otimes\beta)(v,w)=\alpha(v)\beta(w)$. Bir $(1,1)$ tensörün bir üst ve bir alt indisini eşleyip toplamak **kontraksiyon**dur: $T^i{}_i$ bir skalerdir. Bir $(0,2)$ tensör için $T(v,w)=T(w,v)$ ise simetrik; $T(v,w)=-T(w,v)$ ise antisimetriktir.
 
+Düzlemde $\alpha=dx$, $\beta=dy$, $v=2\partial_x+\partial_y$ ve $w=3\partial_x+4\partial_y$ alalım. $\alpha(v)=2$, $\beta(w)=4$ olduğundan $(\alpha\otimes\beta)(v,w)=8$ olur. Girdileri değiştirince $\alpha(w)\beta(v)=3$ çıkar. Bu iki sayı eşit olmadığından $dx\otimes dy$ tek başına simetrik değildir. Bir sonraki bölümde göreceğimiz $dx\wedge dy$ ise sıralamayı özellikle hesaba katan antisimetrik birleşimdir.
+
 ## Metrik: iki vektörü karşılaştırmak
 
 **Tanım — Metrik.** Her noktada iki teğet vektöre düzgün biçimde sayı atayan simetrik ve dejenere olmayan bilineer forma metrik denir. Dejenere olmama, $g(v,w)=0$ bütün $w$'ler için sağlanıyorsa $v=0$ olmasını ister. Bileşenlerle
@@ -50,6 +52,8 @@ v_i=g_{ij}v^j,\qquad v^i=g^{ij}v_j
 $$
 
 ile bulunur. Buna indis indirme ve kaldırma denir. Bu işlem indeksi yazıda yer değiştirmekten fazlasıdır: metriği kullanarak vektör ve kovektör uzayları arasında eşleme yapar.
+
+Örneğin $(-,+,+,+)$ imzasında $v^\mu=(2,1,0,0)$ ise bileşen bileşen $v_\mu=(-2,1,0,0)$ çıkar. Dolayısıyla $v_\mu v^\mu=(-2)(2)+1(1)=-3$ olur. Birinci bileşenin işaretinin değişmesi, seçtiğimiz metrikten gelir. Karşıt imza kullanılsaydı işaretlerin yorumu birlikte değiştirilmeliydi.
 
 Düzlemde Kartezyen $ds^2=dx^2+dy^2$ olsun. $x=r\cos\phi$, $y=r\sin\phi$ yerleştirildiğinde
 

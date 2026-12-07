@@ -47,6 +47,8 @@ $$
 
 ile ifade edilir; $\delta z$ doğrusal varyasyon denklemiyle izlenen küçük sapmadır. Pozitif bir değer yakın doğrultulardan en az birinde üstel ayrılmaya işaret eder. Sonlu zamanda hesaplanan değer yalnız bir tahmindir; seçilen yörünge ve yeniden ölçeklendirme yöntemi belirtilmelidir [2].
 
+Formüldeki $\|\delta z(t)\|$, başlangıçtaki küçük sapmanın $t$ anındaki büyüklüğüdür; logaritma, üstel büyümeyi zamana göre doğrusal bir ölçeğe çevirir. Örneğin doğrusal denklem $\dot\eta=a\eta$ ve $a>0$ için $\eta(t)=\eta(0)e^{at}$ olduğundan bu limit $a$ verir. Bu basit örnek bir üssün nasıl hesaplandığını gösterir; tek başına bağlı bir sistemde kaotik hareketin bütün özelliklerini göstermez. Pratikte en büyük üssü hesaplamak için genel bir başlangıç sapmasının baskın doğrultuya yönelmesi ve ilgili limitin varlığı gibi koşullar ayrıca değerlendirilir.
+
 ## Küçük bir değişiklik bütün torusları yok eder mi?
 
 Önce integrallenebilir bir sistem düşünelim. Eylem-açı değişkenlerinde $H_0(I)$, hareket ise $\dot I=0$, $\dot\theta=\omega(I)=\partial H_0/\partial I$ biçimindedir. Şimdi küçük bir etkileşim ekleyelim:

@@ -94,7 +94,15 @@ $$
 \Gamma^\phi{}_{r\phi}=\Gamma^\phi{}_{\phi r}=\frac1r
 $$
 
-bulunur. Böylece geodezik denklemleri
+bulunur.
+
+Örneğin ilk katsayıyı açıkça hesaplayalım. Metrik bileşenleri $g_{rr}=1$, $g_{\phi\phi}=r^2$ ve $g_{r\phi}=0$; ters metrikte $g^{rr}=1$'dir. Levi-Civita formülünde
+
+$$
+\Gamma^r{}_{\phi\phi}=-\tfrac12g^{rr}\partial_r g_{\phi\phi}=-\tfrac12(2r)=-r.
+$$
+
+Aynı formülle $\Gamma^\phi{}_{r\phi}=\tfrac12g^{\phi\phi}\partial_r g_{\phi\phi}=\tfrac12(r^{-2})(2r)=1/r$ bulunur. Dolayısıyla
 
 $$
 \ddot r-r\dot\phi^2=0,\qquad

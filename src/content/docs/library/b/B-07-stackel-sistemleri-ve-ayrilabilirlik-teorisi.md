@@ -61,6 +61,8 @@ $$
 
 İki bağımsız parçacık yönü örneğinde $S$ birim matris seçilebilir: $F_1=H_x$, $F_2=H_y$. Toplam Hamiltonyen de $H=F_1+F_2$'dir. Genel bir Stäckel matrisi, koordinatlara bağlı katsayıları içerse de her satırın yalnız bir koordinata bağlı olması ayrılmayı mümkün kılan düzendir. Sadece herhangi bir terslenebilir matris yazmak yeterli değildir.
 
+Bu ifadeyi iki satırda açalım. Kütleleri birim seçip $q^1=x$, $q^2=y$, $U_1=V_x$, $U_2=V_y$ alırsak $S=\begin{pmatrix}1&0\\0&1\end{pmatrix}$ için ilk satır $p_x^2/2+V_x=F_1$, ikinci satır $p_y^2/2+V_y=F_2$ olur. Burada $F_1$ ve $F_2$ başlangıç verisine göre sayısal değer alan fonksiyonlardır. $H=F_1+F_2$ olduğundan toplam enerjiyi elde etmek için bu iki denklemi toplarız. $S^{-1}=S$ olduğundan bu örnekte matris denklemini çözmek ek bir iş gerektirmez; daha karmaşık durumda ters matris bu çözümü düzenler.
+
 **Tanım — Ortogonal koordinatlar.** Koordinat eğrilerinin teğet yönleri, ele alınan metrik bakımından birbirine dikse koordinatlar ortogonaldir. Düzlemde kutupsal koordinatlar $r>0$ bölgesinde buna örnektir. Birçok Stäckel sonucu doğal Hamiltonyenlerin ortogonal ayrılabilirliği için ifade edilir; daha genel koordinatlarda ek koşullar gerekir [1, 2].
 
 ## Geometri neden önemli?

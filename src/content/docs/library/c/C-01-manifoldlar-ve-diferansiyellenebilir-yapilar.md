@@ -35,6 +35,14 @@ $$
 
 ile verilir. **Düzgün manifold**, geçiş dönüşümleri bütün mertebelerde türevlenebilir bir atlasla donatılmış manifolddur. Bu sayede farklı haritalarla yapılan türev hesapları birbiriyle uyumlu olur [1].
 
+Buradaki $\varphi^{-1}$ işaretini sırayla okuyalım. Önce birinci haritanın sayılarını alıp $\varphi^{-1}$ ile manifold üzerindeki noktaya dönüyoruz; ardından aynı noktaya $\psi$ haritasını uyguluyoruz. Örneğin düzlemde $x>0$ yarı düzleminde Kartezyen $(x,y)$ ile kutupsal $(r,\phi)$ koordinatları arasında
+
+$$
+r=\sqrt{x^2+y^2},\qquad \phi=\arctan(y/x)
+$$
+
+geçişini kullanabiliriz. Bu formül yalnız belirttiğimiz bölgede uygun bir açı aralığıyla kullanılıyor. Aynı nokta değişmedi; onu iki sayı çiftiyle adlandırdık. $x=0$'daki başarısızlık, düzlemin orada kaybolduğunu değil, bu özel formülün o bölgede uygun olmadığını gösterir.
+
 Bir çember $S^1$ bir boyutlu manifolddur: her noktaya yeterince yakından bakarsak küçük bir aralığa benzer. Bütün çemberi tek bir açıyla, kesinti ve tekrar olmadan açık bir aralığa yerleştiremeyiz; birden fazla harita kullanırız. Buna karşılık iki doğrunun düzlemde kesiştiği noktanın küçük çevresi tek bir açık aralığa benzemez; kesişim noktası dahil edilen bütün şekil bir boyutlu manifold değildir.
 
 ## Teğet vektör ve kovektör
@@ -48,6 +56,8 @@ v=v^i\left.\frac{\partial}{\partial x^i}\right|_p,\qquad v(f)=v^i\frac{\partial 
 $$
 
 biçimindedir. Burada $f$ düzgün bir fonksiyon, $v(f)$ ise $f$'nin $v$ yönündeki değişimidir. Tekrarlanan üst ve alt indis üzerinden toplam alıyoruz. $T_pM$'nin boyutu $n$'dir.
+
+Bir örnek yapalım: $\mathbb R^2$ üzerinde $p=(1,2)$, $v=3\partial_x-\partial_y$ ve $f(x,y)=x^2+y$ olsun. $\partial_xf=2x$, $\partial_yf=1$ olduğundan $v(f)=3(2\cdot1)-1=5$ bulunur. Yani bu vektör yönünde ilerlerken $f$'nin o noktadaki anlık değişim hızı 5'tir. Aynı vektörü başka koordinatlarla yazsak bile bu sonuç değişmez.
 
 **Tanım — Kovektör.** $T_pM$ üzerindeki doğrusal sayı üreten bir dönüşüm $\alpha:T_pM\to\mathbb R$ kovektördür. Bütün kovektörlerin uzayı $T_p^*M$ ile gösterilir. Örneğin $df_p(v)=v(f)$ bir kovektördür; $dx^i(\partial/\partial x^j)=\delta^i{}_j$ olduğundan $\alpha=\alpha_i dx^i$ yazılır.
 

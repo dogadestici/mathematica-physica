@@ -41,7 +41,11 @@ $$
 m\ddot{x}=-kx, \qquad \omega=\sqrt{\frac{k}{m}}
 $$
 
-sonucunu verir. Nokta zamana göre türevi gösterir. Başlangıç koşulları $x(0)=A$ ve $\dot{x}(0)=0$ ise
+sonucunu verir. Nokta zamana göre türevi gösterir.
+
+Bu denklemde $t$ zaman, $x(t)$ ise cismin o andaki konumunun denge konumundan işaretli uzaklığıdır. $\dot x=dx/dt$ hız, $\ddot x=d^2x/dt^2$ ivmedir. Yay sağa çekildiğinde $x>0$ ve $-kx<0$ olur: kuvvet sola, yani dengeye doğrudur. $\omega$ henüz ayrı bir kuvvet değildir; $k$ ve $m$'den hesaplanan açısal frekanstır. Örneğin $m=1\,\mathrm{kg}$, $k=4\,\mathrm{N/m}$ ise $\omega=2\,\mathrm{s}^{-1}$ ve bir tam salınımın süresi $2\pi/\omega=\pi\,\mathrm{s}$ olur.
+
+Başlangıç koşullarındaki $A$, cismin $t=0$ anında denge konumundan uzaklığıdır; $\dot x(0)=0$ ise onu ilk anda durgun bıraktığımızı söyler. Bu koşullarla
 
 $$
 x(t)=A\cos(\omega t)

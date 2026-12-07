@@ -206,6 +206,8 @@ NIST'in 2022 CODATA tablosunda $\ell_{\mathrm P}=1.616\,255(18)\times10^{-35}\,\
 
 $f(x)=O(g(x))$ ifadesi, örneğin $x\to0$ iken, $|f(x)|\le C|g(x)|$ eşitsizliğinin bir $C>0$ ve yeterince küçük $|x|$ için sağlandığını söyler. $f(x)=o(g(x))$ ise uygun tanım bölgesinde $f(x)/g(x)\to0$ demektir. Bunlar eş anlamlı değildir: $x^2=O(x^2)$ ama $x^2$ için $o(x^2)$ geçerli değildir.
 
+Somut olarak $f(x)=x^3$, $g(x)=x^2$ alalım. $0<|x|<1$ olduğunda $|x^3|\le|x^2|$ olduğu için $f=O(g)$'dir; burada $C=1$ seçimi yeter. Ayrıca $f/g=x\to0$ olduğundan daha güçlü olan $f=o(g)$ da sağlanır. Buna karşılık $f=x^2$ seçersek $f/g=1$'dir: oran sıfıra gitmediği için küçük $o$ koşulu sağlanmaz. Gösterimdeki eşitlik işareti bir fonksiyon sınıfına ait olmayı kısaltır; $O(g)$ tek bir özel fonksiyonun adı değildir.
+
 Örnek olarak $\sin x=x-x^3/6+O(x^5)$, $x\to0$ iken yazılmış bir açılımdır. Limite hangi değişkenin girdiği, başka hangi parametrelerin sabit tutulduğu ve tahminin hangi bölgede geçerli olduğu belirtilmelidir. Bir yerel koordinat hesabında bulunan sonuç, ek gerekçe olmadan bütün uzay için geçerli küresel bir sonuç sayılmaz. Benzer şekilde koordinatların bozulduğu bir noktada bir bileşenin ıraksaması, geometrik bir tekilliğin kanıtı değildir; değişmez nicelikler ve uygun genişletme ayrıca incelenmelidir [1, §3].
 
 ## 3. Konunun alandaki yeri

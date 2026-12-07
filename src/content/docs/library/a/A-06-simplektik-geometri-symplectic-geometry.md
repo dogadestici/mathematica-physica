@@ -39,6 +39,8 @@ Hamilton denklemleri belirli koordinatlarla yazılabilir; simplektik geometri is
 
 Bu iki koşul farklıdır. Örneğin $\mathbb R^2$ üzerinde $\omega=x\,dx\wedge dy$ kapalıdır; fakat $x=0$ doğrusu üzerinde dejenere olduğu için bütün düzlemde simplektik değildir. Buna karşılık $x>0$ bölgesinde dejenere değildir.
 
+İlk karşılaşmada $d\omega$ ve $\wedge$ sembolleri belirsiz gelebilir. $dx\wedge dy$, iki teğet vektörün oluşturduğu yönlü alanı ölçen bir iki-formdur; $d$ ise diferansiyel formların dış türevidir. İki boyutta $d(x\,dx\wedge dy)=dx\wedge dx\wedge dy=0$: aynı $dx$ iki kez geçtiği için çarpım sıfır olur. Ama $x=0$ doğrusu üzerinde formun katsayısı sıfırdır; orada sıfırdan farklı bir $v$ için bile her $w$ ile $\omega(v,w)=0$ elde edilir. Demek ki kapanıklık tek başına dejenere olmamayı garanti etmez. Bu işlemler [diferansiyel formlarda](/library/c/c-06-diferansiyel-formlar-ve-cartan-formalizmi/) örneklerle açıklanır.
+
 <a id="2-kalem-ve-kagit"></a>
 ## Kotanjant demeti ve kanonik yapı
 

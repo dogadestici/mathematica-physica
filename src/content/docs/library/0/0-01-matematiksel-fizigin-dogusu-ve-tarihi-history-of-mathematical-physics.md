@@ -73,7 +73,9 @@ $$
 \frac{GMm}{r^2}=\frac{mv^2}{r}.
 $$
 
-$G$ kütleçekim sabiti, $v$ yörünge hızıdır. $m>0$ için sadeleştirme $v^2=GM/r$ verir. Bir dolanım süresi $T=2\pi r/v$ olduğundan
+$G$ kütleçekim sabiti, $v$ yörünge hızıdır. $m>0$ için sadeleştirme $v^2=GM/r$ verir. Bir dolanım süresi $T=2\pi r/v$'dir.
+
+Ara adımları görelim. Cisim bir turda $2\pi r$ uzunluğunda yol alır; hızı sabit $v$ olduğundan süre yolun hıza bölümüdür. $T^2=(2\pi r/v)^2=4\pi^2r^2/v^2$ yazıp az önce bulduğumuz $v^2=GM/r$ değerini yerine koyarız. $r^2$'nin $r$ ile çarpılması $r^3$'ü verir:
 
 $$
 T^2=\frac{4\pi^2}{GM}\,r^3.

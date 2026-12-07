@@ -41,7 +41,7 @@ Soyut sınıflandırmayı somutlaştıralım. Yatay ve düşey yönlerde birer o
 
 Önce yatay enerjinin niçin korunduğunu, ardından daha az belirgin ikinci integrali inceleyeceğiz.
 
-Pozitif bölgede $x,y>0$ için
+Pozitif bölgede $x,y>0$ ve kütle $m>0$ için
 
 $$
 H=\frac{p_x^2+p_y^2}{2m}+a(x^2+y^2)+\frac{b}{x^2}+\frac{c}{y^2}
@@ -57,6 +57,21 @@ $$
 
 olur. Doğrudan türev alınca $\dot L=2by/x^3-2cx/y^3$; $F$'nin potansiyel kısmının türevi $2L\dot L$ terimini iptal eder. Böylece $\dot F=0$. $H,H_x,F$ genel noktalarda bağımsızdır; bu Smorodinsky–Winternitz ailesinin bir örneğidir [1]. Eksenlerde potansiyel tekil olabildiğinden tanım bölgesi önemlidir.
 
+Bu iptali bir adım daha açalım. Hamilton denklemlerinden $\dot x=p_x/m$, $\dot y=p_y/m$ ve
+
+$$
+\dot p_x=-2ax+\frac{2b}{x^3},\qquad
+\dot p_y=-2ay+\frac{2c}{y^3}
+$$
+
+elde edilir. $L=xp_y-yp_x$ türevlendiğinde hız terimleri birbirini götürür, merkezî $a(x^2+y^2)$ kuvvetinin torku sıfır olur ve geriye yukarıdaki $\dot L$ kalır. Şimdi $W=2m(by^2/x^2+cx^2/y^2)$ yazalım. $x\dot y-y\dot x=L/m$ kullanılarak
+
+$$
+\dot W=-2L\left(\frac{2by}{x^3}-\frac{2cx}{y^3}\right)=-2L\dot L
+$$
+
+bulunur. Böylece $\dot F=2L\dot L+\dot W=0$ olur. Burada korunan şey tek başına $L$ değil, $L^2$ ile engel terimlerinin toplamıdır; $b=c=0$ özel durumunda $L$ de korunur.
+
 ## Yöntemler ve farklı aileler
 
 Düzlemde ikinci dereceli integral koşullarının $W$ için uyumluluğu, potansiyelin sağlaması gereken Bertrand–Darboux türü diferansiyel denklemlere götürür. Çözüm kümesi seçilen metrik ve eşdeğerlik grubuna bağlıdır; bir düzlem sınıflandırması kendiliğinden eğri uzaydaki tüm sistemleri sınıflandırmaz [1]. Küre üzerindeki Higgs osilatörü ve eğri uzaydaki Kepler benzerleri, kinetik geometrinin sınıflandırmaya nasıl girdiğini gösterir.
@@ -68,7 +83,7 @@ Kuantum durumda integralin yerini diferansiyel operatör, Poisson parantezinin y
 ## Kaynakça
 
 1. W. Miller Jr., S. Post ve P. Winternitz, “Classical and quantum superintegrability with applications,” *Journal of Physics A* 46 (2013), 423001. [Açık makale](https://arxiv.org/abs/1309.2694).
-2. E. G. Kalnins, J. M. Kress ve W. Miller Jr., “Superintegrability and higher order constants for classical and quantum systems,” *Journal of Physics A* 43 (2010), 265205. [Açık makale](https://arxiv.org/abs/0912.2278).
+2. E. G. Kalnins, W. Miller Jr. ve G. S. Pogosyan, “Superintegrability and higher order constants for classical and quantum systems,” *Journal of Physics A* 43 (2010), 265205. [Açık makale](https://arxiv.org/abs/0912.2278).
 
 
 <a href="/downloads/topic/b-06.md" download="topic-b-06.md">Markdown olarak indir (.md)</a>

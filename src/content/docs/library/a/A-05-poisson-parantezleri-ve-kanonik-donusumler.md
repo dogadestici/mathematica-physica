@@ -33,7 +33,9 @@ $$
 \{f,g\}=\sum_i\left(\frac{\partial f}{\partial q^i}\frac{\partial g}{\partial p_i}-\frac{\partial f}{\partial p_i}\frac{\partial g}{\partial q^i}\right).
 $$
 
-Bu seçimde temel ilişkiler $\{q^i,q^j\}=0$, $\{p_i,p_j\}=0$ ve $\{q^i,p_j\}=\delta^i_j$ olur [1]. Ters sırada $\{p_j,q^i\}=-\delta^i_j$ olduğuna dikkat edin; bazı kaynaklar karşıt işaret konvansiyonu kullanır.
+Bu seçimde temel ilişkiler $\{q^i,q^j\}=0$, $\{p_i,p_j\}=0$ ve $\{q^i,p_j\}=\delta^i_j$ olur [1]. Burada $\delta^i_j$, indisler eşitse 1, farklıysa 0 olan Kronecker deltasını gösterir. Ters sırada $\{p_j,q^i\}=-\delta^i_j$ olduğuna dikkat edin; bazı kaynaklar karşıt işaret konvansiyonu kullanır.
+
+Bir serbestlik derecesinde bu sonucun nereden geldiğini hesaplayalım. $f=q$ ve $g=p$ için $\partial q/\partial q=1$, $\partial p/\partial p=1$; bağımsız değişkenler olarak $\partial q/\partial p=\partial p/\partial q=0$'dır. Böylece $\{q,p\}=1\cdot1-0\cdot0=1$. Sırayı ters çevirince $\{p,q\}=0\cdot0-1\cdot1=-1$ bulunur. Burada $q$ ile $p$'yi bağımsız tutmak, bir yörünge boyunca zamanla ilişkili olamayacakları anlamına gelmez; kısmi türevde faz uzayının bağımsız koordinatları olarak ele alındıklarını söyler.
 
 Parantez gerçek sabitler için doğrusal, antisimetrik ve çarpım bakımından türev gibidir:
 
@@ -91,7 +93,7 @@ yazılır; son eşitlikte $H$ ve $\partial F_2/\partial t$ eski değişkenler $Q
 
 Örneğin $F_2=(q-vt)P$ için $p=P$, $Q=q-vt$ ve $K=H-vP$ olur. Serbest parçacıkta $H=p^2/(2m)$ ise $K=P^2/(2m)-vP$. Dönüşüm zamana bağlı olduğunda yalnızca $q,p$ yerine $Q,P$ koymak yetmez; üretecin zaman türevi de hesaba katılır.
 
-Bir faz uzayı fonksiyonu $G$ için sonsuz küçük dönüşüm, seçtiğimiz işaretle $\delta f=\varepsilon\{f,G\}$ biçiminde tanımlanabilir. Örneğin $G=p$ sabitse $\delta q=\varepsilon$ ve $\delta p=0$: momentum uzaysal ötelemeyi üretir. Simetri ile korunumun genel bağlantısı [Noether teoremi](/library/a/a-07-noether-teoremi-ve-simetri/) bölümünde ele alınır.
+Bir faz uzayı fonksiyonu $G$ için sonsuz küçük dönüşüm, seçtiğimiz işaretle $\delta f=\varepsilon\{f,G\}$ biçiminde tanımlanabilir. Örneğin üreteç $G=p$ seçilirse $\delta q=\varepsilon\{q,p\}=\varepsilon$ ve $\delta p=\varepsilon\{p,p\}=0$: momentum uzaysal ötelemeyi üretir. Burada $p$ faz uzayı üzerinde bir fonksiyondur; bütün faz uzayında sabit bir sayı olarak alınmaz. Simetri ile korunumun genel bağlantısı [Noether teoremi](/library/a/a-07-noether-teoremi-ve-simetri/) bölümünde ele alınır.
 
 <a id="3-konunun-alandaki-yeri"></a>
 ## Kuantumla ilişki ve sınırı

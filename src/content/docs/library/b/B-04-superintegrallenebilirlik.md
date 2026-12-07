@@ -48,6 +48,14 @@ $$
 
 $H_x$ korunur; dönme simetrisinden $L$ de korunur. $H,H_x,L$ genel noktalarda bağımsız üç integraldir; $n=2$ olduğundan sistem maksimaldir. Bağımsızlık her noktada geçerli değildir: örneğin orijinde diferansiyeller sıfırlanır. $H_x$ ve $L$ genel olarak involüsyonda değildir; örneğin $\{H_x,L\}=-m\omega^2xy-p_xp_y/m$. Bu, ek integralin Liouville ailesiyle komüt etmesi gerekmediğini gösterir.
 
+Korunumu doğrudan da görebiliriz. Hamilton denklemleri $\dot x=p_x/m$, $\dot p_x=-m\omega^2x$ ve $y$ için benzer denklemlerdir. Bunları $L=xp_y-yp_x$'in türevine yerleştirdiğimizde
+
+$$
+\dot L=\frac{p_xp_y}{m}-m\omega^2xy-\frac{p_yp_x}{m}+m\omega^2yx=0
+$$
+
+çıkar. Buna karşılık $\{H_x,L\}$ yukarıdaki ifadeden görüldüğü gibi genellikle sıfır değildir. Yani iki nicelik aynı Hamiltonyen hareket boyunca ayrı ayrı korunabilir; bu, birbirleriyle Poisson parantezlerinin sıfır olmasını gerektirmez. Liouville ailesini örneğin $H_x,H_y$ olarak seçeriz; $L$ fazladan bilgiyi verir.
+
 ## Klasikten kuantuma
 
 Klasikte ilk integraller Poisson paranteziyle, kuantumda simetri operatörleri Hamiltonyenle komütatörleri üzerinden incelenir. Kuantum simetrileri enerji seviyelerindeki dejenerasyonu açıklamaya yardım edebilir; operatör sıralaması, tanım alanı ve sınır koşulları ayrıca belirlenmelidir. İntegraller momentumlarda ikinci veya daha yüksek dereceli olabilir; bunların cebiri sıklıkla polinom bağıntılarla kapanır [1].

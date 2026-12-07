@@ -93,6 +93,8 @@ m\ddot r=-\frac{dV_{\rm etk}}{dr},\qquad
 V_{\rm etk}(r)=V(r)+\frac{\ell^2}{2mr^2}.
 $$
 
+Bu ek terimin kaynağını açıkça izleyelim. Başlangıçta $m\ddot r=mr\dot\phi^2-V'(r)$ idi. Korunan $\ell=mr^2\dot\phi$ yerine konunca ilk terim $\ell^2/(mr^3)$ olur. Öte yandan $-d[\ell^2/(2mr^2)]/dr=\ell^2/(mr^3)$ olduğundan bu katkı etkili potansiyelin türeviyle yazılır. Burada türev alınırken $\ell$ sabit tutulur. Terim açısal hareketin radyal denkleme etkisini kaydeder; yeni bir dış potansiyel varsayımı değildir.
+
 Bu sonuç **sabit $\ell$ için radyal hareketi** açıklar; açıyı bulmak için daha sonra $\dot\phi=\ell/(mr^2)$ ayrıca çözülür. $r=0$ polar koordinatların tekil olduğu noktadır ve bu ifadeler orada doğrudan kullanılmaz.
 
 ### Routh indirgemesi

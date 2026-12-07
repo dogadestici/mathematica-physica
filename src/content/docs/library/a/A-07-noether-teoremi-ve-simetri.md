@@ -49,6 +49,8 @@ $$
 \delta L=\varepsilon\frac{dB(q,t)}{dt}.
 $$
 
+Buradaki $\varepsilon$, dönüşümün ne kadar küçük uygulandığını gösterir; $\xi^i$ ise dönüşümün koordinatı hangi yönde değiştirdiğini belirler. $B(q,t)$, değişimin bir zaman türevi olarak yazılmasını sağlayan fonksiyondur. Bir örnek: $\delta x=\varepsilon$ için $\xi=1$ ve her noktayı aynı miktarda ötelemiş oluruz. Eylem değişimini zamana göre integre ettiğimizde $\int_{t_1}^{t_2}dB/dt\,dt=B(t_2)-B(t_1)$ çıkar; “sınır terimi” adı buradan gelir.
+
 Bu, eylemin sınır terimi dışında değişmediği anlamına gelir. $p_i=\partial L/\partial\dot q^i$ ile zincir kuralından ve kısmi integrasyondan
 
 $$

@@ -30,6 +30,14 @@ Bu bölümün sonunda okur, bir grup etkisinin Hamiltonyen olup olmadığını t
 <a id="1-hikaye"></a>
 ## Simetriden indirgemeye
 
+Bu bölümde aynı harfin büyük ve küçük yazılması farklı şeylere işaret ediyor. Önce onları tanıyalım: $P$, sistemin bütün mümkün konum ve momentum durumlarından oluşan **faz uzayıdır**. Küçük $p$ bir momentum bileşeni olabilir; $P$ ise uzayın tamamıdır. $z\in P$ yazdığımızda faz uzayının tek bir noktasını, yani sistemin o andaki bir durumunu seçeriz. Bu noktada $J(z)$, momentum haritasının o duruma atadığı değerdir. Örneğin $J(q,p)=p$ ise konumu 2, momentumu 3 olan durumda $J(2,3)=3$ olur.
+
+Bir haritayı ad ve yönüyle görmek yardımcı olabilir: $J:P\to\mathfrak g^*$, “$P$'den bir durum al ve ona $\mathfrak g^*$ içinde bir değer ata” demektir. Burada $G$ simetri dönüşümlerinin grubu, $\mathfrak g$ onun sonsuz küçük dönüşümlerini içeren Lie cebiri, $\mathfrak g^*$ ise bu üreteçlere doğrusal olarak sayı atayan fonksiyonların uzayıdır. $J$ harfi ile $J(z)$ aynı şey değildir: ilki kuralın tamamı, ikincisi bu kuralın belirli bir $z$ durumundaki sonucudur.
+
+Bazen $J(P)$ de yazılabilir: büyük $P$ bir küme olduğundan bu, tek bir değeri değil, $\{J(z):z\in P\}$ görüntü kümesini, yani haritanın bütün durumlarda aldığı değerleri belirtir. Benzer biçimde $J^{-1}(\mu)=\{z\in P:J(z)=\mu\}$, sonucu seçilen $\mu$ değerine eşit olan bütün durumların kümesidir. Üstteki $-1$ burada sayıların tersi değil, **ters görüntü** gösterimidir; haritanın terslenebilir olması gerekmez. Öteleme örneğinde $J(q,p)=p$ olduğundan $J^{-1}(3)$, momentumu 3 olan bütün $(q,3)$ noktalarından oluşur.
+
+Somut bir örnekte bunlar daha kolay görünür. Doğrultu boyunca ötelemelerde $q\mapsto q+a$, $p\mapsto p$ alalım. Grup parametresi $a$ bir uzunluktur; bu simetrinin sonsuz küçük yönü $\partial_q$'dur. $\omega=dq\wedge dp$ için $\iota_{\partial_q}\omega=dp$. Dolayısıyla aşağıdaki tanımda $dJ=dp$ ve sabit sıfır seçilirse $J(q,p)=p$ elde edilir. Fiziksel anlamı şudur: öteleme simetrisine karşılık gelen momentum haritası, bu örnekte alıştığımız doğrusal momentumdur. Kaynağın kotanjant demeti için verdiği genel formül bu örneği kapsar [2, 8].
+
 Noether teoremi, sürekli simetrileri hareket boyunca korunan niceliklerle ilişkilendirir. Burada $G$, çarpımı ve tersi düzgün olan bir **Lie grubu**; $\mathfrak g$, birim elemandaki teğet uzaydan gelen ve Lie paranteziyle donatılmış **Lie cebiri**; $\mathfrak g^*$ ise bu cebirin doğrusal fonksiyonlarından oluşan dual uzaydır [2].
 
 **Tanım — Hamiltonyen grup etkisi ve momentum haritası.** Faz uzayı $P$ üzerindeki bir grup etkisi simplektik formu $\omega$ koruyorsa ve düzgün $J:P\to\mathfrak g^*$ dönüşümü her $\xi\in\mathfrak g$ için $J_\xi=\langle J,\xi\rangle$ bileşeniyle $dJ_\xi=\iota_{\xi_P}\omega$ koşulunu sağlıyorsa, etki Hamiltonyen, $J$ ise momentum haritasıdır [2]. Burada $\xi_P$, $\xi$ simetri üretecinin sonsuz küçük vektör alanıdır. $G=\mathrm{SO}(3)$ için $\mathfrak g^*$, standart iç çarpımla üç boyutlu vektörler gibi gösterilebilir ve momentum haritası açısal momentumu verir.
@@ -88,7 +96,11 @@ $$
 G_\mu=\{g\in G\mid \operatorname{Ad}_{g^{-1}}^*\mu=\mu\}
 $$
 
-olsun. $J^{-1}(\mu)$ düzey kümesi $G$'nin tamamı altında değil, genel olarak yalnızca $G_\mu$ altında değişmez. İndirgenmiş faz uzayı bu nedenle
+olsun. $J^{-1}(\mu)$ düzey kümesi $G$'nin tamamı altında değil, genel olarak yalnızca $G_\mu$ altında değişmez.
+
+$G_\mu$'nün tanımındaki $g$ bir dönüşüm, $\mu$ ise önceden seçtiğimiz momentum değeridir. $\operatorname{Ad}_{g^{-1}}^*\mu=\mu$ şartı, o dönüşümün bu değeri değiştirmediğini söyler. Örneğin üç boyutta belirli sıfırdan farklı bir açısal momentum vektörü seçtiğimizde, bu vektörün ekseni etrafındaki dönmeler onu sabit tutar; başka bir eksen etrafındaki genel dönme ise yönünü değiştirir. Dolayısıyla sabitlediğimiz momentum düzeyini bölümlemek için bütün dönmeleri değil, düzeyi koruyan bu altgrubu kullanırız.
+
+İndirgenmiş faz uzayı
 
 $$
 P_\mu=J^{-1}(\mu)/G_\mu
@@ -179,13 +191,14 @@ Merkezî kuvvet örneğinde çapraz çarpım türevi sıfır olmalı, $p_r$ mome
 <a id="6-kaynakca-ileri-okuma-ve-dogrulama-kaydi"></a>
 ## Kaynakça
 
-1. Jerrold E. Marsden ve Alan Weinstein, “Reduction of Symplectic Manifolds with Symmetry,” *Reports on Mathematical Physics* **5**(1), 121–130 (1974). [Makale metni](https://www.mathtube.org/sites/default/files/slides/IntroMarsdenSymmetry_2011-07-20_Weinstein.pdf) · [Yayınevi kaydı ve DOI](https://doi.org/10.1016/0034-4877(74)90021-4). Özgün indirgeme çerçevesi.
+1. Jerrold E. Marsden ve Alan Weinstein, “Reduction of Symplectic Manifolds with Symmetry,” *Reports on Mathematical Physics* **5**(1), 121–130 (1974). [Yayınevi kaydı ve DOI](https://doi.org/10.1016/0034-4877(74)90021-4) · [Weinstein'ın 2011 tarihli sunumu](https://www.mathtube.org/sites/default/files/slides/IntroMarsdenSymmetry_2011-07-20_Weinstein.pdf) (özgün makalenin kendisi değil, makaleden bir özeti de içeren sunum). İndirgeme teoreminin açık anlatımı için [2]'ye bakın.
 2. Jerrold E. Marsden, *Lectures on Geometric Methods in Mathematical Physics*, CBMS-NSF Regional Conference Series in Applied Mathematics 37, SIAM (1981), “Symmetry and Reduction,” Tanım 3.2 ve Teorem 3.3, s. 29–31. [Yazarın Caltech arşivindeki açık ders notları](https://www.cds.caltech.edu/~marsden/volume/LGMMP/lgmmp.pdf). Momentum haritası, eşdeğişimlilik ve indirgeme teoremi.
 3. Jerrold E. Marsden ve Tudor S. Ratiu, “Reduction of Poisson Manifolds,” *Letters in Mathematical Physics* **11**, 161–169 (1986). [Caltech yazar arşivi ve DOI](https://authors.library.caltech.edu/records/11f7n-ry376). Poisson manifoldları kategorisinde indirgeme.
 4. Reyer Sjamaar ve Eugene Lerman, “Stratified Symplectic Spaces and Reduction,” *Annals of Mathematics* **134**(2), 375–422 (1991). [Açık yazar nüshası](https://people.maths.ox.ac.uk/beem/papers/symplectic_stratified_spaces.pdf) · [Annals of Mathematics kaydı ve DOI](https://annals.math.princeton.edu/1991/134-2/p05). Düzenlilik varsayımlarının kalktığı tekil indirgeme.
 5. Robert I. McLachlan, Klas Modin ve Olivier Verdier, “Symmetry Reduction for Central Force Problems,” *European Journal of Physics* **37**(5), 055003 (2016). [Açık erişimli arXiv metni](https://arxiv.org/abs/1512.04631) · [Yayınevi DOI](https://doi.org/10.1088/0143-0807/37/5/055003). $\mathrm{SO}(3)$/açısal momentum ve merkezî kuvvet yörünge uzayı.
 6. Sahand Tokasi ve Peter Pickl, “Symplectic Reduction of Classical Mechanics on Shape Space,” *Foundations of Physics* **52**, 106 (2022). [Açık erişimli makale ve DOI](https://doi.org/10.1007/s10701-022-00613-6). Çok parçacıklı sistemler, Öklid grubu ve şekil uzayı uygulaması.
 7. James M. Arms, Richard H. Cushman ve Mark J. Gotay, “A Universal Reduction Procedure for Hamiltonian Group Actions,” *The Geometry of Hamiltonian Systems*, MSRI Publications **22**, 33–51 (1991). [Yazarların açık makale nüshası](https://www.pims.math.ca/~gotay/ACG.pdf). Poisson bölüm yapısı ve proper etki altında indirgeme.
+8. J. E. Marsden ve T. S. Ratiu, *Introduction to Mechanics and Symmetry*, §2.7. [Yazarın açık ders metni](https://www.cds.caltech.edu/~marsden/volume/LecturesOnMechanics/lom.pdf). Kotanjant kaldırma ve momentum haritası.
 
 
 <a href="/downloads/topic/a-08.md" download="topic-a-08.md">Markdown olarak indir (.md)</a>

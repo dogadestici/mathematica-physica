@@ -29,6 +29,8 @@ Bu resim, bir vektör alanı ile onun oluşturduğu hareket arasındaki ilişkiy
 
 Bu eğrinin başlangıç noktası $p$ ise, zamanda $t$ kadar ilerleyince ulaşılan noktayı $\Phi_t(p)$ ile gösterelim. Bu aileye $X$'in **akışı** denir. Tanımlı olduğu yerlerde $\Phi_0=\mathrm{id}$ ve $\Phi_{t+s}=\Phi_t\circ\Phi_s$ sağlanır. Her akış her zaman için tanımlı olmayabilir: $\mathbb R$ üzerinde $X=x^2\partial_x$ ve $x(0)=1$ için $x(t)=1/(1-t)$ çözümü $t=1$'de sonsuza gider. Bütün başlangıç noktaları için tüm zamanlarda tanımlı akışa sahip alana **tam** denir.
 
+Daha basit bir akışı açıkça bulalım. Gerçek doğru üzerinde $X=2\partial_x$ alırsak integral eğrisi $\dot x=2$ denklemini çözer. $x(0)=p$ başlangıç koşuluyla $x(t)=p+2t$ olur; dolayısıyla $\Phi_t(p)=p+2t$. Örneğin $p=1$ noktasından önce bir, sonra iki zaman birimi gidersek $\Phi_2(\Phi_1(1))=7$ elde ederiz. Doğrudan üç birim gitmek de $\Phi_3(1)=7$ verir. Bu örnekte bütün zamanlar için çözüm bulunduğundan alan tamdır.
+
 ## Bir alanı dönüşümle taşımak
 
 $F:M\to N$ düzgün dönüşümünün diferansiyeli $dF_p:T_pM\to T_{F(p)}N$, $p$'deki teğet vektörü görüntüdeki teğet vektöre taşır; buna **ileri itme** (*pushforward*) denir. Örneğin $F(x)=2x$ ise bir boyuttaki hız vektörünün katsayısı iki katına çıkar.
@@ -45,6 +47,8 @@ $$
 $$
 
 Örneğin düzlemde $X=\partial_x$ ve $Y=x\partial_y$ olsun. $X$, $x$ yönünde sabit hızla ilerletir; $Y$'nin $y$ yönündeki hızı ise konuma bağlıdır. Doğrudan hesap $[X,Y]=\partial_y$ verir. Önce $x$'i değiştirmek, sonraki $y$ hareketinin hızını değiştirir. Yerel akışların komüt etmesi için parantezin sıfır olması tam olarak ilgili koşuldur [1].
+
+Bu parantezi bir $f(x,y)$ fonksiyonu üzerinde açalım: $X(Yf)=\partial_x(x\partial_yf)=\partial_yf+x\partial_x\partial_yf$, buna karşılık $Y(Xf)=x\partial_y\partial_xf$. Yeterince düzgün $f$ için karışık türevler eşit olduğundan fark yalnız $\partial_yf$'tir. Bu her $f$ için geçerli olduğu için $[X,Y]=\partial_y$ yazarız.
 
 ## Lie türevi: akış boyunca değişim
 

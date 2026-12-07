@@ -96,6 +96,10 @@ $$
 
 elipslerdir. $E=0$ ise tek noktalı denge durumudur. Bu örnekte $H$ mekanik enerjidir ve açık zaman bağımlılığı olmadığı için korunur.
 
+![Konum ve momentum düzleminde farklı enerjilere karşılık gelen elipsler; oklar hareketin yönünü gösterir.](/illustrations/faz-uzayi-osilator.svg)
+
+Bu resimde bir nokta cismin uzaydaki yeri değildir: yatay bileşeni **konum**, düşey bileşeni **momentum** olan bir durumdur. Sağ uçta $q>0$ ve $p=0$ olduğundan cisim bir an durur; $\dot p=-kq<0$ olduğu için ardından aşağıya doğru ilerler. Üstte $p>0$ olduğu için $\dot q=p/m>0$ ve hareket sağa yönelir. Bu iki kontrol okların neden saat yönünde olduğunu gösterir. Dıştaki elips daha büyük enerjiye karşılık gelir; cisim enerji kaybetmediğinden yörünge boyunca bir elipsten diğerine geçmez.
+
 ## Hamilton fonksiyonu ve enerji
 
 Hareket boyunca zincir kuralı ve Hamilton denklemleri

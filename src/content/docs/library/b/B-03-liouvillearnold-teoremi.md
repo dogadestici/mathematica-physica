@@ -26,6 +26,10 @@ Bir sistemin bütün hareketini tek seferde görmek güç olabilir. Önce daha b
 
 Birden fazla korunmuş nicelik varsa her biri hareketin gerçekleşebileceği yeri biraz daha sınırlar. Aşağıdaki teorem, yeterince bağımsız korunum yasası bulduğumuzda geriye kalan kümenin nasıl bir şekli olduğunu söyler. Ancak her şeklin torus olacağına hemen karar vermeyeceğiz: bunun için gereken koşulları da göreceğiz.
 
+Formülde kullanacağımız işaretleri önce tanıyalım. $n$, sistemin serbestlik derecesi sayısıdır: iki bağımsız konum koordinatı varsa $n=2$ gibi. $M$, bütün konum ve momentum durumlarının oluşturduğu faz uzayı; $z$, bu uzayın bir noktasıdır. $\omega$, bu uzayda Hamilton hareketini tanımlamak için kullandığımız simplektik iki-formdur. $F_i(z)$, seçilen $z$ durumunda ölçülen $i$'inci korunmuş niceliktir. $c_i$ ise o nicelik için sabitlediğimiz sayıdır. $H=F_1$ yazmak, Hamiltonyeni korunan nicelikler listesinin ilk üyesi seçtiğimiz anlamına gelir.
+
+Örneğin iki ayrı yayın enerjilerini $F_1$ ve $F_2$ ile gösterip $F_1=2$, $F_2=3$ seçelim. Birinci enerjiye sahip bütün noktalar bir küme, ikinci enerjiye sahip bütün noktalar başka bir küme oluşturur. $\Sigma_{(2,3)}$ bu iki şartı **aynı anda** sağlayan durumlardır. Bir tek yörüngeyi değil, bu değerlere sahip bütün mümkün başlangıç durumlarını içerir.
+
 **Tanım — İlk integral.** Hamilton akışı boyunca sabit kalan düzgün faz uzayı fonksiyonudur. İki fonksiyonun Poisson parantezi sıfırsa bunlar **involüsyondadır**. $F_1,\ldots,F_n$ fonksiyonları bir noktada bağımsızsa $dF_1,\ldots,dF_n$ diferansiyelleri orada doğrusal bağımsızdır.
 
 $(M,\omega)$ $2n$ boyutlu simplektik manifold, $H=F_1$ otonom Hamiltonyen olsun. $F_i$ fonksiyonları ikişer ikişer involüsyonda olsun. Ortak seviye
@@ -45,6 +49,8 @@ $$
 $$
 
 olduğundan $\theta_i(t)=\theta_i(0)+\Omega_i t$ olur. Bütün sıfırdan farklı frekanslar ortak bir periyoda uyumluysa yörünge kapanır. Frekanslar arasında sıfırdan farklı tam sayı bağıntısı yoksa yörünge torusta yoğundur [2].
+
+Burada nokta zamana göre türevdir: $\dot I_i=0$, $I_i$'nin hareket boyunca değişmediğini söyler. $\Omega_i$ ise açının birim zamanda değişim hızıdır. Bir saatin iki ibresini düşünelim: İkisinin de başlangıç konumuna birlikte dönmesi için ortak bir süre bulunursa hareket tekrar eder. Hızların oranı irrasyonelse tam bir ortak dönüş süresi bulunmaz; noktalar zamanla torusun her açık bölgesine yaklaşır. “Yoğun” sözcüğünü bu anlamda kullanıyoruz; yörüngenin sonlu sürede her noktadan geçtiği anlamında değil.
 
 ## İspatın geometrik fikri
 

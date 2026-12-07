@@ -93,7 +93,11 @@ $$
 x=\ell\sin\theta,\qquad y=-\ell\cos\theta
 $$
 
-ve hızın karesi $\dot x^2+\dot y^2=\ell^2\dot\theta^2$ olur. Potansiyelin sıfırını en alt noktada seçersek
+ve hızın karesi $\dot x^2+\dot y^2=\ell^2\dot\theta^2$ olur.
+
+Bu hız ifadesini adım atlamadan bulabiliriz: $\dot x=\ell\cos\theta\,\dot\theta$ ve $\dot y=\ell\sin\theta\,\dot\theta$. Kareleri toplandığında $\sin^2\theta+\cos^2\theta=1$ kullanılır. En alt noktanın yüksekliği $-\ell$, cismin yüksekliği $-\ell\cos\theta$ olduğundan yükseklik farkı $\ell(1-\cos\theta)$'dır. Bu yüzden yerçekimi potansiyelini sıfırı orada seçerek $mg\ell(1-\cos\theta)$ yazıyoruz.
+
+Bu bilgilerle
 
 $$
 T=\frac12m\ell^2\dot\theta^2,\qquad

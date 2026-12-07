@@ -51,7 +51,11 @@ p_i=\frac{\partial S}{\partial q^i},\qquad
 Q^i=\frac{\partial S}{\partial P_i}
 $$
 
-eşitlikleriyle tanımlanır. Dönüşümün yeni Hamiltonyeni
+eşitlikleriyle tanımlanır.
+
+Burada küçük $q,p$ eski konum ve momentumları, büyük $Q,P$ ise kurmak istediğimiz yeni kanonik değişkenleri gösterir. $S$ bir fonksiyondur: eski konumları, yeni momentumları ve zamanı girdi olarak alır. $\partial S/\partial q^i$ alınırken $P$ ve $t$ sabit tutulur; $\partial S/\partial P_i$ alınırken de $q$ ve $t$ sabit tutulur. Bu türevler eski ve yeni değişkenleri birbirine bağlar. $K$ ise hareketi yeni değişkenlerde anlatacak Hamiltonyendir.
+
+Üretecin açık zaman bağımlılığı nedeniyle yeni Hamiltonyen
 
 $$
 K(Q,P,t)=H(q,p,t)+\frac{\partial S}{\partial t}
