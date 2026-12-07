@@ -19,7 +19,9 @@ outline: ["Okuma rehberi", "Temel kavramlar", "Örnek ve hesap", "Kaynakça"]
 
 Bir ölçümde yerçekiminin gücünü belirleyen sayının her yerde aynı olduğunu varsayıyoruz. Peki bu sayı, uzayda ve zamanda değişen bir alanın etkili görünümü olsaydı? Skaler–tensör kuramları, metrikle birlikte böyle bir skaler alanı da dinamik değişken olarak ele alır. Burada **skaler alan**, her uzayzaman noktasına bir sayı atayan $\phi(x)$ fonksiyonudur; dört-hız gibi yön taşıyan bir vektör değildir.
 
-Pascual Jordan’ın öncü çalışmaları üzerine Brans ve Dicke 1961’de, kütleçekim bağlaşımını skaler alanla ilişkilendiren bir kuram kurdu [1]. Horndeski 1974’te, dört boyutta bir metrik ve bir skaler alan için ikinci mertebe alan denklemleri veren geniş bir sınıfı araştırdı [2]. Bu çalışmaların motivasyonları ve kuramları aynı değildir; birincisi belirli bir model, ikincisi daha genel bir sınıflandırmadır.
+Yerçekiminin gücünü belirleyen $G$ sabitini doğanın her yerinde aynı kabul ediyoruz. 20. yüzyılda bazı araştırmacılar başka bir olasılığı düşünmeye başladı: Bu büyüklük, evrenin geri kalanıyla ilişkili ve uzayzamanda değişebilen bir alanın etkili görünümü olabilir miydi? Pascual Jordan’ın öncü çalışmalarının ardından Carl Brans ve Robert Dicke 1961’de bu fikri belirli bir skaler–tensör kuramında geliştirdi [1].
+
+İlk soru, “$G$ gerçekten değişiyor” diye ilan etmek değildi; böyle bir değişimi denklemlere tutarlı biçimde koyarsak ne gibi sınanabilir sonuçlar elde edeceğimizi görmekti. Gregory Horndeski 1974’te farklı bir genel soru sordu: Bir metrik ve bir skaler alanla kurulan hangi denklemler ikinci mertebede kalabilir [2]? Onun sınıflandırması ile Brans–Dicke’nin özgül kuramı bu nedenle aynı şey değildir. Şimdi daha basit olan Brans–Dicke örneğinden başlayalım.
 
 ## Brans–Dicke denklemini okuyalım
 

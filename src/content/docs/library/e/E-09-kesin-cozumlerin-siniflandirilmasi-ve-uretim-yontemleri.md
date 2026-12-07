@@ -19,7 +19,9 @@ outline: ["Okuma rehberi", "Temel kavramlar", "Örnek ve hesap", "Kaynakça"]
 
 Einstein denklemlerinde bilinmeyen şey tek bir sayı değil, uzayzamanın metriğidir. Üstelik denklemler doğrusal değildir. Bu yüzden bütün çözümleri tek seferde yazmak yerine önce belirli bir simetri veya geometrik yapı seçer, sonra denklemlerin bu koşullarla hangi çözümlere izin verdiğini sorarız. Bu bölüm, bu araştırmanın başlıca araçlarını birbirinden ayırmak için bir haritadır [1, 2].
 
-Durağan ve eksenel vakum denklemlerini çözmek zor olduğu için, Frederick Ernst [1968’de](https://doi.org/10.1103/PhysRev.167.1175) problemi karmaşık bir potansiyel üzerinden yeniden yazdı. Amaç çözümü adlandırmak değil, birbirine bağlı denklemleri daha yönetilebilir bir yapıya taşımaktı.
+Einstein denklemlerinin bilinen bir çözümünü bulmak bile zorken, ondan başka çözümler üreten bir yöntem bulabilir miyiz? 1960’larda durağan ve eksenel simetrili geometriler üzerinde çalışan araştırmacılar, denklemleri daha yönetilebilir biçimlere sokmanın yollarını arıyordu.
+
+Frederick Ernst [1968’de](https://doi.org/10.1103/PhysRev.167.1175) bu problemde karmaşık bir potansiyel kullanarak birbirine bağlı denklemleri yeniden yazdı. Böyle bir yeniden yazımın değeri yalnızca kısa görünmesi değildir: Denklemin simetrilerini ve bazı çözüm üretme dönüşümlerini daha görünür kılabilir. Ama üretilen her matematiksel ifade otomatik olarak düzenli, gözlenebilir veya uygun sınır koşullarına sahip bir uzayzaman değildir. Şimdi yöntemin hem gücünü hem sınırını ayıracağız.
 
 ## Kesin çözüm ne demek?
 

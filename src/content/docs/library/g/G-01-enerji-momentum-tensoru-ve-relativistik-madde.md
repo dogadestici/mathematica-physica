@@ -21,7 +21,9 @@ Bir cismin kütlesini bilmek kütleçekimini anlatmak için her zaman yeterli de
 
 $(-,+,+,+)$ işareti ve $c=1$ kullanacağız. $\varepsilon$ bir gözlemcinin yerel ölçtüğü **enerji yoğunluğu**, $p$ basınçtır; ikisi aynı birimdedir. Durgun kütle yoğunluğu ile enerji yoğunluğu eşanlamlı değildir: Yalnızca durgun kütle katkısı varsa SI birimlerinde enerji yoğunluğu $\rho_{\rm kütle}c^2$ olur.
 
-Bu tablonun bir geçmişi var. James Clerk Maxwell, 1865’te [elektromanyetik alanın dinamik teorisini](https://doi.org/10.1098/rstl.1865.0008) geliştirirken alanın kuvvet ve enerjiyle ilişkisini ele aldı. Genel görelilikte Einstein’ın alan denklemleri ise madde ve alan katkılarını uzayzaman geometrisiyle birlikte düşünmeyi gerektirdi. Bugünkü tensör dili bu gelişmelerin üzerine kurulur; Maxwell’in özgün metnini modern dört-boyutlu gösterimle bire bir aynı sanmamalıyız.
+Bir kutunun içindeki basınç, kutunun duvarlarına kuvvet uygular; hareket eden madde ise enerji ve momentum taşır. Genel görelilikte bütün bu nicelikler kütleçekimin kaynağına katkıda bulunur. Bu nedenle yalnızca “ne kadar kütle var?” diye sormak, bir alan veya akışkanın etkisini anlatmak için yetmez.
+
+James Clerk Maxwell 1865’te elektromanyetik alanın dinamiğini incelerken alanın enerji ve kuvvetle ilişkisini ele aldı ([özgün makale](https://doi.org/10.1098/rstl.1865.0008)). Bugünkü relativistik enerji-momentum tensörünün bütün biçimini doğrudan o makaleye atfetmiyoruz. Fakat alanın da fiziksel enerji ve gerilme taşıyabildiği düşüncesi, farklı madde türlerini ortak bir tensör diliyle ele alma sorusuna giden tarihsel yollardan biridir.
 
 ## Enerji yoğunluğu, akı ve gerilme
 

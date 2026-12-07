@@ -19,7 +19,9 @@ outline: ["Okuma rehberi", "Temel kavramlar", "Örnek ve hesap", "Kaynakça"]
 
 Einstein–Hilbert eyleminde $R$ eğrilik skalerini olduğu gibi kullanırız. Onun yerine bir $f(R)$ fonksiyonu yazarsak ne olur? İlk bakışta yalnızca bir harf ekledik; gerçekte metrik denklemlerine yeni bir dinamik skaler kip girebilir. Bu bölümün amacı bunu bir iddia olarak bırakmayıp iz denkleminde görmektir.
 
-Eğrilik karesi içeren kozmolojik bir model Starobinsky’nin 1980 çalışmasıyla erken evren araştırmalarında önemli bir yer kazandı [1]. Daha sonra $f(R)$ modelleri kozmolojik hızlanma ve alternatif kütleçekim bağlamlarında da sistematik biçimde araştırıldı [2]. Bu modellerin her seçimi gözlemlerle uyumlu değildir; bir fonksiyon yazmak, onun başarılı bir fizik modeli olduğunu göstermeye yetmez.
+1970’lerin sonlarında erken evreni anlamaya çalışan fizikçiler, genel göreliliğin klasik denklemlerini kuantum alanlarının etkileriyle birlikte düşünüyordu. Alexander Starobinsky 1980’de, bu etkilerle ilişkili yüksek eğrilik düzeltmelerinin evrenin erken dönemdeki davranışını nasıl değiştirebileceğini inceledi [1]. Bugün sık kullanılan $R+R^2$ enflasyon modeli bu tarihle ilişkilidir; özgün kuantum düzeltmesi hesabını ders kitaplarındaki basitleştirilmiş eylemle bire bir aynı işlem saymamalıyız.
+
+Sonraki yıllarda araştırmacılar soruyu genişletti: Eğrilik skalerinin karesi yerine daha genel bir $f(R)$ fonksiyonu kullanırsak neler değişir? Bu sadece sembolik bir genelleştirme değildi. Aşağıda göreceğimiz gibi, denklemin izi Einstein kuramında cebirselken doğrusal olmayan seçimlerde yeni bir dinamik denklem içerebilir. Önce o denklemin nereden geldiğini çıkaralım.
 
 ## Eylem ve varyasyon
 

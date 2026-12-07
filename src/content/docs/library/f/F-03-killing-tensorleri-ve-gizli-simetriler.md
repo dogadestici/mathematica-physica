@@ -19,7 +19,9 @@ outline: ["Okuma rehberi", "Temel kavramlar", "Örnek ve hesap", "Kaynakça"]
 
 Bir taşın hareketinde enerji korunuyorsa, her an yeniden ölçmek zorunda kalmadan hareket hakkında bilgi ediniriz. [Killing vektörleri](/library/f/f-01-killing-vektorleri/) bize momentuma göre doğrusal böyle nicelikler vermişti. Şimdi bir adım daha atalım: Hıza ya da momentuma göre **ikinci dereceden** bir nicelik de korunabilir mi? Cevap evet; bunu sağlayan geometrik nesnelerden biri Killing tensörüdür [1, 2].
 
-Walker ve Penrose [1970’te](https://doi.org/10.1007/BF01649445) belirli cebirsel tipteki uzayzamanlarda geodezikler için ikinci dereceden ilk integralleri inceledi. Carter’ın Kerr’de bulduğu ayrılma sabitinin geometrik karşılığını aramak, yalnızca görünür dönüşümlerle yetinmeyen bu yaklaşımın neden ilginç olduğunu gösterir.
+Carter 1968’de Kerr geometrisindeki parçacık hareketini ayırdığında beklenmedik bir sabit bulmuştu. Bu sabit, zaman ötelemesi veya eksen çevresindeki dönme gibi açık bir simetriden hemen okunmuyordu. O hâlde yeni korunum yasasının geometrik arkasında ne vardı?
+
+Walker ve Penrose’un [1970 çalışması](https://doi.org/10.1007/BF01649445), belirli uzayzamanlarda momentuma göre ikinci dereceden ilk integrallerin geometrik yapısını inceleyen önemli adımlardan biridir. Modern dilde bir Killing tensörü böyle bir nicelik üretebilir. Fakat her Killing tensörü bağımsız yeni bilgi sunmaz: Bazıları zaten bildiğimiz metrik ve Killing vektörlerinden kurulabilir. Bu farkı örneklerle test edeceğiz.
 
 ## Açık ve gizli simetri
 

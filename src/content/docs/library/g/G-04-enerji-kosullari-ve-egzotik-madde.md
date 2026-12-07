@@ -19,7 +19,9 @@ outline: ["Okuma rehberi", "Temel kavramlar", "Örnek ve hesap", "Kaynakça"]
 
 Bir terazinin gösterdiği kütlenin pozitif olması bize yeterli mi? Genel görelilikte madde yalnızca yoğunluğuyla değil, basınç ve gerilmeleriyle de uzayzamanın eğriliğine katkıda bulunur. Bu yüzden «enerji pozitiftir» sözünü, farklı gözlemcilerin ne ölçeceğini belirterek dikkatle yeniden kurmalıyız. Bu bölümde $(-,+,+,+)$ işaretini ve $G=c=1$ birimlerini kullanacağız. $T_{ab}$ enerji-momentum tensörüdür; indislerde toplam alınır.
 
-Işınların ve serbest düşen gözlemcilerin birbirlerine yaklaşması 1950’lerde Raychaudhuri’nin çalışmasıyla güçlü bir geometrik denkleme kavuştu. Ardından Penrose ve Hawking’in tekillik teoremlerinde, hangi madde varsayımlarının bu yakınlaşmayı sağlayacağı önemli bir soru oldu [1, 2]. Enerji koşulları, doğanın her durumda uymak zorunda olduğu yasalar değil, bu tür sonuçların hangi varsayımlarla çıkarıldığını açıkça söylemenin araçlarıdır.
+Komşu iki ışık demeti veya serbest düşen gözlemci birbirine yaklaşır mı? Geometri buna yanıt verirken maddenin nasıl davrandığına ilişkin varsayımlara da ihtiyaç duyabilir. Raychaudhuri’nin [1955 çalışmasında](https://doi.org/10.1103/PhysRev.98.1123) bu soru genişleme, kayma, dönme ve eğrilik arasındaki bir denklemle ifade edildi.
+
+Penrose ve Hawking’in daha sonraki tekillik teoremlerinde, belirli geometrik ve küresel varsayımların yanı sıra maddenin hangi enerji eşitsizliklerini sağladığı önem kazandı. Bu eşitsizliklere enerji koşulları diyoruz. Bunlar doğanın her koşulda uyduğu kesin yasalar olarak değil, belirli sonuçların dayandığı varsayımlar olarak okunmalıdır. Şimdi farklı gözlemcilerin ölçtüğü yoğunluk ve akış üzerinden dört koşulu ayıracağız.
 
 ## Bir gözlemci ne ölçer?
 

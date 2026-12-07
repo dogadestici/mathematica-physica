@@ -21,7 +21,9 @@ Bir olayın başka bir olayı etkileyebilmesi için aralarında yalnız mesafe d
 
 Bu bölümde önce tek bir noktadaki yönleri sınıflandıracağız. Sonra “gelecek” kavramının bütün uzayzamanda nasıl kurulduğunu ve bir başlangıç yüzeyinden geleceği belirleme sorusunu ele alacağız. [Metrik](/library/c/c-03-tensorler-ve-metrik-geometrisi/) ve [geodezikler](/library/c/c-04-baglantilar-paralel-tasima-ve-geodezikler/) ön bilgidir [1, 2].
 
-Minkowski'nin 1908'de sunduğu uzay-zaman yaklaşımı, özel göreliliğin olaylarını ve aralıklarını geometrik bir dilde birleştirmeye yardımcı oldu. Bugün kullanılan Penrose diyagramları ise çok daha sonra, küresel nedensellik sorularını incelemek için gelişti. Işık konisiyle başlayıp küresel yapıya giderken iki tarihsel adımı da birbirinden ayıralım. [Minkowski'nin konuşması](https://en.wikisource.org/wiki/Space_and_Time); [Penrose teoremi derlemesi](https://arxiv.org/abs/1410.5226).
+Bir olayın başka bir olaya etki edip edemeyeceğini haritadan okuyabilir miyiz? Özel görelilikte ışık hızının sınırı nedeniyle, bir olayın çevresindeki bütün yönler eşdeğer değildir. Bazı yönler geleceğe giden olası yolları, bazıları ise hiçbir ışık sinyalinin o olaydan erişemeyeceği bölgeleri gösterir.
+
+Hermann Minkowski’nin [1908’de sunduğu uzay-zaman yaklaşımı](https://en.wikisource.org/wiki/Space_and_Time), özel göreliliğin uzay ve zaman ölçümlerini ortak geometrik bir dilde anlamayı sağladı. Bugün kullanacağımız Penrose diyagramları daha sonraki bir gelişmedir: Bunlar yalnızca yerel ışık konilerini değil, uygun koşullarda bütün uzayzamanın nedensel yapısını da göstermeyi amaçlar. Önce bir olayın ışık konisini kuralım; sonra bu yerel yapının küresel sorulara nasıl açıldığını görelim.
 
 ## Işık konisi
 

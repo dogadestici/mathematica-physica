@@ -35,7 +35,9 @@ $$
 işaret seçimi kullanılır. Eylem fonksiyonu $S$'nin birimi eylemdir; $\partial S/\partial q^i$ momentum, $\partial S/\partial t$ enerji birimindedir.
 
 <a id="1-hikaye"></a>
-Hamilton [1834’te](https://www.maths.tcd.ie/pub/HistMath/People/Hamilton/Dynamics/GenMeth.pdf) hareket problemini karakteristik bir fonksiyonla düzenlemeye çalıştı; Jacobi’nin sonraki katkıları yöntemin gelişmesinde ayrı bir yer tutar. Bu nedenle Hamilton–Jacobi adı, tek bir kişinin tek adımlık keşfinden daha uzun bir hikâyeyi özetler.
+Hamilton’ın sorusunu bir ışın üzerinden düşünelim. Farklı noktalardan geçen ışık yollarını tek tek hesaplamak yerine, onları bir arada tarif eden bir fonksiyon kurulabilir mi? Hamilton optikte geliştirdiği bu yaklaşımı 1834 ve 1835’te dinamiğe taşıdı [1]. Bir mekanik sistemin çok sayıdaki yörüngesini, uygun bir fonksiyonun türevlerinden elde etmeyi hedefliyordu.
+
+Tarihsel metinlerde iki yakın fikri ayırmak gerekir: Sabit enerjiyle ilişkili karakteristik fonksiyon ve zamanı da içeren baş fonksiyon aynı nesne değildir. Jacobi’nin sonraki çalışmaları yöntemin gelişmesine katkı verdi; bugün bu yüzden Hamilton–Jacobi adını kullanıyoruz. Bizi ilgilendiren soru şu: Hareket denklemlerini doğrudan çözmek yerine, yeni değişkenleri sabit yapacak bir üreteç bulabilir miyiz? Aşağıdaki kısmi diferansiyel denklem bu arayıştan doğacak. [Hamilton’ın iki makalesi ve optik bağlantısı](https://www.maths.tcd.ie/pub/HistMath/People/Hamilton/Dynamics/).
 
 ## Hamilton'ın karakteristik fonksiyonundan eyleme
 

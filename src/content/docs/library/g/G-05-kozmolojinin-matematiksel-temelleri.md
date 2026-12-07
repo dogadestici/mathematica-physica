@@ -19,7 +19,9 @@ outline: ["Okuma rehberi", "Temel kavramlar", "Örnek ve hesap", "Kaynakça"]
 
 Bir üzümlü kekin kabardığını düşünelim. Bir üzümden bakınca diğer bütün üzümler uzaklaşır; bu gözlem, kekin içinde seçilmiş bir merkez olduğunu söylemez. Benzetme yalnızca uzaklıkların değişmesini anlatır: evrenin dışarıdaki bir fırına ihtiyacı olduğu sonucunu çıkaramayız. Amacımız genişlemeyi tanımlamak, ardından Einstein denklemlerinin bu genişlemeye ne söylediğini anlamak.
 
-Einstein 1917’de durağan bir evren modeli ararken kozmolojik sabiti kullandı. Friedmann 1922’de genel görelilikte zamanla değişen homojen evren çözümlerini buldu; Lemaître 1927’de genişleyen evreni galaksilerin uzaklaşmasıyla ilişkilendirdi [1–3]. Hubble’ın 1929 gözlemleri uzaklık ile dikine hız arasındaki ilişkiye güçlü ampirik dayanak sağladı [4]. Bu hikâye tek bir kişinin anlık keşfinden çok, matematik ile gözlemin karşılaşmasıdır.
+Einstein 1917’de genel göreliliğin denklemlerini evrenin bütününe uygularken durağan bir evren modeli kurmak istiyordu; bu amaçla kozmolojik sabiti kullandı [1]. Ancak bu, denklemlerin yalnızca durağan çözümlere izin verdiği anlamına gelmiyordu. Alexander Friedmann 1922’de zamanla değişen homojen evren çözümlerini araştırdı [2]. Matematik burada gözlemden önce bir olasılığı açıyordu.
+
+Georges Lemaître 1927’de genişleyen evreni gökadaların uzaklaşmasıyla ilişkilendirdi; Edwin Hubble’ın 1929’da uzaklık ve dikine hız üzerine yayımladığı gözlemler ilişkiye önemli ampirik dayanak sağladı [3, 4]. Bu tarih, bir kişinin tek bir anda bütün genişleyen evren fikrini tamamladığı bir hikâye değildir. Şimdi hangi simetri varsayımlarının ölçek faktörüne götürdüğünü ve verilerin bu modeli nasıl sınadığını göreceğiz.
 
 ## Evreni modellemek
 

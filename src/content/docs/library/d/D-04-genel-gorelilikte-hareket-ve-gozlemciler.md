@@ -19,7 +19,9 @@ outline: ["Okuma rehberi", "Temel kavramlar", "Örnek ve hesap", "Kaynakça"]
 
 Bir uzayzamanda metrik verildiğinde bir saatin ne kadar süre işleyeceğini ve serbest bırakılan bir cismin hangi yolu izleyeceğini sorabiliriz. Fakat koordinatlarda görünen hız ile bir gözlemcinin gerçekten ölçtüğü hız aynı şey değildir. Bu bölüm bu ayrımı kurar [1, 2]. İşaret $(-,+,+,+)$, birimler $c=1$ olsun.
 
-Einstein ve Grossmann'ın 1913'teki çalışmasında, kütleçekim alanında hareketin koordinatlardan bağımsız biçimde ifade edilmesi önemli bir sorundu. Serbest parçacığın hareketi ile maddenin enerji-momentum denklemleri arasındaki ilişki ise ayrıca incelendi. Geodezik denklemine bakarken “koordinat ivmesi” ile yerel gözlemcinin ölçtüğü ivmenin neden ayrı olduğunu göreceğiz. [Einstein çalışmalarının tarihsel incelemesi](https://link.springer.com/article/10.1007/s13194-020-00332-7).
+Bir asansörün içinde serbestçe düşen iki cisim düşünelim. Kısa bir süre boyunca, küçük bir bölgede, bunların kütleçekimsiz ortamdaymış gibi davrandığını söyleyebiliriz. Fakat daha büyük bir bölgede cisimlerin yolları birbirine yaklaşabilir veya uzaklaşabilir: Dünya’nın merkezine doğru düşen farklı doğrultular tam paralel değildir.
+
+Einstein ve Grossmann’ın kütleçekimde hareketi koordinatlardan bağımsız ifade etme çabası, bu tür sorulara giden tarihsel yolun bir parçasıydı [tarihsel inceleme](https://link.springer.com/article/10.1007/s13194-020-00332-7). Şimdi tek bir test cisminin geodeziğini ele alacağız. “Test” demek, cismin kendi kütleçekim etkisini burada ihmal ettiğimiz anlamına gelir; komşu yolların göreli ivmesini ayrıca incelemek gerekir.
 
 ## Serbest hareket ve dört-hız
 

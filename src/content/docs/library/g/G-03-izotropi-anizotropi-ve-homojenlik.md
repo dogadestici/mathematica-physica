@@ -32,7 +32,9 @@ $G=c=1$, $(-,+,+,+)$; $\varepsilon$ enerji yoğunluğu, $p_r$ radyal, $p_t$ teğ
 
 Merkezden seçilen bir noktaya uzanan yön radyal, küre yüzeyine değen yön teğetseldir. Şema basınçların sayısal büyüklüğünü göstermiyor.
 
-Dönmelerin koruduğu bir yıldız modelinde basınçların farklı olabileceğini bir denklemde görmek, konuya tarihsel olarak da yeni bir kapı açtı. Richard Bowers ve Edison Liang, 1974’te yayımladıkları [çalışmada](https://adsabs.harvard.edu/pdf/1974ApJ...188..657B), genel görelilikte küresel yıldızların denge hesabına yönlere bağlı basıncı açıkça kattılar. Sordukları soru şuydu: Radyal ve teğetsel gerilmeler eşit olmak zorunda değilse, kütle ve yarıçap için bildiğimiz sonuçlar nasıl değişir? Anizotropi fikrinin kendisini bu makaleye mal etmiyoruz; burada söz konusu olan, onun relativistik küresel yıldız modellerindeki etkisinin incelenmesidir.
+Bir küre gördüğümüzde her yöndeki basıncın aynı olduğunu düşünmek kolaydır. Ama bir yıldızın içindeki belirli bir noktayı seçersek merkeze yönelen radyal doğrultu ile yüzeye teğet doğrultular farklı fiziksel görevler üstlenebilir. Küresel simetri bu noktadaki iki teğetsel yönü birbirine bağlar; radyal basıncın da onlara eşit olmasını tek başına zorunlu kılmaz.
+
+Richard Bowers ve Edison Liang 1974’te tam bu ayrımın sonuçlarını [inceledi](https://adsabs.harvard.edu/pdf/1974ApJ...188..657B): Radyal ve teğetsel gerilmeler farklıysa genel görelilikte bir yıldızın denge hesabı nasıl değişir? Anizotropi kavramını ilk kez onların bulduğunu söylemiyoruz; söz konusu çalışma, bu farkı relativistik yıldız modellerinde açıkça araştıran tarihsel örneklerden biridir. Birazdan gerilmeleri tensöre yerleştirecek ve basınç farkının denge denklemine nasıl girdiğini göreceğiz.
 
 Bunu düşünürken bir kürenin yüzeyindeki bir noktayı seçelim. Küreyi kendi merkezi çevresinde döndürmek o noktadaki radyal yönü yeni noktadaki radyal yöne taşır; radyali teğetsel bir yöne çevirmesi gerekmez. Dolayısıyla simetri, iki teğetsel basıncı birbirine eşitlerken radyal basıncı onlardan ayrı bırakabilir. Şimdi bu fikri bir tensöre dönüştürelim.
 

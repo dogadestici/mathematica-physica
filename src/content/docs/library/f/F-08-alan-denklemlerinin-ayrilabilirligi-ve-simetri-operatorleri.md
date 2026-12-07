@@ -20,7 +20,9 @@ outline: ["Okuma rehberi", "Temel kavramlar", "Örnek ve hesap", "Kaynakça"]
 
 Bir parçacığın yörüngesini bulmakla o uzayzamanda yayılan bir dalgayı bulmak akraba problemlerdir; ama aynı problem değildir. Parçacık için bir yol, dalga için her noktada değer alan bir fonksiyon ararız. Önce bir dalga denklemini basit bir örnekte değişkenlerine ayıracağız. Sonra simetri operatörlerinin bu işte neden yardımcı olduğunu ve klasik bir korunumu dalga denklemine taşırken nelerin değiştiğini göreceğiz [1, 2].
 
-Kerr çevresinde parçacık denklemlerinin ayrılması sorusundan sonra, elektromanyetik ve kütleçekim pertürbasyonlarının denklemlerinin ayrılması da araştırıldı. Teukolsky’nin çalışmaları bu gelişimde önemli bir adımdı; [Wardell ve Kavanagh](https://arxiv.org/abs/2011.03548), elektromanyetik alan açısından bu çizgiyi ve sonraki yöntemleri açıklar.
+Bir parçacığın yörüngesi hesaplanabiliyorsa aynı geometrinin üzerindeki her dalga denklemini de çözebilir miyiz? Yanıt otomatik olarak evet değildir. Noktasal parçacığın hareketiyle elektromanyetik veya kütleçekimsel pertürbasyonların alan denklemleri farklı matematiksel nesneler içerir.
+
+Kerr geometrisinde Carter’ın parçacık hareketiyle ilgili çalışmalarından sonra, Teukolsky’nin pertürbasyon denklemleri üzerine çalışmaları alanların ayrılabilirliğini araştırmada önemli bir basamak oldu. Daha yakın bir örnekte Frolov ve çalışma arkadaşları 2018’de belirli principal tensör kabul eden geometrilerde Maxwell denklemlerinin ayrılmasını inceledi ([çalışma](https://arxiv.org/abs/1803.02485)). Bu sonuç her alan türü ve her sınır koşulu için genel bir garanti değildir; şimdi simetri operatörünün hangi denkleme nasıl etki ettiğini açıkça yazacağız.
 
 ## Operatör ve komütatör
 

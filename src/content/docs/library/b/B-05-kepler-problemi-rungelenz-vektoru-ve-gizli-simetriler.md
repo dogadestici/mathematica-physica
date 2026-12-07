@@ -19,7 +19,9 @@ outline: ["0. Okuma rehberi", "1. Hikâye", "2. Kalem ve kâğıt", "3. Konunun 
 
 Kepler problemi ters kare merkezî kuvvet altında hareketi ele alır. Açısal momentum yörünge düzlemini, Laplace–Runge–Lenz vektörü ise konik yörüngenin yönünü belirler. Aşağıda $m,k>0$ ve $r=|\mathbf r|>0$ alınır [1, 2].
 
-Bu vektörün adında Runge ve Lenz bulunsa da ilgili Kepler yörüngesi özelliklerinin daha eski tarihleri vardır. Laplace’a ve ondan önceki çalışmalara uzanan katkılar [Kepler probleminin tarihine değinen 2025 çalışmasının girişinde](https://arxiv.org/pdf/2507.11428) özetlenir; tek bir kişiye tartışmasız ilk keşif atfetmek yanıltıcı olur.
+Bir gezegenin Güneş çevresindeki ideal Kepler yörüngesi yalnızca bir düzlem içinde kalmaz; elipsin bu düzlemde hangi yöne baktığı da sabittir. Açısal momentum düzlemi belirler, fakat elipsin uzun ekseninin yönünü tek başına söylemez. O yönü gösteren ek vektör işte burada ortaya çıkar.
+
+Bugün ona sık sık Runge–Lenz vektörü denir. Fakat onunla ilişkili yörünge özellikleri Runge ve Lenz’den daha eski çalışmalara, Laplace’a ve başka araştırmacılara kadar uzanır. [2025 tarihli Kepler çalışmasının tarihsel girişinde](https://arxiv.org/pdf/2507.11428) bu farklı katkılar izlenebilir. Tek bir isimden tek bir keşif hikâyesi çıkarmak yerine, vektörün neden işe yaradığını soralım: Onu türeterek hem korunduğunu hem de elipsin yönünü nasıl kodladığını göreceğiz.
 
 ## Hamiltonyen ve korunan vektörler
 

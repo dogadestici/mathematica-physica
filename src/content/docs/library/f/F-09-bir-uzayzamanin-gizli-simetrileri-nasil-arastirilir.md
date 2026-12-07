@@ -19,7 +19,9 @@ outline: ["Okuma rehberi", "Temel kavramlar", "Örnek ve hesap", "Kaynakça"]
 
 Elimize yeni bir metrik verildiğini düşünelim. Önceki bölümlerdeki Kerr sabitine benzeyen başka bir korunum var mı? “Benziyor” diye varsaymak yeterli değildir. Bu bölüm, bir adayı bulmaktan onun gerçekten korunduğunu göstermeye kadar izlenebilecek bir araştırma yoludur [1, 2].
 
-Carter’ın [1968 Kerr çalışmasında](https://doi.org/10.1103/PhysRev.174.1559) beklenmedik bir ayrılma sabiti bulunması, sonraki araştırmalara şu soruyu bıraktı: Başka geometrilerde de benzer bir yapı var mı? Bu bölümde aşağıdaki adımları o soruyu sınamak için kullanacağız.
+Carter Kerr geometrisini incelerken yalnızca bilinen simetrileri saymakla kalmadı; Hamilton–Jacobi denkleminde beklenmedik bir ayrılma buldu ([1968 makalesi](https://doi.org/10.1103/PhysRev.174.1559)). Bu olay bir araştırmacıya şu soruyu bırakır: Önümüzde yeni bir metrik varsa, görünür simetrilerin ötesinde böyle bir yapı bulunup bulunmadığını nasıl sistematik olarak ararız?
+
+İşe metriği ve bağlantısını doğru hesaplayarak başlamak gerekir. Ardından denenmek istenen tensörün denklemi, elde edilen niceliğin korunumu ve bilinen sabitlerden bağımsızlığı ayrı ayrı sınanır. 2024’te Gray ve Kubizňák’ın belirli Kerr–NUT–AdS arka planlarında skaler simetri operatörlerine ilişkin [çalışması](https://arxiv.org/abs/2401.03553), bu araştırma çizgisinin güncel bir örneğidir. Seçtiğimiz bir ansatz içinde çözüm bulamamak ise genel bir yokluk teoremi değildir.
 
 ## Önce geometriyi tanıyın
 

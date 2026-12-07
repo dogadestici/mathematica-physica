@@ -21,7 +21,9 @@ Dünya üzerindeki bir yeri enlem ve boylamla gösterebiliriz. Fakat kutuplarda 
 
 Manifold fikri bu gözlemden başlar: Bütün uzay karmaşık olabilir, ama her noktanın yeterince küçük çevresini bildiğimiz bir Öklid uzayının açık bölgesi gibi görebiliriz. Bu bölümde koordinatları geometrik uzayın kendisinden ayıracağız [1, 2].
 
-Riemann, 1854'te Göttingen'deki dersinde şu soruyu soruyordu: Geometriyi, bildiğimiz yüzeylerle sınırlamadan çok boyutlu uzaylar için nasıl kurabiliriz? Bugün manifold dediğimiz yapının gelişiminde bu soru önemliydi. Yalnız dikkat: Aşağıda vereceğimiz modern tanım Riemann'ın tek başına o gün bugünkü biçimde sunduğu bir aksiyom listesi değildir; daha sonraki gelişmeleri de içerir. [Riemann'ın dersinin tarihsel basımı](https://www.maths.tcd.ie/pub/HistMath/People/Riemann/Geom/).
+Bir harita yeryüzünün tamamını tek bir sayfada kusursuz gösteremez. Fakat bir bölgeden başka bir bölgeye geçerken koordinatların nasıl değiştiğini biliyorsak, yerel haritaları birlikte kullanabiliriz. Bu basit fikir, modern manifold kavramını düşünürken yararlıdır: Önce her küçük bölgede bildiğimiz koordinatları kullanır, sonra örtüştükleri yerlerde bunları birbirine bağlarız.
+
+Bernhard Riemann 1854’te Göttingen’de verdiği derste, geometriyi yalnız alışılmış iki veya üç boyutla sınırlamadan nasıl kurabileceğimizi araştırdı ([dersin metni](https://www.maths.tcd.ie/pub/HistMath/People/Riemann/Geom/)). Bugünkü düzgün manifold tanımı o gün bütün ayrıntılarıyla ortaya çıkmış değildi. Riemann’ın sorusu ile sonraki topolojik ve diferansiyel tanımlar arasındaki uzun gelişmeyi ayıralım. Şimdi harita ve geçiş dönüşümünü tanımlayarak yerel parçaların nasıl bir bütün oluşturduğunu göreceğiz.
 
 ## Bir haritadan atlasa
 

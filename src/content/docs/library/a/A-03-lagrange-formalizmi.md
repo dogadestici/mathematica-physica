@@ -26,7 +26,9 @@ Lagrange formalizmi, bir mekanik sistemin hareketini seçilen **genelleştirilmi
 [Varyasyonlar hesabı](/library/a/a-02-varyasyonlar-hesabi-ve-duragan-eylem-ilkesi-calculus-of-variations/) sayfasındaki Euler–Lagrange türetimi ve [mekaniğe giriş](/library/a/a-01-newton-dan-lagrange-a-mekanigin-donusumu/) sayfasındaki kısıt kavramı bu bölümün ön bilgisidir. Sonlu sayıda serbestlik derecesi ve yeterince düzgün fonksiyonlar kullanacağız.
 
 <a id="1-hikaye"></a>
-Lagrange’ın [1788 tarihli Mécanique analytique’i](https://catalogue.bnf.fr/ark:/12148/cb307191158), mekanik problemlerini ortak bir analitik çerçevede kurmanın önemli adımlarındandı. Kısıt kuvvetlerini her seferinde tek tek izlemek yerine hareketi uygun koordinatlarla ifade etmek, aşağıdaki yöntemin neden değerli olduğunu açıklar.
+Birbirine bağlanmış cisimlerden oluşan bir düzende her ipin gerilmesini ve her yüzeyin tepki kuvvetini tek tek yazmak hızla zorlaşır. Lagrange’ın aradığı şey, her yeni mekanik düzenek için baştan yeni bir kuvvet muhasebesi yapmak zorunda bırakmayan bir dildi. [1788 tarihli Mécanique analytique](https://catalogue.bnf.fr/ark:/12148/cb307191158), bu arayışın en etkili eserlerinden biri oldu.
+
+Buradaki fikir, kısıtların fiziksel olarak yok olması değildir. Onları probleme uygun koordinatları seçerken hesaba katarız; ideal kısıtlarla uygun varsayımlar altında hareketi bu koordinatların sayısı kadar denklemle ifade edebiliriz. Birazdan $L(q,\dot q,t)$ fonksiyonunu kurarken her sembolün neyi temsil ettiğini ve bu yöntemin hangi koşullarda işe yaradığını açıklayacağız.
 
 ## Hareket denklemini kurmak
 

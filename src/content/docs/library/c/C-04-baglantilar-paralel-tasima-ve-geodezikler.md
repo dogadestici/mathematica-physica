@@ -21,7 +21,9 @@ Bir vektörün değişip değişmediğini anlamak için önce iki vektörü kar�
 
 Bir **bağlantı** bu soruya yerel bir karşılaştırma kuralı verir. Önce neden sıradan türevin yeterli olmadığını göreceğiz; sonra paralel taşımayı ve geodezikleri bu kuralla kuracağız. [Manifoldlar](/library/c/c-01-manifoldlar-ve-diferansiyellenebilir-yapilar/) ile [metrik geometrisi](/library/c/c-03-tensorler-ve-metrik-geometrisi/) ön bilgidir [1, 2].
 
-Eğri bir yüzeyde birbirinden uzak iki oku karşılaştırmaya kalkışınca “aynı yön” ifadesinin açıklanması gerekir. Levi-Civita'nın paralel taşıma fikri bu soruya geometrik bir yanıt verdi; Schouten da bağlantıyla ilgili sonuçları bağımsız geliştirdi. Şimdi tanımlayacağımız bağlantı, karşılaştırmanın hangi kuralla yapılacağını söyler. [Schouten biyografisi](https://mathshistory.st-andrews.ac.uk/Biographies/Schouten/).
+Düz bir kâğıtta iki ayrı noktadaki okları aynı yöne bakıyor mu diye karşılaştırmak kolay görünür. Peki bunu bir kürenin yüzeyinde, okları yüzeyden kaldırmadan nasıl yaparız? Kuzey kutbundan bir oku ekvatora taşıyıp farklı bir yoldan geri getirirseniz sonuç izlediğiniz yola bağlı olabilir.
+
+Tullio Levi-Civita’nın paralel taşıma fikri, eğri bir geometride bu karşılaştırmanın nasıl yapılacağını açıklayan araçlardan biriydi. Jan Schouten da bağlantı kavramıyla ilgili sonuçları bağımsız geliştirdi [tarihsel bağlam](https://mathshistory.st-andrews.ac.uk/Biographies/Schouten/). Bağlantı yalnızca koordinat sembollerinden ibaret değildir; hangi taşıma kuralını seçtiğimizi söyler. Aşağıda kapalı bir yolun ardından ortaya çıkan farkın eğrilikle nasıl ilişkili olduğunu göreceğiz.
 
 ## Koordinat bazının da değiştiğini unutmayalım
 

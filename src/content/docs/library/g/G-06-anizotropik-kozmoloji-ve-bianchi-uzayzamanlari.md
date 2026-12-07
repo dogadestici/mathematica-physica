@@ -19,7 +19,9 @@ outline: ["Okuma rehberi", "Temel kavramlar", "Örnek ve hesap", "Kaynakça"]
 
 Bir balonu her yönde aynı hızla şişirmek ile yumuşak bir hamuru bir yönde diğerlerinden daha hızlı uzatmak farklıdır. Bir uzay homojen olduğu hâlde genişleme hızının yönlere göre farklı olması da mümkündür. İşte anizotropik kozmolojinin çıkış sorusu budur: Evreni her yönde aynı kabul etmezsek denklemler neye dönüşür ve gözlemler hangi farklara izin verir?
 
-Luigi Bianchi 1898’de üç boyutlu sürekli dönüşüm gruplarını sınıflandırırken modern kozmolojiyi kurmuyordu. Sonradan bu sınıflandırma, uzaysal olarak homojen modellerin olası simetri gruplarını düzenlemek için kullanıldı. Kasner’ın 1921 çözümü, boşluk Einstein denklemlerinin bile yönlere göre farklı genişleyen bir evrene izin verdiğini açıkça gösterdi [1, 2]. Bu tarih sırası önemlidir: matematiksel sınıflandırma ile onun fiziksel uygulaması aynı çalışma değildir.
+Evrenin büyük ölçekte homojen olduğunu varsaydığımızda, her yönde aynı hızda genişlediğini de kabul etmek zorunda mıyız? Bir hamurun her noktasının aynı biçimde davranırken bir yönde diğerinden hızlı uzadığını düşünmek, bu iki varsayımın ayrı olabileceğini görmeye yardım eder.
+
+Luigi Bianchi 1898’de üç boyutlu sürekli dönüşüm gruplarını sınıflandırırken bugünkü kozmolojik gözlemleri açıklamıyordu. Daha sonra bu matematiksel sınıflandırma, uzaysal olarak homojen evren modellerini düzenlemek için kullanıldı. Edward Kasner’ın 1921’deki boşluk çözümü de farklı yönlerde farklı genişleme örneği verdi ([özgün makale ve tarihsel açıklama](https://users.camk.edu.pl/akr/kasneredibiopap.grg.pdf)). Önce Bianchi I üzerinde bu yönlü hızların nasıl tanımlandığını görelim.
 
 ## Üç yön, üç ölçek
 

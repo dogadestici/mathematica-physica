@@ -18,9 +18,13 @@ outline: ["Okuma rehberi", "Temel kavramlar", "Örnek ve hesap", "Kaynakça"]
 
 ## Okuma rehberi
 
-Küresel, dönmeyen bir cismin dışındaki boş uzayzamanı düşünelim. En basit vakum çözümü Schwarzschild geometrisidir. Burada “boş”, eğrilik yok demek değildir; bölgenin enerji-momentum tensörünün sıfır olduğunu söyler. Metriği kuracak, ufkun neden bir koordinat sorunu olmadığını ama $r=0$'ın neden farklı olduğunu görecek ve yörüngeleri hesaplayacağız [1, 2]. $G=c=1$, $M>0$ ve imza $(-,+,+,+)$ kullanıyoruz.
+Küresel, dönmeyen bir cismin dışındaki boş uzayzamanı düşünelim. En basit vakum çözümü Schwarzschild geometrisidir. Burada “boş”, eğrilik yok demek değildir; bölgenin enerji-momentum tensörünün sıfır olduğunu söyler. Metriği kuracak, ufuktaki koordinat tekilliğiyle $r=0$'daki eğrilik tekilliğinin neden farklı olduğunu görecek ve yörüngeleri hesaplayacağız [1, 2]. $G=c=1$, $M>0$ ve imza $(-,+,+,+)$ kullanıyoruz.
 
-Einstein’ın denklemleri 1915 sonunda yayımlandıktan kısa süre sonra Karl Schwarzschild, küresel simetrili vakum için [1916 tarihli çözümünü](https://arxiv.org/abs/physics/9905030) verdi. Çözüm ilk ortaya çıktığında, bugün kullandığımız olay ufku ve küresel uzantı yorumunun bütün ayrıntıları henüz kurulmuş değildi; denklemi ve daha sonra gelişen yorumunu ayıralım.
+1915 sonbaharında Einstein, Merkür’ün günberi kaymasını yeni kütleçekim denklemlerinin yaklaşık çözümüyle hesapladı. Nihai alan denklemlerini kasım sonunda yayımlamasından birkaç hafta sonra, savaş sırasında Doğu Cephesi’nde görev yapan astronom Karl Schwarzschild küresel simetrili bir kütlenin dışındaki alan için tam bir çözüm buldu. [22 Aralık 1915 tarihli mektup taslağı](https://einstein-virtuell.mpiwg-berlin.mpg.de/VEA/SC95647728_MOD129969944_SEQ-1877920857_SL-692553921_en.html), çözümün nasıl ortaya çıktığına bir pencere açıyor. Einstein çalışmayı 13 Ocak 1916’da Prusya Bilimler Akademisi’ne sundu [3]. Schwarzschild birkaç ay sonra, Mayıs 1916’da öldü.
+
+İlginç bir ayrıntı var: Schwarzschild’in [özgün makalesindeki](https://arxiv.org/abs/physics/9905030) radyal koordinat, aşağıda kullanacağımız alan yarıçapı $r$ ile aynı değildir. Orijinal metinde alan yarıçapı, seçtiği radyal değişkenin bir fonksiyonudur. Daha sonraki çalışmalarda, Hilbert ve bağımsız olarak Droste’nin de katkılarıyla başka gösterimler kullanıldı [4]. Bir koordinatın nerede sıfır olduğu ile geometrinin gerçekten nerede tekil olduğu aynı soru değildir.
+
+Asıl güçlük, çözümü bulduktan sonra başladı: Denklemlerde görünen özel yüzey doğanın gerçek bir sınırı mı, yoksa seçtiğimiz koordinatların bir özelliği mi? Einstein 1939’da idealize edilmiş bir madde modelinde Schwarzschild yarıçapına ulaşılamayacağını savunuyordu [5]. Bugünkü kara delik ve olay ufku yorumunu bu erken döneme doğrudan geri taşımamalıyız. Birazdan $r=2M$ yüzeyini yeni koordinatlarla, $r=0$ noktasınıysa eğrilik değişmezleriyle inceleyerek bu soruya kendimiz döneceğiz.
 
 ## Küresel simetriden metriğe
 
@@ -112,6 +116,10 @@ Ufku anlamak, koordinat seçiminin ötesinde küresel bir sorudur. Brook ve Stev
 
 1. David Tong, [*General Relativity*, §6](https://www.damtp.cam.ac.uk/user/tong/gr/grhtml/S6.html): Schwarzschild çözümü, uzantı ve Penrose diyagramları.
 2. Sean Carroll, [*Lecture Notes on General Relativity*](https://arxiv.org/abs/gr-qc/9712019): küresel simetri, geodezikler ve Kruskal geometrisi.
+
+3. Schwarzschild, K. (1916), [Kütle noktasının kütleçekim alanı üzerine](https://arxiv.org/abs/physics/9905030), özgün makalenin çevirisi; [22 Aralık 1915 mektup taslağı](https://einstein-virtuell.mpiwg-berlin.mpg.de/VEA/SC95647728_MOD129969944_SEQ-1877920857_SL-692553921_en.html).
+4. Gutfreund, H. ve Renn, J., [The First Solutions and the Challenge of Their Interpretation](https://doi.org/10.1515/9781400888689-008).
+5. Einstein, A. (1939), [On a Stationary System with Spherical Symmetry Consisting of Many Gravitating Masses](https://doi.org/10.2307/1968902).
 
 ## Ön koşullar ve konu bağlantıları
 

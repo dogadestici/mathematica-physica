@@ -24,7 +24,9 @@ Hamilton denklemleri belirli koordinatlarla yazılabilir; simplektik geometri is
 [Hamilton formalizmi](/library/a/a-04-hamilton-formalizmi/) ve [Poisson parantezleri](/library/a/a-05-poisson-parantezleri-ve-kanonik-donusumler/) ön bilgidir. Vektör alanı ve diferansiyel form kavramlarına ilk kez rastlayan okur tanımları kullanarak ilerleyebilir; daha sistematik gelişim [manifoldlar](/library/c/c-01-manifoldlar-ve-diferansiyellenebilir-yapilar/) ve [diferansiyel formlar](/library/c/c-06-diferansiyel-formlar-ve-cartan-formalizmi/) sayfalarındadır.
 
 <a id="1-hikaye"></a>
-Hamilton’ın hareket denklemleri, sonradan simplektik geometri diye adlandırılan yapının tarihsel öncüllerindendir. Ancak Hamilton’ın [1834 makalesini](https://www.maths.tcd.ie/pub/HistMath/People/Hamilton/Dynamics/GenMeth.pdf) bugünkü manifold tanımlarıyla aynı metin gibi okumamalıyız; soyut geometrik dil daha sonra biçimlendi.
+Hamilton’ın denklemlerinde bir konum ile ona eşlenik momentum birlikte görünür. Bu ikiliğin altında koordinat isimlerinden bağımsız bir yapı olabilir mi? 19. yüzyıl mekaniğinde kanonik dönüşümler ve korunan parantezler üzerinden gelişen soru, daha sonra diferansiyel geometri diliyle yeniden kuruldu. Hamilton’ın [1834 makalesi](https://www.maths.tcd.ie/pub/HistMath/People/Hamilton/Dynamics/GenMeth.pdf) bu tarihin erken basamaklarındandır; makaleyi bugünkü soyut manifold tanımıyla özdeşleştirmemeliyiz.
+
+Modern simplektik geometri, hareketi bir faz uzayı üzerindeki kapalı ve dejenere olmayan iki-formla ifade eder. Bu tanım ilk bakışta soyut gelebilir; ama amacı somuttur: Konum ve momentum koordinatlarını değiştirsek bile hangi hareket yapısının korunduğunu ayırt etmek. Önce iki-formun yerel örneğini yazıp sonra neden Hamilton vektör alanını belirlediğini göreceğiz.
 
 ## Simplektik iki-form
 

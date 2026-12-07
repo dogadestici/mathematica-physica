@@ -21,7 +21,9 @@ outline: ["Okuma rehberi", "Temel kavramlar", "Örnek ve hesap", "Kaynakça"]
 
 $G=c=1$, imza $(-,+,+,+)$ ve aşağıdaki yerlerde dört boyut kullanıyoruz; farklı boyuta geçtiğimizde bunu açıkça söyleyeceğiz.
 
-NUT geometrisinin küresel yorumunda Charles Misner’ın [1963 çalışması](https://doi.org/10.1063/1.1724310) önemli bir adımdır. Sonraki yüksek boyutlu kara delik çalışmaları ise dönme ve ufuk sorularını dört boyutun ötesine taşıdı; [Emparan ve Reall’ın derlemesi](https://arxiv.org/abs/0801.3471) bu ailelerin gelişimini anlatır.
+Bir çözüme yeni bir parametre eklemek bazen yalnızca daha uzun bir formül üretmez; uzayzamanın küresel yapısını değiştirebilir. NUT geometrisinde görülen ek parametre, dönme veya elektrik yüküyle karıştırılmaması gereken böyle bir örnektir. Charles Misner’ın [1963 çalışması](https://doi.org/10.1063/1.1724310) bu geometrinin küresel yorumunu incelemede önemli bir adım oldu.
+
+Başka bir kapı da boyut sayısını değiştirmekle açılır. Daha yüksek boyutlarda dönme düzlemleri ve ufuk geometrileri dört boyuttakinden farklı davranabilir [yüksek boyutlu kara delik derlemesi](https://arxiv.org/abs/0801.3471). Kozmolojik sabit de asimptotik yapıyı değiştirir. Bu farklı genellemeleri tek bir “daha genel Kerr” başlığı altında eşitlemeden, her birinin hangi fiziksel ve geometrik varsayımları değiştirdiğine bakacağız.
 
 ## Boş uzay neden eğri olabilir?
 

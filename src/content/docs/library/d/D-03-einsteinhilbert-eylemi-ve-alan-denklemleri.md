@@ -20,7 +20,9 @@ outline: ["Okuma rehberi", "Temel kavramlar", "Örnek ve hesap", "Kaynakça"]
 
 Bir önceki bölümde, alanın hangi hareketi yapacağını eylemden bulduk. Şimdi aynı soruyu metriğe soralım: uzayzamanın geometrisi hangi denkleme uyar? Bu bölümde $(-,+,+,+)$ imzası, $c=1$ ve $R^\rho{}_{\sigma\mu\nu}v^\sigma=(\nabla_\mu\nabla_\nu-\nabla_\nu\nabla_\mu)v^\rho$ konvansiyonu kullanılır [1, 2].
 
-Einstein ile Grossmann 1912–13'te metriği kütleçekim alanıyla ilişkilendiren denklemleri ararken hangi denklemlerin hem fiziksel ilkelere hem koordinat dönüşümlerine uyacağını araştırıyordu. 1913'te yayımladıkları *Entwurf* denklemleri nihai biçim değildi; Einstein genel kovaryant alan denklemlerine Kasım 1915'te ulaştı. Birazdan varyasyonla çıkaracağımız denklem, bu uzun arayışın modern anlatımıdır. [Einstein Papers Project araştırmasına dayanan tarihçe](https://physicstoday.aip.org/features/arch-and-scaffold-how-einstein-found-his-field-equations).
+1912–13’te Einstein ile Grossmann, kütleçekimi metrikle ilişkilendiren denklemleri ararken iki talebi birlikte karşılamaya çalışıyordu: Denklemler fiziksel hareketi açıklamalı ve koordinat seçimi karşısında anlamlı kalmalıydı. İlk *Entwurf* önerisi, 1915’te Einstein’ın ulaştığı nihai denklemler değildi [tarihsel inceleme](https://physicstoday.aip.org/features/arch-and-scaffold-how-einstein-found-his-field-equations).
+
+Aynı dönemde David Hilbert de kütleçekim ve madde için bir varyasyon ilkesi üzerinde çalışıyordu. Bu karmaşık tarihsel süreci tek cümlelik bir öncelik yarışına indirmeden, burada matematiksel soruyu ele alalım: Eğrilik skalerini içeren eylemi metriğe göre değiştirince hangi denklem çıkar? Varyasyonda oluşan sınır terimlerinin nasıl ele alınacağı da sorunun parçasıdır; [Gibbons ve Hawking’in 1977 çalışması](https://doi.org/10.1103/PhysRevD.15.2752) bu sınır yapısıyla ilgili önemli bir kaynaktır.
 
 ## Geometrinin eylemi
 

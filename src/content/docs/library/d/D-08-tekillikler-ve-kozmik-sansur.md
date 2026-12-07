@@ -21,6 +21,10 @@ Bir koordinat formülünde sonsuzluk görürsek hemen uzayzamanın bittiğine ka
 
 Penrose'un 1965'teki teoremi tekilliği ele alırken “bir eğrilik sayısı mutlaka sonsuz olur” demek yerine, bazı ışık geodeziklerinin sonlu afin parametrede uzatılamamasına odaklandı. 2025'te Jonathan Brook ve Chris Stevens, Kerr uzayzamanının farklı uzantılarında teoremin varsayımlarını ve eğrilik skalerleriyle geodezik eksikliğinin ayrımını yeniden inceledi. Bu çalışma bir ön baskıdır; sonucu, bütün Kerr uzantılarının teoremin koşullarını sağladığı diye okumamalıyız. [Penrose'un makalesi](https://doi.org/10.1103/PhysRevLett.14.57); [Brook–Stevens ön baskısı](https://arxiv.org/abs/2504.04674).
 
+1960’lara gelindiğinde genel göreliliğin bazı çözümlerinde tekillikler biliniyordu. Fakat eleştirilecek açık bir nokta vardı: Bu çözümler çoğu zaman tam küresel simetri gibi güçlü varsayımlar kullanıyordu. Gerçek bir yıldız kusursuz küre değilse sonuç ortadan kalkabilir miydi?
+
+Roger Penrose 1965’te farklı bir yol önerdi. Kütleçekimsel çöküşte oluşabilecek **tuzaklanmış yüzeyleri** kullanarak, belirli enerji ve küresel nedensellik varsayımları altında uzayzamanın jeodezik bakımdan eksik olması gerektiğini gösterdi ([özgün makale](https://doi.org/10.1103/PhysRevLett.14.57)). Burada “eksik”, bir serbest düşüş yolunun uygun parametre bakımından sonsuza dek sürdürülememesi demektir; tek başına teleskopla sonsuz yoğunluk ölçüldüğü anlamına gelmez. Şimdi bu geometrik fikrin hangi koşullara dayandığını adım adım açalım.
+
 ## Koordinat sorunu mu, geometri sorunu mu?
 
 Schwarzschild koordinatlarında $r=2M$ noktasında metrik bileşenlerinden biri ıraksar. Fakat başka bir koordinat sistemiyle bu yüzey düzgünce geçilebilir. Buna karşılık $r=0$ yaklaşımında eğrilik skalerlerinden Kretschmann değişmezi

@@ -21,7 +21,9 @@ Bir çemberi merkezi etrafında döndürdüğümüzde yine aynı çemberi görü
 
 Sürekli dönüşümlerin tamamıyla uğraşmak bazen zordur. Bunları özdeşlik dönüşümüne çok yakınken incelemek, yani sonsuz küçük üreteçlerine bakmak hesabı kolaylaştırır. Lie cebiri bu yerel bilgiyi toplar [1, 2].
 
-Denklemleri tek tek çözmeden, çözümlerini birbirine taşıyan dönüşümlerden yararlanabilir miyiz? Lie'ın sürekli dönüşüm grupları üzerine çalışmaları bu soruyla yakından ilişkiliydi. Birazdan göreceğimiz Lie cebiri, bu sürekli dönüşümlerin sonsuz küçük davranışını ve birbirleriyle nasıl birleştiğini anlatır. [Sophus Lie biyografisi](https://mathshistory.st-andrews.ac.uk/Biographies/Lie/).
+Bir denklemin çözümünü biliyoruz ama başka çözümleri arıyoruz. Eğer denklemi bozmadan bir çözümü dönüştüren sürekli hareketleri bulabilirsek, tek tek bütün çözümleri sıfırdan hesaplamak zorunda kalmayabiliriz. Sophus Lie’ın 19. yüzyıldaki diferansiyel denklem araştırmalarında sürekli dönüşüm grupları bu nedenle önemliydi [Lie’ın çalışmaları](https://mathshistory.st-andrews.ac.uk/Biographies/Lie/).
+
+Bir dönüşüm grubuna çok yakından baktığımızda onun sonsuz küçük üreteçlerini ve bu üreteçlerin birbirleriyle ilişkisini görürüz. Buna Lie cebiri diyeceğiz. Ancak küçük bir komşulukta aynı cebire sahip olmak, grupların küresel topolojilerinin de aynı olduğu anlamına gelmez. Önce dönmeler üzerinden grup ile cebirin neyi ayrı ayrı anlattığını görelim.
 
 ## Grup ve düzgünlük
 

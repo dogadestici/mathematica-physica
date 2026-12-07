@@ -24,7 +24,9 @@ Bir fonksiyonun en küçük değerini ararken değişkeni biraz değiştiririz. 
 Tek değişkenli türev, integral ve kısmi türev bilgisi beklenir. [Newton'dan Lagrange'a](/library/a/a-01-newton-dan-lagrange-a-mekanigin-donusumu/) sayfası hareket denklemleri ve genelleştirilmiş koordinatlara hazırlık sağlar. Burada yeterince düzgün fonksiyonlarla, sonlu bir zaman aralığında çalışacağız.
 
 <a id="1-hikaye"></a>
-Bir eğrinin kendisini bilinmeyen almak, 18. yüzyılda en kısa ya da en hızlı yol gibi sorularla gelişti. Genç Lagrange 1756’da Euler’e varyasyon yöntemine ilişkin sonuçlarını iletti; Euler’in katkılarıyla yöntem genişledi. Bu öykünün daha ayrıntılı kaynakları için [Lagrange’ın yaşamı ve çalışmaları](https://mathshistory.st-andrews.ac.uk/Biographies/Lagrange/) okunabilir.
+1696’da Johann Bernoulli, iki nokta arasında sürtünmesiz kayan bir cismin en kısa sürede hangi yolu izleyeceğini sordu. İlk akla gelen düz çizgi, en kısa yol olsa da en hızlı yol olmak zorunda değildi: Daha dik başlayan bir eğri cisme erken hız kazandırabilirdi. Soru tek bir sayı değil, bütün bir eğri arıyordu; **brakistokron** problemi denen bu soru varyasyonlar hesabının tarihinde önemli bir yer tuttu. [Problemin tarihsel anlatımı](https://mathshistory.st-andrews.ac.uk/HistTopics/Brachistochrone/).
+
+18. yüzyıl ortasında genç Joseph-Louis Lagrange, eğriyi küçük miktarlarda değiştirerek sonucu inceleyen bir yöntem üzerinde Euler’le yazıştı. Euler ve Lagrange’ın katkıları, bu tür soruları tek tek geometrik numaralarla çözmek yerine genel bir denkleme götürdü. Aşağıda o fikri kullanacağız: Yolu biraz değiştirip eylemin ilk değişiminin ne zaman sıfır olduğunu soracağız. Sıfır ilk değişim her zaman en küçük değer demek değildir.
 
 ## Fonksiyondan fonksiyonele
 

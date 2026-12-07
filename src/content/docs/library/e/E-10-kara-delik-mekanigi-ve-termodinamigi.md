@@ -21,7 +21,9 @@ Bir kara deliğe enerji verirsek kütlesi değişir. Dönen bir kara delikten en
 
 Önce $G=c=1$ kullanalım. $M$ kütle, $J$ açısal momentum, $Q$ elektrik yükü; $A$ olay ufkunun kesit alanı, $\kappa$ yüzey kütleçekimi, $\Omega_H$ ufkun açısal hızı ve $\Phi_H$ ufuktaki uygun normalize elektrik potansiyelidir.
 
-Bardeen, Carter ve Hawking [1973’te](https://doi.org/10.1007/BF01645742) kara delik mekaniğinin dört klasik yasasını formüle etti. Hawking’in [1975 kuantum alanı hesabı](https://doi.org/10.1007/BF02345020) ise ışıma ve sıcaklık yorumuna ayrı bir dayanak sağladı. Bu iki adımı aynı varsayımlarla elde edilmiş tek sonuç gibi okumayacağız.
+Bir fincan sıcak çayı düşünelim: Çayın sıcaklığı vardır ve çevresiyle ısı alışverişi yapar. Bir kara delik için benzer sözcükleri kullanmak 1970’lerin başında hiç de açık değildi. Jacob Bekenstein, içine madde düşen bir kara deliğin ufuk alanıyla ilişkili bir entropiye sahip olabileceğini savundu [5]. Sorunun arkasında basit ama güçlü bir kaygı vardı: Entropi taşıyan madde kara deliğe düşerse termodinamiğin ikinci yasasını nasıl yorumlayacağız?
+
+1973’te Bardeen, Carter ve Hawking kara delik mekaniğinin klasik yasalarını formüle etti [1]. Klasik alan ile sıcaklık arasındaki benzerlik henüz tek başına kara deliğin gerçekten ışıma yaptığını göstermiyordu. Hawking’in 1975’te eğri uzayzamanda kuantum alanlarıyla yaptığı hesap, belirli koşullarda ışıma ve sıcaklık sonucunu verdi [2]. Bu nedenle klasik alan yasası, Bekenstein’ın entropi fikri ve Hawking’in kuantum hesabı üç ayrı adım olarak okunmalı. Aşağıda önce klasik yasaları, sonra sıcaklığın hangi noktada ortaya çıktığını göreceğiz.
 
 ## Ufuk için dört klasik yasa
 
@@ -89,6 +91,8 @@ Rakić, Rangamani ve Turiaci’nin [2024 çalışması](https://arxiv.org/abs/23
 2. Stephen W. Hawking, [“Particle Creation by Black Holes”](https://doi.org/10.1007/BF02345020), *Communications in Mathematical Physics* 43 (1975), 199–220.
 3. Robert M. Wald, [“The Thermodynamics of Black Holes”](https://arxiv.org/abs/gr-qc/9912119): yasaların koşulları ve termodinamik yorum.
 4. Robert M. Wald, [“Black hole entropy is the Noether charge”](https://arxiv.org/abs/gr-qc/9307038).
+
+5. Jacob D. Bekenstein, [“Black Holes and Entropy”](https://doi.org/10.1103/PhysRevD.7.2333), *Physical Review D* 7 (1973), 2333–2346.
 
 ## Ön koşullar ve konu bağlantıları
 

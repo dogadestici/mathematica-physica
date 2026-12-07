@@ -24,7 +24,9 @@ Matematiksel fizik, fiziksel soruları matematiksel yapılar aracılığıyla in
 Temel cebir ve türev bilgisi örneği izlemek için yeterlidir; alanların tanıtımı için ileri fizik bilgisi gerekmez. Gösterimlerle ilgili bir başvuru olarak [Notasyon, birimler ve matematiksel okuryazarlık](/library/0/0-03-notasyon-birimler-ve-matematiksel-okuryazarlik-notation-and-conventions/) sayfasına dönülebilir.
 
 <a id="1-hikaye"></a>
-Araştırma haritasını anlamak için tarihteki bir geçişe bakalım. Lagrange’ın hareketi genel koordinatlarla kurmasından sonra Hamilton, [1834 çalışmasında](https://www.maths.tcd.ie/pub/HistMath/People/Hamilton/Dynamics/GenMeth.pdf) çok cisimli hareketi karakteristik bir fonksiyon üzerinden incelemeye yöneldi. Fiziksel soru aynı kalırken soruya giriş yolu değişebiliyordu.
+Bir konunun araştırma haritasını çıkarırken yalnızca “Bu alanda hangi başlıklar var?” diye sormayız. Aynı fiziksel sorunun neden birden fazla matematiksel dile ihtiyaç duyduğunu da anlamaya çalışırız. Örneğin bir gezegenin hareketi Newton’un kuvvet denklemleriyle yazılabilir; Lagrange aynı hareketi uygun koordinatlar ve eylem üzerinden ele alır. Hamilton ise [1834’te](https://www.maths.tcd.ie/pub/HistMath/People/Hamilton/Dynamics/GenMeth.pdf), hareket ailesini bir fonksiyon yardımıyla düzenlemenin yolunu aradı.
+
+Bu geçiş, bir yöntemin diğerini yanlışlaması değildi. Her yöntem farklı bir soruyu görünür kılıyordu: Kısıtları nasıl kullanırız? Hangi nicelik korunur? Hareketi çözmek için değişkenleri nasıl seçeriz? Bugün bu sorular diferansiyel geometriye, sayısal hesaplara ve kuantum fiziğine uzanıyor. Aşağıdaki harita da ezberlenecek konu adlarından çok, bu soruların yollarını gösteriyor.
 
 ## Matematiksel fizik nedir?
 

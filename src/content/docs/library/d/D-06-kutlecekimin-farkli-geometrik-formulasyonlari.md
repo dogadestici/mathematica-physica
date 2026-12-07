@@ -19,7 +19,9 @@ outline: ["Okuma rehberi", "Temel kavramlar", "Örnek ve hesap", "Kaynakça"]
 
 Bir yüzeyi anlatmak için haritadaki mesafeleri verebiliriz. Başka bir yol, her noktaya küçük bir cetvel takıp cetvellerin komşu noktalarda nasıl döndüğünü söylemektir. Genel görelilikte de geometriyi metrik, bağlantı veya yerel dik bazlar üzerinden kurabiliriz. Bu bölümün sorusu şu: Hangi değişkenleri bağımsız seçersek aynı denklemlere ulaşırız; hangi değişiklikler gerçekten yeni fizik getirir? [1, 2]
 
-Cartan'ın 1920'lerdeki geometrisi eğriliğin yanında torsiyona da yer açıyordu. Daha sonra geliştirilen Einstein–Cartan yaklaşımında maddenin spin yoğunluğu torsiyonla ilişkilendirildi. Böylece “metrik ve bağlantı baştan aynı biçimde mi belirlenmeli?” sorusu yalnızca gösterim değişikliği olmaktan çıkıp farklı fiziksel varsayımları karşılaştırmanın yolu hâline geldi. [Trautman, Einstein–Cartan kuramı](https://arxiv.org/abs/gr-qc/0606062).
+Kütleçekimi geometriyle anlatmak, geometriyi mutlaka tek bir bağlantıyla kurmak zorunda olduğumuz anlamına gelir mi? Standart genel görelilikte metrikle belirlenen Levi-Civita bağlantısı kullanılır. Élie Cartan 1920’lerde torsiyona da izin veren geometrik yapılar üzerinde çalışarak bu varsayımı genişleten sorulara kapı açtı.
+
+Sonradan geliştirilen Einstein–Cartan yaklaşımında, belirli koşullarda madde spin yoğunluğu torsiyonla ilişkilendirilir [tarihsel ve teknik derleme](https://arxiv.org/abs/gr-qc/0606062). Einstein’ın 1928’de araştırdığı uzak paralellik ise farklı bir birleşik alan girişimiydi; modern teleparallel eşdeğerlik de bu tarihsel modellerle otomatik olarak özdeş değildir. Şimdi metriği ve bağlantıyı nasıl seçtiğimize göre aynı görünen kelimelerin neden farklı denklemler anlatabileceğini göreceğiz.
 
 ## Önce neyi ölçmek istiyoruz?
 

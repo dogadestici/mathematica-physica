@@ -27,7 +27,9 @@ Noether teoremi, uygun bir eylemin **sürekli simetrilerini** hareket boyunca ko
 [Varyasyonlar hesabı](/library/a/a-02-varyasyonlar-hesabi-ve-duragan-eylem-ilkesi-calculus-of-variations/) ve [Lagrange formalizmi](/library/a/a-03-lagrange-formalizmi/) ön bilgidir. Önce zamanı değiştirmeyen, tek parametreli dönüşümleri türeteceğiz; zaman ötelemesi ve alan teorisini ayrıca ele alacağız.
 
 <a id="1-hikaye"></a>
-Emmy Noether’in [1918 makalesindeki](https://arxiv.org/abs/physics/0503066) temel soru, eylemin sürekli simetrileriyle korunum yasalarının nasıl ilişkili olduğuydu. Aşağıdaki hesap, bu genel fikrin mekanikteki basit bir örneğidir; teoremin alan kuramındaki kapsamını bu tek örnekle sınırlamıyoruz.
+1915 sonrasında genel görelilik üzerinde çalışan matematikçiler zor bir soruyla karşı karşıyaydı: Koordinatları çok geniş biçimde değiştirmemize izin veren bir kuramda enerjinin korunumu nasıl anlaşılmalıydı? Göttingen’de Emmy Noether bu tür soruları, tek bir kütleçekim denklemiyle sınırlamak yerine eylem ve dönüşüm grupları açısından ele aldı. [1918 makalesinde](https://arxiv.org/abs/physics/0503066) aslında birbirinden farklı iki teorem ortaya koydu.
+
+Birinci teorem, uygun sürekli dönüşümleri korunum bağıntılarına bağlar. İkinci teorem ise dönüşümün keyfî fonksiyonlara bağlı olduğu durumda, alan denklemleri arasındaki diferansiyel özdeşlikleri inceler. Bu ayrım genel görelilik gibi yerel simetrileri olan kuramlarda önemlidir. Bugün “simetri varsa korunum vardır” diye özetlediğimiz cümlenin arkasında, eylemin ne kadar değiştiği ve hangi denklemlerin sağlandığı gibi koşullar bulunur. Önce birinci teoremi basit bir mekanik sistemde birlikte çıkaralım; sonra alan teorisine döneceğiz. [Noether’in çalışmasının tarihsel bağlamı](https://arxiv.org/abs/2004.09254).
 
 ## Emmy Noether ve simetri
 

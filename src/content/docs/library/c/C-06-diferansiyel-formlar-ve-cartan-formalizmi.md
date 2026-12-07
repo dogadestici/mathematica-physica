@@ -22,7 +22,9 @@ Bir nehirde suyun hızını her noktada bir okla gösterebiliriz. Fakat bazen is
 
 Önce bir-form ve iki-formların neye etki ettiğini örnekleyeceğiz. Ardından dış türevin farklı integral teoremlerini nasıl birleştirdiğini ve aynı dilin bağlantı ile eğriliği nasıl yazdığını göreceğiz. [Tensörler](/library/c/c-03-tensorler-ve-metrik-geometrisi/) ve [bağlantılar](/library/c/c-04-baglantilar-paralel-tasima-ve-geodezikler/) yararlı ön bilgilerdir [1, 2].
 
-Élie Cartan, hareketli çerçeveler ve dış diferansiyel yöntemlerini kullanarak bağlantı ve eğrilik arasındaki ilişkileri incelemenin güçlü bir yolunu geliştirdi. Diferansiyel formların bütün tarihi tek bir kişiye indirgenemez; fakat Cartan'ın 1923 tarihli bağlantı çalışması, birazdan karşılaşacağımız geometrik bakışın önemli adımlarındandır. [Cartan'ın özgün makalesi](https://numdam.org/articles/10.24033/asens.751/).
+Bir eğri boyunca çizgi integrali, bir yüzey üzerinde akı ve bir hacimde toplam kaynak: Bunlar farklı işlemler gibi görünür. Fakat sınır ile iç bölge arasında bir ilişki kurduklarında ortak bir yapıya sahip olduklarını fark ederiz. Diferansiyel formlar bu ilişkileri, koordinatlara her defasında yeniden dönmeden ifade etmemizi sağlar.
+
+Élie Cartan, 20. yüzyılın başlarında dış diferansiyel yöntemlerini ve hareketli çerçeveleri bağlantı ile eğriliğin incelenmesinde güçlü bir biçimde kullandı ([1923 çalışması](https://numdam.org/articles/10.24033/asens.751/)). Dış cebirin bütün tarihini tek bir kişiye bağlamıyoruz. Cartan’ın katkısını anlamak için önce daha temel bir soru soracağız: Bir bir-form bir yöne ne yapar ve dış türev bir alandaki değişimi nasıl kaydeder?
 
 ## Formlar ve wedge çarpımı
 

@@ -19,7 +19,9 @@ outline: ["Okuma rehberi", "Temel kavramlar", "Örnek ve hesap", "Kaynakça"]
 
 Aynaya baktığımızda sağ ile sol yer değiştirir. Fizik denklemleri böyle bir **parite dönüşümünde** aynı kalmak zorunda mıdır? Chern–Simons terimleri bazı kuramlarda iki yönelimi farklı ele almamıza izin verir. Ancak bu ad altında üç farklı yapı sık sık karışır: üç boyutlu Einstein kütleçekiminin bir ayar kuramı olarak yazılması, üç boyutlu kütleçekim Chern–Simons terimi ve dört boyutlu bir skalerin Pontryagin yoğunluğuna bağlanması. Önce bu ayrımı kuralım.
 
-Chern ve Simons 1974’te karakteristik sınıflarla ilişkili diferansiyel formları sistematik biçimde inceledi [1]. Deser, Jackiw ve Templeton 1982’de üç boyutlu kütleçekime Chern–Simons terimi ekleyen topolojik kütleli kuramı geliştirdi [2]. Witten 1988’de uygun kozmolojik sabit ve ayar grubu seçimleriyle üç boyutlu Einstein kütleçekiminin Chern–Simons ayar kuramı biçiminde ifade edilebildiğini gösterdi [3]. Bunlar aynı eylem değildir.
+Üç boyutta genel göreliliğin yerel yayılan graviton modu olmaması ilk bakışta şaşırtıcıdır. Peki kurama farklı bir geometrik terim eklersek yerel bir kütleli mod elde edebilir miyiz? Deser, Jackiw ve Templeton 1982’de topolojik kütleli kuramları araştırırken bu soruyla karşılaştı [2].
+
+Bu öyküden önce Chern ve Simons 1974’te karakteristik sınıflarla ilgili diferansiyel formları sistematik biçimde ele almıştı [1]. Sonraki araştırmalarda “Chern–Simons” adı, üç boyutlu Einstein kütleçekiminin ayar kuramı olarak yazılışında, üç boyutlu topolojik kütleli kütleçekimde ve dört boyutlu skaler–Pontryagin bağlaşımında farklı anlamlarda kullanıldı. Aynı adı gördüğümüzde aynı eylemi varsaymamak için önce bunların yapılarını ayıracağız.
 
 ## Bir diferansiyel formdan başlayalım
 

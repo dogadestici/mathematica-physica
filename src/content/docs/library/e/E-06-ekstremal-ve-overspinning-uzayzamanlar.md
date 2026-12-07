@@ -20,7 +20,9 @@ outline: ["Okuma rehberi", "Temel kavramlar", "Örnek ve hesap", "Kaynakça"]
 
 Bir kara deliğin dönmesini veya yükünü artırdığımızı hayal edelim. Ufuk hep var kalır mı? Önce “ekstremal” sözcüğünün ne anlama geldiğini matematikten çıkaracağız. Sonra bir parçacık atarak sınırın aşılabileceğini iddia eden düşünce deneylerinin hangi adımlara bağlı olduğunu göreceğiz. Burada $G=c=1$, $M>0$ kullanıyoruz [1, 2].
 
-Wald [1974’te](https://doi.org/10.1016/0003-4916%2874%2990125-0) şu düşünce deneyini inceledi: Ekstremal bir kara deliğe parçacık atarak ufku ortadan kaldırabilir miyiz? Yalnız son kütle ve açısal momentumu toplamak yetmez; parçacığın ufku geçebilmesi de gerekir. Aşağıdaki basit hesap bu ayrımı gösterir.
+Bir kara deliğin dönmesini veya yükünü artırarak olay ufkunu ortadan kaldırabilir miyiz? Dışarıdan bakınca, fazla açısal momentum taşıyan bir parçacık göndermek ufuk denklemindeki sınırı aşmak için yeterli gibi görünebilir. Fakat parçacık kara deliğe gerçekten düşemiyorsa, yalnızca başlangıç ve son durumların sayılarıyla yapılan hesap fiziksel süreci anlatmaz.
+
+Robert Wald 1974’te ekstremal kara delikler için bu tür bir düşünce deneyini inceledi ([makale](https://doi.org/10.1016/0003-4916(74)90125-0)). Daha sonra Sorce ve Wald 2017’de belirli düzeneklerde ikinci mertebe etkilerin önemini araştırdı ([çalışma](https://arxiv.org/abs/1707.05862)). Her hesap kendi yaklaşımına bağlıdır; bu çalışmalar kozmik sansürün bütün biçimlerinin genel olarak kanıtlandığı anlamına gelmez. Önce parçacığın ufku geçebilmesi için gereken koşulu yazalım.
 
 ## Bir karekökün anlattığı
 

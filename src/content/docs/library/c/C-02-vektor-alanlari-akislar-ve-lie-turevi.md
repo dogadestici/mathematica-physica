@@ -21,7 +21,9 @@ Bir hava haritasında her noktaya bir ok çizildiğini düşünelim. Ok rüzgâr
 
 Bu resim, bir vektör alanı ile onun oluşturduğu hareket arasındaki ilişkiyi verir. Ardından iki farklı hareketin sırasını değiştirmenin ne anlama geldiğini ve bir geometrik nesnenin hareket boyunca nasıl değiştiğini inceleyeceğiz [1, 2].
 
-Sophus Lie, 19. yüzyılın ikinci yarısında diferansiyel denklemleri incelemek için sürekli dönüşümlere yöneldi. Bir çözümü başka bir çözüme taşıyan dönüşümleri bilmek, denklemin yapısını anlamaya yardımcı oluyordu. Birazdan tanımlayacağımız akış ve Lie türevi, bu sürekli değişimi bugünkü geometrik dille incelememizi sağlayacak. [Lie'ın çalışmaları](https://mathshistory.st-andrews.ac.uk/Biographies/Lie/).
+Bir diferansiyel denklemde bir çözümü biliyorsak, onu başka bir çözüme dönüştürecek hareketler bulabilir miyiz? 19. yüzyılda Sophus Lie, diferansiyel denklemleri sürekli dönüşüm gruplarıyla inceleyerek bu soruya yöneldi. Bir denklemin simetrisini bilmek, bazen çözümünü kolaylaştırabiliyordu. [Lie’ın çalışmaları ve dönemi](https://mathshistory.st-andrews.ac.uk/Biographies/Lie/).
+
+Bugünkü dilde bir vektör alanı, her noktada küçük bir hareket yönü belirler. Bu yönleri zaman boyunca izlediğimizde bir akış elde ederiz; sonra başka bir alanın bu akış altında nasıl değiştiğini sorabiliriz. Lie türevi bu karşılaştırmanın cevabıdır. Modern tanımı Lie’ın bütün tarihsel gösterimiyle aynı saymadan, dönüşüm fikrinin neden işe yaradığını basit bir örnekle kuracağız.
 
 ## Alanlar ve integral eğrileri
 

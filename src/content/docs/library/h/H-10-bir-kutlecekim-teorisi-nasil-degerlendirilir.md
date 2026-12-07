@@ -19,7 +19,9 @@ outline: ["Okuma rehberi", "Temel kavramlar", "Örnek ve hesap", "Kaynakça"]
 
 Yeni bir kütleçekim makalesi okurken bir kara delik metriği veya kozmolojik ölçek faktörü görmek heyecan vericidir. Fakat güzel bir çözüm tek başına kuramı değerlendirmeye yetmez. Hangi alanlar var, denklemler neyi belirliyor, çözüm küçük değişikliklere dayanıyor mu ve aynı model deneylerle uyumlu mu? Bu bölüm, önceki kuramları karşılaştırmak için bir çalışma yöntemi sunar.
 
-Tarih bu ihtiyacı açıkça gösterir. Fierz–Pauli’nin 1939 doğrusal kütleli spin-2 kuramı ile Boulware–Deser’in 1972’de doğrusal olmayan tamamlamalardaki ek kip incelemesi aynı şeyin iki aşamasıdır [1, 2]. Bir düz arka plan hesabının başarılı olması, doğrusal olmayan bütün çözümlerin sağlıklı olacağını garanti etmez.
+Bir kuramın etkileyici bir kara delik çözümü verdiğini düşünelim. Bu, kuramın bütün başlangıç verileri için iyi çalıştığını veya gözlemlerle uyumlu olduğunu söyler mi? Fizik tarihinde böyle hızlı bir sonucun neden yanıltıcı olabileceğine dair örnekler vardır.
+
+Fierz ve Pauli’nin 1939 doğrusal kütleli spin-2 kuramı belirli bir başlangıç problemine yanıt veriyordu. Boulware ve Deser 1972’de doğrusal olmayan tamamlamalarda ek bir kipin ortaya çıkabileceğini göstererek başka bir soruyu açtı [1, 2]. İki sonuç çelişmek zorunda değildir; biri daha geniş bir sistemde yeni bir kontrol gerektiğini gösterir. Bu bölümde eylem, kısıtlar, kararlılık ve gözlemi birbirinden ayrı adımlar olarak değerlendireceğiz.
 
 ## 1. Önce kuramın ne olduğunu yaz
 

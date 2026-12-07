@@ -21,7 +21,9 @@ Bir manifoldun her noktasına bir vektör uzayı iliştirdiğimizi düşünelim.
 
 Bu yapı, alanların yalnız yerel formüllerle değil, farklı koordinat bölgelerinde nasıl birbirine bağlandığıyla da ilgilenir. [Diferansiyel formlar](/library/c/c-06-diferansiyel-formlar-ve-cartan-formalizmi/) ve [Lie grupları](/library/c/c-07-lie-gruplari-ve-lie-cebirleri/) ön bilgidir [1, 2].
 
-Bir yüzey üzerindeki her noktaya bir vektör uzayı iliştirdiğimizi düşünelim. Bu uzayları yerel olarak yan yana koymak kolay olabilir; onları bütün yüzey üzerinde tutarlı biçimde birleştirmekse topolojik bir soruya dönüşebilir. Modern demet kuramı, Whitney ve Ehresmann dâhil pek çok matematikçinin çalışmalarında gelişti. [Whitney biyografisi](https://mathshistory.st-andrews.ac.uk/Biographies/Whitney/); [Hatcher'ın açık ders notları](https://pi.math.cornell.edu/~hatcher/VBKT/VBpage.html).
+Bir kürenin her noktasına o noktadaki teğet düzlemi iliştirelim. Her küçük bölgede bu düzlemleri koordinatlarla tarif edebiliriz; ama bütün küre üzerinde aynı seçimi kesintisiz sürdürmek başka bir sorudur. Yerel parçaların birbirine nasıl yapıştırıldığı, uzayın küresel yapısını ortaya çıkarabilir.
+
+Modern demet kuramı, Hassler Whitney ve Charles Ehresmann dâhil pek çok matematikçinin katkılarıyla gelişti. Karakteristik sınıflar ise bu tür yapıların küresel özelliklerini incelemek için geliştirilen araçlardandır; demet kavramıyla aynı şey değildir [Whitney](https://mathshistory.st-andrews.ac.uk/Biographies/Whitney/), [Hatcher’ın notları](https://pi.math.cornell.edu/~hatcher/VBKT/VBpage.html). Bu bölümde önce taban, lif ve yerel yapıştırma kavramlarını somutlaştıracağız.
 
 ## Lif ve yerel çarpım
 

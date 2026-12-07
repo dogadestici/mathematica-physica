@@ -20,7 +20,9 @@ outline: ["0. Okuma rehberi", "1. Hikâye", "2. Kalem ve kâğıt", "3. Konunun 
 
 Liouville–Arnold teoremi, yeterli sayıda bağımsız korunum yasasının geometrik sonucunu açıklar. Sonuç, belirli bir ortak seviye kümesinin çevresinde hareketi torus üzerindeki doğrusal akışa dönüştürür. [İntegrallenebilirlik](/library/b/b-02-integrallenebilirlik-nedir/) ve [simplektik geometri](/library/a/a-06-simplektik-geometri-symplectic-geometry/) ön bilgidir.
 
-Liouville’in [1853’te sunduğu, 1855’te yayımlanan not](https://www.numdam.org/item/JMPA_1855_1_20__137_0/) bu gelişimin tarihsel basamaklarından biridir. Modern Liouville–Arnold biçimindeki düzenlilik, kompaktlık ve bağlantılılık şartları daha sonraki geometrik anlatının parçalarıdır.
+Bir sistemde yeterince korunum yasası bulunduğunu varsayalım. Bu bilgi yörüngelerin geometrisi hakkında da bir şey söyler mi? Liouville’in [1853’te sunduğu, 1855’te yayımlanan notu](https://www.numdam.org/item/JMPA_1855_1_20__137_0/) dinamik denklemlerinin integrasyonu üzerineydi. Daha sonraki geometrik çalışmalar aynı soruyu faz uzayının biçimi üzerinden ele aldı.
+
+Modern Liouville–Arnold teoreminde uygun bir ortak seviye kümesi düzenli, bağlantılı ve kompakt olduğunda bir torusla ilişkilendirilir; onun çevresindeki hareket etki–açı değişkenleriyle okunabilir. Bu sonucun bütün teknik koşulları Liouville’in özgün kısa notunda bugünkü sunumuyla bulunmaz. Tarih bize bir fikrin nasıl zenginleştiğini gösteriyor; matematiksel hesap ise kompaktlık veya bağımsızlık ortadan kalkınca neden dikkat etmemiz gerektiğini gösterecek.
 
 ## Tanımlar ve teorem
 

@@ -22,7 +22,9 @@ Bu notun amacı, matematiksel fizikte sık karşılaşılan gösterimleri bir s�
 
 Okurdan cebirsel işlemlere, matris çarpımına ve vektör bileşenlerine aşinalık beklenir. Diferansiyel geometri veya genel görelilik bilgisi başlangıç için gerekli değildir. Bir vektörün ve bir lineer fonksiyonun soyut tanımları ileride genişletilecek; burada bileşenlerle yapılan işlemleri açıkça göstermekle yetineceğiz. Temel terimlerin İngilizceleri ilk kullanıldıkları yerde parantez içinde verilmiştir.
 
-Birim seçiminin de bir tarihi var. Ölçüler ve Ağırlıklar Genel Konferansı [2018’de SI tanımlarını yeniden düzenledi](https://www.bipm.org/en/committees/cg/cgpm/26-2018/resolution-1); yeni tanımlar 20 Mayıs 2019’da yürürlüğe girdi. Bir büyüklüğün birimini tanımlamakla onun değerini bir deneyde ölçmek farklı işlerdir.
+Bir kilogramın ne olduğunu nasıl tanımlarız? Uzun süre cevap, özel koşullarda saklanan fiziksel bir örneğe başvurmayı içeriyordu. Zamanla ölçüm bilimi daha farklı bir soruya yöneldi: Birimleri, doğa sabitlerinin üzerinde uzlaşılan sayısal değerleriyle tanımlayabilir miyiz?
+
+Ölçüler ve Ağırlıklar Genel Konferansı [2018’de SI tanımlarını yeniden düzenledi](https://www.bipm.org/en/committees/cg/cgpm/26-2018/resolution-1); yeni tanımlar 20 Mayıs 2019’da yürürlüğe girdi. Bu gelişme fiziksel niceliklerin bir gecede değiştiği anlamına gelmez: Değişen, ölçü birimlerinin hangi kurallarla tanımlandığıdır. Matematiksel fizikte $c=1$ yazarken de bir doğa yasasını değiştirmeyiz; uzunluk ve zaman birimlerini birbirine bağlayan kullanışlı bir seçim yaparız. Bu bölüm boyunca gösterim seçimi ile fiziksel iddiayı ayrı tutacağız.
 
 ## 1. Gösterim neden önemlidir?
 

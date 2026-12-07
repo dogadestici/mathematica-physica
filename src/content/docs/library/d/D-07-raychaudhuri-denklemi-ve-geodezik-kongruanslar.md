@@ -19,7 +19,9 @@ outline: ["Okuma rehberi", "Temel kavramlar", "Örnek ve hesap", "Kaynakça"]
 
 Bir yolcunun tek başına hangi yolu izlediğini geodezik denklemi söyler. Yan yana yola çıkan yolcuların birbirine yaklaşıp yaklaşmadığını anlamak içinse bütün bir yol demetine bakmamız gerekir. **Kongrüans**, uzayzamanın bir bölgesini, her noktadan yerel olarak bir eğri geçecek biçimde dolduran böyle bir eğri ailesidir. Raychaudhuri denklemi bu ailenin genişleme hızını eğrilik ve şekil değişimiyle ilişkilendirir [1, 2].
 
-Amal Kumar Raychaudhuri'nin 1955 tarihli çalışmasının arkasındaki sorulardan biri, madde hareketini belirli bir yüksek simetrili kozmolojiye baştan bağlamadan inceleyebilmekti. Denklem tek bir parçacığın yerine komşu geodeziklerden oluşan bir demetin nasıl genişlediğini izler. Bu fikir daha sonra tekillik teoremlerinin önemli araçlarından biri oldu. [Raychaudhuri'nin özgün makalesi](https://doi.org/10.1103/PhysRev.98.1123); [Penrose teoremi derlemesi](https://arxiv.org/abs/1410.5226).
+1950’lerde kozmologların önünde zor bir soru vardı: Genel görelilik evrenin geçmişinde bir tekilliğe mi işaret ediyordu, yoksa bu sonuç yalnızca çok simetrik modellerin bir ürünü müydü? Amalkumar Raychaudhuri, birbirine yakın serbest düşen gözlemcilerin dünya çizgilerine bakarak daha genel bir yol aradı. Tek tek çözüm bulmak yerine bu çizgilerin oluşturduğu demetin genişleme, kayma ve dönmesini inceledi; [1955 makalesindeki](https://doi.org/10.1103/PhysRev.98.1123) denklem bu hareketleri eğrilikle ilişkilendirdi.
+
+Bu denklem tek başına “evrende kesinlikle tekillik vardır” demez. Ancak uygun enerji koşulları ve başka geometrik varsayımlarla çizgilerin odaklanabileceğini gösterir. Penrose ve Hawking’in daha sonraki tekillik teoremleri açısından önemli olan da bu tür genel çıkarımlardı. Şimdi birkaç dünya çizgisinin neden birbirine yaklaşabildiğini denklemde göreceğiz.
 
 ## Birbirine yakın yolcular
 

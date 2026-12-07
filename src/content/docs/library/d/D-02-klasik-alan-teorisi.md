@@ -22,7 +22,9 @@ outline: ["Okuma rehberi", "Temel kavramlar", "Örnek ve hesap", "Kaynakça"]
 
 Bir parçacığın konumunu öğrenmek için her anda birkaç sayı yeterlidir. Bir göldeki su yüksekliğini betimlemek içinse her yerdeki yüksekliği söylememiz gerekir. **Alan** fikri bu ikinci tür betimlemedir: uzayzamanın her olayına bir değer ya da geometrik nesne atar. Burada alanları klasik, yani kuantumlaştırılmamış olarak ele alacağız [1, 2]. $c=1$ ve metrik imzası $(-,+,+,+)$ olsun.
 
-Maxwell, 1865 tarihli çalışmasında elektromanyetik olguları uzayda ve zamanda değişen bir alanın dinamiğiyle ele aldı. Bugün alıştığımız kısa tensör ve eylem gösterimi daha sonraki matematiksel dilin ürünüdür. Bununla birlikte sorunun özü tanıdıktır: Bir noktadaki alan değeri, komşu noktalardaki alanla nasıl ilişkilidir? [Maxwell'in özgün makalesi](https://doi.org/10.1098/rstl.1865.0008).
+Bir mıknatısın başka bir cisme uyguladığı etki aradaki boşluktan nasıl geçer? 19. yüzyılda alan fikri, etkileşimi yalnızca uzaktaki iki cisim arasında yazmak yerine uzayın her noktasındaki fiziksel büyüklüklerle düşünmenin bir yolunu açtı. James Clerk Maxwell’in [1865 makalesi](https://doi.org/10.1098/rstl.1865.0008), elektrik ve manyetik olguları dinamik bir alan çerçevesinde ele alan önemli bir adımdı.
+
+Maxwell’in özgün gösterimi bugünkü kısa tensör denklemleriyle aynı değildi; modern alan kuramının bütün dilini de tek bir makaleye yüklememeliyiz. Fakat soru hâlâ tanıdıktır: Bir noktadaki alanın değişimi komşu noktalardaki değerlerle nasıl ilişkilidir? Şimdi bir alanı ve eylemini tanımlayarak parçacık mekaniğinden alan denklemlerine geçeceğiz.
 
 ## Alandan denkleme
 

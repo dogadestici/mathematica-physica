@@ -21,7 +21,9 @@ Bir haritada bir kentin tamamını, daha ayrıntılı bir haritada ise tek bir s
 
 Kerr kütlesi $M>0$, dönme parametresi $a=J/M$ olsun. $G=c=1$ ve $(-,+,+,+)$ kullanıyoruz. [Ekstremal Kerr'de](/library/e/e-06-ekstremal-ve-overspinning-uzayzamanlar/) $a=M$ ve iç/dış ufuk yarıçapları $r=M$'de birleşir. Açısal yönü $a>0$ olacak şekilde seçiyoruz.
 
-Bardeen ve Horowitz [1999’da](https://arxiv.org/abs/hep-th/9905099) ekstremal Kerr ufkunun yakınında uygun bir limit alındığında ortaya çıkan geometriyi inceledi. Yaklaşık on yıl sonra Guica ve arkadaşları [Kerr/CFT önerisini](https://arxiv.org/abs/0809.4266) bu yakın-ufuk yapısıyla ilişkilendirdi; öneri ile tam olarak kanıtlanmış bir genel eşdeğerliği ayrı tutacağız.
+Bir kara deliğin ufkuna yaklaşmak, bir haritadaki bir noktayı büyütmekten daha incelikli olabilir. Özellikle ekstremal Kerr’de iç ve dış ufuk birleşirken mesafe ve zaman ölçekleri farklı davranır. James Bardeen ve Gary Horowitz 1999’da şu soruyu sordular: Ufkun yakınını uygun biçimde büyüttüğümüzde kendi başına nasıl bir geometri ortaya çıkar [1]?
+
+Buldukları yakın-ufuk geometrisi, başlangıçtaki Kerr ifadesinde açıkça görülmeyen ek simetrilere sahipti. Bu simetriler yaklaşık on yıl sonra başka bir soruda da işe yaradı: Kara deliğin kuantum durumları, daha düşük boyutlu bir kuramla ilişkilendirilebilir miydi? Guica, Hartman, Song ve Strominger 2008’de belirli sınır koşullarıyla Kerr/CFT önerisini ortaya koydu [4]. Bu bir öneridir; entropi hesabındaki eşleşme, her koşulda bütün bir ikiliğin kanıtlandığı anlamına gelmez. Önce geometrik limitin kendisini kuralım.
 
 ## Yakın bölgeyi nasıl ayırırız?
 

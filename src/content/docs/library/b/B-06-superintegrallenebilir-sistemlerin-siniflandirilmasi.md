@@ -19,7 +19,9 @@ outline: ["0. Okuma rehberi", "1. Hikâye", "2. Kalem ve kâğıt", "3. Konunun 
 
 Bir sistemi süperintegrallenebilir olarak tanımak, bütün böyle sistemleri sınıflandırmakla aynı problem değildir. Sınıflandırma için önce konfigürasyon uzayı, Hamiltonyenin biçimi, aranan integrallerin derecesi ve hangi dönüşümlerle iki sistemin eşdeğer sayılacağı belirtilir [1].
 
-1960’larda Smorodinsky, Winternitz ve çalışma arkadaşlarının çoklu ayrılabilir sistemleri incelemesinden sonra, daha geniş süperintegrallenebilir ailelerin hangi koşullarla sınıflandırılabileceği sorusu gelişti. Bir sistem ailesini sınıflandırırken hangi boyuta, potansiyele ve integral derecesine izin verdiğimizi baştan söylemek gerekir. Süperintegrallenebilirlik üzerine [araştırma derlemesi](https://arxiv.org/abs/1309.2694), bilinen örneklerin ve sınıflandırma sorularının çerçevesini sunar.
+Bir problemde beklenmedik sayıda korunan nicelik bulmak sevindiricidir. Ama araştırmacının bir sonraki sorusu daha zordur: Başka hangi sistemler aynı özelliğe sahiptir ve hepsini bulduğumuzu nasıl biliriz? 1960’larda Smorodinsky, Winternitz ve çalışma arkadaşları çoklu ayrılabilir sistemler üzerinde çalışırken bu sınıflandırma sorusu modern biçimini almaya başladı [derleme](https://arxiv.org/abs/1309.2694).
+
+Burada bir katalog oluşturmanın ön koşullarını açık yazmak gerekir. İki boyutlu mu, üç boyutlu mu çalışıyoruz? Potansiyelin hangi türüne izin veriyoruz? Hareket sabitleri momentuma göre en çok kaçıncı dereceden olabilir? Bunlar değiştiğinde sınıflandırılan aile de değişir. Dolayısıyla bir teoremin “bütün sistemleri” dediği yerde, hangi sınıfın bütününü kastettiğini inceleyeceğiz.
 
 ## Sınıflandırmanın verileri
 

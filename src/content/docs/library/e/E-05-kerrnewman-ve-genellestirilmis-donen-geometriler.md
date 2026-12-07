@@ -21,7 +21,9 @@ outline: ["Okuma rehberi", "Temel kavramlar", "Örnek ve hesap", "Kaynakça"]
 
 $G=c=4\pi\epsilon_0=1$, imza $(-,+,+,+)$ olsun. $M$ kütle, $a=J/M$ dönme parametresi, $Q_{\rm e}$ kara deliğin elektrik yüküdür. Bir sonraki formüllerde $\mathcal Q$ ile göstereceğimiz Carter sabiti bu yükten farklıdır.
 
-Kerr’in dönme çözümünden sonra Newman ve çalışma arkadaşları [1965’te](https://doi.org/10.1063/1.1704351) dönme ile elektrik yükünü birleştiren bir metrik yayımladı. Bu nedenle aşağıdaki iki limit —yükü veya dönmeyi sıfırlamak— yalnızca cebir egzersizi değil, daha önce bilinen iki problemle bağlantıyı sınamanın yoludur.
+Kerr’in 1963 çözümü dönmenin vakum geometrisini nasıl değiştirdiğini göstermişti. Ayrı bir aile de elektrik yüklü küresel çözümü açıklıyordu. Doğal soru şuydu: Hem dönme hem elektrik yükü olan bir Einstein–Maxwell çözümü bulabilir miyiz?
+
+Ezra Newman ve çalışma arkadaşları [1965’te](https://doi.org/10.1063/1.1704351) bu soruyla ilişkili çözümü yayımladı. Bu yüzden bugün Kerr–Newman metriğinde yükü sıfıra indirmek yalnızca cebir yapmak değildir: Dönmeyle kurulan daha önceki probleme geri dönüp tutarlılığı sınarız. Dönme de sıfıra alındığında yüklü küresel aileye ulaşırız. Başka madde alanları içeren dönen çözümleri ise sırf benzer ad taşıdıkları için aynı kuramın parametre değişimi saymamalıyız.
 
 ## Geometri ve elektromanyetik alan
 

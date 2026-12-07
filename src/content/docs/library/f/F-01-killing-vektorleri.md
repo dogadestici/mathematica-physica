@@ -20,7 +20,9 @@ outline: ["Okuma rehberi", "Temel kavramlar", "Örnek ve hesap", "Kaynakça"]
 
 Bir düzlemin üzerindeki bütün noktaları aynı yönde bir metre kaydıralım. İki nokta arasındaki uzaklık değişmez. Düzlemi bir açı kadar döndürsek de değişmez. Bu işlemlerin her biri geometrinin simetrisidir. Şimdi bu gündelik fikri eğri uzaylara taşıyacağız: Önce noktaları hareket ettireceğiz, sonra hareketin metriği koruyup korumadığını soracağız [1, 2].
 
-Kerr’de iki açık geometrik simetri, enerji ve eksenel açısal momentum için sabit verir. Carter [1968’de](https://doi.org/10.1103/PhysRev.174.1559), bunların yanında Hamilton–Jacobi ayrımından başka bir sabit daha bulunduğunu gösterdi. Bu, aşağıda kuracağımız görünür Killing simetrisi ile daha sonra ele alacağımız gizli simetriyi ayırmak için iyi bir tarihsel örnektir.
+Bir yüzeyi kendisi üzerinde döndürdüğümüzde uzaklıklar değişmiyorsa, o dönüşüm yüzeyin bir simetrisidir. Peki bir parçacık böyle bir geometride hareket ederken bu simetri hesaplarda ne işe yarar? Wilhelm Killing’in sürekli izometriler üzerine çalışmaları ve Emmy Noether’in 1918’deki simetri–korunum ilişkisi, bu soruyu anlamak için iki ayrı tarihsel basamak oluşturur.
+
+Kerr geometrisi somut bir örnektir: Zamanda öteleme ve eksen çevresinde dönme simetrileri sırasıyla enerji ve eksenel açısal momentumla ilişkili sabitler verir. Fakat Carter 1968’de bunların ötesinde başka bir hareket sabiti buldu ([özgün makale](https://doi.org/10.1103/PhysRev.174.1559)). Demek ki görünen simetriler önemlidir ama Kerr’deki bütün öyküyü tek başlarına anlatmazlar. Önce görünür simetrinin vektör alanıyla nasıl yazıldığını görelim.
 
 ## Simetri ve akış
 

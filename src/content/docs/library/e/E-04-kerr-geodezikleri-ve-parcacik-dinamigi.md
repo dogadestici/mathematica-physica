@@ -21,7 +21,9 @@ Bir kara deliğin geometrisini bilmek, onun çevresine bırakılan her cismin yo
 
 $G=c=1$, $(-,+,+,+)$ ve [önceki bölümdeki](/library/e/e-03-kerr-uzayzamaninin-geometrisi/) $\Sigma$, $\Delta$ tanımları geçerlidir. Arka plan üzerindeki bir test parçacığını ele alıyoruz: kendi kütleçekimini, spinini ve radyasyonla geri tepkisini ihmal ediyoruz.
 
-Carter [1968’de](https://doi.org/10.1103/PhysRev.174.1559), Kerr ailesinde iki görünür simetrinin verdiği sabitlerin yanında Hamilton–Jacobi denkleminin beklenmedik biçimde ayrıldığını gösterdi. Ek sabitin önemi şuydu: Ekvator düzlemine hapsolmayan genel hareket de bu yeni nicelik yardımıyla incelenebiliyordu.
+Kerr metriği bulunduktan sonra yeni bir güçlük doğdu: Bu uzayzamanda hareket eden bir parçacığın yolunu hesaplayabilecek miyiz? Zaman ötelemesi bir enerji, dönme ekseni çevresindeki simetri de bir açısal momentum bileşeni verir. Fakat genel bir yörünge ekvator düzleminde kalmak zorunda değildir; bu iki sabit hesabı tek başına tamamlamaya yetmez.
+
+Brandon Carter 1968’de Hamilton–Jacobi denklemini incelerken bir sürprizle karşılaştı: Uygun değişkenlerde denklem radyal ve açısal parçalara ayrılabiliyordu ([Carter, 1968](https://doi.org/10.1103/PhysRev.174.1559)). Ayrılma yeni bir sabit ortaya çıkardı. Bu nicelik sonradan Carter sabiti olarak anıldı; önemi yalnızca yeni bir harf eklemek değildi, ekvator dışındaki hareketin de sistemli biçimde hesaplanabilmesiydi. Şimdi önce görünen iki simetriyi, sonra bu üçüncü sabiti yazalım.
 
 ## Önce korunan nicelikler
 

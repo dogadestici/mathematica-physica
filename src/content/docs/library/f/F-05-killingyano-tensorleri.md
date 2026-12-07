@@ -19,7 +19,9 @@ outline: ["Okuma rehberi", "Temel kavramlar", "Örnek ve hesap", "Kaynakça"]
 
 Killing tensörü simetrikti: İki indisin yeri değişince değer aynı kalıyordu. Şimdi ters davranan bir nesneyle karşılaşacağız. İlk bakışta antisimetrik bir tensörün, simetrik bir hız çarpımıyla sıfırdan farklı bir şey vermesi zor görünür. Gerçekten de doğrudan $f_{\mu\nu}u^\mu u^\nu=0$ olur. Ama bu tensörü iki kez kullanınca yeni ve yararlı bir simetrik tensör elde edebiliriz. Killing–Yano fikrinin merkezinde bu gözlem vardır [1, 2].
 
-Kentaro Yano’nun [1952 makalesi](https://doi.org/10.2307/1969782), bugün Killing–Yano tensörleri diye adlandırılan yapıların tarihindeki temel kaynaklardan biridir. Walker ve Penrose’un [1970 çalışması](https://doi.org/10.1007/BF01649445) ise belirli uzayzamanlarda ikinci dereceden geodezik integrallere yeni bir bakış getirdi.
+Kerr’deki Carter sabitini ikinci dereceden bir Killing tensörüyle yazabiliyoruz. Fakat burada yeni bir soru beliriyor: Bu simetrik tensör, daha temel ve antisimetrik bir geometrik nesneden üretilebilir mi? Bir sayının karesinden kareköküne gitmek gibi düşünmek çekici olsa da, tensörlerde böyle bir kökün her zaman var olacağını söyleyemeyiz.
+
+Kentaro Yano’nun [1952 çalışması](https://doi.org/10.2307/1969782) bugün Killing–Yano tensörleriyle ilişkili tarihsel kaynaklardandır. Kerr geometrisine ilişkin sonraki araştırmalarda Floyd ve Penrose’un çalışmaları, uygun bir antisimetrik yapının Carter tensörüyle ilişkisini ortaya koydu [tarihsel ve teknik derleme](https://arxiv.org/abs/1705.05482). Şimdi bu iki-formun denklemini tanımlayıp “karesinin” ne anlama geldiğini açıklayacağız.
 
 ## Antisimetrik tensör nedir?
 

@@ -24,7 +24,9 @@ Lagrange formalizminde hareketi $q$ konumları ve $\dot q$ hızlarıyla betimled
 [Lagrange formalizmi](/library/a/a-03-lagrange-formalizmi/) sayfasındaki genelleştirilmiş momentum ve Euler–Lagrange denklemleri ön bilgidir. Tüm türetimde sonlu sayıda serbestlik derecesi, yeterince düzgün fonksiyonlar ve bir kanonik koordinat bölgesi kullanılır.
 
 <a id="1-hikaye"></a>
-Hamilton [1834’te](https://www.maths.tcd.ie/pub/HistMath/People/Hamilton/Dynamics/GenMeth.pdf), çok cisimli hareketi karakteristik bir fonksiyon yardımıyla düzenlemeye çalışıyordu. Bugünkü faz uzayı ve simplektik geometri dili sonradan gelişti; modern formülleri özgün makalenin bütün gösterimiyle aynı sanmamak gerekir.
+Hamilton bu yönteme doğrudan gezegenlerle başlamamıştı. Işığın bir ortamda izlediği yolları incelerken, tek tek ışınları takip etmek yerine bir fonksiyonun bütün ışın ailesi hakkında bilgi verebildiğini görmüştü. Ardından benzer bir soruyu mekaniğe taşıdı: Çok sayıda cismin hareketi, her yörüngeyi baştan çözmek yerine tek bir fonksiyon yardımıyla düzenlenebilir miydi? [1834 tarihli çalışmasında](https://www.maths.tcd.ie/pub/HistMath/People/Hamilton/Dynamics/GenMeth.pdf) bu soruyu karakteristik fonksiyon üzerinden ele aldı.
+
+Bir yıl sonraki çalışmasıyla yöntemin başka bir parçası, zamana bağlı baş fonksiyon da belirginleşti. Bugünkü derslerde $q$ ve $p$ çiftleriyle çizdiğimiz faz uzayı Hamilton’ın makalesinde modern simplektik geometri diliyle hazır durmuyordu. O dil daha sonra gelişti. Fakat sorunun özü aynı kaldı: Hareketi daha uygun değişkenlere taşırsak, çözümü görmeyi kolaylaştırabilir miyiz? Şimdi önce hızın yerini momentumun nasıl aldığını görelim.
 
 ## Konfigürasyon uzayından faz uzayına
 

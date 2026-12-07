@@ -19,7 +19,9 @@ outline: ["Okuma rehberi", "Temel kavramlar", "Örnek ve hesap", "Kaynakça"]
 
 Yere bıraktığımız bir taş düşer; Dünya çevresindeki bir uydu ise sürekli düşmesine rağmen yere ulaşmaz. Bu iki hareketi tek bir fikirle anlatabilir miyiz? Genel göreliliğe giden yol, önce uzay ve zaman ölçümlerinin gözlemciye bağlı olduğunu, sonra da serbest düşmenin uzayzaman geometrisiyle anlatılabileceğini fark etmekten geçer. Bu bölümde $(-,+,+,+)$ işaretini kullanacağız; $c$ boşluktaki ışık hızıdır [1, 2].
 
-Einstein 1905'te özel göreliliği kurarken zamanı ve uzaklığı farklı hareket eden gözlemcilerin nasıl ölçtüğünü sorguluyordu. Kütleçekimini bu çerçeveye katma çabası daha sonra geldi; 1912–13 yıllarında Marcel Grossmann'ın yardımıyla diferansiyel geometrinin araçlarına yöneldi. Bu yolun ilk durağında, birlikte düştüğümüz bir laboratuvarda ne ölçtüğümüzü soracağız. [1905 makalesi](https://sites.pitt.edu/~jdnorton/teaching/Einstein_graduate/pdfs/Einstein_STR_1905_English_reset.pdf); [Einstein–Grossmann çalışmasının tarihçesi](https://physicstoday.aip.org/features/arch-and-scaffold-how-einstein-found-his-field-equations).
+1905’te Einstein özel görelilikte ışık hızının bütün eylemsiz gözlemciler için aynı olması gerektiğini ele aldı. Fakat kütleçekim bu çerçeveye nasıl sığacaktı? 1907’de serbest düşen bir gözlemcinin yerel deneyimi üzerine düşünmesi, kütleçekim ve ivme arasındaki ilişkiyi yeni bir araştırma sorusuna dönüştürdü.
+
+Einstein 1912–13’te Marcel Grossmann’ın yardımıyla diferansiyel geometrinin araçlarına yöneldi. Birlikte geliştirdikleri 1913 *Entwurf* denklemleri, 1915’te ulaşılan nihai alan denklemleriyle aynı değildi. Aradaki dönem farklı matematiksel ve fiziksel seçeneklerin sınandığı bir arayıştı [tarihsel inceleme](https://physicstoday.aip.org/features/arch-and-scaffold-how-einstein-found-his-field-equations). Aşağıda serbest düşüş fikrinin neden yerel olduğuna ve gelgit etkilerinin neden tamamen yok edilemediğine bakacağız.
 
 ## İki olay arasındaki aralık
 

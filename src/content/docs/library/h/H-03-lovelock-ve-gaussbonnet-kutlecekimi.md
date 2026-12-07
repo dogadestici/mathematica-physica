@@ -19,7 +19,9 @@ outline: ["Okuma rehberi", "Temel kavramlar", "Örnek ve hesap", "Kaynakça"]
 
 Önceki bölümde eğrilik karelerinin genellikle dördüncü mertebeden denklemler ürettiğini gördük. Acaba terimleri öyle bir birleştirebilir miyiz ki yüksek türevler birbirini götürsün? Gauss–Bonnet birleşimi bu sorunun dikkat çekici bir cevabıdır. Fakat cevabın fiziksel anlamı uzayzamanın boyutuna bağlıdır.
 
-Gauss ve Bonnet’nin eğrilik ile topoloji arasındaki ilişkileri iki boyutlu yüzeylerden gelir. Bunların daha yüksek boyutlu Euler yoğunluklarıyla ilişkisi genel bir matematiksel yapıya uzanır. Lovelock 1971’de belirli varsayımlar altında ikinci mertebeden metrik denklemler veren tensörlerin sınıflandırmasını ortaya koydu [1]. Ardından Boulware ve Deser 1985’te daha yüksek boyutlu kuramda kara delik benzeri çözümleri inceledi [2]. Bu araştırmalar aynı sonucun farklı basamaklarıdır; birini ötekine atfetmeyelim.
+Eğrilik kareleri genellikle metrik için dördüncü türevli denklemler üretir. Ama birkaç farklı kareyi özel katsayılarla topladığımızda yüksek türevler birbirini götürebilir mi? Bu soru, geometri ile fiziğin birbirine beklenmedik bir biçimde bağlandığı yerlerden biridir.
+
+Gauss ve Bonnet’nin yüzey eğriliğiyle topoloji arasındaki ilişkileri daha geniş Euler yoğunlukları düşüncesine uzanır. David Lovelock 1971’de, belirli geometrik varsayımlar altında Einstein tensörünün ikinci mertebeli genelleştirmelerini araştırdı [1]. Boulware ve Deser 1985’te yüksek boyutlu modellerin çözümlerini inceledi [2]. Şimdi Gauss–Bonnet birleşiminin dört boyutta neden farklı, daha yüksek boyutlarda neden genellikle dinamik olduğunu açıkça ayıralım.
 
 ## Özel birleşim
 

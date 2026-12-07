@@ -20,7 +20,9 @@ outline: ["Okuma rehberi", "Temel kavramlar", "Örnek ve hesap", "Kaynakça"]
 
 Bir kâğıtta iki uzak noktayı bir çizgiyle birleştirmek yerine kâğıdı katlayıp birbirine yaklaştırdığımızı düşünelim. Bu benzetme «kısa yol» fikrini verir; ama gerçek uzayın dışarıdaki bir boyuta katlanması gerektiğini göstermez. Solucan deliği, uzayzaman geometrisi içinde iki bölgeyi bağlayan bir yapı için kullanılan isimdir. Buradaki soru yalnızca böyle bir denklem yazıp yazamayacağımız değil; içinden geçilip geçilemeyeceği ve geometrinin hangi kaynakla sürdürülebileceğidir.
 
-Einstein ve Rosen 1935’te bugün kendi adlarıyla anılan köprü geometrisini ele aldı [1]. Bu klasik köprü, Morris ve Thorne’un 1988’de incelediği geçilebilir, durağan solucan deliğiyle aynı şey değildir [2]. Morris ve Thorne soruyu ters çevirdi: Önce geçilebilir bir geometri seçersek Einstein denklemleri onu destekleyen madde için ne ister?
+Einstein ve Nathan Rosen 1935’te parçacıkları tekilliksiz bir geometrik yapı içinde temsil etme problemiyle uğraşıyordu. Bu bağlamda iki bölgeyi birleştiren bir köprü geometrisini ele aldılar [1]. Fakat onların araştırdığı köprüyü, bilimkurgu filmlerindeki gibi bir aracın güvenle geçebileceği bir tünelle doğrudan özdeşleştiremeyiz.
+
+Michael Morris ve Kip Thorne 1988’de başka bir soru sordular: Önceden geçilebilir olmasını istediğimiz bir geometri seçersek Einstein denklemleri onu açık tutan madde hakkında ne söyleyecek [2]? Bu ters yöndeki yöntem, boğaz ve enerji koşulları arasındaki ilişkiyi görünür kıldı. Matematiksel olarak bir geometri yazabilmek, onu doğada gözlediğimiz veya gerekli maddeyi üretebildiğimiz anlamına gelmez. Şimdi boğazı tanımlayarak hesabı birlikte izleyeceğiz.
 
 ## Boğazı tanımlayalım
 

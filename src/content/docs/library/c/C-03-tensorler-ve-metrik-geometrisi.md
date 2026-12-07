@@ -21,7 +21,9 @@ Bir masanın uzunluğunu metreyle veya santimetreyle yazabiliriz. Sayı değişi
 
 Önce bir vektörle onu ölçen kovektör arasındaki ilişkiyi hatırlayacağız. Sonra iki vektöre bir sayı atayan metrik yardımıyla uzunluk, açı ve uzayzaman aralığını tanımlayacağız. [Manifoldlar ve teğet uzaylar](/library/c/c-01-manifoldlar-ve-diferansiyellenebilir-yapilar/) ön bilgidir [1].
 
-Farklı koordinatlarla hesap yapan iki araştırmacının aynı geometriden söz ettiğini nasıl anlayacağız? Ricci-Curbastro, 19. yüzyılın sonunda bu tür sorular için mutlak diferansiyel hesabı geliştirdi; Levi-Civita ile 1900'deki çalışması yöntemi sistemli biçimde ortaya koydu. Burada göreceğimiz tensör bileşenleri değişebilir, fakat onların dönüşüm kuralları geometrik bilginin izini sürmemizi sağlar. [Levi-Civita'nın tarihsel önsözü](https://mathshistory.st-andrews.ac.uk/Extras/Levi-Civita_Lezioni/).
+Aynı tepenin yüksekliğini bir haritada enlem–boylamla, başka bir haritada yerel düzlem koordinatlarıyla yazdığımızı düşünelim. Koordinatlarla birlikte sayılar değişebilir; fakat ölçtüğümüz geometrik nesnenin kendisi değişmiş olmak zorunda değildir. Peki hangi bileşen değişimlerinin aynı nesneyi anlattığını nasıl anlarız?
+
+19. yüzyılın sonunda Gregorio Ricci-Curbastro, bu tür dönüşümleri sistemli biçimde ele alan mutlak diferansiyel hesabı geliştirdi. Tullio Levi-Civita ile 1900’deki çalışması yöntemin yayılmasında önemli oldu; daha sonra bu dil genel görelilikte de merkezi bir rol üstlendi. [Levi-Civita’nın tarihsel anlatımı](https://mathshistory.st-andrews.ac.uk/Extras/Levi-Civita_Lezioni/). Şimdi tensörü yalnızca indisli bir tablo olarak değil, koordinat değişse de anlamını koruyan bir nesne olarak tanımlayacağız.
 
 ## Tensör nedir?
 

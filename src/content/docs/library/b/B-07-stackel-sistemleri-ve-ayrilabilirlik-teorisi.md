@@ -22,7 +22,9 @@ Bir problemi çözmeye çalışırken bazen bütün değişkenler birbirine kar�
 
 Bu bölümde bu fikri Hamilton–Jacobi denklemine uygulayacağız. Önce bir örnek çözecek, sonra Stäckel matrisinin neyi düzenlediğini göreceğiz. [Hamilton–Jacobi teorisi](/library/b/b-01-hamiltonjacobi-teorisi/) ve [integrallenebilirlik](/library/b/b-02-integrallenebilirlik-nedir/) yararlı ön bilgilerdir. Diferansiyel geometriyi henüz bilmiyorsanız geometrik bölümü bir sonraki okuma için bırakabilirsiniz.
 
-Hamilton–Jacobi denklemi hangi geometrilerde ortogonal koordinatlarla ayrılabilir? Paul Stäckel 1890’larda bu soruya belirli bir matris yapısı kullanarak yanıt aradı; [Ibort, Magri ve Marmo’nun çalışması](https://www.sciencedirect.com/science/article/pii/S0393044099000510) bu tarihsel adımı ve sonrasındaki geometrik yorumu açıklar. Stäckel sistemleri bu soruyu belirli bir geometrik ve cebirsel yapı altında düzenler. Aşağıdaki koşulları, “her integrallenebilir sistem her koordinatta ayrılır” gibi daha geniş bir iddiayla karıştırmamalıyız [1].
+Hamilton–Jacobi denklemini yazmak bir şey, onu gerçekten çözmek başka bir şeydir. Küresel koordinatlarda ayrılan bir denklem, gelişigüzel seçilmiş koordinatlarda aynı kolaylıkla ayrılmayabilir. 19. yüzyılın sonunda Paul Stäckel şu tür soruları sistematikleştirdi: Hangi ortogonal koordinatlarda değişkenleri ayırabiliriz ve ayrılabilirliği hangi katsayı yapısı mümkün kılar?
+
+Bugün Stäckel matrisi olarak adlandırılan yapı bu soruyu düzenlemenin yollarından biridir; daha sonraki geometrik çalışmalar aynı konuyu Killing tensörleriyle ilişkilendirmiştir [tarihsel ve geometrik tartışma](https://www.sciencedirect.com/science/article/pii/S0393044099000510). Aşağıda önce matrisin sütunlarıyla değişkenler arasındaki ilişkiyi bir örnekte görecek, ardından ayrılabilirliğin hangi varsayımlara bağlı olduğunu açıklayacağız.
 
 ## Değişkenleri ayırmak
 

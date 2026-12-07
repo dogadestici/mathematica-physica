@@ -25,7 +25,9 @@ outline: ["Okuma rehberi", "Poisson parantezi", "Zaman evrimi", "Kanonik dönü�
 [Hamilton formalizmi](/library/a/a-04-hamilton-formalizmi/) ve kısmi türevler ön bilgidir. Tüm hesaplar yeterince düzgün fonksiyonlar ve yerel kanonik $(q^i,p_i)$ koordinatları için yapılır; tekrar eden indislerde toplam alınır.
 
 <a id="1-hikaye"></a>
-Poisson parantezlerinin kökü, yörünge problemlerindeki değişim ve korunum hesaplarını ortak bir dile oturtma arayışına uzanır. Siméon Denis Poisson, 1809’daki sabitlerin değişimi üzerine çalışmasında bugün onun adını taşıyan işlemin bir biçimini kullandı; [tarihsel inceleme](https://arxiv.org/abs/0902.0685) bu adımı Lagrange’ın öncül çalışmalarından ayırarak anlatır. Bugün yazdığımız $\{f,g\}$ işaretinin anlamını yalnız adına bakarak değil, alttaki tanım ve kullanılan işaret konvansiyonuyla belirlemek gerekir; [mekanik ders notları](https://ocw.mit.edu/courses/8-09-classical-mechanics-iii-fall-2014/f00f7f68ac7ba346a0868efb7430582c_MIT8_09F14_Chapter_4.pdf) bu modern hesabı açıklar.
+Gezegenlerin yörüngelerini incelerken bir niceliğin hareket boyunca sabit kaldığını bulmak büyük bir kolaylıktır. Fakat birden fazla sabit bilindiğinde şu soru ortaya çıkar: Bunlardan yeni bir sabit üretmenin sistematik bir yolu var mıdır? Siméon Denis Poisson’un 1809’da gök mekaniği üzerine çalışmaları, bugün Poisson parantezi dediğimiz işlemin tarihsel gelişimindeki önemli adımlardan biridir. Bu çalışmalar Lagrange’ın gezegensel hesaplara ilişkin önceki katkılarından ayrı düşünülmelidir. [Tarihsel inceleme](https://arxiv.org/abs/0902.0685).
+
+Modern dilde iki faz uzayı fonksiyonundan üçüncü bir fonksiyon kuracağız. Bunun yalnızca bir hesap kısaltması olmadığını göreceğiz: Hareket boyunca değişim, kanonik dönüşümler ve simetri üreteçleri aynı işlem aracılığıyla ifade edilebilir. Yalnız işaret seçimi kaynaklar arasında değişebildiğinden önce kendi tanımımızı açıkça yazacağız.
 
 ## Poisson parantezi
 

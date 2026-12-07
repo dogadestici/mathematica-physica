@@ -24,7 +24,9 @@ Dönmeyen, küresel simetrik bir kara deliğin dışında yönlerin hepsi eşde�
 
 Burada $G=c=1$ ve metrik işareti $(-,+,+,+)$ kullanacağız. $M>0$ kütle, $J$ açısal momentum ve $a=J/M$ dönme parametresidir. $a$ bir açısal hız değildir; bu birimlerde uzunluk boyutundadır. Sıklıkla $a/M=J/M^2$ boyutsuz oranı kullanılır. İlk okumada [Schwarzschild çözümü](/library/e/e-01-schwarzschild-uzayzamani/) iyi bir başlangıçtır.
 
-Roy Kerr [1963 makalesinde](https://doi.org/10.1103/PhysRevLett.11.237) dönen bir kütleyle ilişkili yeni bir vakum çözümü sundu. Küresel simetrinin yerine dönme ekseninin seçilmesi, birazdan göreceğimiz ufuk ve ergobölge ayrımına giden yolu açar; modern gözlemsel yorumları özgün makaleye geriye doğru yüklemeyelim.
+Schwarzschild çözümü küresel simetri sayesinde büyük bir sadeleştirme sunuyordu. Fakat gökcisimleri genellikle döner: Böyle bir cismin çevresindeki boşluk nasıl anlatılacaktı? Dönme bir ekseni diğer yönlerden ayırdığı için küresel simetri varsayımını olduğu gibi koruyamazdık.
+
+Roy Kerr 1963’te bu soruyla ilişkili yeni bir [vakum çözümü](https://doi.org/10.1103/PhysRevLett.11.237) yayımladı. Çözüm, eğrilik tensörünün cebirsel özellikleri üzerine çalışırken ortaya çıktı; günümüzde dönen kara delik geometrisinin temel örneğidir. Ancak bir dış vakum geometrisi bulmak, onu doğuran her dönen maddenin iç yapısını da çözmek demek değildir. Birazdan göreceğimiz zaman–açı çapraz terimi, dönme ekseninin geometriye nasıl girdiğini somut biçimde gösterecek.
 
 ## Zamana göre değişmemek ve dönmemek
 

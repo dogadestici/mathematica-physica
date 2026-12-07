@@ -21,7 +21,9 @@ Bir sarkacı biraz çekip bıraktığımızda hareketini oldukça kolay tahmin e
 
 Burada “kaos”u kuralsızlık anlamında kullanmayacağız: hareket yine belirlenmiş diferansiyel denklemlere uyar. Sorun, başlangıç durumunu sınırlı doğrulukla bildiğimizde uzun süreli tahminin zorlaşmasıdır. [Hamilton formalizmi](/library/a/a-04-hamilton-formalizmi/) ve [integrallenebilirlik](/library/b/b-02-integrallenebilirlik-nedir/) yararlı ön bilgilerdir.
 
-Gök mekaniğinde Poincaré’nin integrallenemeyen hareket üzerine soruları, küçük bir pertürbasyonun yörüngeleri nasıl değiştirdiğini önemli hâle getirdi. Daha sonra Kolmogorov, Arnold ve Moser’in çalışmaları belirli koşullarda bazı değişmez torusların korunmasını anlamaya yardımcı oldu; bütün torusların korunduğunu söyleyen tek bir yasa değildir [1].
+1880’lerin sonunda Henri Poincaré üç cisim problemini araştıran ödüllü bir çalışma hazırladı. Ancak yayın sürecinde çalışmasında bir hata fark edildi; metin geri çekildi ve düzeltilmiş biçimi 1890’da yayımlandı. Düzeltme yalnızca bir hesabı onarmaktan ibaret değildi: Asimptotik eğrilerin beklenmedik biçimde kesişebileceği karmaşık bir geometrik yapı görünür hâle geldi.
+
+Bu olay, “üç cismin her hareketi kaotiktir” demek değildir. Daha ilginç olan, basit görünen ve kesin denklemlerle belirlenen bir problemin yörünge yapısının beklenenden çok daha karmaşık olabilmesidir. Poincaré’nin geliştirdiği geometrik bakış, birazdan kullanacağımız kesitleri anlamak için iyi bir başlangıçtır. 20. yüzyılda Kolmogorov, Arnold ve Moser farklı bir soru sordular: Küçük bir etkileşim eklendiğinde düzenli hareketlerin hangileri yaşamaya devam eder? [Ödüllü çalışmanın düzeltme süreci](https://www.ams.org/notices/200509/comm-mawhin.pdf).
 
 ## Denge, kararlılık ve ayrılan yörüngeler
 

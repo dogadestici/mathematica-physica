@@ -24,7 +24,9 @@ Matematiksel fiziğin tek bir doğum tarihi yoktur. Doğayı sayılar, geometrik
 Okuma için fizik ön bilgisi zorunlu değildir. Denklem örneği temel cebir kullanır ve bağımsız okunabilir. Alanın bugünkü kapsamı için [Matematiksel fizik nedir?](/library/0/0-02-matematiksel-fizik-nedir-arastirma-haritasi-research-landscape/) sayfasına bakılabilir.
 
 <a id="1-hikaye"></a>
-Tarih, tek bir zincir gibi değil, birbirinden öğrenen ve bazen birbirinden bağımsız gelişen gelenekler üzerinden okunmalı. Örneğin Lagrange 1788’de [Mécanique analytique’i](https://catalogue.bnf.fr/ark:/12148/cb307191158) yayımladı; Hamilton ise 1834’te [karakteristik fonksiyon yöntemini](https://www.maths.tcd.ie/pub/HistMath/People/Hamilton/Dynamics/GenMeth.pdf) geliştirdi. Aynı hareket problemi yeni bir matematik diliyle yeniden kuruluyordu.
+Bir gök cisminin yolunu hesaplamak için önce üzerine etki eden kuvvetleri mi yazmalıyız, yoksa aynı hareketi başka bir matematik diliyle mi kurabiliriz? 18. yüzyılın sonlarına gelindiğinde bu, mekaniğin içinden doğmuş somut bir soruydu. Joseph-Louis Lagrange 1788’de [Mécanique analytique](https://catalogue.bnf.fr/ark:/12148/cb307191158) adlı eserini yayımladığında, birbirinden farklı mekanik problemlerini genel analitik yöntemlerle bir araya getirmeye çalışıyordu.
+
+Yaklaşık yarım yüzyıl sonra William Rowan Hamilton, optikte geliştirdiği fikirleri hareket problemlerine taşıdı. [1834 tarihli makalesinde](https://www.maths.tcd.ie/pub/HistMath/People/Hamilton/Dynamics/GenMeth.pdf), çok cisimli hareketi karakteristik bir fonksiyon aracılığıyla ele aldı. Gezegenler aynı gezegenlerdi; değişen, onlara hangi matematiksel soruyla yaklaşıldığıydı. Bu iki adım bütün matematiksel fizik tarihinin tek bir çizgiden ibaret olduğu anlamına gelmez. Aşağıdaki hikâyede farklı coğrafyalardan gelen yöntemlerin ve başka soruların da nasıl birbirine karıştığını göreceğiz.
 
 ## Erken dönemler: geometri, gökyüzü ve ışık
 

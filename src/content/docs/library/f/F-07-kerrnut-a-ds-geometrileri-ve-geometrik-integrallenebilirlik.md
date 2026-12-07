@@ -19,7 +19,9 @@ outline: ["Okuma rehberi", "Temel kavramlar", "Örnek ve hesap", "Kaynakça"]
 
 Farklı bir kara delik metriği gördüğümüzde her denklemle sıfırdan uğraşmak zorunda mıyız? Bazı geometriler, dönme, kozmolojik sabit ve NUT parametreleri değişse bile ortak bir gizli simetri yapısı taşır. Kerr–NUT–(A)dS ailesi bunun önemli bir örneğidir. Bu bölümde önce dört boyutlu somut bir metrik yazacağız; ardından bu yapıların yüksek boyutlarda neyi garanti ettiğini ve hangi koşulların gerektiğini açıklayacağız [1, 2].
 
-Krtouš, Frolov ve Kubizňák [2008’de](https://arxiv.org/abs/0804.4705), asal konformal Killing–Yano yapısı ile kanonik geometri ve geodezik integrallenebilirliği arasındaki ilişkiyi araştırdı. Daha sonra bulunan Lorentz imzalı özel olasılıklar, bu tür sonuçların varsayımlarının önemini ayrıca gösterdi.
+Dört boyutlu Kerr uzayzamanında bulunan gizli simetri, yalnızca o özel örneğe ait bir rastlantı mıydı? Boyut sayısı arttığında daha fazla dönme düzlemi ortaya çıkabilir; böylece parçacık hareketinin ayrılabilirliği ve yeterince korunum yasası bulunup bulunmadığı yeniden sorulmalıdır.
+
+Krtouš, Frolov ve Kubizňák 2008’de principal konformal Killing–Yano yapısı ile belirli yüksek boyutlu Kerr–NUT–(A)dS geometrilerinin özellikleri arasındaki ilişkiyi inceledi ([çalışma](https://arxiv.org/abs/0804.4705)). Sonuç belirli varsayımlara sahip bir aile içindir; her yüksek boyutlu dönen geometriye kendiliğinden genişletilmez. Biz önce bu geometrilerde ortak yapının hangi sorunu çözdüğünü inceleyeceğiz.
 
 ## Önce bir koordinat seçimi
 

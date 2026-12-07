@@ -21,7 +21,9 @@ Bir hareket denklemine bakıp hangi niceliklerin korunacağını her zaman hemen
 
 Son bölümde ters yönde bir soruya geçeceğiz: Bir sistemin, belirli türden yeterli sayıda korunum niceliğine sahip olamayacağını nasıl kanıtlayabiliriz? Buradaki amaç ileri yöntemleri kullanabilmekten önce, her yöntemin hangi soruyu cevapladığını anlamaktır. [Hamilton formalizmi](/library/a/a-04-hamilton-formalizmi/) ve [integrallenebilirlik](/library/b/b-02-integrallenebilirlik-nedir/) yararlı ön bilgilerdir.
 
-Peter Lax [1968’de](https://doi.org/10.1002/cpa.3160210503), doğrusal olmayan evrim denklemlerinin bazı korunmuş niceliklerini operatörlerin spektral yapısıyla ilişkilendiren yöntemi geliştirdi. Bu, solitonlar veya KdV üzerine bütün önceki çalışmaları tek bir makaleye indirgemek demek değildir.
+1950’lerde Enrico Fermi, John Pasta ve Stanislaw Ulam doğrusal olmayan bir titreşim zincirini bilgisayarda incelediler; hesabın programlanmasında Mary Tsingou da önemli bir rol oynadı. Beklenti, başlangıçta bir titreşim biçimine verilen enerjinin zamanla diğer biçimlere dağılmasıydı. Hesapta ise enerji belirli bir süre sonra başlangıçtaki dağılıma şaşırtıcı biçimde yaklaştı.
+
+Bu sonucun hemen “sistem bütünüyle çözüldü” anlamına gelmediğine dikkat edelim. Ama yeni bir soru açtı: Doğrusal olmayan etkileşimde düzen nasıl korunabilir? Zabusky ve Kruskal 1965’te ilişkili bir dalga denklemini incelerken çarpışmadan sonra biçimlerini koruyan dalgalara soliton adını verdi. Lax 1968’de bazı böyle denklemlerin evrimini değişmeyen spektral niceliklerle ifade eden yöntemi geliştirdi. FPU zinciri, KdV denklemi ve Toda sistemi aynı model değildir; aralarındaki bağlantı, farklı düzenlilik sorularını karşılaştırmayı mümkün kılar. [Hesapların ve soliton adının tarihçesi](https://physics.aps.org/articles/v6/15).
 
 ## Değişen matrisin değişmeyen sayıları
 

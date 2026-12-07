@@ -19,7 +19,9 @@ outline: ["Okuma rehberi", "Temel kavramlar", "Örnek ve hesap", "Kaynakça"]
 
 Işığın kütlesi yokken bazı alan kuantalarının kütlesi vardır. Kütleçekim dalgalarının kuantumu olarak düşünülen **graviton** için de böyle bir kütle tasarlanabilir mi? Bunun cevabı yalnızca bir denkleme $m^2$ eklemek değildir: kütle, alanın hangi bağımsız kutuplanmaları taşıdığını ve kısıtların nasıl çalıştığını değiştirir. Bu bölümde gözlenmiş olanın klasik kütleçekim dalgaları olduğunu, tek tek gravitonların doğrudan gözlenmediğini akılda tutalım.
 
-Fierz ve Pauli 1939’da düz uzayda serbest kütleli spin-2 alanı için özel kütle terimini buldu [1]. 1970’lerde van Dam–Veltman–Zakharov süreksizliği ve Vainshtein mekanizması, kütle sıfıra giderken doğrusal yaklaşımla doğrusal olmayan çözümlerin neden farklı sonuçlar verebileceğini gösterdi [2, 3]. Boulware ve Deser daha sonra genel doğrusal olmayan tamamlamalarda istenmeyen ek kipi ortaya koydu [4].
+Bir alan kuramında kütle eklemek yalnızca bir sayıyı değiştirmez; alanın kaç bağımsız kutuplanma taşıdığını da etkiler. Fierz ve Pauli 1939’da düz uzayda serbest kütleli spin-2 alanı için özel bir kütle terimini inceledi [1]. Dört boyutta bu kuram beş fiziksel kutuplanma taşırken kütlesiz genel görelilikte iki kutuplanma bulunur.
+
+Fakat doğrusal düzeyde kurulan bir modelin doğrusal olmayan tamamlaması otomatik olarak sağlıklı değildir. 1970’lerde vDVZ süreksizliği, Vainshtein mekanizması ve Boulware–Deser’in gösterdiği ek kip, sorunun farklı parçalarını ortaya çıkardı [2–4]. Daha sonra dRGT kuramında belirli bir istenmeyen kipin yokluğu araştırıldı. Bu tarih, doğrusal başarıyı bütün arka planlarda kararlılık garantisiyle karıştırmamamız gerektiğini gösterir.
 
 ## Beş serbestlik derecesi nereden geliyor?
 

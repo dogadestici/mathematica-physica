@@ -19,7 +19,9 @@ outline: ["Okuma rehberi", "Temel kavramlar", "Örnek ve hesap", "Kaynakça"]
 
 Bir ipin bugünkü şeklini ve hızını biliyorsak daha sonra ne olacağını hesaplamaya çalışabiliriz. Einstein denklemlerinde de benzer bir soru vardır: uzayın bir andaki geometrisini verirsek gelecekteki uzayzaman belirlenir mi? Yanıt “evet, fakat verilen başlangıç verileri bazı kısıtları sağlamalı ve koordinat serbestliği hesaba katılmalıdır” biçimindedir [1, 2]. Bu bölümde $c=G=1$ ve $(-,+,+,+)$ kullanılır.
 
-Einstein denklemleri verildiğinde şu matematiksel soruyu da sormamız gerekir: Uzayın bir andaki durumunu bilirsek sonrasını belirleyebilir miyiz? Yvonne Choquet-Bruhat 1952'de yerel başlangıç-değer problemine temel bir yanıt verdi; Choquet-Bruhat ve Geroch 1969'da küresel gelişim yapısını ele aldı. Bugünkü sayısal kara delik hesapları da ilk anda serbestçe seçilemeyen kısıtlarla uğraşır. [Başlangıç-değer problemine açık derleme](https://arxiv.org/abs/1304.1960); [Mendes ve ortaklarının 2025 sayısal başlangıç verileri çalışması](https://arxiv.org/abs/2509.07291).
+Bir taşın bugünkü konumunu ve hızını bilirsek Newton mekaniğinde, uygun koşullarda, sonraki hareketini hesaplamayı bekleriz. Genel görelilikte benzer soru çok daha inceliklidir: Uzayın bir andaki geometrisini ve onun değişimini verdiğimizde gelecekteki uzayzaman belirlenir mi? Üstelik bu veriler serbestçe seçilemez; Einstein denklemlerinin kısıtlarını sağlamalıdır.
+
+Yvonne Choquet-Bruhat 1952’de Einstein denklemlerinin yerel başlangıç-değer problemine temel bir matematiksel yanıt verdi. Robert Geroch ile 1969’daki çalışma ise uygun başlangıç verilerinin maksimal küresel hiperbolik gelişimini ele aldı ([özgün makale](https://doi.org/10.1007/BF01645389)). Yerel varlık, küresel uzayzamanın her yerde tek ve tekilliksiz olduğu anlamına gelmez. Birazdan başlangıç verileriyle kısıtlar arasındaki ilişkiyi bu ayrımı koruyarak inceleyeceğiz.
 
 ## Neden sıradan bir dalga denklemi değil?
 

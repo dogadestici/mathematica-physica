@@ -26,6 +26,10 @@ $G=c=1$, $(-,+,+,+)$ kullanıyoruz. $M$ kara deliğin kütlesi, $a=J/M$ dönme p
 
 Carter [1968’de](https://doi.org/10.1103/PhysRev.174.1559), Kerr ailesinde Hamilton–Jacobi denkleminin ayrıldığını gösterdiğinde, enerjiden ve eksenel açısal momentumdan farklı bir sabit ortaya çıktı. Soru, bu sabitin nereden geldiği ve genel eğimli yörüngelerin hangi enlemlere ulaşabileceğiydi.
 
+Kerr çözümü yayımlandığında dönme geometrisinin bulunmuş olması, bu geometrideki yörüngelerin kolayca hesaplanacağı anlamına gelmiyordu. Zaman ötelemesi ve eksen çevresindeki dönme iki açık simetri veriyordu. Ama genel bir parçacık yörüngesi ekvator düzleminde kalmadığından bu iki bilgi hesabı tamamlamıyordu.
+
+Brandon Carter 1968’de başka bir kapı buldu: Hamilton–Jacobi denklemi uygun koordinatlarda radyal ve açısal değişkenlere ayrılıyordu ([özgün çalışma](https://doi.org/10.1103/PhysRev.174.1559)). Bu ayrılmadan yeni bir sabit çıktı. Daha sonra onun ikinci dereceden bir Killing tensörüyle ilişkisi anlaşıldı: Demek ki korunmuş bir niceliğin arkasında her zaman açıkça görülen bir dönme veya öteleme olması gerekmiyordu. Aşağıda önce bu sabitin neyi saydığını, sonra geometrik kökenini inceleyeceğiz.
+
 ## İki görünür simetri, bir ek sabit
 
 Kerr metriği uygun koordinatlarda $t$ ve $\varphi$'ye açıkça bağlı değildir. Bu iki simetri için kanonik momentumlardan

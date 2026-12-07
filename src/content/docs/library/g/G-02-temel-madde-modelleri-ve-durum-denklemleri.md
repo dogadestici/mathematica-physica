@@ -21,7 +21,9 @@ Kütleçekim denklemi, maddenin uzayzamana nasıl etki ettiğini söyler. Fakat 
 
 Bu bölümde $c=G=1$, imza $(-,+,+,+)$; $\varepsilon$ yerel enerji yoğunluğu, $p$ basınç ve $u^\mu u_\mu=-1$ kullanılır.
 
-Bir yıldızın kendi kütleçekimi altında çökmeden nasıl dengede kaldığı sorusu, bu modellerin gelişimini anlamak için iyi bir başlangıçtır. 1939’da J. Robert Oppenheimer ve George Volkoff [yoğun nötron maddesinden oluşan yıldızları](https://doi.org/10.1103/PhysRev.55.374) genel görelilik altında incelediler. Bir denge denklemini çözmek için basıncın yoğunluğa nasıl bağlı olduğunu da belirtmek gerektiği böylece somut bir hesapta karşımıza çıkar. Bu makale, bütün durum denklemlerini veya bugün kullanılan bütün yıldız modellerini içermez.
+Bir yıldızın merkezindeki maddeyi laboratuvarda doğrudan bir kaba koyamıyoruz. Öyleyse böyle bir yıldızın kütlesini nasıl hesaplayabiliriz? Önce yoğunluk ile basınç arasında bir ilişki, yani bir **durum denklemi** önerir; sonra bu maddeyi dengeleyen kütleçekim denklemleriyle birlikte çözeriz.
+
+J. Robert Oppenheimer ve George Volkoff 1939’da, soğuk nötron maddesinden oluşan idealize yıldızları genel görelilik altında inceleyerek bu soruyu ele aldı ([özgün makale](https://doi.org/10.1103/PhysRev.55.374)). Sonucun sayısal değeri seçtikleri madde modeline bağlıydı; günümüzde nötron yıldızlarının içindeki etkileşimleri daha ayrıntılı ele almak gerekir. Tarihsel ders şu: Kütleçekim denklemi tek başına bir yıldız kurmaz; maddenin nasıl davrandığını da belirtmemiz gerekir.
 
 ## Toz ve mükemmel akışkan
 

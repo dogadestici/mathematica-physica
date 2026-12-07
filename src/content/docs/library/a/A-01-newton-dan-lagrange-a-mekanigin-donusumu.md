@@ -24,7 +24,9 @@ Bu bölümün sorusu şu: Bir cismin hareketini kuvvetlerle zaten yazabiliyorsak
 Okurdan temel türev, vektör ve trigonometrik fonksiyon bilgisi beklenir. [Notasyon rehberi](/library/0/0-03-notasyon-birimler-ve-matematiksel-okuryazarlik-notation-and-conventions/) yararlı bir başvurudur. Burada sonlu sayıda parçacıklı klasik sistemleri ve eylemsiz bir referans çerçevesini kullanacağız; görelilik ve kuantum mekaniği kapsam dışındadır.
 
 <a id="1-hikaye"></a>
-Newton’dan sonra soru değişmedi: Bir sistem nasıl hareket eder? Değişen, özellikle kısıtlı sistemlerde soruyu nasıl yazacağımızdı. Hamilton [1834 makalesinin](https://www.maths.tcd.ie/pub/HistMath/People/Hamilton/Dynamics/GenMeth.pdf) girişinde Lagrange’ın hareketi genel bir yöntemle kurmasının önemini anlatır. Böylece alttaki iki dilin farklı problemler değil, aynı harekete farklı girişler olduğunu görebiliriz.
+Bir sarkacı düşünelim: Kütle ipin ucunda hareket ederken ip onu belirli bir uzaklıkta tutar. Newton’un yönteminde kuvvetleri yazıp ipin gerilmesini de hesaba katabiliriz. Fakat yalnızca sarkacın açısını seçersek, ipin uzunluğu zaten koordinat seçimimizin içinde saklıdır. Aynı fiziksel hareketi anlatırken hesabın ağırlığı değişir.
+
+Lagrange’ın 1788’de yayımlanan [Mécanique analytique](https://catalogue.bnf.fr/ark:/12148/cb307191158) çalışmasının önemli hedeflerinden biri, pek çok mekanik problemi ortak analitik yöntemlerle ele almaktı. Hamilton, [1834 makalesinin](https://www.maths.tcd.ie/pub/HistMath/People/Hamilton/Dynamics/GenMeth.pdf) girişinde Lagrange’ın genel yönteminin önemini özellikle anar. Bu tarihsel geçiş “Newton yanlıştı” hikâyesi değildir: Aynı hareketi başka değişkenlerle anlatmak, özellikle kısıtlı sistemlerde yeni soruları çözmeyi kolaylaştırır. Birazdan sarkaç üzerinde bu farkı kendimiz göreceğiz.
 
 ## Hareketi tarif etmenin iki dili
 

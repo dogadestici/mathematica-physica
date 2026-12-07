@@ -19,7 +19,9 @@ outline: ["Okuma rehberi", "Temel kavramlar", "Örnek ve hesap", "Kaynakça"]
 
 Bir kuramda kütleçekim eyleminin yalnızca eğriliğe değil, maddenin enerji ve basıncına da açıkça bağlı olduğunu düşünelim. Bu fikir, alan denklemlerinde neyin «geometri», neyin «madde» sayılacağını ve madde tensörünün tek başına korunup korunmayacağını etkiler. $f(R,T)$ kuramında $T$ enerji-momentum tensörünün izidir; teleparallel kütleçekimde kullanılan, torsiyondan yapılmış $T$ skaleriyle aynı sembol olsa da aynı nesne değildir.
 
-Harko ve çalışma arkadaşları 2011’de $f(R,T)$ ailesini tanıttı [1]. Amaçları, maddeyle geometri arasında açık bir bağlaşımın sonuçlarını incelemekti. Böyle bir modeli tanımlamak onu doğanın seçtiğini göstermek değildir; madde eylemi ve gözlemsel sınamalar açıkça belirtilmelidir.
+Genel görelilikte eylemi genellikle geometriye ait bir bölüm ve maddeye ait bir bölüm olarak yazarız. Peki kütleçekim eylemi, eğriliğin yanı sıra maddenin enerji-momentum tensörünün izine de açıkça bağlıysa ne olur? Bu soru, geometri ile maddenin birbirini hangi denklemle etkilediğini yeniden hesaplamayı gerektirir.
+
+Tiberiu Harko ve çalışma arkadaşları 2011’de bu tür $f(R,T)$ kuramlarını inceledi ([özgün makale](https://arxiv.org/abs/1104.2669)). Buradaki $T$, enerji-momentum tensörünün izidir; teleparallel kuramlarda aynı harfle gösterilebilen torsiyon skaleri değildir. Özellikle madde eyleminin seçimi önem kazanır. Önce izin metrik değişiminde neden iki ayrı katkı verdiğini, sonra madde korunumuna ilişkin sonucu çıkaracağız.
 
 ## Eylemdeki yeni bağımlılık
 

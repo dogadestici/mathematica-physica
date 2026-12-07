@@ -21,7 +21,9 @@ Bir kâğıdı silindir hâline getirelim. Dışarıdan bakınca eğrilmiş gör
 
 Bu bölümde **içsel eğriliği**, yani yüzeyin veya uzayın kendi geometrisinden anlaşılabilen eğriliği inceleyeceğiz. [Bağlantı ve paralel taşıma](/library/c/c-04-baglantilar-paralel-tasima-ve-geodezikler/) ön bilgisidir [1].
 
-Bir yüzeyde yaşayan birinin, dışarıdaki bir uzaya bakmadan yaşadığı yerin eğri olduğunu anlayıp anlayamayacağını düşünelim. Gauss'un yüzeylerin içsel geometrisine ilişkin çalışmaları bu tür soruları dönüştürdü; Riemann ve Christoffel sonraki yıllarda daha yüksek boyutlu diferansiyel geometrinin araçlarını geliştirdi. Eğrilik tensörü, bu tarihsel zincirin modern dildeki araçlarından biridir. [Gauss](https://mathshistory.st-andrews.ac.uk/Biographies/Gauss/), [Christoffel](https://mathshistory.st-andrews.ac.uk/Biographies/Christoffel/).
+Bir kürenin üzerinde yaşadığınızı ve dışarıdaki üçüncü boyutu göremediğinizi hayal edin. Yaşadığınız yüzeyin eğri olduğunu yine de anlayabilir miydiniz? Yeterince büyük bir üçgenin açılarını veya bir çemberin çevresini ölçmek size bir ipucu verebilirdi.
+
+Carl Friedrich Gauss’un yüzey geometrisi üzerine çalışmaları, eğriliğin yalnızca yüzeyin dışarıdan nasıl kıvrıldığına bakılarak tanımlanması gerekmediğini gösterdi. Riemann ve Christoffel’in sonraki katkıları, bu düşüncelerin daha yüksek boyutlarda ve farklı araçlarla geliştirilmesine yardım etti [Gauss](https://mathshistory.st-andrews.ac.uk/Biographies/Gauss/), [Christoffel](https://mathshistory.st-andrews.ac.uk/Biographies/Christoffel/). Modern eğrilik tensörü bu uzun gelişimin sonucudur. Şimdi onu paralel taşıma çevrimindeki farktan başlayarak anlamaya çalışalım.
 
 ## Kapalı bir yol ve Riemann tensörü
 

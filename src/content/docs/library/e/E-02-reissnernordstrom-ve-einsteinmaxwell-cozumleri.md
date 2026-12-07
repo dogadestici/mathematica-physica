@@ -19,7 +19,9 @@ outline: ["Okuma rehberi", "Temel kavramlar", "Örnek ve hesap", "Kaynakça"]
 
 Elektrik yüklü bir cisim yalnızca kütlesiyle değil, çevresindeki elektromanyetik alanın enerjisiyle de uzayzaman geometrisini etkiler. Reissner–Nordström çözümü, küresel simetrik, dönmeyen ve elektrik yüklü ideal bir durumun Einstein–Maxwell denklemlerindeki karşılığıdır. Uzayzamanın bu örneğinde iki farklı ufkun ortaya çıkabileceğini göreceğiz [1, 2].
 
-Genel göreliliğin hemen ardından şu soru geldi: Küresel bir kütlenin elektrik yükü de varsa geometri nasıl değişir? Reissner ve Nordström’ün 1916–18 dönemindeki ayrı katkıları yüklü küresel çözümün gelişiminde yer aldı; [Adamo ve Newman’ın incelemesi](https://arxiv.org/abs/1410.6626) bu tarihsel çizgiyi Kerr–Newman’a kadar izler.
+Schwarzschild’in çözümü küresel bir kütlenin dışındaki boş uzayzamanı anlatıyordu. Peki cisim elektrik yüklüyse “dışarısı boş” demek hâlâ doğru olur mu? Elektrik yükünün bulunduğu cismin dışında madde bulunmasa bile elektromanyetik alan vardır ve o alanın enerji-momentum tensörü geometriyi etkiler.
+
+Hans Reissner ve Gunnar Nordström’ün 1916–1918 dönemindeki ayrı çalışmaları, yüklü küresel çözümün gelişimine katkıda bulundu [tarihsel inceleme](https://arxiv.org/abs/1410.6626). Bu ideal modelde elektrik yükünü serbest bir parametre olarak kullanmak, astronomik bir kara deliğin o büyüklükte yüklü olduğunun gözlendiği anlamına gelmez. Önce alanın denklemlere nasıl girdiğini, sonra yük sıfıra gittiğinde Schwarzschild sonucuna nasıl döndüğümüzü inceleyelim.
 
 ## Alan denklemleri ve çözüm
 

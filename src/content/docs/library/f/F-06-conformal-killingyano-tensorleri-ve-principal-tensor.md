@@ -20,7 +20,9 @@ outline: ["Okuma rehberi", "Temel kavramlar", "Örnek ve hesap", "Kaynakça"]
 
 Önce Killing vektörünü gevşetip metrikte ortak bir ölçek değişimine izin vermiştik: Konformal Killing vektörü böyle ortaya çıkmıştı. Benzer bir genişletme antisimetrik Killing–Yano formları için de yapılabilir. Bu bölümde önce tanımı okuyacağız; ardından “kapalı” ve “asal” sıfatlarının ayrı ayrı ne eklediğini göreceğiz [1, 2].
 
-Konformal Killing–Yano fikri, Killing–Yano denkleminin bir genellemesi olarak gelişti; Tachibana ve Kashiwada’nın katkıları ile sonraki genellemeler [ilgili araştırmanın girişinde](https://arxiv.org/abs/1212.2163) özetlenir. Bugünkü asal tensör ve Killing kulesi dili, bu tarihsel adımların üzerine kurulur.
+Kerr’de bir gizli simetri bulduğumuzda hemen daha geniş bir soru sorabiliriz: Birbirinden ayrı görünen birden fazla korunum yasası, ortak bir geometrik nesnenin farklı yüzleri olabilir mi? Konformal Killing–Yano formları bu araştırmada önemli bir dil sağladı.
+
+Özellikle belirli Kerr–NUT–(A)dS geometrilerinde uygun bir **principal tensör** kullanılarak simetrilerden oluşan bir yapı kurulabilir [Frolov ve Kubizňák’ın incelemesi](https://arxiv.org/abs/0802.0322). Burada “principal”, herhangi bir konformal Killing–Yano formunun yeni adı değildir: Kapalılık ve uygun dejenere olmama koşulları belirleyicidir. Birazdan önce formun tanımını, sonra bu koşulların neden işe yaradığını göreceğiz.
 
 ## İki-form için konformal Killing–Yano denklemi
 

@@ -19,7 +19,9 @@ outline: ["Okuma rehberi", "Temel kavramlar", "Örnek ve hesap", "Kaynakça"]
 
 Bir kuram çok sayıda sınamadan başarıyla geçince işimiz biter mi? Newton’un kütleçekimi gökcisimlerinin hareketini olağanüstü iyi açıklıyordu; buna rağmen Merkür’ün yörüngesindeki küçük bir fark, ışığın sapması ve zamanın doğası daha genel bir çerçeveye ihtiyaç olduğunu gösterdi. Einstein’ın genel göreliliği bu çerçeveyi kurdu. Bugün soru, onu bir başarısızlık diye kenara atmak değil; nerede çok iyi çalıştığını ve hangi soruları henüz yanıtlamadığını anlamaktır.
 
-Einstein 1915’te alan denklemlerini oluşturdu. 1919’daki tutulma gözlemleri ışığın Güneş yakınında sapmasını sınadı; daha sonra radar gecikmesi, ikili pulsarlar ve 2015’te ilk doğrudan kütleçekim dalgası gözlemi sınamaları farklı koşullara taşıdı [1, 2]. Gözlem, her yerde her alternatifin yanlış olduğunu değil, incelenen koşullarda belirli tahminlerin başarılı olduğunu söyler.
+1915’te Einstein alan denklemlerini kurduğunda bunlar ışığın sapması ve Merkür’ün yörüngesi gibi sınanabilir sonuçlar veriyordu. 1919 tutulma gözlemleri ışığın Güneş yakınındaki sapmasını sınadı; sonraki on yıllarda radar ölçümleri ve ikili pulsarlar farklı testler sağladı. 2015’te LIGO’nun kaydettiği kara delik birleşme sinyali, kütleçekim dalgalarının doğrudan gözlemiyle başka bir rejimi erişilebilir kıldı [1, 2].
+
+Başarılı sınamalar araştırmanın bittiği anlamına gelmedi. Klasik genel göreliliği kuantum alanlarıyla hangi enerji aralığında birlikte kullanabiliriz ve daha yüksek enerjilerde ne gerekir? Donoghue’nun 1994’teki [etkin alan kuramı çalışması](https://arxiv.org/abs/gr-qc/9405057), düşük enerjide bazı kuantum düzeltmelerinin tam bir kuantum kütleçekimi bilinmeden de hesaplanabileceğini gösteren bir örnektir. Yeni kuram arayışını, genel göreliliğin bütün sınamalarda yanlışlandığı iddiasıyla karıştırmayalım.
 
 ## Başarılar ile açık soruları ayıralım
 

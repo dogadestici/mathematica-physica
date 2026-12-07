@@ -19,7 +19,9 @@ outline: ["0. Okuma rehberi", "1. Hikâye", "2. Kalem ve kâğıt", "3. Konunun 
 
 Liouville integrallenebilirliği $n$ serbestlik derecesi için $n$ bağımsız ve involüsyonda ilk integral ister. Bazı sistemlerde bunlardan daha fazla bağımsız korunum niceliği vardır. Bu bölümde ek niceliklerin yörüngeyi nasıl kısıtladığını inceliyoruz [1].
 
-Kepler gibi örneklerin daha eski kökleri bulunmakla birlikte, Smorodinsky, Winternitz ve çalışma arkadaşları 1960’larda çoklu ayrılabilir sistemlerin modern incelemesine önemli katkılar verdi; [konuya ilişkin derleme](https://arxiv.org/abs/1309.2694) bu gelişimi ele alır. İntegrallenebilirlik için yeterli sayıda sabit bulduktan sonra doğal olarak şu soru çıkar: Daha fazlası varsa yörünge nasıl kısıtlanır? Süperintegrallenebilirlik bu soruyu sistematikleştirir; tanımın kapsamı ve boyut sayımı [konuya ilişkin derlemede](https://arxiv.org/abs/1309.2694) açıklanır.
+İki cisimli Kepler probleminde enerji ve açısal momentumdan başka, yörüngenin yönüyle ilişkili bir korunan vektör daha vardır. Bu “fazladan” bilgi tesadüfi bir süs mü, yoksa belirli sistemleri daha güçlü biçimde kısıtlayan genel bir olgunun örneği mi? Araştırmacılar 20. yüzyılda birden fazla koordinat sisteminde ayrılabilen sistemler ve onların korunan nicelikleri üzerinde çalışırken bu soru belirginleşti.
+
+Smorodinsky, Winternitz ve çalışma arkadaşlarının 1960’lardaki araştırmaları modern süperintegrallenebilirlik incelemelerinin önemli basamaklarındandır [derleme](https://arxiv.org/abs/1309.2694). Bir sistemi integrallenebilir yapan sayıda sabit bulduktan sonra daha fazla bağımsız sabit bulunması, ortak seviye kümesini daha da daraltır. Bu cümleyi her yörüngenin her koşulda aynı davranacağı şeklinde genelleştirmeden, birazdan boyut sayımıyla açıklayacağız.
 
 ## Tanım ve boyut sınırı
 

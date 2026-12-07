@@ -36,7 +36,9 @@ $$
 Bu tanımla $H$'nin akışı boyunca bir $F$ niceliğinin değişim hızı $\dot F=\{F,H\}$ olur.
 
 <a id="1-ilk-integral-ve-bagimsizlik"></a>
-Liouville dinamik denklemlerinin integrasyonu üzerine notunu 1853’te sundu; [not 1855’te yayımlandı](https://www.numdam.org/item/JMPA_1855_1_20__137_0/). Bugün kullandığımız kompakt torus ve etki–açı değişkenleriyle ifade edilen kuramı bu kısa tarihsel nota aynen yüklememek gerekir.
+Bir hareket problemini “çözdüm” demek ne anlama gelir? Bazı basit sistemlerde bir enerji denklemi yazar, ardından tek bir integral alırız. Çok serbestlik dereceli bir sistemde ise bir korunum yasası genellikle yeterli değildir. 19. yüzyılda Joseph Liouville, hangi koşullarda dinamik denklemlerinin integrallere indirgenebileceği üzerinde çalıştı; [notunu 1853’te sundu ve 1855’te yayımladı](https://www.numdam.org/item/JMPA_1855_1_20__137_0/).
+
+Bugün integrallenebilirlik derken sadece yeterince çok sabit bulmayı değil, onların birbirleriyle uygun Poisson ilişkilerine sahip olmasını ve bağımsızlığını da sorarız. Kompakt toruslar ve etki–açı değişkenleriyle yapılan modern geometrik anlatı sonraki gelişmelerin ürünüdür; bu dili Liouville’in kısa notuna aynen yüklemeyelim. Şimdi “bağımsız sabit” sözünün ne demek olduğunu basit örneklerle görelim.
 
 ## İlk integral ve fonksiyonel bağımsızlık
 

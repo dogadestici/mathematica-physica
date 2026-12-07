@@ -20,7 +20,9 @@ outline: ["Okuma rehberi", "Temel kavramlar", "Örnek ve hesap", "Kaynakça"]
 
 Bir eğrinin yalnızca o noktada ne kadar kıvrıldığını değil, bu kıvrılmanın karesini de hesaba katabiliriz. Benzer biçimde Einstein–Hilbert eylemindeki $R$ skalerinin yanına $R^2$ veya başka eğrilik kareleri koymak mümkündür. Fakat bu küçük görünen değişiklik alan denklemlerinin türev mertebesini ve taşınan fiziksel serbestlik derecelerini değiştirebilir.
 
-Kuantum alanlarının eğri uzayzamandaki davranışını incelemek yüksek eğrilikli terimlere ilgiyi artırdı. Stelle 1977’de eğrilik kareleri içeren dört boyutlu kütleçekimi kuantum kuramı açısından inceledi [1]. Önemli ders şuydu: yüksek enerjide daha iyi davranış ile fiziksel durumların pozitif normlu olması aynı sorun değildir.
+Einstein eylemindeki eğrilik skalerinin yanına eğriliğin karesini koyarsak ne kazanır, ne kaybederiz? 1970’lerde kuantum kütleçekiminin yüksek enerjili davranışı üzerine çalışan araştırmacılar bu tür daha yüksek türevli terimlerle de ilgilendi. Kenneth Stelle 1977’de kuadratik eğrilik terimleri içeren modellerin yeniden normalize edilebilirliğini inceledi [1].
+
+Fakat bir güçlüğü iyileştirmek her sorunu çözmedi. Daha yüksek türevler, doğrusal kuramın spektrumuna fiziksel yorumu sorunlu ek kipler getirebilir. Dolayısıyla “hesaplanabilir kuantum düzeltmesi” ile “tutarlı ve tamamlanmış kuantum kuramı” aynı iddia değildir. Aşağıda önce eğrilik karelerinin nasıl kurulduğunu, ardından ek skaler ve spin-2 kiplerinin neden ayrı değerlendirildiğini göreceğiz.
 
 ## Hangi kareler?
 

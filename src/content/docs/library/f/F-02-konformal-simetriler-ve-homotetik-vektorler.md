@@ -19,7 +19,9 @@ outline: ["Okuma rehberi", "Temel kavramlar", "Örnek ve hesap", "Kaynakça"]
 
 Bir haritayı fotokopi makinesinde büyüttüğümüzde uzunluklar değişir, fakat küçük açıların biçimi korunur. Elbette genel bir eğri uzayda ölçek noktadan noktaya değişebilir. **Konformal simetri**, metrik tam sabit kalmasa bile onun her noktada aynı yönde, ortak bir çarpanla değişmesini anlatır. Neden bu tür bir simetrinin özellikle ışık yollarıyla ilgili olduğunu adım adım göreceğiz [1, 2].
 
-1822’de Gauss, eğri yüzeylerin küçük bölgelerinin açıları koruyarak düzleme nasıl aktarılabileceğini araştırdı; Riemann’ın 1851 çalışması konformal gösterim sorununda yeni bir dönüm noktası oldu. [Konformal gösterim tarihçesi](https://mathshistory.st-andrews.ac.uk/Extras/Caratheodory_conformal/) bu gelişim çizgisini anlatır. Görelilikte uzaklıkların tam korunması ile ışık konilerinin yönlerinin korunması aynı koşul değildir. Konformal dönüşümler bu ayrımı geometrik biçimde ifade eder; [Carroll’ın ders notları](https://arxiv.org/abs/gr-qc/9712019), modern konformal yapı ve nedensellik bağlamını sunar. Bu kavramların bütün tarihini tek bir kişiye veya tarihe indirgemiyoruz.
+Bir dünya haritası hazırlarken küreyi düzleme aktardığımızda bütün uzaklıkları korumak genellikle mümkün değildir. Ama en azından küçük şekillerin açılarını korumayı isteyebiliriz. Carl Friedrich Gauss’un 1822’de eğri yüzeylerin konformal gösterimi üzerine çalışması ve Riemann’ın 1851’deki katkıları, bu sorunun tarihindeki önemli adımlardır [tarihsel kaynak](https://mathshistory.st-andrews.ac.uk/Extras/Caratheodory_conformal/).
+
+Uzayzamanda benzer bir soru ışık yollarında ortaya çıkar: Metrik yerel bir ölçekle çarpıldığında bütün uzunluklar korunmasa bile ışık konilerine ne olur? Konformal Killing alanları bu ölçekli simetrilerin sonsuz küçük biçimini anlatır. Aşağıda bunun özellikle ışıksı jeodeziklerle neden doğal bir ilişkisi olduğunu göstereceğiz; aynı sonucu her zamansı yol için otomatik varsaymayacağız.
 
 ## Uzunluk korunmasa da açı korunabilir
 

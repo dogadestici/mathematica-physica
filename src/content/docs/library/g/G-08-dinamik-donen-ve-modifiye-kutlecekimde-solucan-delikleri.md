@@ -19,7 +19,9 @@ outline: ["Okuma rehberi", "Temel kavramlar", "Örnek ve hesap", "Kaynakça"]
 
 Önceki bölümde boğazı zamanla değişmeyen ve dönmeyen bir geometri seçtik. Peki boğaz büyüyor ya da dönüyorsa hangi sonuçlar değişir? Daha da önemlisi, Einstein denklemlerinin kendisini değiştirirsek enerji koşulu hesabında hangi tensöre bakmalıyız? Bu sorulara cevap verirken «yeni bir formül bulduk» demekle «doğada bir nesne bulduk» demek arasındaki mesafeyi koruyacağız.
 
-Morris ve Thorne’un 1988 statik modeli bir başlangıç noktasıydı. Matt Visser 1989’da farklı uzayzaman parçalarının bir yüzey boyunca birleştirilmesiyle ince kabuklu solucan deliklerini inceledi [1]. Edward Teo 1998’de durağan eksenel simetrili dönen solucan deliği geometrileri kurdu [2]. Böylece soru yalnızca küresel şekilden değil, zaman bağımlılığından, dönmeden ve bağlantı yüzeyindeki maddeden de etkilenmeye başladı.
+Morris ve Thorne’un durağan, küresel geçit modeli başka soruları da gündeme getirdi. Bir boğazı iki farklı uzayzaman parçasını bir yüzey boyunca birleştirerek kurarsak, o yüzeyde hangi madde gerekir? Matt Visser 1989’da bu tür ince kabuklu örnekleri inceledi [1]. Yüzeydeki enerjiyi ve gerilmeyi hesaba katmadan iki resmi birbirine yapıştırmak yeterli değildi.
+
+Daha sonra Edward Teo 1998’de dönme eksenine sahip geçilebilir solucan deliği geometrilerini araştırdı [2]. Böylece küresel simetrinin sadeleştirdiği bazı sorular yeniden açıldı: Boğazı nasıl tanımlayacağız, dönme hangi ek terimleri getirir ve çözüm pertürbasyonlar altında ne yapar? Dönmenin varlığı tek başına kararlılık veya sıradan maddeyle gerçekleşebilirlik garantisi değildir.
 
 ## Zamana bağlı boğaz
 

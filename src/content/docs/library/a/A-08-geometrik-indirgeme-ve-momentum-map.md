@@ -28,7 +28,9 @@ Bir mekanik sistemin simetrisi çoğu zaman bir korunmuş nicelik verir. **Tanı
 Bu bölümün sonunda okur, bir grup etkisinin Hamiltonyen olup olmadığını tanıyabilir, momentum haritasını kurabilir, indirgenmiş uzayın hangi varsayımlarla simplektik olduğunu belirtebilir ve merkezî kuvvet örneğinde serbestlik derecesinin nasıl azaldığını hesaplayabilir.
 
 <a id="1-hikaye"></a>
-Geometrik indirgeme, korunan simetriyi belirledikten sonra gerçekten farklı hareketleri ayıklama sorusundan doğar. Marsden–Weinstein ve Meyer çalışmalarının modern çerçevesi ve varsayımları [Ortega ile Ratiu’nun derlemesinde](https://arxiv.org/abs/math/0501098) anlatılır; belirli momentum değerinde hangi grubun bölen olarak kullanılacağı önemlidir.
+Bir sistemde aynı fiziksel düzeni yalnızca farklı açıdan döndürerek yeniden tarif ettiğimizi düşünelim. Bütün bu döndürülmüş durumları ayrı ayrı hesaplamak gereksiz tekrarlar yaratabilir. Simetriyi ve ona karşılık gelen korunmuş niceliği bulduktan sonra, gerçekten farklı hareketlerin kaldığı daha küçük bir uzay kurulabilir mi?
+
+Bu düşünce 1970’lerde Marsden–Weinstein ve Meyer’in çalışmalarıyla modern simplektik indirgeme biçiminde sistematikleşti. İşlem “korunan sayıyı yerine koy ve bir koordinatı sil” kadar basit değildir: Önce uygun momentum değeri seçilir, sonra bu değeri koruyan grup etkisiyle bölüm alınır; uzayın düzgün olması için koşullar gerekir. [Geometrik indirgeme üzerine derleme](https://arxiv.org/abs/math/0501098). Merkezî kuvvet örneğinde bu soyut adımların nasıl hesap tasarrufu sağladığını göreceğiz.
 
 ## Simetriden indirgemeye
 
