@@ -1,8 +1,8 @@
 ---
 title: "Bağlantılar, paralel taşıma ve geodezikler"
-description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
+description: "Kovaryant türev, paralel taşıma ve geodezik denklemi."
 contentType: topic
-status: skeleton
+status: ready
 topicId: "C.04"
 groupCode: "C"
 prerequisites: ["C.01", "C.03"]
@@ -10,58 +10,110 @@ prerequisiteReview: mapped
 relatedTopics: ["C.01", "C.03"]
 scope: |
   Kovaryant türeve duyulan ihtiyaç, afin bağlantı, Christoffel sembolleri, dönüşüm yasası, paralel taşıma, torsiyon, metrik uyumluluk, Levi-Civita bağlantısının varlığı/tekliği, Koszul formülü, geodezik denklemi, afin parametrizasyon, üstel dönüşüm, normal koordinatlar, geodezik sapmaya giriş.
-outline: ["0. Okuma rehberi", "1. Hikâye", "2. Kalem ve kâğıt", "3. Konunun alandaki yeri", "4. Güncel literatür haritası", "5. Araştırmacının not defteri", "6. Kaynakça ve doğrulama kaydı"]
+outline: ["Okuma rehberi", "Temel kavramlar", "Örnek ve hesap", "İleri bağlantılar", "Kaynakça"]
 ---
 
 <div data-reading-tools data-record-id="C.04" data-record-type="topic"></div>
 
+## Okuma rehberi
 
-> **İçerik durumu: iskelet.** Bu kayıt konu başlığını ve planlanan kapsamı korur. Aşağıdaki bölümler yazılmış akademik anlatım, kaynak doğrulaması veya tamamlanmış türetim değildir.
+Bir vektörün değişip değişmediğini anlamak için önce iki vektörü karşılaştırmamız gerekir. Fakat eğri bir yüzeyin iki ayrı noktasındaki teğet vektörler farklı teğet düzlemlerinde yaşar. Bunları nasıl karşılaştıracağız?
 
-## 0. Okuma rehberi
+Bir **bağlantı** bu soruya yerel bir karşılaştırma kuralı verir. Önce neden sıradan türevin yeterli olmadığını göreceğiz; sonra paralel taşımayı ve geodezikleri bu kuralla kuracağız. [Manifoldlar](/library/c/c-01-manifoldlar-ve-diferansiyellenebilir-yapilar/) ile [metrik geometrisi](/library/c/c-03-tensorler-ve-metrik-geometrisi/) ön bilgidir [1, 2].
 
-Aşağıdaki bağlantılar önerilen hazırlıktır, zorunlu okuma sırası değildir. Dosyada hatırlatılacak matematiksel ve fiziksel kavramlar, amaç ve teknik terimlerin İngilizce karşılıkları içerik yazımı sırasında eklenecek.
+## Koordinat bazının da değiştiğini unutmayalım
 
-## Planlanan akademik kapsam
+Düzlemde orijinden uzaklaşırken yönü her yerde aynı olan bir ok düşünelim. Kartezyen bazda bileşenleri sabit olabilir. Kutupsal koordinatlarda ise $\partial_r$ ve $\partial_\phi$ baz yönleri bulunduğumuz noktaya göre değişir. Bu nedenle yalnız bileşenlerin türevini almak, okun gerçek geometrik değişimini tek başına vermez: bazın değişimini de hesaba katmalıyız.
 
-Kovaryant türeve duyulan ihtiyaç, afin bağlantı, Christoffel sembolleri, dönüşüm yasası, paralel taşıma, torsiyon, metrik uyumluluk, Levi-Civita bağlantısının varlığı/tekliği, Koszul formülü, geodezik denklemi, afin parametrizasyon, üstel dönüşüm, normal koordinatlar, geodezik sapmaya giriş.
+**Tanım — Afin bağlantı.** $X,Y$ düzgün vektör alanlarına $\nabla_XY$ vektör alanını atayan, $X$'te fonksiyonlarla doğrusal ve $Y$'de Leibniz kuralını sağlayan işlemdir:
 
-## 1. Hikâye
+$$
+\nabla_{fX+gZ}Y=f\nabla_XY+g\nabla_ZY,\qquad
+\nabla_X(fY)=X(f)Y+f\nabla_XY.
+$$
 
-Tarihsel bağlam ve kaynakları, içerik üretimi aşamasında araştırılacak.
+$\nabla_XY$, $Y$'nin $X$ yönündeki **kovaryant türevi**dir. Koordinat bazının değişimini
 
-## 2. Kalem ve kâğıt
+$$
+\nabla_{\partial_i}\partial_j=\Gamma^k{}_{ij}\partial_k
+$$
 
-Matematiksel tanımlar, notasyon, varsayımlar, türetimler, örnekler, sınır durumları ve fiziksel yorum bu başlık altında planlanacak.
+ile gösterirsek
 
-### Temel okuma
+$$
+(\nabla_XY)^k=X^i(\partial_iY^k+\Gamma^k{}_{ij}Y^j)
+$$
 
-Temel kavramlar ve gerekli hatırlatmalar henüz yazılmadı.
+bulunur. $\Gamma^k{}_{ij}$ bağlantı katsayılarıdır. Genel olarak tensör bileşenleri gibi dönüşmezler; koordinat değişiminde dönüşümün ikinci türevlerini de içeren ek terim ortaya çıkar. Buna rağmen bütün $\nabla_XY$ bir vektör alanıdır [1].
 
-### İleri okuma
+## Paralel taşıma
 
-İleri sonuçlar ve araştırma bağlantıları henüz planlanmadı.
+Bir $\gamma(t)$ eğrisi boyunca $V(t)$ vektörünü düşünelim. **Paralel taşıma**, vektörün eğri yönündeki kovaryant türevinin sıfır olmasıdır:
 
-## 3. Konunun alandaki yeri
+$$
+\frac{DV^k}{dt}=\frac{dV^k}{dt}+\Gamma^k{}_{ij}\dot\gamma^iV^j=0.
+$$
 
-Komşu konular ve yöntemlerin kullanım sınırları içerik yazımı sırasında açıklanacak.
+Başlangıç vektörü verildiğinde bu doğrusal diferansiyel denklem, uygun düzgünlük altında yol boyunca vektörü belirler. Farklı yollar genel olarak farklı sonuçlar verebilir; bu yol bağımlılığı eğrilikle ilişkilidir. “Paralel” sözcüğünün anlamı seçilen bağlantıya bağlıdır.
 
-## 4. Güncel literatür haritası
+## Hangi bağlantıyı seçiyoruz?
 
-Güncel literatür taraması henüz yapılmadı. Kaynak uydurulmamıştır.
+Bir manifold tek başına tek bir bağlantı belirlemez. Metriğimiz varsa sık kullanılan doğal seçimi iki koşulla buluruz. **Torsiyon**
 
-## 5. Araştırmacının not defteri
+$$
+T(X,Y)=\nabla_XY-\nabla_YX-[X,Y]
+$$
 
-Yeniden üretilebilir hesap adımları ve hata kontrolleri daha sonra eklenecek.
+ile tanımlanır. Bağlantı **metrikle uyumlu** ise $\nabla g=0$'dır: paralel taşınan vektörlerin metrikle hesaplanan iç çarpımları yol boyunca korunur.
 
-## 6. Kaynakça, ileri okuma ve doğrulama kaydı
+**Levi-Civita teoremi:** Düzgün bir pseudo-Riemann metriği için torsiyonsuz ve metrikle uyumlu tek bağlantı vardır [1, 2]. Bileşenleri
 
-Kaynakça ve matematik/tarih doğrulaması henüz yapılmadı.
+$$
+\Gamma^k{}_{ij}=\frac12g^{k\ell}(\partial_i g_{j\ell}+\partial_j g_{i\ell}-\partial_\ell g_{ij})
+$$
 
-## Ön koşullar ve konu bağlantıları
+olur. Bu formül keyfî bir afin bağlantı için değil, tam olarak bu iki koşulla seçilen bağlantı içindir.
 
-### Önerilen ön koşullar
-- [C.01 — Manifoldlar ve diferansiyellenebilir yapılar](/library/c/c-01-manifoldlar-ve-diferansiyellenebilir-yapilar/)
-- [C.03 — Tensörler ve metrik geometrisi](/library/c/c-03-tensorler-ve-metrik-geometrisi/)
+## Geodezik: kendi hızını paralel taşımak
+
+Bir eğrinin hız vektörü yol boyunca kendisine paralel taşınıyorsa eğriye, uygun parametreyle, **geodezik** deriz:
+
+$$
+\nabla_{\dot\gamma}\dot\gamma=0,\qquad
+\ddot x^k+\Gamma^k{}_{ij}\dot x^i\dot x^j=0.
+$$
+
+Buradaki parametreye **afin parametre** denir. Parametreyi doğrusal olmayan bir biçimde değiştirince aynı geometrik yol genel olarak sağ tarafı sıfır olmayan bir denkleme uyar. Riemann geometrisinde yeterince kısa geodezik parçaları yerel olarak uzunluğu en aza indirir; bunun bütün geodezik için küresel minimum anlamına gelmediğine dikkat edin. Lorentz geometrisinde zaman benzeri geodezikler için uzunluk yorumu farklıdır [2].
+
+## Örnek: düzlemde kutupsal koordinatlar
+
+$ds^2=dr^2+r^2d\phi^2$ için $r>0$ bölgesinde Levi-Civita formülünden sıfırdan farklı katsayılar
+
+$$
+\Gamma^r{}_{\phi\phi}=-r,\qquad
+\Gamma^\phi{}_{r\phi}=\Gamma^\phi{}_{\phi r}=\frac1r
+$$
+
+bulunur. Böylece geodezik denklemleri
+
+$$
+\ddot r-r\dot\phi^2=0,\qquad
+\ddot\phi+\frac{2}{r}\dot r\dot\phi=0
+$$
+
+olur. İkinci denklem $\frac{d}{dt}(r^2\dot\phi)=0$ diye de yazılır. Buradaki ek terimler düzlemde gerçek bir kuvvetin varlığını göstermez; dönen ve ölçeği değişen kutupsal bazdan gelir. Kartezyen koordinatlarda aynı geodezik $\ddot x=\ddot y=0$ ile verilen doğru çizgisidir. $r=0$ noktasında kutupsal harita geçerli değildir; hesabı başka bir haritayla sürdürürüz.
+
+## Yerel geometriye açılan kapı
+
+Bir noktadan verilen başlangıç hızıyla çıkan geodeziği belirli bir süre izlemek, uygun yerel bölgede **üstel dönüşümü** tanımlar. Bu dönüşümün verdiği normal koordinatlarda seçilen noktada Levi-Civita katsayıları sıfır yapılabilir. Bu, eğriliğin o noktada mutlaka sıfır olduğu anlamına gelmez: bağlantının türevleri ve eğrilik kalabilir [1].
+
+Birbirine yakın geodeziklerin ayrılmasının eğrilikle ilişkisi **geodezik sapma** denkleminde incelenir. Bu, bağlantının tek bir yol üzerindeki etkisinden yol ailesinin davranışına geçiştir; eğrilik tensörünün işaret konvansiyonu seçilmeden sapma formülünün işareti karşılaştırılmamalıdır.
+
+## Kaynakça
+
+1. David Tong, *General Relativity*, Bölüm 3, bağlantı, paralel taşıma ve geodezikler. [Cambridge açık ders notu](https://www.damtp.cam.ac.uk/user/tong/gr/grhtml/S3.html).
+2. Sean M. Carroll, *Lecture Notes on General Relativity*, Bölüm 3. [Açık ders notu](https://arxiv.org/abs/gr-qc/9712019).
+3. MIT OpenCourseWare, *Geometry of Manifolds*, Riemann geometrisi ve geodezikler dersleri. [Açık ders notları](https://ocw.mit.edu/courses/18-965-geometry-of-manifolds-fall-2004/pages/lecture-notes/).
+
 
 <a href="/downloads/topic/c-04.md" download="topic-c-04.md">Markdown olarak indir (.md)</a>

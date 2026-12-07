@@ -1,8 +1,8 @@
 ---
 title: "Tensörler ve metrik geometrisi"
-description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
+description: "Tensörler, metrik, uzunluk ve geometrik simetriler."
 contentType: topic
-status: skeleton
+status: ready
 topicId: "C.03"
 groupCode: "C"
 prerequisites: ["C.01"]
@@ -10,57 +10,68 @@ prerequisiteReview: mapped
 relatedTopics: ["C.01"]
 scope: |
   Tensör çarpımı, tensör tipleri ve demetleri, kontraksiyon, simetrik/antisimetrik tensörler, dejenere olmayan bilineer formlar, metrik imzası, Riemann ve pseudo-Riemann geometrisi, uzunluk/açı/hacim, indis kaldırma ve indirme, koordinat ve ortonormal baz, izometri, konformal dönüşümler, homojenlik ve geometrik izotropi.
-outline: ["0. Okuma rehberi", "1. Hikâye", "2. Kalem ve kâğıt", "3. Konunun alandaki yeri", "4. Güncel literatür haritası", "5. Araştırmacının not defteri", "6. Kaynakça ve doğrulama kaydı"]
+outline: ["Okuma rehberi", "Temel kavramlar", "Örnek ve hesap", "İleri bağlantılar", "Kaynakça"]
 ---
 
 <div data-reading-tools data-record-id="C.03" data-record-type="topic"></div>
 
+## Okuma rehberi
 
-> **İçerik durumu: iskelet.** Bu kayıt konu başlığını ve planlanan kapsamı korur. Aşağıdaki bölümler yazılmış akademik anlatım, kaynak doğrulaması veya tamamlanmış türetim değildir.
+Bir masanın uzunluğunu metreyle veya santimetreyle yazabiliriz. Sayı değişir, masanın kendisi değişmez. Koordinat değişimlerinde bileşenler de değişir; tensör dili bu farklı sayıların aynı geometrik nesneyi anlatmasını sağlar.
 
-## 0. Okuma rehberi
+Önce bir vektörle onu ölçen kovektör arasındaki ilişkiyi hatırlayacağız. Sonra iki vektöre bir sayı atayan metrik yardımıyla uzunluk, açı ve uzayzaman aralığını tanımlayacağız. [Manifoldlar ve teğet uzaylar](/library/c/c-01-manifoldlar-ve-diferansiyellenebilir-yapilar/) ön bilgidir [1].
 
-Aşağıdaki bağlantılar önerilen hazırlıktır, zorunlu okuma sırası değildir. Dosyada hatırlatılacak matematiksel ve fiziksel kavramlar, amaç ve teknik terimlerin İngilizce karşılıkları içerik yazımı sırasında eklenecek.
+## Tensör nedir?
 
-## Planlanan akademik kapsam
+Bir kovektör $\alpha$, bir teğet vektörü $v$ alır ve $\alpha(v)$ sayısını verir. Şimdi birden çok girdi alan ve her girdisinde ayrı ayrı doğrusal olan işlemleri düşünelim. **Tanım — Tensör.** Bir noktada $(r,s)$ tipinde tensör, $r$ kovektör ve $s$ vektör alıp çoklu doğrusal biçimde sayı üreten nesnedir. Örneğin bir metrik $(0,2)$ tipindedir: iki vektör alır. Bir vektör $(1,0)$, bir kovektör $(0,1)$ tipindedir [1].
 
-Tensör çarpımı, tensör tipleri ve demetleri, kontraksiyon, simetrik/antisimetrik tensörler, dejenere olmayan bilineer formlar, metrik imzası, Riemann ve pseudo-Riemann geometrisi, uzunluk/açı/hacim, indis kaldırma ve indirme, koordinat ve ortonormal baz, izometri, konformal dönüşümler, homojenlik ve geometrik izotropi.
+Koordinat bazında tensör bileşenleri üst ve alt indislerle gösterilir. Koordinatlar değiştiğinde bileşenler de uygun Jacobian çarpanlarıyla değişir; bütün girdiler dönüştürüldüğünde elde edilen sayı değişmez. Tek başına bir sayı tablosunun tensör oluşturması için bu dönüşüm kuralı gerekir.
 
-## 1. Hikâye
+**Tensör çarpımı**, daha basit tensörlerden daha çok girdili bir tensör kurar. İki kovektör için $(\alpha\otimes\beta)(v,w)=\alpha(v)\beta(w)$. Bir $(1,1)$ tensörün bir üst ve bir alt indisini eşleyip toplamak **kontraksiyon**dur: $T^i{}_i$ bir skalerdir. Bir $(0,2)$ tensör için $T(v,w)=T(w,v)$ ise simetrik; $T(v,w)=-T(w,v)$ ise antisimetriktir.
 
-Tarihsel bağlam ve kaynakları, içerik üretimi aşamasında araştırılacak.
+## Metrik: iki vektörü karşılaştırmak
 
-## 2. Kalem ve kâğıt
+**Tanım — Metrik.** Her noktada iki teğet vektöre düzgün biçimde sayı atayan simetrik ve dejenere olmayan bilineer forma metrik denir. Dejenere olmama, $g(v,w)=0$ bütün $w$'ler için sağlanıyorsa $v=0$ olmasını ister. Bileşenlerle
 
-Matematiksel tanımlar, notasyon, varsayımlar, türetimler, örnekler, sınır durumları ve fiziksel yorum bu başlık altında planlanacak.
+$$
+g(v,w)=g_{ij}v^i w^j,\qquad g_{ij}=g_{ji}.
+$$
 
-### Temel okuma
+Riemann metriğinde ayrıca sıfırdan farklı her $v$ için $g(v,v)>0$'dır; uzunluk $\|v\|=\sqrt{g(v,v)}$ olur. Pozitif tanımlılık şartı kaldırıldığında uygun sabit imzalı yapılara **pseudo-Riemann metrikleri** denir. Genel görelilikte Lorentz metriği bunlardandır [2].
 
-Temel kavramlar ve gerekli hatırlatmalar henüz yazılmadı.
+Bir bazda metriğin pozitif ve negatif yön sayıları **imza**yı verir. Bu kütüphanede aksi belirtilmedikçe uzayzaman için $(-,+,+,+)$ kullanılır. Minkowski uzayında $g(v,v)=-(v^0)^2+(v^1)^2+(v^2)^2+(v^3)^2$. Sıfırdan farklı bir vektörün karesi negatifse zaman benzeri, pozitifse uzay benzeri, sıfırsa ışık benzeridir. Işık benzeri vektörler bulunduğu için bu metrik bütün yönlerde sıradan uzaklık gibi yorumlanmaz.
 
-### İleri okuma
+## İndis indirme ve koordinatlar
 
-İleri sonuçlar ve araştırma bağlantıları henüz planlanmadı.
+Dejenere olmama metriğin tersini tanımlar: $g^{ik}g_{kj}=\delta^i{}_j$. Bir vektörün metriğe karşılık gelen kovektörü
 
-## 3. Konunun alandaki yeri
+$$
+v_i=g_{ij}v^j,\qquad v^i=g^{ij}v_j
+$$
 
-Komşu konular ve yöntemlerin kullanım sınırları içerik yazımı sırasında açıklanacak.
+ile bulunur. Buna indis indirme ve kaldırma denir. Bu işlem indeksi yazıda yer değiştirmekten fazlasıdır: metriği kullanarak vektör ve kovektör uzayları arasında eşleme yapar.
 
-## 4. Güncel literatür haritası
+Düzlemde Kartezyen $ds^2=dx^2+dy^2$ olsun. $x=r\cos\phi$, $y=r\sin\phi$ yerleştirildiğinde
 
-Güncel literatür taraması henüz yapılmadı. Kaynak uydurulmamıştır.
+$$
+ds^2=dr^2+r^2d\phi^2,\qquad g_{ij}=\begin{pmatrix}1&0\\0&r^2\end{pmatrix}.
+$$
 
-## 5. Araştırmacının not defteri
+Dolayısıyla $v=v^r\partial_r+v^\phi\partial_\phi$ için $g(v,v)=(v^r)^2+r^2(v^\phi)^2$. $r>0$'da $\partial_r$ birimdir ama $\partial_\phi$'nin uzunluğu $r$'dir. $e_r=\partial_r$, $e_\phi=r^{-1}\partial_\phi$ ortonormal baz verir. $r=0$'daki koordinat sorunu düzlemin orada eğri veya tekil olduğunu tek başına göstermez.
 
-Yeniden üretilebilir hesap adımları ve hata kontrolleri daha sonra eklenecek.
+Riemann metriğinde iki sıfırdan farklı vektörün açısı $\cos\theta=g(v,w)/(\|v\|\|w\|)$ ile tanımlanır. Koordinatlarda hacim elemanı $\sqrt{|\det g|}\,|dx^1\cdots dx^n|$ biçimindedir; düzlem kutupsal koordinatlarda bu $r\,dr\,d\phi$ olur.
 
-## 6. Kaynakça, ileri okuma ve doğrulama kaydı
+## Geometrik simetriler
 
-Kaynakça ve matematik/tarih doğrulaması henüz yapılmadı.
+**İzometri**, $F^*g=g$ koşuluyla metriği koruyan difeomorfizmadır. Düzlemde öteleme ve dönme örnektir. **Konformal dönüşüm** ise $F^*g=\Omega^2g$ koşulunu sağlar; burada $\Omega$ pozitif bir fonksiyondur. Açılar uygun Riemann bağlamında korunur ama uzunluklar genel olarak değişir.
 
-## Ön koşullar ve konu bağlantıları
+Bir uzayda izometri grubu herhangi bir noktayı diğerine taşıyabiliyorsa uzay **homojendir**. Bir noktayı sabit tutan izometriler o noktadaki uygun yönler arasında geçiş sağlayabiliyorsa orada **izotropidir**. İki kavram farklı soruları cevaplar: biri noktalar, diğeri aynı noktadaki yönler hakkındadır [2].
 
-### Önerilen ön koşullar
-- [C.01 — Manifoldlar ve diferansiyellenebilir yapılar](/library/c/c-01-manifoldlar-ve-diferansiyellenebilir-yapilar/)
+## Kaynakça
+
+1. David Tong, *General Relativity*, Bölüm 2, tensörler ve kovektörler. [Açık ders notu](https://www.damtp.cam.ac.uk/user/tong/gr/grhtml/S2.html).
+2. David Tong, *General Relativity*, Bölüm 3, metrik ve Riemann geometrisi. [Açık ders notu](https://www.damtp.cam.ac.uk/user/tong/gr/grhtml/S3.html).
+3. Sean M. Carroll, *Lecture Notes on General Relativity*, Bölümler 1–3. [Açık ders notu](https://arxiv.org/abs/gr-qc/9712019).
+
 
 <a href="/downloads/topic/c-03.md" download="topic-c-03.md">Markdown olarak indir (.md)</a>

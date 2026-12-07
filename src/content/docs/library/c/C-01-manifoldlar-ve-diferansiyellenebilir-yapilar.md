@@ -1,8 +1,8 @@
 ---
 title: "Manifoldlar ve diferansiyellenebilir yapılar"
-description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
+description: "Koordinat haritaları, düzgün manifoldlar ve teğet uzaylar."
 contentType: topic
-status: skeleton
+status: ready
 topicId: "C.01"
 groupCode: "C"
 prerequisites: []
@@ -10,58 +10,61 @@ prerequisiteReview: foundational
 relatedTopics: []
 scope: |
   Topolojik manifold, Hausdorff ve ikinci sayılabilirlik, haritalar ve atlaslar, geçiş fonksiyonları, düzgün yapılar, teğet/koteğet uzayları ve demetleri, düzgün dönüşüm, difeomorfizma, altmanifold, immersiyon ve embedding, konfigürasyon uzaylarının geometrisi. Lisans düzeyi tanımları gerektiği kadar hatırlat.
-outline: ["0. Okuma rehberi", "1. Hikâye", "2. Kalem ve kâğıt", "3. Konunun alandaki yeri", "4. Güncel literatür haritası", "5. Araştırmacının not defteri", "6. Kaynakça ve doğrulama kaydı"]
+outline: ["Okuma rehberi", "Temel kavramlar", "Örnek ve hesap", "İleri bağlantılar", "Kaynakça"]
 ---
 
 <div data-reading-tools data-record-id="C.01" data-record-type="topic"></div>
 
+## Okuma rehberi
 
-> **İçerik durumu: iskelet.** Bu kayıt konu başlığını ve planlanan kapsamı korur. Aşağıdaki bölümler yazılmış akademik anlatım, kaynak doğrulaması veya tamamlanmış türetim değildir.
+Dünya üzerindeki bir yeri enlem ve boylamla gösterebiliriz. Fakat kutuplarda boylamı tek bir sayı olarak seçmek sorunludur. Sorun dünyanın yüzeyinde bir delik olması değil, kullandığımız koordinatların orada iyi çalışmamasıdır. O hâlde aynı uzayı anlatmak için birden fazla harita kullanabiliriz.
 
-## 0. Okuma rehberi
+Manifold fikri bu gözlemden başlar: Bütün uzay karmaşık olabilir, ama her noktanın yeterince küçük çevresini bildiğimiz bir Öklid uzayının açık bölgesi gibi görebiliriz. Bu bölümde koordinatları geometrik uzayın kendisinden ayıracağız [1, 2].
 
-Bu başlangıç kaydı için önceki konu bağlantısı atanmadı; gerekli hatırlatmalar içerik planında belirlenecek. Dosyada hatırlatılacak matematiksel ve fiziksel kavramlar, amaç ve teknik terimlerin İngilizce karşılıkları içerik yazımı sırasında eklenecek.
+## Bir haritadan atlasa
 
-## Planlanan akademik kapsam
+**Tanım — Topolojik manifold.** $n$ boyutlu bir topolojik manifold, her noktası açık bir çevresinde $\mathbb R^n$'in açık bir kümesine homeomorf olan; ayrıca Hausdorff ve ikinci sayılabilirlik koşullarını sağlayan bir topolojik uzaydır. Homeomorfizma, iki yönü de sürekli ve bire bir bir eşlemedir. Hausdorff koşulu farklı noktaların ayrık açık çevrelerle ayrılabilmesini ister. İkinci sayılabilirlik, bütün açık kümeleri oluşturmak için sayılabilir bir açık küme tabanı bulunmasıdır [1].
 
-Topolojik manifold, Hausdorff ve ikinci sayılabilirlik, haritalar ve atlaslar, geçiş fonksiyonları, düzgün yapılar, teğet/koteğet uzayları ve demetleri, düzgün dönüşüm, difeomorfizma, altmanifold, immersiyon ve embedding, konfigürasyon uzaylarının geometrisi. Lisans düzeyi tanımları gerektiği kadar hatırlat.
+**Tanım — Harita ve atlas.** $U\subset M$ açık ve $\varphi:U\to\mathbb R^n$ görüntüsüne bir homeomorfizma ise $(U,\varphi)$ bir koordinat haritasıdır. Bütün noktaları kapsayan uyumlu haritalar ailesine atlas denir. Haritaların görüntüleri $\mathbb R^n$'in açık kümeleri olmalıdır. Bir noktanın koordinatları, o noktanın kendisi değil, seçilen haritanın verdiği sayılardır.
 
-## 1. Hikâye
+İki haritanın bölgeleri kesişiyorsa aynı noktayı iki farklı sayı dizisiyle anlatabiliriz. Bir koordinat dizisinden diğerine geçiş
 
-Tarihsel bağlam ve kaynakları, içerik üretimi aşamasında araştırılacak.
+$$
+\psi\circ\varphi^{-1}:\varphi(U\cap V)\longrightarrow\psi(U\cap V)
+$$
 
-## 2. Kalem ve kâğıt
+ile verilir. **Düzgün manifold**, geçiş dönüşümleri bütün mertebelerde türevlenebilir bir atlasla donatılmış manifolddur. Bu sayede farklı haritalarla yapılan türev hesapları birbiriyle uyumlu olur [1].
 
-Matematiksel tanımlar, notasyon, varsayımlar, türetimler, örnekler, sınır durumları ve fiziksel yorum bu başlık altında planlanacak.
+Bir çember $S^1$ bir boyutlu manifolddur: her noktaya yeterince yakından bakarsak küçük bir aralığa benzer. Bütün çemberi tek bir açıyla, kesinti ve tekrar olmadan açık bir aralığa yerleştiremeyiz; birden fazla harita kullanırız. Buna karşılık iki doğrunun düzlemde kesiştiği noktanın küçük çevresi tek bir açık aralığa benzemez; kesişim noktası dahil edilen bütün şekil bir boyutlu manifold değildir.
 
-### Temel okuma
+## Teğet vektör ve kovektör
 
-Temel kavramlar ve gerekli hatırlatmalar henüz yazılmadı.
+Bir yol üzerinde yürüyen kişinin anlık hızı, bulunduğu noktadaki teğet yöndedir. Manifoldun dışarıdaki bir uzaya çizilmesi zorunlu olmadığından teğet vektörü, düzgün fonksiyonların o noktadaki yönlü türevini veren işlem olarak tanımlayabiliriz [2].
 
-### İleri okuma
+**Tanım — Teğet uzay.** $p\in M$ noktasındaki bütün teğet vektörlerin oluşturduğu vektör uzayı $T_pM$'dir. Yerel koordinatlarda bir vektör
 
-İleri sonuçlar ve araştırma bağlantıları henüz planlanmadı.
+$$
+v=v^i\left.\frac{\partial}{\partial x^i}\right|_p,\qquad v(f)=v^i\frac{\partial f}{\partial x^i}(p)
+$$
 
-## 3. Konunun alandaki yeri
+biçimindedir. Burada $f$ düzgün bir fonksiyon, $v(f)$ ise $f$'nin $v$ yönündeki değişimidir. Tekrarlanan üst ve alt indis üzerinden toplam alıyoruz. $T_pM$'nin boyutu $n$'dir.
 
-Komşu konular ve yöntemlerin kullanım sınırları içerik yazımı sırasında açıklanacak.
+**Tanım — Kovektör.** $T_pM$ üzerindeki doğrusal sayı üreten bir dönüşüm $\alpha:T_pM\to\mathbb R$ kovektördür. Bütün kovektörlerin uzayı $T_p^*M$ ile gösterilir. Örneğin $df_p(v)=v(f)$ bir kovektördür; $dx^i(\partial/\partial x^j)=\delta^i{}_j$ olduğundan $\alpha=\alpha_i dx^i$ yazılır.
 
-## 4. Güncel literatür haritası
+Bütün noktalardaki teğet uzayları birlikte $TM$, kovektör uzayları ise $T^*M$ adlı demetleri oluşturur. Bunları “her noktanın üzerine iliştirilmiş vektör uzayları” olarak düşünebilirsiniz. Mekanikte konfigürasyon manifoldu $Q$ olduğunda $T^*Q$ konum ve eşlenik momentumların standart faz uzayıdır; bu bağlantı [Hamilton formalizminde](/library/a/a-04-hamilton-formalizmi/) kullanıldı.
 
-Güncel literatür taraması henüz yapılmadı. Kaynak uydurulmamıştır.
+## Dönüşümler ve altmanifoldlar
 
-## 5. Araştırmacının not defteri
+$F:M\to N$ dönüşümü koordinat haritalarında düzgün fonksiyonlarla ifade ediliyorsa düzgündür. **Difeomorfizma**, kendisi ve tersi düzgün olan bire bir ve örten dönüşümdür. Böyle bir dönüşüm aynı düzgün geometrik yapının farklı adlarla yazılmasına izin verir.
 
-Yeniden üretilebilir hesap adımları ve hata kontrolleri daha sonra eklenecek.
+$N$ içindeki düzgün bir $M$ altmanifoldu, her noktası yakınında uygun koordinatlarla son koordinatları sıfır olan bir küme gibi görünür. Örneğin $S^1=\{(x,y):x^2+y^2=1\}$ düzlemde düzgün bir altmanifolddur: $F(x,y)=x^2+y^2-1$ için gradyan çember üzerinde hiç sıfır olmaz.
 
-## 6. Kaynakça, ileri okuma ve doğrulama kaydı
+**İmmersiyon**, diferansiyeli her noktada bire bir olan düzgün dönüşümdür. **Gömme** (*embedding*) ise buna ek olarak görüntüsü üzerinde altuzay topolojisiyle homeomorf olan immersiyondur. İmmersiyon yerel düzgünlüğü, gömme ise görüntüye yerleşmenin küresel tutarlılığını da ister [1]. Bu ayrımı öğrenmek için çemberin düzleme olağan yerleşimi iyi bir ilk örnektir.
 
-Kaynakça ve matematik/tarih doğrulaması henüz yapılmadı.
+## Kaynakça
 
-## Ön koşullar ve konu bağlantıları
+1. MIT OpenCourseWare, *Geometry of Manifolds*, 1–7. dersler. [Açık ders notları](https://ocw.mit.edu/courses/18-965-geometry-of-manifolds-fall-2004/pages/lecture-notes/).
+2. David Tong, *General Relativity*, Bölüm 2, manifoldlar, teğet vektörler ve kovektörler. [Cambridge açık ders notu](https://www.damtp.cam.ac.uk/user/tong/gr/grhtml/S2.html).
 
-### Önerilen ön koşullar
-
-Bu başlangıç kaydı için önceki konu bağlantısı atanmadı; gerekli hatırlatmalar içerik planında belirlenecek.
 
 <a href="/downloads/topic/c-01.md" download="topic-c-01.md">Markdown olarak indir (.md)</a>

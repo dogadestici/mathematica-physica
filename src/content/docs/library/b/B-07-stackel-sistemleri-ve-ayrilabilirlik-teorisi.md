@@ -1,8 +1,8 @@
 ---
 title: "Stäckel sistemleri ve ayrılabilirlik teorisi"
-description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
+description: "Hamilton–Jacobi denkleminde ayrılma, Stäckel matrisi ve geometrik yapılar."
 contentType: topic
-status: skeleton
+status: ready
 topicId: "B.07"
 groupCode: "B"
 prerequisites: ["B.01", "C.03", "C.04"]
@@ -11,64 +11,76 @@ relatedTopics: ["B.01", "C.03", "C.04"]
 conceptIds: ["separability"]
 scope: |
   Ayrılabilir koordinatlar, ortogonal ayrılabilirlik, Stäckel matrisi ve metrikleri, Killing tensörlerinin özvektör dağılımları, Killing–Stäckel cebiri, Levi-Civita koşulları, Benenti sistemleri, Nijenhuis/Haantjes geometrisinin ilgili kısımları, Hamilton–Jacobi ve Schrödinger ayrılabilirliği, Robertson koşulu. Ayrılabilirlik, integrallenebilirlik ve geometrik simetri arasındaki kesin bağlantılar ve varsayımlar.
-outline: ["0. Okuma rehberi", "1. Hikâye", "2. Kalem ve kâğıt", "3. Konunun alandaki yeri", "4. Güncel literatür haritası", "5. Araştırmacının not defteri", "6. Kaynakça ve doğrulama kaydı"]
+outline: ["Okuma rehberi", "Değişkenleri ayırmak", "Stäckel matrisi", "Geometrik yapı", "Kuantum ve sınırlar", "Kaynakça"]
 ---
 
 <div data-reading-tools data-record-id="B.07" data-record-type="topic"></div>
 
+## Okuma rehberi
 
-> **İçerik durumu: iskelet.** Bu kayıt konu başlığını ve planlanan kapsamı korur. Aşağıdaki bölümler yazılmış akademik anlatım, kaynak doğrulaması veya tamamlanmış türetim değildir.
+Bir problemi çözmeye çalışırken bazen bütün değişkenler birbirine karışmış görünür. Fakat uygun bir bakış açısı seçildiğinde problem daha küçük parçalara ayrılabilir. Örneğin bir noktayı düzlemde $(x,y)$ ile de, merkeze uzaklığı ve açısıyla $(r,\phi)$ ile de tarif ederiz. Merkezî bir kuvvet söz konusuysa ikinci seçim, problemi anlamayı kolaylaştırır.
 
-## 0. Okuma rehberi
+Bu bölümde bu fikri Hamilton–Jacobi denklemine uygulayacağız. Önce bir örnek çözecek, sonra Stäckel matrisinin neyi düzenlediğini göreceğiz. [Hamilton–Jacobi teorisi](/library/b/b-01-hamiltonjacobi-teorisi/) ve [integrallenebilirlik](/library/b/b-02-integrallenebilirlik-nedir/) yararlı ön bilgilerdir. Diferansiyel geometriyi henüz bilmiyorsanız geometrik bölümü bir sonraki okuma için bırakabilirsiniz.
 
-Aşağıdaki bağlantılar önerilen hazırlıktır, zorunlu okuma sırası değildir. Dosyada hatırlatılacak matematiksel ve fiziksel kavramlar, amaç ve teknik terimlerin İngilizce karşılıkları içerik yazımı sırasında eklenecek.
+## Değişkenleri ayırmak
 
-## Planlanan akademik kapsam
+Bir parçacığın düzlemdeki Hamiltonyeni $H=(p_x^2+p_y^2)/(2m)+V_x(x)+V_y(y)$ olsun. Potansiyel iki parçaya ayrılmıştır: ilki yalnız $x$'e, ikincisi yalnız $y$'ye bağlıdır. Enerjiyi $E$ ile gösterirsek zamandan bağımsız Hamilton–Jacobi denklemi
 
-Ayrılabilir koordinatlar, ortogonal ayrılabilirlik, Stäckel matrisi ve metrikleri, Killing tensörlerinin özvektör dağılımları, Killing–Stäckel cebiri, Levi-Civita koşulları, Benenti sistemleri, Nijenhuis/Haantjes geometrisinin ilgili kısımları, Hamilton–Jacobi ve Schrödinger ayrılabilirliği, Robertson koşulu. Ayrılabilirlik, integrallenebilirlik ve geometrik simetri arasındaki kesin bağlantılar ve varsayımlar.
+$$
+\frac{1}{2m}\left[\left(\frac{\partial W}{\partial x}\right)^2+\left(\frac{\partial W}{\partial y}\right)^2\right]+V_x(x)+V_y(y)=E
+$$
 
-## 1. Hikâye
+olur. $W$'yi $W_x(x)+W_y(y)$ biçiminde arayalım. Yerine koyup $x$ ve $y$ terimlerini iki yana ayırırsak
 
-Tarihsel bağlam ve kaynakları, içerik üretimi aşamasında araştırılacak.
+$$
+\frac{(W_x')^2}{2m}+V_x(x)=E-\left[\frac{(W_y')^2}{2m}+V_y(y)\right].
+$$
 
-## 2. Kalem ve kâğıt
+Sol taraf yalnız $x$'e, sağ taraf yalnız $y$'ye bağlıdır. Eşitlik bu değişkenlerin birbirinden bağımsız değişebildiği bir bölgede sağlanacaksa iki taraf da aynı sabit $\alpha$ olmalıdır. Böylece tek bir kısmi diferansiyel denklem yerine
 
-Matematiksel tanımlar, notasyon, varsayımlar, türetimler, örnekler, sınır durumları ve fiziksel yorum bu başlık altında planlanacak.
+$$
+\frac{(W_x')^2}{2m}+V_x(x)=\alpha,\qquad
+\frac{(W_y')^2}{2m}+V_y(y)=E-\alpha
+$$
 
-### Temel okuma
+elde edilir. Her denklem tek değişkenlidir. Örneğin uygun bölgede $W_x=\int\sqrt{2m(\alpha-V_x(x))}\,dx$ yazabiliriz; kökün işareti ve gerçek olması seçilen bölgeye bağlıdır.
 
-Temel kavramlar ve gerekli hatırlatmalar henüz yazılmadı.
+**Tanım — Toplamsal ayrılabilirlik.** Hamilton–Jacobi denkleminin uygun yerel çözümü $W(q^1,\ldots,q^n)=\sum_i W_i(q^i)$ biçiminde yazılıp denklem bağımsız tek değişkenli denklemlere indirgenebiliyorsa, denklem bu koordinatlarda toplamsal ayrılabilirdir. İntegrallenebilirliği kurmak için çözüm ailesinin yeterli sayıda bağımsız parametre taşıması ve tamlık koşulu da gerekir [1].
 
-### İleri okuma
+Örnekte $\alpha$, $x$ yönündeki enerjidir. $H_x=p_x^2/(2m)+V_x(x)$ ve $H_y=p_y^2/(2m)+V_y(y)$ ayrı ayrı korunur; farklı değişkenlere bağlı olduklarından $\{H_x,H_y\}=0$. İki nicelik düzenli bölgede bağımsızdır. Böylece ayrılma, bu örnekte iki serbestlik derecesi için Liouville integrallenebilirliğini de görünür kılar. Bağımsızlığın bozulduğu noktaları ayrıca incelemeliyiz.
 
-İleri sonuçlar ve araştırma bağlantıları henüz planlanmadı.
+## Stäckel matrisi neyi kaydeder?
 
-## 3. Konunun alandaki yeri
+Daha genel sistemlerde ayrılma sabitlerini düzenli biçimde toplamak isteriz. Her satırı yalnız bir koordinata bağlı, terslenebilir $n\times n$ boyutlu $S$ matrisini düşünelim. Örneğin $S_{ij}=S_{ij}(q^i)$ olsun. **Stäckel matrisi** dediğimiz bu matrisle ayrılmış ilişkiler sık kullanılan bir gösterimde
 
-Komşu konular ve yöntemlerin kullanım sınırları içerik yazımı sırasında açıklanacak.
+$$
+\frac12p_i^2+U_i(q^i)=\sum_{j=1}^{n}S_{ij}(q^i)F_j,\qquad i=1,\ldots,n
+$$
 
-## 4. Güncel literatür haritası
+şeklindedir. Burada her $U_i$ yalnız $q^i$'ye bağlıdır; $F_j$ ayrılma sabitleri olarak ortaya çıkar. Matris terslenebildiği bölgede $F_j$ fonksiyonlarını $(q,p)$ cinsinden çözebiliriz. Bu yapının sağladığı düzgünlük ve bağımsızlık koşulları altında $F_j$'ler ikişer ikişer Poisson komüt eden integrallerdir; seçilen ailede bir üye Hamiltonyen olarak alınır [2].
 
-Güncel literatür taraması henüz yapılmadı. Kaynak uydurulmamıştır.
+İki bağımsız parçacık yönü örneğinde $S$ birim matris seçilebilir: $F_1=H_x$, $F_2=H_y$. Toplam Hamiltonyen de $H=F_1+F_2$'dir. Genel bir Stäckel matrisi, koordinatlara bağlı katsayıları içerse de her satırın yalnız bir koordinata bağlı olması ayrılmayı mümkün kılan düzendir. Sadece herhangi bir terslenebilir matris yazmak yeterli değildir.
 
-## 5. Araştırmacının not defteri
+**Tanım — Ortogonal koordinatlar.** Koordinat eğrilerinin teğet yönleri, ele alınan metrik bakımından birbirine dikse koordinatlar ortogonaldir. Düzlemde kutupsal koordinatlar $r>0$ bölgesinde buna örnektir. Birçok Stäckel sonucu doğal Hamiltonyenlerin ortogonal ayrılabilirliği için ifade edilir; daha genel koordinatlarda ek koşullar gerekir [1, 2].
 
-Yeniden üretilebilir hesap adımları ve hata kontrolleri daha sonra eklenecek.
+## Geometri neden önemli?
 
-## 6. Kaynakça, ileri okuma ve doğrulama kaydı
+Kutupsal koordinatlar bir hesap hilesi olmanın ötesinde uzayın geometrisiyle bağlantılıdır. Bazı ayrılma sabitleri momentumlarda ikinci derecelidir; kinetik kısımları ikinci dereceden Killing tensörleriyle ifade edilir. **Killing tensörü**, serbest parçacık hareketi boyunca uygun momentum polinomunu koruyan geometrik tensördür. Ortogonal ayrılabilirlik için uygun bağımsız Killing tensörlerinin ortak yönleri koordinatları belirler. Potansiyel varsa ayrıca potansiyelle uyumluluk gerekir; her Killing tensörü her potansiyeli ayırmaz [1].
 
-Kaynakça ve matematik/tarih doğrulaması henüz yapılmadı.
+Levi-Civita koşulları ayrılabilirliği diferansiyel denklemler üzerinden sınar. Benenti sistemleri, uygun bir tensörden ayrılabilir yapı ve korunum nicelikleri üretmenin önemli bir sınıfıdır. Nijenhuis ve Haantjes tensörleri de uygun özvektör yönlerinin koordinatlara uyup uymadığını incelemede kullanılır. Bunlar bu girişte adlandırdığımız ileri araçlardır; tek başına bir adın bulunması ayrılabilirlik ispatı değildir [1, 3].
 
-## Ön koşullar ve konu bağlantıları
+## Kuantum denklemine geçerken
 
-### Önerilen ön koşullar
-- [B.01 — Hamilton–Jacobi teorisi](/library/b/b-01-hamiltonjacobi-teorisi/)
-- [C.03 — Tensörler ve metrik geometrisi](/library/c/c-03-tensorler-ve-metrik-geometrisi/)
-- [C.04 — Bağlantılar, paralel taşıma ve geodezikler](/library/c/c-04-baglantilar-paralel-tasima-ve-geodezikler/)
+Klasik Hamilton–Jacobi denkleminin ayrılması, kuantum Schrödinger denkleminin her gösterimde otomatik ayrılması demek değildir. Kuantum denkleminde metrikten gelen diferansiyel operatör ve seçilen operatör sıralaması hesaba katılır. **Robertson koşulu**, belirli ortogonal durumlarda kuantum ayrılabilirliğine ilişkin geometrik bir koşuldur; kesin sonuç seçilen operatör ve varsayımlara bağlıdır [4].
 
-## Kaynaklar, araştırmacılar ve kavramlar
+Bir problemde önce koordinatların tanımlı olduğu bölgeyi, sonra $W$ için ayrılma biçimini ve sabitlerin bağımsızlığını kontrol edin. Küresel ayrılabilirlik ayrıca topolojiye ve koordinat tekilliklerine bağlı olabilir: yerel bir çözüm bütün uzayı tek bir formülle kapsamayabilir.
 
-### Kavramlar
-- [Separability / Separability](/catalogs/glossary/#separability)
+## Kaynakça
+
+1. V. P. Frolov, P. Krtouš ve D. Kubizňák, “Black holes, hidden symmetries, and complete integrability,” *Living Reviews in Relativity* 20 (2017), 6. [Açık makale](https://arxiv.org/abs/1705.05482). Ortogonal ayrılma ve Killing tensörleri.
+2. J. An, “When is an axisymmetric potential separable?” *Monthly Notices of the Royal Astronomical Society* 435 (2013), 3045–3057. [Açık makale](https://arxiv.org/abs/1307.6933). Stäckel matrisi ve potansiyel koşulları.
+3. A. Ibort, F. Magri ve G. Marmo, “Bihamiltonian structures and Stäckel separability,” *Journal of Geometry and Physics* 33 (2000), 210–228. [Yayınevi kaydı ve özet](https://www.sciencedirect.com/science/article/pii/S0393044099000510).
+4. M. Błaszak, Z. Domański, A. Sergyeyev ve B. M. Szablikowski, “Integrable quantum Stäckel systems,” *Physics Letters A* 377 (2013), 2564–2572. [Açık makale](https://arxiv.org/abs/1305.5686).
+
 
 <a href="/downloads/topic/b-07.md" download="topic-b-07.md">Markdown olarak indir (.md)</a>

@@ -1,8 +1,8 @@
 ---
 title: "Modern integrallenebilirlik yöntemleri"
-description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
+description: "Lax çiftleri, Toda kafesi ve integrallenemezlikte varyasyon denklemleri."
 contentType: topic
-status: skeleton
+status: ready
 topicId: "B.09"
 groupCode: "B"
 prerequisites: ["B.01", "B.02"]
@@ -10,58 +10,106 @@ prerequisiteReview: mapped
 relatedTopics: ["B.01", "B.02"]
 scope: |
   Lax çiftleri, izospektral evrim, izlerden korunum yasaları, Toda kafesi, solitonlar, sonsuz boyutlu sistemler, monodromi yöntemleri, diferansiyel Galois teorisi, varyasyon ve normal varyasyon denklemleri, Ziglin ve Morales–Ramis teorisi, meromorfik integrallenebilirlik için gerekli koşullar, integrallenemezlik ispatları. Bi-Hamiltonyen sistemlere ve ters saçılmaya geçiş. Her teoremin analitiklik ve çözüm eğrisi gibi varsayımlarını belirt.
-outline: ["0. Okuma rehberi", "1. Hikâye", "2. Kalem ve kâğıt", "3. Konunun alandaki yeri", "4. Güncel literatür haritası", "5. Araştırmacının not defteri", "6. Kaynakça ve doğrulama kaydı"]
+outline: ["Okuma rehberi", "Lax çifti", "Toda örneği", "Solitonlar ve saçılma", "İntegrallenemezlik", "Kaynakça"]
 ---
 
 <div data-reading-tools data-record-id="B.09" data-record-type="topic"></div>
 
+## Okuma rehberi
 
-> **İçerik durumu: iskelet.** Bu kayıt konu başlığını ve planlanan kapsamı korur. Aşağıdaki bölümler yazılmış akademik anlatım, kaynak doğrulaması veya tamamlanmış türetim değildir.
+Bir hareket denklemine bakıp hangi niceliklerin korunacağını her zaman hemen göremeyiz. Bazen denklemi yeni bir biçimde yazmak, saklı kalmış korunum yasalarını ortaya çıkarır. Bu bölümde önce bir matrisin değişirken bazı özelliklerini nasıl koruyabildiğini göreceğiz; ardından bu fikri birbirine bağlı parçacıklardan oluşan Toda sistemine uygulayacağız.
 
-## 0. Okuma rehberi
+Son bölümde ters yönde bir soruya geçeceğiz: Bir sistemin, belirli türden yeterli sayıda korunum niceliğine sahip olamayacağını nasıl kanıtlayabiliriz? Buradaki amaç ileri yöntemleri kullanabilmekten önce, her yöntemin hangi soruyu cevapladığını anlamaktır. [Hamilton formalizmi](/library/a/a-04-hamilton-formalizmi/) ve [integrallenebilirlik](/library/b/b-02-integrallenebilirlik-nedir/) yararlı ön bilgilerdir.
 
-Aşağıdaki bağlantılar önerilen hazırlıktır, zorunlu okuma sırası değildir. Dosyada hatırlatılacak matematiksel ve fiziksel kavramlar, amaç ve teknik terimlerin İngilizce karşılıkları içerik yazımı sırasında eklenecek.
+## Değişen matrisin değişmeyen sayıları
 
-## Planlanan akademik kapsam
+Bir kare matris düşünelim. **Özdeğer**, sıfırdan farklı bir $v$ vektörü için $Lv=\lambda v$ eşitliğini sağlayan $\lambda$ sayısıdır. Matrisin bütün özdeğerlerine, çokluklarıyla birlikte, **spektrum** denir. Matrisin elemanları zamanla değişse bile spektrumu sabit kalabilir; bu tür değişime **izospektral evrim** denir.
 
-Lax çiftleri, izospektral evrim, izlerden korunum yasaları, Toda kafesi, solitonlar, sonsuz boyutlu sistemler, monodromi yöntemleri, diferansiyel Galois teorisi, varyasyon ve normal varyasyon denklemleri, Ziglin ve Morales–Ramis teorisi, meromorfik integrallenebilirlik için gerekli koşullar, integrallenemezlik ispatları. Bi-Hamiltonyen sistemlere ve ters saçılmaya geçiş. Her teoremin analitiklik ve çözüm eğrisi gibi varsayımlarını belirt.
+**Tanım — Lax çifti.** Bir hareket denklemi, faz uzayı değişkenlerine bağlı iki kare matrisle
 
-## 1. Hikâye
+$$
+\dot L=[M,L]=ML-LM
+$$
 
-Tarihsel bağlam ve kaynakları, içerik üretimi aşamasında araştırılacak.
+biçiminde yazılabiliyorsa $(L,M)$ bir Lax çiftidir. Köşeli parantez matrislerin **komütatörü**, yani iki çarpım sırasının farkıdır. $L$ ve $M$'nin ne olduğunu söylemeden bu denklem tek başına bir modeli tanımlamaz [1, 2].
 
-## 2. Kalem ve kâğıt
+Bu biçim neden işe yarar? Bir matrisin **izi**, köşegen elemanlarının toplamıdır. Matris çarpımında iz döngüsel olduğundan $\operatorname{tr}(AB)=\operatorname{tr}(BA)$. Dolayısıyla pozitif bir $k$ tam sayısı için
 
-Matematiksel tanımlar, notasyon, varsayımlar, türetimler, örnekler, sınır durumları ve fiziksel yorum bu başlık altında planlanacak.
+$$
+\frac{d}{dt}\operatorname{tr}(L^k)
+=k\operatorname{tr}\bigl(L^{k-1}[M,L]\bigr)=0.
+$$
 
-### Temel okuma
+Son eşitlikte iki terim döngüsel iz özelliğiyle birbirini götürür. Demek ki $\operatorname{tr}(L),\operatorname{tr}(L^2),\ldots$ korunur. Sonlu boyutlu bir matris için bu sayıların hepsi bağımsız olmak zorunda değildir. Üstelik korunuyor olmaları, aralarındaki Poisson parantezlerinin sıfır olduğu anlamına da tek başına gelmez. Liouville integrallenebilirliği iddiasında bağımsızlık ve involüsyon ayrıca kontrol edilir [1].
 
-Temel kavramlar ve gerekli hatırlatmalar henüz yazılmadı.
+## Örnek: iki parçacıklı açık Toda sistemi
 
-### İleri okuma
+Bir doğru üzerinde iki parçacık alalım. Konumları $q_1,q_2$, momentumları $p_1,p_2$ ve Hamiltonyenleri
 
-İleri sonuçlar ve araştırma bağlantıları henüz planlanmadı.
+$$
+H=\frac12(p_1^2+p_2^2)+e^{q_1-q_2}
+$$
 
-## 3. Konunun alandaki yeri
+olsun. Parçacıklar birbirine yaklaştığında üstel etkileşim büyür. Hamilton denklemleri
 
-Komşu konular ve yöntemlerin kullanım sınırları içerik yazımı sırasında açıklanacak.
+$$
+\dot q_i=p_i,\qquad \dot p_1=-e^{q_1-q_2},\quad \dot p_2=e^{q_1-q_2}
+$$
 
-## 4. Güncel literatür haritası
+verir. Önce doğrudan bir şey fark edelim: iki momentumun türevlerini topladığımızda $\dot p_1+\dot p_2=0$ olur. Yani toplam momentum korunur.
 
-Güncel literatür taraması henüz yapılmadı. Kaynak uydurulmamıştır.
+Şimdi aynı hareketi bir matrisle yazalım. $a=\tfrac12e^{(q_1-q_2)/2}$, $b_i=-p_i/2$ ve
 
-## 5. Araştırmacının not defteri
+$$
+L=\begin{pmatrix}b_1&a\\a&b_2\end{pmatrix},\qquad
+M=\begin{pmatrix}0&-a\\a&0\end{pmatrix}
+$$
 
-Yeniden üretilebilir hesap adımları ve hata kontrolleri daha sonra eklenecek.
+seçelim. Yukarıdaki hareket denklemlerinden $\dot b_1=2a^2$, $\dot b_2=-2a^2$ ve $\dot a=a(b_2-b_1)$ çıkar. Gerçekten
 
-## 6. Kaynakça, ileri okuma ve doğrulama kaydı
+$$
+[M,L]=\begin{pmatrix}-2a^2&a(b_1-b_2)\\a(b_1-b_2)&2a^2\end{pmatrix}.
+$$
 
-Kaynakça ve matematik/tarih doğrulaması henüz yapılmadı.
+Bu son matrisin işareti türevlerden elde ettiğimizin tersidir; dolayısıyla bu seçimle doğru Lax denklemi $\dot L=[L,M]$'dir. İstersek $M$ yerine $-M$ koyarak önceki $\dot L=[M,L]$ biçimini kullanırız. İşaret seçimini açık tutmak önemlidir.
 
-## Ön koşullar ve konu bağlantıları
+İzler tanıdık nicelikleri verir:
 
-### Önerilen ön koşullar
-- [B.01 — Hamilton–Jacobi teorisi](/library/b/b-01-hamiltonjacobi-teorisi/)
-- [B.02 — İntegrallenebilirlik nedir?](/library/b/b-02-integrallenebilirlik-nedir/)
+$$
+\operatorname{tr}L=-\frac{p_1+p_2}{2},\qquad
+\operatorname{tr}(L^2)=\frac{p_1^2+p_2^2}{4}+\frac12e^{q_1-q_2}=\frac H2.
+$$
+
+İlk iz toplam momentum, ikincisi enerjidir. Bu örnekte $P=p_1+p_2$ ve $H$ Poisson komüt eder; çünkü etkileşim yalnız $q_1-q_2$ farkına bağlıdır. Diferansiyelleri genel noktalarda bağımsızdır. Böylece iki serbestlik derecesi için integrallenebilirlik koşulu sağlanır. Daha uzun Toda zincirinde matris yöntemi ek integralleri düzenli biçimde bulmaya yardım eder; bunların involüsyonu yine ayrı bir sonuçtur [1].
+
+## Solitonlar ve ters saçılma
+
+Şimdi parçacık sayısını artırıp alan denklemlerine geçersek, bilinmeyen artık sonlu sayıda koordinat değil, uzay ve zamanda değişen bir fonksiyon olabilir. **Soliton**, uygun bir doğrusal olmayan dalga denkleminde biçimini koruyarak ilerleyen ve başka solitonlarla etkileşimin ardından ayırt edilebilir biçimde kalan özel dalga çözümüdür. Her kararlı görünen dalga soliton değildir.
+
+Ters saçılma yöntemi, belirli doğrusal olmayan denklemlerin evrimini ilişkili bir doğrusal spektral problemin verilerine taşır; bu veriler zamanla daha basit evrilir, sonra çözüm yeniden kurulur. Lax çiftleri bu bağlantının nasıl kurulabildiğini açıklar [2, 3]. Sonsuz boyutlu problemlerde sınır koşulları, fonksiyon uzayı ve spektral problemin tanımı gerekir; sonlu boyutlu iz hesabını değiştirmeden her alan denklemine uygulayamayız.
+
+## Yeterli ilk integral bulunamayabilir mi?
+
+Diyelim ki özel bir çözüm $z_0(t)$ biliyoruz. Ona çok yakın bir hareketi $z(t)=z_0(t)+\delta z(t)$ biçiminde düşünelim. $\dot z=X_H(z)$ denkleminde küçük sapmanın birinci mertebesini tutarsak
+
+$$
+\delta\dot z=DX_H(z_0(t))\,\delta z
+$$
+
+elde edilir. Bu doğrusal denklem **varyasyon denklemi**dir. Çözüm boyunca harekete teğet gibi bilinen doğrultular ayrıldığında kalan ilgili denkleme **normal varyasyon denklemi** denir. Bir çözümün çevresindeki bu daha basit doğrusal problem, bütün sistem için güçlü bilgiler taşıyabilir.
+
+Morales–Ramis yaklaşımında karmaşık analitik bir Hamiltonyen sistem, durağan olmayan bir çözüm eğrisi ve bu eğrinin bağlantılı çevresinde meromorfik ilk integraller ele alınır. Uygun koşullarda sistem Liouville anlamında meromorfik integrallenebilir ise varyasyon denkleminin diferansiyel Galois grubunun birim bileşeni değişmelidir (abelyen olmalıdır) [4]. **Diferansiyel Galois grubu**, doğrusal diferansiyel denklemin çözümleri arasındaki cebirsel ilişkileri koruyan simetrileri tanımlar.
+
+Bu sonuç bir **gerekli koşuldur**. Gruptaki birim bileşenin değişmeli olmadığını göstermek, belirtilen meromorfik integrallenebilirlik türünü dışlayabilir. Değişmeli olması ise tek başına yeterli sayıda ilk integral bulunduğunu kanıtlamaz. Aynı nedenle sonlu süreli kaotik görünen sayısal bir yörünge de bu teoremin yerine geçmez. Ziglin'in monodromi yaklaşımı ve daha yüksek mertebe varyasyon denklemleri bu araştırma çizgisindeki diğer araçlardır [4].
+
+Bi-Hamiltonyen yöntemlerde ise aynı evrim iki uyumlu Poisson yapısı üzerinden yazılır; uygun ek koşullarda bu yapı korunum yasaları dizisi üretmeye yardımcı olur. Birden fazla gösterim bulunması kendi başına bütün integrallerin bağımsızlığını garanti etmez [2].
+
+## Kaynakça
+
+1. *Classical and Quantum Integrable Systems*, ders 8, “Lax pairs, and the spectral parameter.” [Açık ders notu](https://vu-ff.github.io/integrability/en/lectures/8/). Toda kafesi, izler ve involüsyon ayrımı.
+2. N. Beisert, *Introduction to Integrability*, ETH Zürich ders notları, §2.1. [Açık PDF](https://people.phys.ethz.ch/~nbeisert/lectures/Int-16HS-Notes.pdf). Lax çiftleri ve korunmuş izler.
+3. P. D. Lax, “Integrals of nonlinear equations of evolution and solitary waves,” *Communications on Pure and Applied Mathematics* 21 (1968), 467–490. [DOI](https://doi.org/10.1002/cpa.3160210503). Özgün Lax çifti yaklaşımı.
+4. J. J. Morales-Ruiz, J.-P. Ramis ve C. Simó, “Integrability of Hamiltonian systems and differential Galois groups of higher variational equations,” *Annales scientifiques de l’École Normale Supérieure* 40 (2007), 845–884. [Yazarın açık nüshası](https://www.maia.ub.edu/dsg/2005/0506simo.pdf) · [DOI](https://doi.org/10.1016/j.ansens.2007.09.002). Birinci mertebe Morales–Ramis sonucunun daha yüksek varyasyon denklemlerine genişletilmesi.
+
 
 <a href="/downloads/topic/b-09.md" download="topic-b-09.md">Markdown olarak indir (.md)</a>

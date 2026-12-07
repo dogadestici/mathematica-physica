@@ -1,8 +1,8 @@
 ---
 title: "İntegrallenemezlik, kaos ve KAM teorisi"
-description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
+description: "Duyarlı hareket, Poincaré kesitleri ve KAM teoreminin koşulları."
 contentType: topic
-status: skeleton
+status: ready
 topicId: "B.08"
 groupCode: "B"
 prerequisites: ["B.02", "A.04"]
@@ -10,58 +10,75 @@ prerequisiteReview: mapped
 relatedTopics: ["A.04", "B.02"]
 scope: |
   Üç cisim problemi, Poincaré, sabit noktalar, kararlılık, faz portreleri, Poincaré kesitleri, Lyapunov üsleri, separatrix, homoklinik/heteroklinik yörüngeler, Hamiltonyen kaos, KAM teoreminin varsayımları, rezonanslar, torusların bozulması, Melnikov yöntemi, kaotik geodezik hareket, pertürbe sistemler. Sayısal kaos göstergesinin tek başına matematiksel integrallenemezlik ispatı olmadığını açıkla.
-outline: ["0. Okuma rehberi", "1. Hikâye", "2. Kalem ve kâğıt", "3. Konunun alandaki yeri", "4. Güncel literatür haritası", "5. Araştırmacının not defteri", "6. Kaynakça ve doğrulama kaydı"]
+outline: ["Okuma rehberi", "Denge ve kararlılık", "Kesitler ve kaos", "KAM teorisi", "Kanıt ve göstergeler", "Kaynakça"]
 ---
 
 <div data-reading-tools data-record-id="B.08" data-record-type="topic"></div>
 
+## Okuma rehberi
 
-> **İçerik durumu: iskelet.** Bu kayıt konu başlığını ve planlanan kapsamı korur. Aşağıdaki bölümler yazılmış akademik anlatım, kaynak doğrulaması veya tamamlanmış türetim değildir.
+Bir sarkacı biraz çekip bıraktığımızda hareketini oldukça kolay tahmin edebiliriz. Şimdi ona ikinci bir sarkaç bağlayalım ve ilk koşulları çok az değiştirelim. Bir süre sonra iki hareket birbirinden çok farklı görünebilir. Başlangıçta çok küçük olan farkın büyümesi, kaos konusuna giriş için iyi bir sorudur.
 
-## 0. Okuma rehberi
+Burada “kaos”u kuralsızlık anlamında kullanmayacağız: hareket yine belirlenmiş diferansiyel denklemlere uyar. Sorun, başlangıç durumunu sınırlı doğrulukla bildiğimizde uzun süreli tahminin zorlaşmasıdır. [Hamilton formalizmi](/library/a/a-04-hamilton-formalizmi/) ve [integrallenebilirlik](/library/b/b-02-integrallenebilirlik-nedir/) yararlı ön bilgilerdir.
 
-Aşağıdaki bağlantılar önerilen hazırlıktır, zorunlu okuma sırası değildir. Dosyada hatırlatılacak matematiksel ve fiziksel kavramlar, amaç ve teknik terimlerin İngilizce karşılıkları içerik yazımı sırasında eklenecek.
+## Denge, kararlılık ve ayrılan yörüngeler
 
-## Planlanan akademik kapsam
+Basit sarkaç için $H=p^2/(2m\ell^2)+mg\ell(1-\cos\theta)$ alalım. $\theta$ düşey aşağı yönden ölçülen açı, $p$ açısal momentumdur. Hamilton denklemleri
 
-Üç cisim problemi, Poincaré, sabit noktalar, kararlılık, faz portreleri, Poincaré kesitleri, Lyapunov üsleri, separatrix, homoklinik/heteroklinik yörüngeler, Hamiltonyen kaos, KAM teoreminin varsayımları, rezonanslar, torusların bozulması, Melnikov yöntemi, kaotik geodezik hareket, pertürbe sistemler. Sayısal kaos göstergesinin tek başına matematiksel integrallenemezlik ispatı olmadığını açıkla.
+$$
+\dot\theta=\frac{p}{m\ell^2},\qquad \dot p=-mg\ell\sin\theta
+$$
 
-## 1. Hikâye
+olur. **Denge noktası**, iki türevin de sıfır olduğu noktadır. Sarkacın aşağıda durduğu $(\theta,p)=(0,0)$ bir dengedir. Küçük açılarda $\sin\theta\simeq\theta$ ve $\ddot\theta\simeq-(g/\ell)\theta$ olur: yakın hareketler salınır. Yukarıdaki dengede ise küçük sapma yaklaşık $\ddot\eta=(g/\ell)\eta$ denklemini sağlar; büyüyen çözüm bulunduğu için bu denge kararsızdır.
 
-Tarihsel bağlam ve kaynakları, içerik üretimi aşamasında araştırılacak.
+Faz portresinde, salınım yapan hareketlerle tam tur atan hareketleri ayıran özel enerji eğrisine **ayırıcı** ya da *separatrix* denir. Sarkacın yukarıdaki kararsız denge enerjisi $E=2mg\ell$'dir. Açıyı çember üzerinde düşündüğümüzde bu düzeyde dengeye hem geçmişte hem gelecekte yaklaşan yörüngeler **homoklinik** yörüngelerdir. Farklı dengeleri birbirine bağlayanlara **heteroklinik** yörünge denir. Tam denge noktasından başlayan bir cisim ideal modelde orada kalır; çok küçük sapmaların büyümesi bununla çelişmez.
 
-## 2. Kalem ve kâğıt
+## Hareketi kesitlerle görmek
 
-Matematiksel tanımlar, notasyon, varsayımlar, türetimler, örnekler, sınır durumları ve fiziksel yorum bu başlık altında planlanacak.
+İki serbestlik dereceli otonom bir sistemde faz uzayı dört boyutludur. Enerjiyi sabitlemek genellikle üç boyutlu bir enerji yüzeyi verir; bunu doğrudan çizmek zordur. O hâlde bir yüzey seçip yörüngenin onu her geçişinde bir nokta kaydedelim. Bu iki boyutlu resme **Poincaré kesiti** denir. Örneğin $q_2=0$ ve $\dot q_2>0$ geçişlerinde $(q_1,p_1)$ kaydedilebilir. Yalnız aynı yöndeki geçişleri seçmek, dönüşleri tutarlı biçimde karşılaştırmamıza yardım eder [1].
 
-### Temel okuma
+Düzenli hareketlerde kesitte sıklıkla kapalı eğriler görülür; kaotik bölgelerde noktalar daha karmaşık bir bölgeye yayılabilir. Bu bir sezgidir, tek başına bütün sistemin ispatı değildir. Sonlu sayıda nokta, kesit seçimi ve sayısal hata görüntüyü etkileyebilir.
 
-Temel kavramlar ve gerekli hatırlatmalar henüz yazılmadı.
+**Tanım — Lyapunov üssü.** Bir yörüngeye başlangıçta çok yakın olan bir sapmanın zamanla ortalama üstel büyüme hızını ölçer. Uygun sınır mevcutsa en büyük üs kabaca
 
-### İleri okuma
+$$
+\lambda=\lim_{t\to\infty}\frac1t\log\frac{\|\delta z(t)\|}{\|\delta z(0)\|}
+$$
 
-İleri sonuçlar ve araştırma bağlantıları henüz planlanmadı.
+ile ifade edilir; $\delta z$ doğrusal varyasyon denklemiyle izlenen küçük sapmadır. Pozitif bir değer yakın doğrultulardan en az birinde üstel ayrılmaya işaret eder. Sonlu zamanda hesaplanan değer yalnız bir tahmindir; seçilen yörünge ve yeniden ölçeklendirme yöntemi belirtilmelidir [2].
 
-## 3. Konunun alandaki yeri
+## Küçük bir değişiklik bütün torusları yok eder mi?
 
-Komşu konular ve yöntemlerin kullanım sınırları içerik yazımı sırasında açıklanacak.
+Önce integrallenebilir bir sistem düşünelim. Eylem-açı değişkenlerinde $H_0(I)$, hareket ise $\dot I=0$, $\dot\theta=\omega(I)=\partial H_0/\partial I$ biçimindedir. Şimdi küçük bir etkileşim ekleyelim:
 
-## 4. Güncel literatür haritası
+$$
+H(I,\theta)=H_0(I)+\varepsilon H_1(I,\theta).
+$$
 
-Güncel literatür taraması henüz yapılmadı. Kaynak uydurulmamıştır.
+$\varepsilon$ değişikliğin büyüklüğünü gösterir. **Rezonans**, sıfırdan farklı bir tam sayı vektörü $k$ için $k\cdot\omega=0$ olmasıdır; frekanslar tam sayı katsayılı bir ilişki içindedir. İki frekansın oranının $2:3$ olması bir örnektir.
 
-## 5. Araştırmacının not defteri
+KAM teorisinin klasik bir biçimi şu resmi açıklar: $H_0$ ve $H_1$ yeterince düzgün veya analitikse, başlangıç sistemi uygun bir **dejenere olmama** koşulunu sağlıyorsa ve pertürbasyon yeterince küçükse, uygun Diophantine frekanslı birçok değişmez torus hafifçe biçim değiştirerek varlığını sürdürür [3, 4]. Yaygın bir dejenere olmama koşulu $\det(\partial^2H_0/\partial I_i\partial I_j)\ne0$ olmasıdır. Diophantine koşul ise bazı $\gamma>0$ ve uygun $\tau$ için
 
-Yeniden üretilebilir hesap adımları ve hata kontrolleri daha sonra eklenecek.
+$$
+|k\cdot\omega|\geq \frac{\gamma}{|k|^\tau}\quad(k\in\mathbb Z^n\setminus\{0\})
+$$
 
-## 6. Kaynakça, ileri okuma ve doğrulama kaydı
+şeklinde yazılır. Bu, frekansların yalnız tam rezonans dışında olmasını değil, rezonanslara belli bir hızdan daha fazla yaklaşmamasını da ister. Yeterince küçük pertürbasyonun ne olduğu modele ve bu sabitlere bağlıdır.
 
-Kaynakça ve matematik/tarih doğrulaması henüz yapılmadı.
+KAM, bütün torusların korunduğunu söylemez. Rezonans yakınlarında düzenli adalar ve karmaşık hareketler bir arada görülebilir. Tersine, bir torusun bozulması da bütün faz uzayının kaotik olduğunu göstermez. Özellikle $H_0$'ın Hessianı tekilse yukarıdaki teoremi doğrudan uygulayamayız; başka KAM sürümleri ayrı incelenir [3, 4].
 
-## Ön koşullar ve konu bağlantıları
+## Gösterge ile matematiksel sonuç arasındaki fark
 
-### Önerilen ön koşullar
-- [B.02 — İntegrallenebilirlik nedir?](/library/b/b-02-integrallenebilirlik-nedir/)
-- [A.04 — Hamilton formalizmi](/library/a/a-04-hamilton-formalizmi/)
+Poincaré kesiti ve sonlu zaman Lyapunov üssü bir modeli araştırmak için yararlıdır. Ancak bir hesapta pozitif görünen üs, tek başına sistemin seçilen fonksiyon sınıfında matematiksel olarak integrallenemez olduğunu kanıtlamaz. Süre, sayısal yöntem, enerji korunumu ve başlangıç koşulları kontrol edilmelidir.
+
+**Melnikov yöntemi**, uygun zayıf pertürbasyonlarda bir homoklinik bağlantının kararlı ve kararsız manifoldlarının ilk mertebede nasıl ayrıldığını ölçer. Uygun basit sıfır ve diğer varsayımlar varsa enine kesişim sonucu elde edilir; yöntem her sistemde otomatik uygulanmaz [1]. Üç cisim problemi veya pertürbe geodezik hareket gibi modellerde, hangi enerji ve parametre bölgesinin incelendiği bu nedenle önemlidir.
+
+## Kaynakça
+
+1. MIT OpenCourseWare, *Nonlinear Dynamics: Chaos*, ders materyalleri. [Açık ders](https://ocw.mit.edu/courses/12-006j-nonlinear-dynamics-chaos-fall-2022/).
+2. G. Benettin vd., “Lyapunov characteristic exponents for smooth dynamical systems,” *Meccanica* 15 (1980), 9–20. [DOI](https://doi.org/10.1007/BF02128236).
+3. M. Cross, *Hamiltonian Chaos: Theory*, Caltech, ders 28. [Açık PDF](https://crossgroup.caltech.edu/~mcc/Chaos_Course/Lesson28/KAM.pdf).
+4. G. Teschl, *Ordinary Differential Equations and Dynamical Systems*, KAM teoremi bölümü. [Yazarın açık kitabı](https://www.mat.univie.ac.at/~gerald/ftp/book-ode/ode.pdf).
+
 
 <a href="/downloads/topic/b-08.md" download="topic-b-08.md">Markdown olarak indir (.md)</a>

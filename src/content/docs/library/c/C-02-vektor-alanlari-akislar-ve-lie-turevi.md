@@ -1,8 +1,8 @@
 ---
 title: "Vektör alanları, akışlar ve Lie türevi"
-description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
+description: "Vektör alanlarından akışlara, Lie parantezine ve Lie türevine."
 contentType: topic
-status: skeleton
+status: ready
 topicId: "C.02"
 groupCode: "C"
 prerequisites: ["C.01"]
@@ -10,57 +10,66 @@ prerequisiteReview: mapped
 relatedTopics: ["C.01"]
 scope: |
   Vektör alanı, integral eğrileri, yerel/global akışlar, bir parametreli dönüşümler, pushforward/pullback, Lie parantezi, komütasyon, Frobenius teoremi ve integrallenebilir dağılımlar, Lie türevinin akış üzerinden tanımı, skaler, vektör, form ve tensörler üzerinde Lie türevi. İzometri ve Killing simetrisine geçiş.
-outline: ["0. Okuma rehberi", "1. Hikâye", "2. Kalem ve kâğıt", "3. Konunun alandaki yeri", "4. Güncel literatür haritası", "5. Araştırmacının not defteri", "6. Kaynakça ve doğrulama kaydı"]
+outline: ["Okuma rehberi", "Temel kavramlar", "Örnek ve hesap", "İleri bağlantılar", "Kaynakça"]
 ---
 
 <div data-reading-tools data-record-id="C.02" data-record-type="topic"></div>
 
+## Okuma rehberi
 
-> **İçerik durumu: iskelet.** Bu kayıt konu başlığını ve planlanan kapsamı korur. Aşağıdaki bölümler yazılmış akademik anlatım, kaynak doğrulaması veya tamamlanmış türetim değildir.
+Bir hava haritasında her noktaya bir ok çizildiğini düşünelim. Ok rüzgârın o yerdeki yönünü ve hızını göstersin. Okları tek tek değil, birlikte ele aldığımızda bir **vektör alanı** elde ederiz. Bir yaprağın hareketini bulmak için de her anda bulunduğu yerdeki oku izleriz.
 
-## 0. Okuma rehberi
+Bu resim, bir vektör alanı ile onun oluşturduğu hareket arasındaki ilişkiyi verir. Ardından iki farklı hareketin sırasını değiştirmenin ne anlama geldiğini ve bir geometrik nesnenin hareket boyunca nasıl değiştiğini inceleyeceğiz [1, 2].
 
-Aşağıdaki bağlantılar önerilen hazırlıktır, zorunlu okuma sırası değildir. Dosyada hatırlatılacak matematiksel ve fiziksel kavramlar, amaç ve teknik terimlerin İngilizce karşılıkları içerik yazımı sırasında eklenecek.
+## Alanlar ve integral eğrileri
 
-## Planlanan akademik kapsam
+**Tanım — Vektör alanı.** $M$ manifoldunun her $p$ noktasına $T_pM$ uzayından düzgün biçimde bir $X_p$ vektörü atayan kurala düzgün vektör alanı denir. Yerel koordinatlarda $X=X^i(x)\partial_i$ yazılır. Bir düzgün fonksiyon üzerindeki etkisi $X(f)=X^i\partial_i f$ yönlü türevidir.
 
-Vektör alanı, integral eğrileri, yerel/global akışlar, bir parametreli dönüşümler, pushforward/pullback, Lie parantezi, komütasyon, Frobenius teoremi ve integrallenebilir dağılımlar, Lie türevinin akış üzerinden tanımı, skaler, vektör, form ve tensörler üzerinde Lie türevi. İzometri ve Killing simetrisine geçiş.
+**Tanım — İntegral eğrisi.** $\gamma(t)$ eğrisi her anda $\dot\gamma(t)=X_{\gamma(t)}$ koşulunu sağlıyorsa $X$'in integral eğrisidir. Başka bir deyişle eğrinin hızı, o anda bulunduğu noktadaki oka eşittir. Yeterince düzgün bir alan için verilen başlangıç noktasından en azından kısa bir süre boyunca tek bir integral eğrisi geçer [1].
 
-## 1. Hikâye
+Bu eğrinin başlangıç noktası $p$ ise, zamanda $t$ kadar ilerleyince ulaşılan noktayı $\Phi_t(p)$ ile gösterelim. Bu aileye $X$'in **akışı** denir. Tanımlı olduğu yerlerde $\Phi_0=\mathrm{id}$ ve $\Phi_{t+s}=\Phi_t\circ\Phi_s$ sağlanır. Her akış her zaman için tanımlı olmayabilir: $\mathbb R$ üzerinde $X=x^2\partial_x$ ve $x(0)=1$ için $x(t)=1/(1-t)$ çözümü $t=1$'de sonsuza gider. Bütün başlangıç noktaları için tüm zamanlarda tanımlı akışa sahip alana **tam** denir.
 
-Tarihsel bağlam ve kaynakları, içerik üretimi aşamasında araştırılacak.
+## Bir alanı dönüşümle taşımak
 
-## 2. Kalem ve kâğıt
+$F:M\to N$ düzgün dönüşümünün diferansiyeli $dF_p:T_pM\to T_{F(p)}N$, $p$'deki teğet vektörü görüntüdeki teğet vektöre taşır; buna **ileri itme** (*pushforward*) denir. Örneğin $F(x)=2x$ ise bir boyuttaki hız vektörünün katsayısı iki katına çıkar.
 
-Matematiksel tanımlar, notasyon, varsayımlar, türetimler, örnekler, sınır durumları ve fiziksel yorum bu başlık altında planlanacak.
+Bir fonksiyon veya form için ters yöndeki işlem **geri çekme**dir: $g:N\to\mathbb R$ için $F^*g=g\circ F$. Bir $\alpha$ bir-formu için $(F^*\alpha)_p(v)=\alpha_{F(p)}(dF_p v)$. Önce vektörü ileri taşır, sonra görüntüdeki kovektörle eşleştiririz. Genel bir dönüşümde vektör alanının bütün olarak ileri taşınabilmesi için ek koşullar gerekir; difeomorfizmada bu işlem doğrudan tanımlıdır [2].
 
-### Temel okuma
+## İki hareketin sırası: Lie parantezi
 
-Temel kavramlar ve gerekli hatırlatmalar henüz yazılmadı.
+Önce $X$ yönünde, sonra $Y$ yönünde ilerlemek; önce $Y$, sonra $X$ yönünde ilerlemekle aynı olmak zorunda değildir. Bu farkın sonsuz küçük karşılığı **Lie parantezidir**:
 
-### İleri okuma
+$$
+[X,Y](f)=X(Yf)-Y(Xf),\qquad
+[X,Y]^i=X^j\partial_jY^i-Y^j\partial_jX^i.
+$$
 
-İleri sonuçlar ve araştırma bağlantıları henüz planlanmadı.
+Örneğin düzlemde $X=\partial_x$ ve $Y=x\partial_y$ olsun. $X$, $x$ yönünde sabit hızla ilerletir; $Y$'nin $y$ yönündeki hızı ise konuma bağlıdır. Doğrudan hesap $[X,Y]=\partial_y$ verir. Önce $x$'i değiştirmek, sonraki $y$ hareketinin hızını değiştirir. Yerel akışların komüt etmesi için parantezin sıfır olması tam olarak ilgili koşuldur [1].
 
-## 3. Konunun alandaki yeri
+## Lie türevi: akış boyunca değişim
 
-Komşu konular ve yöntemlerin kullanım sınırları içerik yazımı sırasında açıklanacak.
+Farklı noktalardaki vektörleri doğrudan çıkarmak zordur: farklı teğet uzaylarına aittirler. Akış bir karşılaştırma yolu sağlar. **Lie türevi**, $X$ akışıyla geometrik nesneyi aynı noktaya geri getirip ilk değişim hızını almaktır.
 
-## 4. Güncel literatür haritası
+Skaler $f$ ve vektör alanı $Y$ için
 
-Güncel literatür taraması henüz yapılmadı. Kaynak uydurulmamıştır.
+$$
+\mathcal L_Xf=X(f),\qquad \mathcal L_XY=[X,Y].
+$$
 
-## 5. Araştırmacının not defteri
+Bir $\alpha$ bir-formunda $({\cal L}_X\alpha)_i=X^j\partial_j\alpha_i+\alpha_j\partial_iX^j$ olur. Diferansiyel formlarda **Cartan formülü** $\mathcal L_X\alpha=d(\iota_X\alpha)+\iota_X(d\alpha)$ şeklindedir. Burada $\iota_X$ formun ilk girdisine $X$ koyar. Genel tensörlerin Lie türevi çarpım ve Leibniz kurallarıyla belirlenir [1, 2].
 
-Yeniden üretilebilir hesap adımları ve hata kontrolleri daha sonra eklenecek.
+Bir metrik için $\mathcal L_Xg=0$ ise $X$ bir **Killing vektör alanıdır**: yerel akışı metriği korur ve yerel izometriler üretir. Böylece Lie türevi, geometrik simetriyi denklem olarak ifade eder.
 
-## 6. Kaynakça, ileri okuma ve doğrulama kaydı
+## Dağılımlar ve Frobenius fikri
 
-Kaynakça ve matematik/tarih doğrulaması henüz yapılmadı.
+Her noktada teğet uzayının belirli boyutlu bir altuzayını seçelim; düzgün ve sabit ranklı böyle bir seçime **dağılım** denir. Örneğin düzlemde her noktada yatay yönlerin seçilmesi bir boyutlu dağılımdır. Yatay doğruların teğetleri bu yönlerdir; dolayısıyla dağılım eğrilerle gerçekleştirilebilir.
 
-## Ön koşullar ve konu bağlantıları
+Frobenius teoremi, düzgün sabit ranklı bir dağılımın yerel olarak böyle altmanifoldların teğet uzaylarından oluşması için, dağılıma teğet her iki düzgün alanın Lie parantezinin yine dağılıma teğet olmasının gerekli ve yeterli olduğunu söyler. Bu koşula **involütiflik** denir [1]. Burada sözü edilen Lie parantezidir; faz uzayı fonksiyonlarının Poisson involüsyonuyla aynı işlem değildir.
 
-### Önerilen ön koşullar
-- [C.01 — Manifoldlar ve diferansiyellenebilir yapılar](/library/c/c-01-manifoldlar-ve-diferansiyellenebilir-yapilar/)
+## Kaynakça
+
+1. MIT OpenCourseWare, *Geometry of Manifolds*, özellikle vektör alanları ve [Lie türevi, ders 29](https://ocw.mit.edu/courses/18-965-geometry-of-manifolds-fall-2004/292c457f2098de38b253ff53638c52a5_lecture29.pdf); [tüm ders notları](https://ocw.mit.edu/courses/18-965-geometry-of-manifolds-fall-2004/pages/lecture-notes/).
+2. David Tong, *General Relativity*, Bölüm 2. [Açık ders notu](https://www.damtp.cam.ac.uk/user/tong/gr/grhtml/S2.html).
+
 
 <a href="/downloads/topic/c-02.md" download="topic-c-02.md">Markdown olarak indir (.md)</a>
