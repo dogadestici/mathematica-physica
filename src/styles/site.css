@@ -139,6 +139,7 @@ html, body { background: var(--sl-color-bg); }
 }
 
 .main-pane main :is(p, li) { max-width: 78ch; }
+.main-pane main .katex-display { max-width: 78ch; }
 .main-pane main a { text-decoration: underline; text-underline-offset: 0.16em; }
 :where(a, button, select, summary, input):focus-visible {
 	outline: 3px solid var(--sl-color-text-accent);
