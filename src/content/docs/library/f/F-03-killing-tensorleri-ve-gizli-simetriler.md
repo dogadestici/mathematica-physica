@@ -1,8 +1,8 @@
 ---
 title: "Killing tensörleri ve gizli simetriler"
-description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
+description: "Tanımlar, örnek hesaplar ve kaynaklarla matematiksel fizik dersi."
 contentType: topic
-status: skeleton
+status: ready
 topicId: "F.03"
 groupCode: "F"
 prerequisites: ["F.01", "B.02"]
@@ -10,53 +10,90 @@ prerequisiteReview: mapped
 relatedTopics: ["B.02", "F.01"]
 scope: |
   Açık/gizli simetri, simetrik rank-2 ve yüksek rank Killing tensörleri, denklem, momentumda polinom ilk integraller, geodezik Hamiltonian ve Poisson parantezi, Schouten–Nijenhuis parantezi, indirgenebilir/indirgenemez tensörler, metrik ve Killing vektörü çarpımları, özdeğer/özvektör yapıları, Killing denklemlerinin sistematik çözümü, eğrilik koşulları ve integrallenebilirlik. Afin geodezikte K_mu_nu u^mu u^nu korunumu ispatı.
-outline: ["0. Okuma rehberi", "1. Hikâye", "2. Kalem ve kâğıt", "3. Konunun alandaki yeri", "4. Güncel literatür haritası", "5. Araştırmacının not defteri", "6. Kaynakça ve doğrulama kaydı"]
+outline: ["Okuma rehberi", "Temel kavramlar", "Örnek ve hesap", "Kaynakça"]
 ---
 
 <div data-reading-tools data-record-id="F.03" data-record-type="topic"></div>
 
+## Okuma rehberi
 
-> **İçerik durumu: iskelet.** Bu kayıt konu başlığını ve planlanan kapsamı korur. Aşağıdaki bölümler yazılmış akademik anlatım, kaynak doğrulaması veya tamamlanmış türetim değildir.
+Bir taşın hareketinde enerji korunuyorsa, her an yeniden ölçmek zorunda kalmadan hareket hakkında bilgi ediniriz. [Killing vektörleri](/library/f/f-01-killing-vektorleri/) bize momentuma göre doğrusal böyle nicelikler vermişti. Şimdi bir adım daha atalım: Hıza ya da momentuma göre **ikinci dereceden** bir nicelik de korunabilir mi? Cevap evet; bunu sağlayan geometrik nesnelerden biri Killing tensörüdür [1, 2].
 
-## 0. Okuma rehberi
+## Açık ve gizli simetri
 
-Aşağıdaki bağlantılar önerilen hazırlıktır, zorunlu okuma sırası değildir. Dosyada hatırlatılacak matematiksel ve fiziksel kavramlar, amaç ve teknik terimlerin İngilizce karşılıkları içerik yazımı sırasında eklenecek.
+Bir geometrinin zaman boyunca değişmemesi, uygun koordinatlarda zaman ötelemesiyle görülür. Ona karşılık gelen enerji $E=-p_t$, momentuma göre doğrusaldır. Fakat her korunmuş nicelik doğrudan uzayzamanın böyle bir noktasal dönüşümünden gelmez. Momentuma göre ikinci dereceden bir korunum, uzayzaman noktalarının görünür bir ötelemesi ya da dönmesiyle hemen okunamadığında çoğu zaman **gizli simetri** olarak adlandırılır.
 
-## Planlanan akademik kapsam
+“Gizli” demek fiziksel olarak gözlenemez demek değildir. Yörüngenin hangi bölgelere ulaşabileceğini belirleyen somut bir sabitten söz ediyoruz; yalnızca bu sabidin, bir Killing vektörünün verdiği doğrusal biçimden çıkması zorunlu değildir. Kerr geometrisindeki Carter sabiti, sonraki bölümde inceleyeceğimiz önemli örnektir.
 
-Açık/gizli simetri, simetrik rank-2 ve yüksek rank Killing tensörleri, denklem, momentumda polinom ilk integraller, geodezik Hamiltonian ve Poisson parantezi, Schouten–Nijenhuis parantezi, indirgenebilir/indirgenemez tensörler, metrik ve Killing vektörü çarpımları, özdeğer/özvektör yapıları, Killing denklemlerinin sistematik çözümü, eğrilik koşulları ve integrallenebilirlik. Afin geodezikte K_mu_nu u^mu u^nu korunumu ispatı.
+## Tanım: Killing tensörü
 
-## 1. Hikâye
+Simetrik bir $K_{\mu\nu}=K_{\nu\mu}$ tensörünü düşünelim. **İkinci mertebeden Killing tensörü** olması için
 
-Tarihsel bağlam ve kaynakları, içerik üretimi aşamasında araştırılacak.
+$$
+\nabla_{(\alpha}K_{\mu\nu)}=0
+$$
 
-## 2. Kalem ve kâğıt
+olmalıdır. Parantezler indisler üzerinde simetrikleştirmeyi gösterir: Bütün farklı sıralamaları toplayıp uygun sayıya böleriz. Burada $K$ simetrik olduğu için denklem, üç ayrı terimin toplamı olarak da yazılabilir:
 
-Matematiksel tanımlar, notasyon, varsayımlar, türetimler, örnekler, sınır durumları ve fiziksel yorum bu başlık altında planlanacak.
+$$
+\nabla_\alpha K_{\mu\nu}+\nabla_\mu K_{\nu\alpha}+\nabla_\nu K_{\alpha\mu}=0.
+$$
 
-### Temel okuma
+$\nabla$ metrikle uyumlu Levi-Civita türevidir. Bir tensörün her bileşeninin sıfır olması istenmiyor; türevlerin bu **simetrik toplamının** sıfır olması isteniyor. Bu ayrım, denklemi okumak için önemlidir [1].
 
-Temel kavramlar ve gerekli hatırlatmalar henüz yazılmadı.
+## Neden bir sabit verir?
 
-### İleri okuma
+$u^\mu=dx^\mu/ds$ afin parametreli bir geodeziğin teğeti olsun. Yani $u^\alpha\nabla_\alpha u^\mu=0$. Şu niceliği deneyelim:
 
-İleri sonuçlar ve araştırma bağlantıları henüz planlanmadı.
+$$
+I=K_{\mu\nu}u^\mu u^\nu.
+$$
 
-## 3. Konunun alandaki yeri
+Yol boyunca türev alıp çarpım kuralını uygulayınca
 
-Komşu konular ve yöntemlerin kullanım sınırları içerik yazımı sırasında açıklanacak.
+$$
+\frac{dI}{ds}=u^\alpha u^\mu u^\nu\nabla_\alpha K_{\mu\nu}
++2K_{\mu\nu}u^\mu u^\alpha\nabla_\alpha u^\nu
+$$
 
-## 4. Güncel literatür haritası
+bulunur. İkinci terim geodezik denkleminden sıfırdır. İlk terimde üç $u$ çarpımı indislerde simetrik olduğundan $\nabla K$'nin yalnız simetrik kısmı katkı verir; bu kısım da Killing denkleminden sıfırdır. Dolayısıyla $dI/ds=0$. İspatta afin parametre ve kuvvetsiz geodezik kullandık; dış kuvvet varsa ilave terim genel olarak sıfır olmaz.
 
-Güncel literatür taraması henüz yapılmadı. Kaynak uydurulmamıştır.
+## İlk örnek: düzlemde iki korunmuş büyüklük
 
-## 5. Araştırmacının not defteri
+Öklid düzleminde $ds^2=dx^2+dy^2$ ve $K=dx\otimes dx$ seçelim. Kartezyen koordinatlarda $K$'nin bileşenleri sabit, bağlantı sıfır olduğundan $\nabla K=0$. Düz çizgi $x=x_0+v_xs$, $y=y_0+v_ys$ üzerinde
 
-Yeniden üretilebilir hesap adımları ve hata kontrolleri daha sonra eklenecek.
+$$
+I=K_{ij}u^iu^j=v_x^2
+$$
 
-## 6. Kaynakça, ileri okuma ve doğrulama kaydı
+sabit çıkar. Burada $K$, $x$ öteleme Killing alanının indisi indirilmiş biçiminin kendisiyle çarpımıdır. Yani bulduğumuz ikinci dereceden sabit, zaten bildiğimiz doğrusal sabidin karesidir. Bu örnek doğru bir Killing tensörüdür ama yeni bağımsız bilgi taşıması gerekmez.
 
-Kaynakça ve matematik/tarih doğrulaması henüz yapılmadı.
+![Düzlemde iki sabit hız bileşeninin bir doğru üzerindeki gösterimi.](/illustrations/killing-tensor-hiz.svg)
+
+Şekilde hız okunun yatay bileşeni $v_x$'tir. Öklid düzlemindeki bu basit örnek, Kerr'in gerçek bir yörüngesinin çizimi değildir.
+
+## İndirgenebilir ve indirgenemez
+
+Metrik uyumluluğundan $g_{\mu\nu}$ de Killing tensörüdür; verdiği $g(u,u)$ sabidi geodeziğin normudur. Killing vektörlerinin simetrik tensör çarpımları ve bunların **sabit katsayılı** toplamları da Killing tensörleri verir. Böyle bilinen nesnelerle ifade edilebilenlere indirgenebilir denir. Seçilen uzaydaki metrik ve Killing vektörlerinin bu tür çarpımlarıyla yazılamayan bir tensör ise indirgenemezdir. Bu, yeni bir ikinci dereceden sabit bulmayı mümkün kılar; fakat yeni sabidin mevcut diğer sabitlerden fonksiyonel bağımsızlığı ayrıca kontrol edilmelidir [1].
+
+## Hamiltonyen bakış ve daha yüksek derece
+
+Kotanjant faz uzayında koordinatlar $(x^\mu,p_\mu)$, geodezik Hamiltonyen $H=\tfrac12g^{\mu\nu}p_\mu p_\nu$ olsun. $I=K^{\mu\nu}p_\mu p_\nu$ için Killing denklemi, doğal Poisson parantezinde
+
+$$
+\{I,H\}=0
+$$
+
+koşuluna karşılık gelir. Böylece $I$, Hamilton akışı boyunca korunur. Genel simetrik $r$-tensör $K_{\mu_1\cdots\mu_r}$ için $\nabla_{(\alpha}K_{\mu_1\cdots\mu_r)}=0$ ise momentuma göre $r$'inci dereceden integral elde edilir. Simetrik tensörlerin Schouten–Nijenhuis parantezi, bu tür polinom fonksiyonların Poisson parantezini geometrik dilde incelemeye yarar; işaret ve normalizasyon kullanılan tanıma göre değişebilir.
+
+## Bir aday nasıl sınanır?
+
+Önce tensörün simetrisini ve $\nabla_{(\alpha}K_{\mu\nu)}=0$ denkleminin bütün bağımsız bileşenlerini kontrol ederiz. Bu denklem bir kısmi diferansiyel denklem sistemidir: Bir noktada sağlanması bütün bölgede çözüm olduğunu göstermez. Türevleri birbirinin yerine geçirince eğrilik içeren uyumluluk koşulları ortaya çıkar. Bir de ikinci dereceden formun özvektörlerine bakmak, uygun koordinatlarda Hamilton–Jacobi denkleminin ayrılması için yol gösterebilir; bunun yeterli olması için ayrıca uygun koşullar gerekir [2].
+
+## Kaynakça
+
+1. Valeri P. Frolov, Pavel Krtouš ve David Kubizňák, [“Black holes, hidden symmetries, and complete integrability”](https://arxiv.org/abs/1705.05482), özellikle Killing tensörleri ve jeodezik integraller.
+2. Martin Walker ve Roger Penrose, [“On quadratic first integrals of the geodesic equations for type [22] spacetimes”](https://doi.org/10.1007/BF01649445), *Communications in Mathematical Physics* 18 (1970), 265–274.
 
 ## Ön koşullar ve konu bağlantıları
 

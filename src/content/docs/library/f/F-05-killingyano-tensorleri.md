@@ -1,8 +1,8 @@
 ---
 title: "Killing–Yano tensörleri"
-description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
+description: "Tanımlar, örnek hesaplar ve kaynaklarla matematiksel fizik dersi."
 contentType: topic
-status: skeleton
+status: ready
 topicId: "F.05"
 groupCode: "F"
 prerequisites: ["F.01", "C.06"]
@@ -10,53 +10,75 @@ prerequisiteReview: mapped
 relatedTopics: ["C.06", "F.01"]
 scope: |
   Kentaro Yano'nun çalışmaları, antisimetrik tensörler ve formlar, KY denklemi, genel rank/p-form, kovaryant türev, eğrilik koşulları, KY formundan Killing tensörü üretimi, geodezik hareket ve paralel taşımada rol, spinli parçacıklar, Dirac simetrileri, Schwarzschild ve Kerr örnekleri.
-outline: ["0. Okuma rehberi", "1. Hikâye", "2. Kalem ve kâğıt", "3. Konunun alandaki yeri", "4. Güncel literatür haritası", "5. Araştırmacının not defteri", "6. Kaynakça ve doğrulama kaydı"]
+outline: ["Okuma rehberi", "Temel kavramlar", "Örnek ve hesap", "Kaynakça"]
 ---
 
 <div data-reading-tools data-record-id="F.05" data-record-type="topic"></div>
 
+## Okuma rehberi
 
-> **İçerik durumu: iskelet.** Bu kayıt konu başlığını ve planlanan kapsamı korur. Aşağıdaki bölümler yazılmış akademik anlatım, kaynak doğrulaması veya tamamlanmış türetim değildir.
+Killing tensörü simetrikti: İki indisin yeri değişince değer aynı kalıyordu. Şimdi ters davranan bir nesneyle karşılaşacağız. İlk bakışta antisimetrik bir tensörün, simetrik bir hız çarpımıyla sıfırdan farklı bir şey vermesi zor görünür. Gerçekten de doğrudan $f_{\mu\nu}u^\mu u^\nu=0$ olur. Ama bu tensörü iki kez kullanınca yeni ve yararlı bir simetrik tensör elde edebiliriz. Killing–Yano fikrinin merkezinde bu gözlem vardır [1, 2].
 
-## 0. Okuma rehberi
+## Antisimetrik tensör nedir?
 
-Aşağıdaki bağlantılar önerilen hazırlıktır, zorunlu okuma sırası değildir. Dosyada hatırlatılacak matematiksel ve fiziksel kavramlar, amaç ve teknik terimlerin İngilizce karşılıkları içerik yazımı sırasında eklenecek.
+Bir iki-form $f$ için $f_{\mu\nu}=-f_{\nu\mu}$'dur. Bu yüzden $f_{\mu\mu}=0$ ve iki vektörün sırası değişince $f(v,w)=-f(w,v)$. Düzlemde $dx\wedge dy$, yönlü alanı ölçen basit bir iki-formdur: iki vektörün oluşturduğu paralelkenarın yönünü ters çevirirsek işaret değişir.
 
-## Planlanan akademik kapsam
+Tensörlerin kovaryant türevi, bu yerel bilgiyi eğri uzayda karşılaştırmamıza yarar. Antisimetrik bir $f_{\mu\nu}$ **Killing–Yano iki-formu** ise
 
-Kentaro Yano'nun çalışmaları, antisimetrik tensörler ve formlar, KY denklemi, genel rank/p-form, kovaryant türev, eğrilik koşulları, KY formundan Killing tensörü üretimi, geodezik hareket ve paralel taşımada rol, spinli parçacıklar, Dirac simetrileri, Schwarzschild ve Kerr örnekleri.
+$$
+\nabla_\alpha f_{\mu\nu}+\nabla_\mu f_{\alpha\nu}=0.
+$$
 
-## 1. Hikâye
+Bunu $\nabla_{(\alpha}f_{\mu)\nu}=0$ diye de yazarız. $f$'nin kendi iki indisi antisimetrikken, türev indisi ile ilk indis üzerindeki **simetrik** toplam sıfırdır. Bu iki özelliği karıştırmamak gerekir. Daha genel bir $p$-form için aynı fikir, $\nabla_Xf$'nin $(p+1)$-form gibi tamamen antisimetrik davranmasıyla ifade edilir [1].
 
-Tarihsel bağlam ve kaynakları, içerik üretimi aşamasında araştırılacak.
+## Bir örneği tamamen hesaplayalım
 
-## 2. Kalem ve kâğıt
+Düz Öklid düzleminde $f=dx\wedge dy$ seçelim. Kartezyen koordinatlarda tek bağımsız bileşen $f_{xy}=1$'dir; $f_{yx}=-1$. Bileşenler sabit ve bağlantı sıfır olduğu için $\nabla f=0$: Killing–Yano denklemi sağlanır.
 
-Matematiksel tanımlar, notasyon, varsayımlar, türetimler, örnekler, sınır durumları ve fiziksel yorum bu başlık altında planlanacak.
+Şimdi
 
-### Temel okuma
+$$
+K_{ij}=f_{ik}f_j{}^k
+$$
 
-Temel kavramlar ve gerekli hatırlatmalar henüz yazılmadı.
+kuralını uygulayalım. Düzlemde indisleri $\delta_{ij}$ ile yükseltince $K_{xx}=1$, $K_{yy}=1$, $K_{xy}=0$ çıkar; yani $K=g$'dir. Bu örnek yöntemi gösterir, ancak verdiği $K_{ij}u^iu^j$ sadece hız normudur: otomatik olarak yeni, bağımsız bir integral elde etmedik.
 
-### İleri okuma
+![İki-formun iki vektöre atadığı yönlü alan.](/illustrations/iki-form-alan.svg)
 
-İleri sonuçlar ve araştırma bağlantıları henüz planlanmadı.
+İki okun oluşturduğu paralelkenarın yönünü ters çevirince iki-formun değeri işaret değiştirir. Resim Öklid düzlemindeki $dx\wedge dy$ örneğine aittir; genel Lorentz uzayında “alan” sözcüğü aynı sıradan görsel anlamla kullanılmamalıdır.
 
-## 3. Konunun alandaki yeri
+## İki-formdan Killing tensörüne
 
-Komşu konular ve yöntemlerin kullanım sınırları içerik yazımı sırasında açıklanacak.
+Genel bir Killing–Yano iki-formu için
 
-## 4. Güncel literatür haritası
+$$
+K_{\mu\nu}=f_{\mu\rho}f_\nu{}^\rho
+$$
 
-Güncel literatür taraması henüz yapılmadı. Kaynak uydurulmamıştır.
+simetrik bir tensördür ve Killing tensörü denklemini sağlar. Simetriklik, çarpımdaki ortak indisin toplanmasından görülür. Killing denklemini kontrol ederken çarpım kuralını uygular ve $\nabla_\alpha f_{\mu\nu}=-\nabla_\mu f_{\alpha\nu}$ özelliğini kullanırız; simetrikleştirilmiş terimler birbirini götürür. Böylece afin geodezikte $K_{\mu\nu}u^\mu u^\nu$ sabit olur. Bazı yazarlar ikinci $f$'nin indis sırasını ters aldığından $K$'yı eksi işaretle tanımlar; tanımların birbirine göre kontrol edilmesi gerekir [1].
 
-## 5. Araştırmacının not defteri
+## Geodezik boyunca taşınan vektör
 
-Yeniden üretilebilir hesap adımları ve hata kontrolleri daha sonra eklenecek.
+Bir geodeziğin teğeti $u$ için $w_\mu=f_{\mu\nu}u^\nu$ tanımlayalım. $u$ geodezik olduğunda
 
-## 6. Kaynakça, ileri okuma ve doğrulama kaydı
+$$
+u^\alpha\nabla_\alpha w_\mu
+=u^\alpha u^\nu\nabla_\alpha f_{\mu\nu}=0.
+$$
 
-Kaynakça ve matematik/tarih doğrulaması henüz yapılmadı.
+Sonuç sıfırdır; çünkü Killing–Yano denklemiyle türev indisi ile $\nu$ üzerindeki ilgili kısım antisimetriktir, $u^\alpha u^\nu$ ise simetriktir. Dolayısıyla $w$ geodezik boyunca paralel taşınır. Ayrıca $w_\mu u^\mu=0$: simetrik hız çarpımı ile antisimetrik $f$'nin büzülmesi sıfırdır. Bu, yol boyunca uygun bazların kurulmasında somut bir yarardır.
+
+## Kerr ve daha ileri kullanım
+
+Kerr geometrisinin uygun Killing–Yano iki-formunun karesi, Carter korunumuyla ilişkili Killing tensörünü üretir [1, 2]. Schwarzschild limitinde simetri yapısı daha da özelleşir; koordinatlarda alınan limit ile kullanılan bazın düzenliliği birlikte değerlendirilmelidir.
+
+Spinli test cisimlerinde paralel taşınan yönler ve yaklaşık korunmuş nicelikler önem kazanır. Kuantum alanları için de Killing–Yano formları Dirac denkleminin bazı simetri operatörlerinin kurulmasında rol oynar. Bunlar, yukarıda ispatladığımız **spinsiz afin geodezik** korunumundan daha ileri sonuçlardır; spin-kuvveti olan her hareketin aynı $Kuu$ sabitine sahip olduğu sonucu doğrudan çıkmaz [1].
+
+## Kaynakça
+
+1. Valeri P. Frolov, Pavel Krtouš ve David Kubizňák, [“Black holes, hidden symmetries, and complete integrability”](https://arxiv.org/abs/1705.05482): Killing–Yano formları ve geodezikler.
+2. Martin Walker ve Roger Penrose, [“On quadratic first integrals of the geodesic equations for type [22] spacetimes”](https://doi.org/10.1007/BF01649445), *Communications in Mathematical Physics* 18 (1970), 265–274.
+3. Kentaro Yano, [“Some Remarks on Tensor Fields and Curvature”](https://doi.org/10.2307/1969782), *Annals of Mathematics* 55 (1952), 328–347.
 
 ## Ön koşullar ve konu bağlantıları
 

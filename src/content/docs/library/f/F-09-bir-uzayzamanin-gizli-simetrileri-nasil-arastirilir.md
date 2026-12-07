@@ -1,8 +1,8 @@
 ---
 title: "Bir uzayzamanın gizli simetrileri nasıl araştırılır?"
-description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
+description: "Tanımlar, örnek hesaplar ve kaynaklarla matematiksel fizik dersi."
 contentType: topic
-status: skeleton
+status: ready
 topicId: "F.09"
 groupCode: "F"
 prerequisites: ["F.01", "F.03"]
@@ -10,53 +10,59 @@ prerequisiteReview: mapped
 relatedTopics: ["F.01", "F.03"]
 scope: |
   Metrik analizi, koordinat bağımlılığı, Killing vektörü ve tensörü ansatzları, aşırı belirlenmiş PDE sistemleri, KY/CKY çözümleri, eğrilikten gelen gerekli koşullar, ayrılabilir koordinatlar, indirgenebilirlik, bağımsızlık testleri, Poisson parantezleri, integrallenebilirlik/süperintegrallenebilirlik, pertürbe geometride yaklaşık integraller, sembolik hesaplama, karşı örnekler, limit ve literatür kontrolleri. Bağımsız araştırma için uygulamalı yöntem dosyası.
-outline: ["0. Okuma rehberi", "1. Hikâye", "2. Kalem ve kâğıt", "3. Konunun alandaki yeri", "4. Güncel literatür haritası", "5. Araştırmacının not defteri", "6. Kaynakça ve doğrulama kaydı"]
+outline: ["Okuma rehberi", "Temel kavramlar", "Örnek ve hesap", "Kaynakça"]
 ---
 
 <div data-reading-tools data-record-id="F.09" data-record-type="topic"></div>
 
+## Okuma rehberi
 
-> **İçerik durumu: iskelet.** Bu kayıt konu başlığını ve planlanan kapsamı korur. Aşağıdaki bölümler yazılmış akademik anlatım, kaynak doğrulaması veya tamamlanmış türetim değildir.
+Elimize yeni bir metrik verildiğini düşünelim. Önceki bölümlerdeki Kerr sabitine benzeyen başka bir korunum var mı? “Benziyor” diye varsaymak yeterli değildir. Bu bölüm, bir adayı bulmaktan onun gerçekten korunduğunu göstermeye kadar izlenebilecek bir araştırma yoludur [1, 2].
 
-## 0. Okuma rehberi
+## Önce geometriyi tanıyın
 
-Aşağıdaki bağlantılar önerilen hazırlıktır, zorunlu okuma sırası değildir. Dosyada hatırlatılacak matematiksel ve fiziksel kavramlar, amaç ve teknik terimlerin İngilizce karşılıkları içerik yazımı sırasında eklenecek.
+Metriğin koordinatlarını, imzasını, parametrelerini ve hangi bölgede terslenebilir olduğunu yazın. Bir bileşende görülen ıraksama koordinat sorunundan kaynaklanabilir; koordinat değişmezleri ve uygun başka yamalar incelenmelidir. Metrik katsayıları bir koordinata bağlı değilse karşılık gelen koordinat vektörü yerel bir Killing adayıdır. Fakat yalnız bu yöntemle, seçilmiş koordinatlarda açık görünmeyen bütün simetrileri bulduğunuzu iddia edemezsiniz.
 
-## Planlanan akademik kapsam
+Sonra $\nabla_{(\mu}\xi_{\nu)}=0$ Killing denklemini ve ikinci dereceden simetri arıyorsanız $\nabla_{(\alpha}K_{\mu\nu)}=0$ sistemini kurun. Bilinmeyen bileşen sayısından daha fazla denklem çıkabildiği için sistem genellikle **aşırı belirlenmiştir**. Belirli bir ansatz, örneğin bütün bileşenlerin yalnız $r$'ye bağlı olması, problemi daraltır ama o varsayıma uymayan çözümleri baştan dışlar [1].
 
-Metrik analizi, koordinat bağımlılığı, Killing vektörü ve tensörü ansatzları, aşırı belirlenmiş PDE sistemleri, KY/CKY çözümleri, eğrilikten gelen gerekli koşullar, ayrılabilir koordinatlar, indirgenebilirlik, bağımsızlık testleri, Poisson parantezleri, integrallenebilirlik/süperintegrallenebilirlik, pertürbe geometride yaklaşık integraller, sembolik hesaplama, karşı örnekler, limit ve literatür kontrolleri. Bağımsız araştırma için uygulamalı yöntem dosyası.
+## Elle yapılabilen bir araştırma
 
-## 1. Hikâye
+Öklid düzleminde $g=dx^2+dy^2$ ve bilinmeyen simetrik $K_{xx},K_{xy},K_{yy}$ olsun. Bağlantı sıfırdır. Killing tensörü denkleminin bağımsız bileşenleri
 
-Tarihsel bağlam ve kaynakları, içerik üretimi aşamasında araştırılacak.
+$$
+\partial_xK_{xx}=0,\quad \partial_yK_{yy}=0,\quad
+\partial_yK_{xx}+2\partial_xK_{xy}=0,\quad
+\partial_xK_{yy}+2\partial_yK_{xy}=0.
+$$
 
-## 2. Kalem ve kâğıt
+Şimdi $K_{xx}=y^2$, $K_{xy}=-xy$, $K_{yy}=x^2$ adayını deneyelim. İlk iki türev sıfırdır; üçüncüsü $2y-2y=0$, dördüncüsü $2x-2x=0$ verir. Dolayısıyla
 
-Matematiksel tanımlar, notasyon, varsayımlar, türetimler, örnekler, sınır durumları ve fiziksel yorum bu başlık altında planlanacak.
+$$
+K_{ij}u^iu^j=(yu^x-xu^y)^2
+$$
 
-### Temel okuma
+korunur. Fakat burada durmayalım: Bu ifade dönme Killing alanından gelen açısal momentumun karesidir. Yeni bir Killing tensörü bulduk; ama yeni ve bağımsız gizli integral bulmuş olmadık. **İndirgenebilirlik kontrolü** bu ayrımı yapar.
 
-Temel kavramlar ve gerekli hatırlatmalar henüz yazılmadı.
+## Bağımsızlık ve involüsyon ayrı kontrollerdir
 
-### İleri okuma
+$2n$ boyutlu faz uzayında aday sabitler $I_1,\ldots,I_k$ olsun. Fonksiyonel bağımsızlık için $dI_1,\ldots,dI_k$ diferansiyellerinin ilgili düzenli bölgede bağımsızlığı, eşdeğer olarak uygun Jacobian'ın rankı incelenir. Tek bir sayısal noktada rankın yüksek çıkması o nokta yakınında bilgi verir; bütün küresel bölgenin kanıtı değildir. Özel yörüngelerde rank düşebilir.
 
-İleri sonuçlar ve araştırma bağlantıları henüz planlanmadı.
+Ardından Poisson parantezlerini hesaplayın. Her $I_i$ için $\{I_i,H\}=0$ olması korunumu verir; Liouville integrallenebilirliği için seçilen $n$ integralin birbirleriyle de $\{I_i,I_j\}=0$ sağlaması gerekir. Ek bağımsız integrallerle süperintegrallenebilirlik, ayrı bir sayı ve bağımsızlık problemidir [1].
 
-## 3. Konunun alandaki yeri
+## Başka yapılar ve yaklaşık simetri
 
-Komşu konular ve yöntemlerin kullanım sınırları içerik yazımı sırasında açıklanacak.
+Antisimetrik bir aday için KY denklemi, kapalı CKY adayı için $dh=0$ ve ilgili CKY denklemi sınanır. Eğrilikten gelen uyumluluk koşulları bazı adayları elemekte yardımcıdır; gerekli koşulun sağlanması tek başına yeterli çözüm olduğu anlamına gelmez. Hamilton–Jacobi veya dalga denkleminin ayrılması da bir ipucudur; kullanılan metrik, alan ve koordinatlar belirtilmelidir.
 
-## 4. Güncel literatür haritası
+Bir $g_\epsilon=g_0+\epsilon h+O(\epsilon^2)$ pertürbasyonunda aday $I_\epsilon=I_0+\epsilon I_1+O(\epsilon^2)$ yazıldığında **yaklaşık korunum** iddiası için $\{I_\epsilon,H_\epsilon\}=O(\epsilon^2)$ açıkça kontrol edilir. Bu, sonucun hangi bölgede ve ne kadar süre geçerli olduğunu tek başına belirlemez; uzun zamanlarda küçük hatalar birikebilir [2].
 
-Güncel literatür taraması henüz yapılmadı. Kaynak uydurulmamıştır.
+## Sembolik hesap nasıl kontrol edilir?
 
-## 5. Araştırmacının not defteri
+Bir bilgisayar cebiri sistemi metrik tersini, bağlantıyı, kovaryant türevleri ve parantezleri hesaplayabilir. Önce indis konumları ile bağlantı konvansiyonunu sabitleyin; sonra sistemin döndürdüğü **her bağımsız denklem bileşenini** yerine koyup sadeleştirin. İkinci bir kontrol olarak bilinen düz uzay veya Kerr limitine, boyutlara ve farklı düzenli koordinatlardaki tensörel sonuca bakın. Sayısal birkaç örnek hata yakalamaya yardımcıdır; sıfır olduğunu sembolik ispatlamaz. Çalışılan aralığı, kullanılan yazılımı ve varsayımları araştırma notuna kaydetmek sonucu yeniden üretilebilir kılar.
 
-Yeniden üretilebilir hesap adımları ve hata kontrolleri daha sonra eklenecek.
+## Kaynakça
 
-## 6. Kaynakça, ileri okuma ve doğrulama kaydı
-
-Kaynakça ve matematik/tarih doğrulaması henüz yapılmadı.
+1. Valeri P. Frolov, Pavel Krtouš ve David Kubizňák, [“Black holes, hidden symmetries, and complete integrability”](https://arxiv.org/abs/1705.05482): Killing tensörleri, parantezler ve bağımsızlık.
+2. Nicolas Yunes ve Leo C. Stein, [“Non-Spinning Black Holes in Alternative Theories of Gravity”](https://arxiv.org/abs/1101.2921): pertürbatif geometrilere örnek; yaklaşık korunumun verilen modelde ayrıca hesaplanması gerektiği unutulmamalıdır.
 
 ## Ön koşullar ve konu bağlantıları
 

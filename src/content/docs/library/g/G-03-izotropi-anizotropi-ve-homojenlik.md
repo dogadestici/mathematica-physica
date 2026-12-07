@@ -1,8 +1,8 @@
 ---
 title: "İzotropi, anizotropi ve homojenlik"
-description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
+description: "Tanımlar, örnek hesaplar ve kaynaklarla matematiksel fizik dersi."
 contentType: topic
-status: skeleton
+status: ready
 topicId: "G.03"
 groupCode: "G"
 prerequisites: ["C.03", "G.01"]
@@ -11,53 +11,84 @@ relatedTopics: ["C.03", "G.01"]
 conceptIds: ["anisotropy"]
 scope: |
   Geometrik izotropi, homojenlik, küresel simetri ve aralarındaki ayrımlar, madde anizotropisi, radyal ve teğetsel basınç, anizotropik akışkanlar, anizotropi parametresi, gerilmelerin fiziksel kökeni, manyetik alanlar, viskozite, anizotropik TOV, yıldız modelleri, uzayzaman ve madde simetrisi. Küresel simetrinin p_r != p_t olmasına engel olmadığını açıkla. Isı akısız anizotropik akışkan için dört-hız ve birim radyal vektör üzerinden T_mu_nu türetimi, izotropik limit, enerji korunumundan TOV türetimi. Heydarzade çizgisine hazırlık.
-outline: ["0. Okuma rehberi", "1. Hikâye", "2. Kalem ve kâğıt", "3. Konunun alandaki yeri", "4. Güncel literatür haritası", "5. Araştırmacının not defteri", "6. Kaynakça ve doğrulama kaydı"]
+outline: ["Okuma rehberi", "Temel kavramlar", "Örnek ve hesap", "Kaynakça"]
 ---
 
 <div data-reading-tools data-record-id="G.03" data-record-type="topic"></div>
 
+## Okuma rehberi
 
-> **İçerik durumu: iskelet.** Bu kayıt konu başlığını ve planlanan kapsamı korur. Aşağıdaki bölümler yazılmış akademik anlatım, kaynak doğrulaması veya tamamlanmış türetim değildir.
+Bir madde dağılımının her noktada aynı olmasıyla, bir noktadan bakıldığında her yönün aynı görünmesi aynı şey değildir. Örneğin küresel bir yıldızın merkezinden dışarıya doğru yoğunluk azalabilir: yıldız küresel simetrik olsa bile homojen değildir. Dahası yıldızın bir noktasında merkeze doğru olan yön ile yüzeye teğet yönler fiziksel olarak farklı olabilir. Bu bölümde bu ayrımı kullanıp yönlü basınç için denge denklemini çıkaracağız [1, 2].
 
-## 0. Okuma rehberi
+$G=c=1$, $(-,+,+,+)$; $\varepsilon$ enerji yoğunluğu, $p_r$ radyal, $p_t$ teğetsel basınçtır.
 
-Aşağıdaki bağlantılar önerilen hazırlıktır, zorunlu okuma sırası değildir. Dosyada hatırlatılacak matematiksel ve fiziksel kavramlar, amaç ve teknik terimlerin İngilizce karşılıkları içerik yazımı sırasında eklenecek.
+## Homojenlik, izotropi ve küresel simetri
 
-## Planlanan akademik kapsam
+**Homojenlik**, ele alınan uzaysal geometride uygun simetrilerin noktaları birbirine taşıması ve incelenen alanların bu simetrilere uygun olmasıdır. **İzotropi**, belirli bir noktada yönlerin uygun dönmeler altında eşdeğerliğidir. Bir skalerin sabit olması tek başına bütün geometrinin homojenliğini kanıtlamaz; bir nokta çevresindeki izotropi de bütün noktalar arasında homojenlik olduğunu tek başına söylemez.
 
-Geometrik izotropi, homojenlik, küresel simetri ve aralarındaki ayrımlar, madde anizotropisi, radyal ve teğetsel basınç, anizotropik akışkanlar, anizotropi parametresi, gerilmelerin fiziksel kökeni, manyetik alanlar, viskozite, anizotropik TOV, yıldız modelleri, uzayzaman ve madde simetrisi. Küresel simetrinin p_r != p_t olmasına engel olmadığını açıkla. Isı akısız anizotropik akışkan için dört-hız ve birim radyal vektör üzerinden T_mu_nu türetimi, izotropik limit, enerji korunumundan TOV türetimi. Heydarzade çizgisine hazırlık.
+**Küresel simetri**, seçilen merkezin çevresindeki dönmelerin geometrik/madde yapısını korumasıdır. Sabit $r$ üzerindeki noktalar eşdeğer olabilirken, farklı $r$'lerde yoğunluk farklı olabilir. Ayrıca merkez dışındaki bir noktada radyal doğrultu geometrik olarak ayırt edilir; iki teğetsel yön ise dönme simetrisiyle eşdeğerdir. Bu yüzden $p_r\ne p_t$ olması küresel simetriyle çelişmez [2].
 
-## 1. Hikâye
+![Küresel bir cisimde radyal ve teğetsel basınç yönleri.](/illustrations/basinc-yonleri.svg)
 
-Tarihsel bağlam ve kaynakları, içerik üretimi aşamasında araştırılacak.
+Merkezden seçilen bir noktaya uzanan yön radyal, küre yüzeyine değen yön teğetseldir. Şema basınçların sayısal büyüklüğünü göstermiyor.
 
-## 2. Kalem ve kâğıt
+## Tensörü sıfırdan kuralım
 
-Matematiksel tanımlar, notasyon, varsayımlar, türetimler, örnekler, sınır durumları ve fiziksel yorum bu başlık altında planlanacak.
+$u^\mu$ akışkanın birim zamansı dört-hızı, $s^\mu$ ise ona dik birim radyal vektör olsun:
 
-### Temel okuma
+$$
+u_\mu u^\mu=-1,\quad s_\mu s^\mu=1,\quad u_\mu s^\mu=0.
+$$
 
-Temel kavramlar ve gerekli hatırlatmalar henüz yazılmadı.
+$h_{\mu\nu}=g_{\mu\nu}+u_\mu u_\nu$ yerel uzaya, $h_{\mu\nu}-s_\mu s_\nu$ iki teğetsel yöne izdüşürür. Isı akısı bulunmayan anizotropik tensör bu nedenle
 
-### İleri okuma
+$$
+T_{\mu\nu}=\varepsilon u_\mu u_\nu+p_r s_\mu s_\nu
++p_t(h_{\mu\nu}-s_\mu s_\nu)
+$$
 
-İleri sonuçlar ve araştırma bağlantıları henüz planlanmadı.
+olarak yazılır. $p_r=p_t=p$ koyunca $T_{\mu\nu}=\varepsilon u_\mu u_\nu+ph_{\mu\nu}$, yani mükemmel akışkan elde edilir. Yerel ortonormal bazda bu tensör $\operatorname{diag}(\varepsilon,p_r,p_t,p_t)$'dir. Anizotropi farkını burada $\Delta=p_t-p_r$ seçiyoruz; bazı kaynaklar bunun ters işaretini kullanır.
 
-## 3. Konunun alandaki yeri
+## Dengeden anizotropik TOV'a
 
-Komşu konular ve yöntemlerin kullanım sınırları içerik yazımı sırasında açıklanacak.
+Durağan, küresel simetrik bir bölgede
 
-## 4. Güncel literatür haritası
+$$
+ds^2=-e^{2\Phi(r)}dt^2+\frac{dr^2}{1-2m(r)/r}+r^2d\Omega^2
+$$
 
-Güncel literatür taraması henüz yapılmadı. Kaynak uydurulmamıştır.
+olsun. $r$ alan yarıçapı, $m(r)$ kütle fonksiyonu ve $\Phi(r)$ metrik potansiyelidir. Akışkan bu koordinatlarda duruyor; ısı akısı yok, $\Lambda=0$ ve $r>2m(r)$ olan düzenli statik bölgede çalışıyoruz. Einstein denklemlerinin uygun bileşenleri
 
-## 5. Araştırmacının not defteri
+$$
+m'=4\pi r^2\varepsilon,\qquad
+\Phi'=\frac{m+4\pi r^3p_r}{r(r-2m)}
+$$
 
-Yeniden üretilebilir hesap adımları ve hata kontrolleri daha sonra eklenecek.
+verir. Şimdi $\nabla_\mu T^\mu{}_r=0$ radyal korunum denklemine bakalım. Bunu açıkça görelim: karışık tensör için $\nabla_\mu T^\mu{}_r=\partial_\mu T^\mu{}_r+\Gamma^\mu{}_{\mu\lambda}T^\lambda{}_r-\Gamma^\lambda{}_{\mu r}T^\mu{}_{\lambda}$. Durağan diyagonal tensörde ilk terim $p_r'$ olur. İkinci ve üçüncü terimlerde radyal bağlantı katkıları birbirini götürür; $\Gamma^t{}_{tr}=\Phi'$ ve $\Gamma^\theta{}_{\theta r}=\Gamma^\varphi{}_{\varphi r}=1/r$ kalır. Zaman yönünden $(\varepsilon+p_r)\Phi'$, iki açısal yönden toplam $2(p_r-p_t)/r$ gelir. Sonuç
 
-## 6. Kaynakça, ileri okuma ve doğrulama kaydı
+$$
+p_r'+(\varepsilon+p_r)\Phi'+\frac{2}{r}(p_r-p_t)=0.
+$$
 
-Kaynakça ve matematik/tarih doğrulaması henüz yapılmadı.
+$\Phi'$ yerine yukarıdaki ifadeyi koyup $p_r'$'yü yalnız bırakırsak
+
+$$
+\frac{dp_r}{dr}=-\frac{(\varepsilon+p_r)(m+4\pi r^3p_r)}{r(r-2m)}
++\frac{2(p_t-p_r)}{r}
+$$
+
+elde edilir: bu **anizotropik TOV denklemi**dir. İlk terim izotropik TOV'daki çekim/dengelenme terimidir; ikinci terimin işareti $\Delta$ seçimimizle pozitiftir. $p_t=p_r$ olduğunda önceki bölümdeki izotropik denkleme geri döneriz [2]. Bu denklem tek başına yıldız modeli oluşturmaz: durum denklemi, anizotropi modeli, düzenli merkez ve uygun yüzey eşleştirmesi gerekir.
+
+## Merkez ve fiziksel yorum
+
+$2\Delta/r$ terimi nedeniyle $r\to0$ davranışı dikkatle incelenmelidir. Düzenli ve düzgün küresel simetrik bir merkezde seçkin radyal yön bulunmadığından basınçlar merkezde eşit olmalıdır; düzgün modellerde farkın merkeze yaklaşırken uygun hızla sıfıra gitmesi gerekir. Bu şartı yalnızca $r=0$ noktasına değer atayarak geçiştiremeyiz.
+
+Yönlü gerilmeler manyetik alan, viskozite veya başka madde yapılarından kaynaklanabilir; belirli bir manyetik alan yönü bütün bir yıldızda küresel simetriyi bozabilir. Dolayısıyla “manyetik alan var” demek, yukarıdaki küresel simetrik tensörün otomatik olarak geçerli olduğunu göstermez. Geometri ve madde simetrileri model içinde birlikte kontrol edilmelidir.
+
+## Kaynakça
+
+1. Sean Carroll, [*Lecture Notes on General Relativity*](https://arxiv.org/abs/gr-qc/9712019): simetri, akışkan ve küresel metrikler.
+2. José D. V. Arbañil ve M. Malheiro, [“Radial stability of anisotropic strange quark stars”](https://arxiv.org/abs/1607.03984): yönlü basınçlar ve anizotropik denge denklemleri.
 
 ## Ön koşullar ve konu bağlantıları
 
