@@ -1,8 +1,8 @@
 ---
 title: "Quasinormal modlar ve Leaver sürekli kesir yöntemi"
-description: "Planlanan konu: Kompleks frekans, Frobenius açılımı, rekürans ve sınır koşulları."
+description: "Kompleks frekans, Frobenius açılımı, rekürans ve sınır koşulları."
 contentType: topic
-status: skeleton
+status: ready
 topicId: "Q.03"
 groupCode: "Q"
 prerequisites: ["J.05"]
@@ -15,18 +15,51 @@ outline: ["Konu ve araştırma sorusu", "Tarihsel bağlam", "Tanımlar ve türet
 
 <div data-reading-tools data-record-id="Q.03" data-record-type="topic"></div>
 
-> **Planlanan içerik.** Bu sayfa henüz yazılmadı; aşağıdaki başlıklar hazırlanacak dersin kapsamını gösterir.
+## Çanın sesi neden sonsuza kadar aynı kalmaz?
 
-## Konu ve araştırma sorusu
+Bir çana vurduğunuzda duyduğunuz titreşim giderek söner: enerji çevreye yayılır. Kara delik pertürbasyonlarında da olay ufkuna ve uzaklara enerji taşıyan benzer sönümlü davranışlar vardır. Ancak bu, kara deliğin bir yüzeyinin çan gibi titreştiği anlamına gelmez; titreşen şey uzayzaman ve alan pertürbasyonlarıdır.
 
-Kompleks frekans, Frobenius açılımı, rekürans ve sınır koşulları.
+Kara deliklerin sönümlü modları 1970'lerde yoğun biçimde incelendi. Edward Leaver 1985'te Kerr problemi için, seri açılımı ve sürekli kesirleri kullanarak frekansları hesaplayan etkili bir yöntem sundu [1]. Bugün bu modlar birleşme sonrası sinyalin **ringdown** denen bölümünü anlamada kullanılır.
 
-## Hazırlanacak çalışma
+## Kompleks frekansı okumak
 
-Bir reküransın sürekli kesre dönüştürülmesi. Tarihsel gelişim, gerekli kavramların tanımları, gösterilen ara adımlar, uygun görseller ve kaynakça içerik yazımında eklenecek. Matematiksel ve gözlemsel iddialar özgün kaynaklarla doğrulanacak.
+Zaman bağımlılığını $e^{-i\omega t}$ seçelim ve $\omega=\omega_R+i\omega_I$ yazalım. O zaman
 
-## Ön koşullar
+$$e^{-i\omega t}=e^{-i\omega_Rt}e^{\omega_It}.$$
 
-- [Quasinormal modlar ve kara delik spektroskopisi](/library/j/j-05-quasinormal-modlar-ve-kara-delik-spektroskopisi/)
+Dolayısıyla bu konvansiyonda $\omega_I<0$ sönümü, $\tau=-1/\omega_I$ ise genlik için sönüm zamanını gösterir. Örneğin $\omega=2-0.1i$ ise genlik $e^{-0.1t}$ ile azalır ve $\tau=10$ olur; bunların birimi seçilen zaman birimine bağlıdır. Ters zaman işaretiyle çalışan kaynaklarda işaret koşulu da tersine döner.
+
+Radyal denklem, uygun $r_*$ tortoise koordinatıyla çoğu basit örnekte
+
+$$\frac{d^2\psi}{dr_*^2}+[\omega^2-V(r)]\psi=0$$
+
+şeklindedir. Ufukta içeri düşen, sonsuzda dışarı giden sınır koşullarını isteriz. $e^{-i\omega t}$ seçimiyle uygun asimptotik bölgelerde bunlar sırasıyla $e^{-i\omega r_*}$ ve $e^{+i\omega r_*}$ biçimindedir. Genel spinli ve dönen problemlerde koordinat ve frekans kaymaları ayrıca dikkate alınır. Bu açık sistemin modları, kapalı bir telin gerçek özfrekanslarıyla aynı sınır probleminden gelmez.
+
+## Seriden sürekli kesre
+
+Sınır davranışlarını baştan taşıyan bir çarpan seçip kalan çözümü $\sum_{n=0}^\infty a_n z^n$ serisiyle yazdığımızı düşünelim. Yerine koyma, uygun problemlerde
+
+$$\alpha_n a_{n+1}+\beta_n a_n+\gamma_n a_{n-1}=0\quad(n\geq1),\qquad \alpha_0a_1+\beta_0a_0=0$$
+
+reküransını verir. Katsayılar genellikle $\omega$'ya bağlıdır. $R_n=a_{n+1}/a_n$ tanımlarsak sonraki reküranstan
+
+$$R_n=-\frac{\gamma_{n+1}}{\beta_{n+1}+\alpha_{n+1}R_{n+1}}$$
+
+elde edilir. Bu ifadeyi yine kendisinin içine yerleştirirsek
+
+$$R_0=-\frac{\gamma_1}{\beta_1-\dfrac{\alpha_1\gamma_2}{\beta_2-\dfrac{\alpha_2\gamma_3}{\beta_3-\cdots}}}.$$
+
+Başlangıç denklemi $\beta_0+\alpha_0R_0=0$ ister. Dolayısıyla sürekli kesrin bu denklemi sağladığı kompleks $\omega$ değerlerini ararız. Gerçekte katsayıların biçimi, seçilen açılım ve sınır koşullarına özgüdür; her üç terimli rekürans fiziksel bir kara delik modu değildir [1, 2].
+
+## Sayısal sonuç nasıl sınanır?
+
+Kesri sonlu bir derinlikte kesmek yaklaşık sonuç verir. Derinlik arttıkça kökün yakınsadığını, sonuçların doğru sınır koşullarına karşılık geldiğini ve bilinen limitlerle uyuştuğunu kontrol etmeliyiz. Ayrıca serinin uygun **minimal çözümünü** seçmek gerekir; aksi halde aynı reküransın yanlış asimptotik dalına yaklaşabiliriz. Kerr'de açısal ayrılma sabiti de frekansa bağlıdır, dolayısıyla açısal ve radyal koşullar birlikte çözülür [1].
+
+Tek bir sönümlü mod bulmak tam bir kararlılık ispatı değildir. Tüm izinli pertürbasyonların ve olası diğer katkıların ayrı incelenmesi gerekir.
+
+## Kaynakça
+
+1. E. W. Leaver, “An analytic representation for the quasi-normal modes of Kerr black holes”, *Proceedings of the Royal Society A* **402** (1985), [doi:10.1098/rspa.1985.0119](https://doi.org/10.1098/rspa.1985.0119).
+2. K. D. Kokkotas ve B. G. Schmidt, [“Quasi-Normal Modes of Stars and Black Holes”](https://link.springer.com/article/10.12942/lrr-1999-2), *Living Reviews in Relativity* (1999).
 
 <a href="/downloads/topic/q-03.md" download="topic-q-03.md">Markdown olarak indir (.md)</a>

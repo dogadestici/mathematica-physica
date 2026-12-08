@@ -1,12 +1,12 @@
 ---
 title: "pp-dalgaları, Kundt uzayzamanları ve AdS dalgaları"
-description: "Planlanan konu: pp-dalgaları, Kundt uzayzamanları ve AdS dalgaları"
+description: "pp-dalgaları, Kundt uzayzamanları ve AdS dalgaları"
 contentType: topic
-status: skeleton
+status: ready
 topicId: "Z.11"
 groupCode: "Z"
 prerequisites: []
-prerequisiteReview: pending
+prerequisiteReview: foundational
 relatedTopics: []
 scope: |
   pp-dalgaları, Kundt uzayzamanları ve AdS dalgaları konusunun temel kavramları, tarihsel gelişimi ve ilgili uygulamaları.
@@ -15,6 +15,47 @@ outline: ["Tarihsel bağlam", "Tanımlar", "Türetim ve örnekler", "Kaynaklar"]
 
 <div data-reading-tools data-record-id="Z.11" data-record-type="topic"></div>
 
-> **Planlanan içerik.** Bu konu henüz yazılmadı. Tarihsel gelişimi, tanımları, hesapları, uygun görselleri ve kaynaklarıyla hazırlanacak.
+## Tam dalgalar: küçük pertürbasyon varsaymadan
+
+Kütleçekim dalgalarını çoğu zaman düz uzayzaman üzerine küçük bir pertürbasyon olarak tanıtırız. Einstein denklemlerinin doğrusal olmayan tam çözümleri arasında da dalga benzeri geometriler bulunur. Hans Brinkmann'ın çalışmalarıyla ilişkilendirilen ve daha sonra Ehlers ile Kundt'un incelediği çözümler bu tarihsel çizginin önemli parçalarıdır [1].
+
+**pp-dalgası**, uygun tanımda, kovaryant olarak sabit bir null vektör alanı taşıyan dalga benzeri geometridir: $k^ak_a=0$ ve $\nabla_a k^b=0$. Buradaki “parallel” sözcüğü bu geometrik özelliğe işaret eder. Aşağıda yaygın bir Brinkmann koordinat gösterimini kullanacağız.
+
+## Bir metrik ve vakum koşulu
+
+$$ds^2=-2\,du\,dv+dx^2+dy^2+H(u,x,y)du^2.$$
+
+$u$ dalganın null evre koordinatı, $x,y$ enine koordinatlardır; $k=\partial_v$ null ve kovaryant olarak sabittir. Bu işaret seçimiyle sıfır olmayan Ricci bileşeni
+
+$$R_{uu}=-\frac12(\partial_x^2+\partial_y^2)H$$
+
+olur. Bu nedenle kozmolojik sabitsiz vakum Einstein denklemi, $H$ için enine düzlemde Laplace denklemini ister:
+
+$$(\partial_x^2+\partial_y^2)H=0.$$
+
+Örneğin $H=A(u)(x^2-y^2)$ seçelim. $\partial_x^2H=2A(u)$ ve $\partial_y^2H=-2A(u)$ olduğundan toplam sıfırdır. $A(u)$ dalganın profilini belirler. Bir eğrilik bileşeninin sıfır olmaması mümkündür; Ricci tensörünün sıfır olması uzayzamanın mutlaka düz olduğu anlamına gelmez.
+
+![Enine dalga etkisinin şematik gösterimi](/diagrams/pp-dalga.svg)
+
+Şekil, artı kutuplanmaya benzeyen enine sıkışma ve genişleme etkisini temsil eden bir şemadır; belirli bir başlangıç halkasının tam jeodezik evrimi olarak kullanılmamalıdır.
+
+## Kundt ailesi ve AdS dalgaları
+
+**Kundt uzayzamanları**, null, geodezik bir kongrüansın açılımının, kaymasının ve dönüsünün sıfır olduğu geniş bir sınıftır. pp-dalgaları bu sınıfın özel örnekleri arasındadır; her Kundt geometrisinin kovaryant olarak sabit null vektörü olması gerekmez [1]. Böylece “Kundt” ile “pp” aynı anlamda kullanılmamalıdır.
+
+Negatif kozmolojik sabitli **AdS dalgaları** ise uygun limitlerde anti-de Sitter arka planı üzerinde dalga profili taşır. Tipik bir yazımda $z>0$ için
+
+$$ds^2=\frac{\ell^2}{z^2}\left[-2du\,dv+dx^2+dz^2+H(u,x,z)du^2\right].$$
+
+$H=0$ durumunda bu, AdS'nin Poincaré yamasıdır. Genel $H$ için kozmolojik sabitli Einstein denklemleri ayrıca sağlanmalıdır; herhangi bir fonksiyon otomatik olarak çözüm vermez. Konformal çarpan, yukarıdaki düz arka planlı vakum pp-dalgası hesabının doğrudan aynı kalmadığını gösterir.
+
+## Bu çözümleri nasıl yorumlamalı?
+
+Düzlem dalgalar çoğunlukla sonsuz enine uzanım gibi idealleştirmeler taşır. Yerel dalga etkilerini ve tam denklemleri incelemek için yararlıdırlar; doğrudan bir birleşme olayından dedektöre ulaşan sonlu sinyalle özdeşleştirilmemelidirler.
+
+## Kaynakça
+
+1. C. Roche, A. B. Aazami ve C. Cederbaum, [“Exact parallel waves in general relativity”](https://doi.org/10.1007/s10714-023-03083-x), *General Relativity and Gravitation* (2023).
+2. H. Stephani ve çalışma arkadaşları, *Exact Solutions of Einstein's Field Equations*, 2. baskı, Cambridge University Press (2003).
 
 <a href="/downloads/topic/z-11.md" download="topic-z-11.md">Markdown olarak indir (.md)</a>
