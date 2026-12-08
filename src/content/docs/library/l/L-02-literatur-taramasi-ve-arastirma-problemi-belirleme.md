@@ -1,8 +1,8 @@
 ---
 title: "Literatür taraması ve araştırma problemi belirleme"
-description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
+description: "Tarihsel bağlam, açıklamalı örnekler ve kaynaklarla matematiksel fizik dersi."
 contentType: topic
-status: skeleton
+status: ready
 topicId: "L.02"
 groupCode: "L"
 prerequisites: ["L.01"]
@@ -10,53 +10,60 @@ prerequisiteReview: mapped
 relatedTopics: ["L.01"]
 scope: |
   arXiv, INSPIRE HEP, Google Scholar, MathSciNet, zbMATH, anahtar kelime, ileri/geri atıf taraması, review'dan özgün makaleye, benzer adların ayrılması, araştırma boşluğu ve kaynak destekli açık soru, özgünlük taraması, çalışılabilir problem, araştırma riskleri, hoca önerisini bilinçli değerlendirme. Kerr–NUT/Chern–Simons karşılaştırması örneği.
-outline: ["0. Okuma rehberi", "1. Hikâye", "2. Kalem ve kâğıt", "3. Konunun alandaki yeri", "4. Güncel literatür haritası", "5. Araştırmacının not defteri", "6. Kaynakça ve doğrulama kaydı"]
+outline: ["Okuma rehberi", "Temel kavramlar", "Örnek ve hesap", "Kaynakça"]
 ---
 
 <div data-reading-tools data-record-id="L.02" data-record-type="topic"></div>
 
+## Okuma rehberi
 
-> **İçerik durumu: iskelet.** Bu kayıt konu başlığını ve planlanan kapsamı korur. Aşağıdaki bölümler yazılmış akademik anlatım, kaynak doğrulaması veya tamamlanmış türetim değildir.
+Bir araştırma fikri buldunuz: “Dönen kara deliklerde gizli simetriyi inceleyeyim.” Güzel bir başlangıç, ama henüz araştırma problemi değil. Hangi kuram? Hangi metrik? Parçacık hareketi mi, skaler alan mı? Bilinen sonuçlarla yeni soru tam olarak nerede ayrılıyor? Literatür taraması, bu soruları daraltmak ve fikri sınanabilir bir işe dönüştürmek için yapılır.
 
-## 0. Okuma rehberi
+Kerr çözümü 1963’te yayımlandı; Carter 1968’de bu geometride Hamilton–Jacobi denkleminin ayrılmasını ve ek bir sabiti inceledi [1, 2]. Bunu bilmeden “Kerr’de ek sabit var mı?” diye başlamak, zaten cevaplanmış bir soruyu yeniden bulmaya yol açabilir. Ama aynı kaynaklar daha incelikli sorular açar: Belirli bir değişiklik altında hangi geometrik yapı korunuyor? Önemli olan, yeni kelime eklemek değil, önce bilinen sonucun tam varsayımlarını öğrenmektir.
 
-Aşağıdaki bağlantılar önerilen hazırlıktır, zorunlu okuma sırası değildir. Dosyada hatırlatılacak matematiksel ve fiziksel kavramlar, amaç ve teknik terimlerin İngilizce karşılıkları içerik yazımı sırasında eklenecek.
+## İlk adım: soruyu parçalayın
 
-## Planlanan akademik kapsam
+Başlangıç fikrini şu alanlara ayırın:
 
-arXiv, INSPIRE HEP, Google Scholar, MathSciNet, zbMATH, anahtar kelime, ileri/geri atıf taraması, review'dan özgün makaleye, benzer adların ayrılması, araştırma boşluğu ve kaynak destekli açık soru, özgünlük taraması, çalışılabilir problem, araştırma riskleri, hoca önerisini bilinçli değerlendirme. Kerr–NUT/Chern–Simons karşılaştırması örneği.
+| Alan | Örnek |
+| --- | --- |
+| Kuram | Dört boyutlu Einstein vakumu veya açıkça tanımlanmış başka bir kuram |
+| Geometri | Kerr; gerekiyorsa seçilmiş bir pertürbasyon ailesi |
+| Nesne | İkinci dereceden Killing tensörü veya skaler dalga operatörü |
+| Soru | Verilen pertürbasyon mertebesinde uygun bir korunum yasası sürüyor mu? |
+| Kontrol | Pertürbasyon sıfıra giderken bilinen Kerr sonucu geri geliyor mu? |
 
-## 1. Hikâye
+Bu tablo bir araştırma boşluğu bulduğunuzu kanıtlamaz. Yalnızca aramayı yönetilebilir hâle getirir ve hangi kelimelerin birbirine karıştırılmaması gerektiğini gösterir.
 
-Tarihsel bağlam ve kaynakları, içerik üretimi aşamasında araştırılacak.
+## Nerede ve nasıl aramalı?
 
-## 2. Kalem ve kâğıt
+[arXiv](https://arxiv.org/) ön baskılara, sürümlere ve birçok açık metne erişim sağlar. [INSPIRE HEP](https://inspirehep.net/) yüksek enerji fiziği ve ilişkili alanlarda yayın, yazar ve atıf kayıtlarını bir araya getirir. [Google Scholar](https://scholar.google.com/) farklı disiplinlerden geniş bir tarama için kullanılabilir; sonuçları yayıncı ve özgün makaleyle doğrulamak gerekir. [zbMATH Open](https://zbmath.org/) ve [MathSciNet](https://mathscinet.ams.org/) matematik literatürü ve incelemeleri için yararlıdır; MathSciNet’in bazı içerikleri kurumsal erişim gerektirebilir.
 
-Matematiksel tanımlar, notasyon, varsayımlar, türetimler, örnekler, sınır durumları ve fiziksel yorum bu başlık altında planlanacak.
+Önce bir derlemeyle terimleri öğrenin; ardından derlemenin dayandığı özgün makaleye gidin. **Geriye atıf taraması**, bir çalışmanın kaynakçasından daha eski makalelere gitmektir. **İleriye atıf taraması**, o çalışmaya daha sonra atıf yapanları incelemektir. Veritabanı atıf sayıları eksik veya yinelenmiş olabilir; sayıyı tek başına bilimsel doğruluk ölçüsü yapmayın.
 
-### Temel okuma
+![Bir derlemeden özgün kaynağa ve sonraki çalışmalara ilerleyen literatür taraması.](/illustrations/literatur-yolu.svg)
 
-Temel kavramlar ve gerekli hatırlatmalar henüz yazılmadı.
+## Bir örnek: Kerr ile Chern–Simons’u karıştırmadan
 
-### İleri okuma
+“Kerr” bir geometrinin adıdır; “Chern–Simons” ise bağlama göre farklı kuramlarda kullanılan bir terimi ifade edebilir. Önce araştırılan kuramın eylemini ve alan içeriğini belirleyin. Dört boyutlu dinamik Chern–Simons modelinde ek skaler alan ve değişen alan denklemleri vardır; Einstein vakumundaki Kerr’in bütün gizli simetrilerinin yeni modelde aynen sürmesi otomatik değildir [3]. Öte yandan bir ön baskıda yalnız belirli yavaş-dönme veya küçük-bağlaşım mertebesi incelenmiş olabilir. Bu sınırları not etmeden “konu çözülmüş” veya “kimse bakmamış” demek güvenilir değildir.
 
-İleri sonuçlar ve araştırma bağlantıları henüz planlanmadı.
+Nashed ve Bamba’nın [2023 çalışması](https://arxiv.org/abs/2308.06487), dinamik Chern–Simons kütleçekiminde yavaş dönme ve NUT parametresi içeren bir modeli belirli yaklaşık mertebede inceler. Bu nedenle “Kerr–NUT ve Chern–Simons hiç çalışılmadı” demek yanlıştır; makalenin sınırları ve sonraki çalışmalar ayrıca araştırılmalıdır.
 
-## 3. Konunun alandaki yeri
+Araştırma sorusu daha somut hâle gelebilir: “Belirli bir yaklaşık metrikte, belirtilen mertebeye kadar ikinci dereceden bir tensör ansatzı Killing tensörü denklemini sağlıyor mu?” Önce metrik ve mertebe, sonra ansatz, bağımsızlık ve hata terimleri belirlenir. Böyle bir ansatz içinde çözüm çıkmaması bütün olası tensörlerin bulunmadığını kanıtlamaz.
 
-Komşu konular ve yöntemlerin kullanım sınırları içerik yazımı sırasında açıklanacak.
+## Araştırma boşluğu nasıl savunulur?
 
-## 4. Güncel literatür haritası
+Önce son derlemeleri ve yakın tarihli makaleleri bulun; ardından ilgili özgün sonucu, kullanılan varsayımları ve daha sonra yapılan genellemeleri bir zaman çizelgesine yazın. Benzer adları olan yazarları kurum, ORCID veya yayın geçmişiyle ayırın. Arama gününü, anahtar kelimeleri ve erişemediğiniz kaynakları kaydedin. Soruya en yakın karşı örneği özellikle arayın.
 
-Güncel literatür taraması henüz yapılmadı. Kaynak uydurulmamıştır.
+Örneğin Gray ve Kubizňák’ın 2024 çalışması [4], belirli Kerr–NUT–AdS geometrilerinde skaler alanlar için simetri operatörlerini ele alır. Bu çalışma, yukarıdaki varsayımsal Chern–Simons sorusunun otomatik cevabı değildir; ama “hangi geometri, hangi alan denklemi ve hangi simetri?” ayrımını pratiğe dökmek için bir başlangıç kaynağıdır. Bir danışmanın önerisini değerlendirirken de aynı tablo kullanılabilir: Beklenen çıktı, gerekli ön bilgi ve yapılabilir kapsam açıkça yazılır.
 
-## 5. Araştırmacının not defteri
+## Kaynakça
 
-Yeniden üretilebilir hesap adımları ve hata kontrolleri daha sonra eklenecek.
-
-## 6. Kaynakça, ileri okuma ve doğrulama kaydı
-
-Kaynakça ve matematik/tarih doğrulaması henüz yapılmadı.
+1. Kerr, R. P. (1963), [Gravitational Field of a Spinning Mass](https://doi.org/10.1103/PhysRevLett.11.237).
+2. Carter, B. (1968), [Global Structure of the Kerr Family of Gravitational Fields](https://doi.org/10.1103/PhysRev.174.1559).
+3. Alexander, S. ve Yunes, N. (2009), [Chern–Simons Modified General Relativity](https://arxiv.org/abs/0907.2562).
+4. Gray, F. ve Kubizňák, D. (2024), [Homogeneous Symmetry Operators in Kerr–NUT–AdS Spacetimes](https://arxiv.org/abs/2401.03553).
+5. arXiv, [Search help](https://info.arxiv.org/help/search/index.html); INSPIRE, [Search guide](https://help.inspirehep.net/knowledge-base/inspire-paper-search/).
 
 ## Ön koşullar ve konu bağlantıları
 

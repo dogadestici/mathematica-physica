@@ -1,8 +1,8 @@
 ---
 title: "Matematiksel fizik makalesi nasıl okunur?"
-description: "Aşama 3 akademik iskeleti; tamamlanmış ders metni değildir."
+description: "Tarihsel bağlam, açıklamalı örnekler ve kaynaklarla matematiksel fizik dersi."
 contentType: topic
-status: skeleton
+status: ready
 topicId: "L.01"
 groupCode: "L"
 prerequisites: ["0.03"]
@@ -10,53 +10,57 @@ prerequisiteReview: mapped
 relatedTopics: ["0.03"]
 scope: |
   Araştırma/derleme, abstract ve giriş, problem ve katkı, varsayımlar, ansatz, notasyon, teorem/fiziksel gözlem ayrımı, atlanan hesaplar, geçerlilik alanı, referans zinciri, negatif sonuç, limit ve özel durum, makale notları ve eleştirel okuma.
-outline: ["0. Okuma rehberi", "1. Hikâye", "2. Kalem ve kâğıt", "3. Konunun alandaki yeri", "4. Güncel literatür haritası", "5. Araştırmacının not defteri", "6. Kaynakça ve doğrulama kaydı"]
+outline: ["Okuma rehberi", "Temel kavramlar", "Örnek ve hesap", "Kaynakça"]
 ---
 
 <div data-reading-tools data-record-id="L.01" data-record-type="topic"></div>
 
+## Okuma rehberi
 
-> **İçerik durumu: iskelet.** Bu kayıt konu başlığını ve planlanan kapsamı korur. Aşağıdaki bölümler yazılmış akademik anlatım, kaynak doğrulaması veya tamamlanmış türetim değildir.
+Bir matematiksel fizik makalesini açtınız. İlk sayfada bilmediğiniz birkaç sembol, üçüncü sayfada uzun bir denklem ve sonunda “buradan kolayca görülür” diyen bir cümle var. Makaleyi anlamadığınız için araştırmaya uygun olmadığınızı düşünmeyin: Araştırma makalesi çoğu zaman ders kitabı gibi sıfırdan öğretmek için yazılmaz. Okurun bazı adımları tamamlaması beklenir.
 
-## 0. Okuma rehberi
+Bunu tarihsel bir örnekle görelim. Karl Schwarzschild’in 1916’da sunduğu [özgün makalesinde](https://arxiv.org/abs/physics/9905030), bugün derslerde gördüğümüz standart radyal gösterim doğrudan aynı biçimde kullanılmaz. Üstelik dönemin koordinat ve işaret seçimlerini bilmeden modern bir formülle satır satır karşılaştırma yapmak kafa karıştırabilir. Bir makalenin sonucunu anlamak, yalnızca son denklemi tanımak değil, yazarın sorusunu ve kullandığı değişkenleri öğrenmektir.
 
-Aşağıdaki bağlantılar önerilen hazırlıktır, zorunlu okuma sırası değildir. Dosyada hatırlatılacak matematiksel ve fiziksel kavramlar, amaç ve teknik terimlerin İngilizce karşılıkları içerik yazımı sırasında eklenecek.
+## İlk okuma: dört soru
 
-## Planlanan akademik kapsam
+Başlığa ve özete baktıktan sonra kendi cümlelerinizle şunları yazın:
 
-Araştırma/derleme, abstract ve giriş, problem ve katkı, varsayımlar, ansatz, notasyon, teorem/fiziksel gözlem ayrımı, atlanan hesaplar, geçerlilik alanı, referans zinciri, negatif sonuç, limit ve özel durum, makale notları ve eleştirel okuma.
+1. Hangi problem soruluyor ve neden önemli?
+2. Önceki çalışmalara göre yeni olan iddia ne?
+3. Hangi kuram, boyut, simetri ve yaklaşık yöntem kullanılıyor?
+4. Sonuç bir matematiksel teorem mi, belirli bir model hesabı mı, gözlemsel çıkarım mı?
 
-## 1. Hikâye
+Bunlara henüz cevap veremiyorsanız bu normaldir. Giriş ve sonuç bölümünü okuyup cevapları geçici not olarak yazın; ardından ana metinde doğrulayın. **Ön baskı**, arşive konmuş bir araştırma sürümüdür; bu ad tek başına hakemlikten geçtiğini veya geçmediğini göstermez. Makalenin dergi kaydını ve sürüm tarihlerini ayrıca kontrol edin.
 
-Tarihsel bağlam ve kaynakları, içerik üretimi aşamasında araştırılacak.
+## İkinci okuma: varsayım ve notasyon defteri
 
-## 2. Kalem ve kâğıt
+Bir tablo açın: sembol, tanım, birim, ilk geçtiği yer ve varsa kullandığınız kaynaktan farkı. Örneğin $M$ bazı makalelerde fiziksel kütle, bazılarında $GM/c^2$ uzunluğudur. $(-,+,+,+)$ ve $(+,-,-,-)$ imzaları aynı fiziksel geometrinin farklı gösterimleri olabilir; fakat bir kaynaktaki denklemi diğerine taşıdığınızda bütün işaretler birlikte kontrol edilmelidir.
 
-Matematiksel tanımlar, notasyon, varsayımlar, türetimler, örnekler, sınır durumları ve fiziksel yorum bu başlık altında planlanacak.
+**Ansatz**, çözüm arayışını belirli bir biçimle sınırlandıran başlangıç seçimidir. Küresel simetrik ansatz altında bulunan bir çözüm “bütün geometrilerde tek çözüm budur” demek değildir. “Vakum” da $T_{\mu\nu}=0$ anlamına gelebilir; eğriliğin sıfır olduğu anlamına gelmez. Her iddianın yanına bu tür koşulları yazın.
 
-### Temel okuma
+![Bir makaleyi sorudan varsayımlara, hesaba ve kaynaklara ilerleyerek okuma.](/illustrations/makale-okuma.svg)
 
-Temel kavramlar ve gerekli hatırlatmalar henüz yazılmadı.
+## Bir hesabı yeniden yapalım
 
-### İleri okuma
+Schwarzschild dış metriğinde $f(r)=1-2M/r$ olsun. Durağan koordinatlarda ufuk yakınındaki $g_{rr}=f^{-1}$ görünümü $r=2M$'de ıraksar. Bir makale buradan “eğrilik sonsuzdur” sonucunu çıkarıyorsa, bağımsız bir kontrol gerekir. Eğrilik değişmezi
 
-İleri sonuçlar ve araştırma bağlantıları henüz planlanmadı.
+$$
+R_{\alpha\beta\gamma\delta}R^{\alpha\beta\gamma\delta}=\frac{48M^2}{r^6}
+$$
 
-## 3. Konunun alandaki yeri
+$r=2M$, $M>0$ için sonludur: $3/(4M^4)$. Bu tek değişmezin sonlu olması tek başına bütün geometrik düzgünlüğün genel kanıtı değildir; fakat ilgili bileşenin ıraksamasıyla eğrilik tekilliğinin otomatik olarak aynı olmadığını gösterir. Uygun düzenli koordinatlara geçişi de ayrıca incelemek gerekir. Bu küçük hesap, makalenin kullandığı değişmez ve koordinat ayrımını anlamamızı sağlar [1, 2].
 
-Komşu konular ve yöntemlerin kullanım sınırları içerik yazımı sırasında açıklanacak.
+## Üçüncü okuma: kaynak zinciri
 
-## 4. Güncel literatür haritası
+Makalede başka bir çalışmadan alınan sonuç varsa ilgili özgün kaynağa gidin. “Kanıtlandı” ile “şu modelde sayısal olarak bulundu” ifadelerini ayırın. Bir varsayımın kaldırıldığını iddia eden sonraki çalışma, bütün diğer varsayımları da kaldırmış olmayabilir. Hesabı tekrar yapamıyorsanız denklemin hangi adımında takıldığınızı, hangi kaynağın kullanılacağını ve neyin henüz doğrulanmadığını not edin.
 
-Güncel literatür taraması henüz yapılmadı. Kaynak uydurulmamıştır.
+Bir olumsuz sonuç veya belirli bir ansatz içinde çözüm bulunamaması da değerlidir; ancak tüm olası çözümlerin bulunmadığını kanıtlamaz. İyi bir okuma notu, makalenin son cümlesini kopyalamaktan çok iddianın sınırlarını anlaşılır biçimde yeniden kurar.
 
-## 5. Araştırmacının not defteri
+## Kaynakça
 
-Yeniden üretilebilir hesap adımları ve hata kontrolleri daha sonra eklenecek.
-
-## 6. Kaynakça, ileri okuma ve doğrulama kaydı
-
-Kaynakça ve matematik/tarih doğrulaması henüz yapılmadı.
+1. Schwarzschild, K. (1916; İngilizce çeviri), [On the Gravitational Field of a Mass Point according to Einstein’s Theory](https://arxiv.org/abs/physics/9905030).
+2. Tong, D., [General Relativity, Schwarzschild spacetime](https://www.damtp.cam.ac.uk/user/tong/gr/grhtml/S6.html).
+3. arXiv, [Search help](https://info.arxiv.org/help/search/index.html): sürüm ve arama kayıtlarını kontrol etmek için.
 
 ## Ön koşullar ve konu bağlantıları
 
