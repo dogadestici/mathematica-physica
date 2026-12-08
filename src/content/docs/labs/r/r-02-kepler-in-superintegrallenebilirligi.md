@@ -1,8 +1,8 @@
 ---
 title: "Kepler'in süperintegrallenebilirliği"
-description: "Aşama 3 araştırma laboratuvarı iskeleti; çözülmüş çalışma değildir."
+description: "Kaynaklı hesap ve kontrollerle araştırma laboratuvarı."
 contentType: lab
-status: skeleton
+status: ready
 labId: "R.02"
 prerequisites: []
 relatedTopics: ["B.04", "B.05"]
@@ -11,32 +11,56 @@ outline: ["Amaç ve çıktı", "Varsayımlar ve gerekli araçlar", "Hesap planı
 
 <div data-reading-tools data-record-id="R.02" data-record-type="lab"></div>
 
+## Araştırma sorusu
 
-> **Durum: iskelet.** Bu sayfa planlanan küçük incelemeyi tanımlar; hesaplanmış veya doğrulanmış sonuç sunmaz.
+Gezegenin yörüngesi neden yalnız enerjisi ve açısal momentumuyla değil, elipsin uzaydaki yönüyle de belirlenir? Kepler probleminde bu yönü gösteren ek korunmuş vektör vardır. Newton’un ters kare yasasından başlayan problemde Laplace ve Lenz ile ilişkilendirilen bu nicelik, sonradan gizli simetri tartışmalarının merkezi örneklerinden biri oldu [1, 2].
 
-## Amaç ve planlanan çıktı
+Parçacık kütlesi $m>0$, çekim katsayısı $k>0$ ve $r=|\mathbf r|>0$ için
 
-Enerji, LRL, açısal momentum, bağımsızlık, Poisson cebiri (B.04–05)
+$$
+H=\frac{\mathbf p^2}{2m}-\frac{k}{r},\qquad
+\mathbf L=\mathbf r\times\mathbf p,\qquad
+\mathbf A=\mathbf p\times\mathbf L-mk\frac{\mathbf r}{r}.
+$$
 
-## Varsayımlar ve gerekli hazırlık
+$\mathbf A$ Laplace–Runge–Lenz vektörüdür. Hareket denklemleri $\dot{\mathbf r}=\mathbf p/m$ ve $\dot{\mathbf p}=-k\mathbf r/r^3$ biçimindedir.
 
-İnceleme başlamadan kullanılacak geometri, madde modeli, sınır koşulları, konvansiyonlar ve gerekli matematik açıkça belirtilecek.
+## Önce korunumu görelim
 
-## Hesap planı
+Kuvvet merkeze yöneldiği için $\dot{\mathbf L}=\mathbf r\times\dot{\mathbf p}=0$. Diğer yandan $\dot{\mathbf p}\times\mathbf L=mk\,d(\mathbf r/r)/dt$ olduğundan $\dot{\mathbf A}=0$. Bu eşitlik, üçlü vektör çarpımı açılarak doğrudan sınanabilir. Enerji de Hamiltonyen zamana açıkça bağlı olmadığı için korunur.
 
-1. Girdi ve varsayımları kaydet.
-2. Türetimi sembolik adımlarla kur.
-3. Uygun olduğunda bağımsız sayısal veya sembolik kontrol yap.
-4. Limitleri ve özel durumları karşılaştır.
-5. Fiziksel anlamı ve geçerlilik aralığını ayrı değerlendir.
+$\mathbf A\cdot\mathbf L=0$; yani $\mathbf A$ yörünge düzlemindedir. Skaler çarpım alırsak
+
+$$
+\mathbf A\cdot\mathbf r=L^2-mkr.
+$$
+
+$\mathbf A$ ile $\mathbf r$ arasındaki açı $\varphi$ olduğunda $e=|\mathbf A|/(mk)$ tanımıyla
+
+$$
+r(\varphi)=\frac{L^2/(mk)}{1+e\cos\varphi},\qquad
+A^2=m^2k^2+2mHL^2.
+$$
+
+İlk denklem $L\ne0$ için konik kesittir. $H<0$ ve $0\le e<1$ bağlı elipslere karşılık gelir; $e=0$ dairesel özel durumdur ve bu durumda yön vektörü sıfırdır.
+
+## Kaç bağımsız integral var?
+
+Üç boyutlu faz uzayı altı boyutludur. $H$, $L_i$ ve $A_i$ toplam yedi bileşen gibi görünür, fakat yukarıdaki iki özdeşlik bunlara kısıt getirir. Genel ve tekil olmayan bölgelerde beş bağımsız integral vardır: üç serbestlik derecesi için en çok $2n-1=5$. Bu nedenle sistem **maksimal süperintegrallenebilirdir**. $L=0$ gibi özel durumlarda bağımsızlık ayrıca incelenmelidir.
+
+Kanonik Poisson paranteziyle $\{L_i,L_j\}=\epsilon_{ijk}L_k$, $\{L_i,A_j\}=\epsilon_{ijk}A_k$ ve $\{A_i,A_j\}=-2mH\epsilon_{ijk}L_k$ elde edilir. Tüm korunumların birbiriyle parantezinin sıfır olması gerekmez; süperintegrallenebilirliği involüsyondaki bir küme ile karıştırmayalım.
+
+**Kontrol:** $m=k=1$, $\mathbf r=(1,0,0)$, $\mathbf p=(0,1,0)$ için $H=-1/2$, $\mathbf L=(0,0,1)$ ve $\mathbf A=0$: birim yarıçaplı dairesel çözüm beklenir. Burada varsayımlar yalnız Newtoncu, iki cisimli ve ek pertürbasyonsuz model içindir.
+
+## Kaynaklar
+
+1. Goldstein, H. (1975), [More on the prehistory of the Laplace or Runge–Lenz vector](https://doi.org/10.1119/1.10020).
+2. Miller, W., Post, S. ve Winternitz, P. (2013), [Classical and Quantum Superintegrability with Applications](https://arxiv.org/abs/1309.2694).
 
 ## İlgili ana konu bağlantıları
 
 - [B.04 — Süperintegrallenebilirlik](/library/b/b-04-superintegrallenebilirlik/)
 - [B.05 — Kepler problemi, Runge–Lenz vektörü ve gizli simetriler](/library/b/b-05-kepler-problemi-rungelenz-vektoru-ve-gizli-simetriler/)
 
-## Kaynaklar ve doğrulama
-
-Kaynak taraması, kod/işlem kaydı ve bağımsız doğrulama henüz yapılmadı.
 
 <a href="/downloads/lab/r-02.md" download="lab-r-02.md">Markdown olarak indir (.md)</a>

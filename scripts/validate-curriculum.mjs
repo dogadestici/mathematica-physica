@@ -104,7 +104,7 @@ for (const { file, source } of labs) {
 	if (!labId) failures.push(`${file}: missing labId`);
 	else if (labIds.has(labId)) failures.push(`${file}: duplicate labId ${labId}`);
 	else labIds.add(labId);
-	if (frontmatter(source, 'status') !== 'skeleton') failures.push(`${file}: lab must remain status=skeleton`);
+	if (!['skeleton', 'draft', 'ready'].includes(frontmatter(source, 'status'))) failures.push(`${file}: invalid lab status`);
 	jsonArray(source, 'prerequisites', file);
 	jsonArray(source, 'relatedTopics', file);
 }
@@ -115,7 +115,7 @@ for (const { file, source } of catalogs) {
 	if (!catalogId) failures.push(`${file}: missing catalogId`);
 	else if (catalogIds.has(catalogId)) failures.push(`${file}: duplicate catalogId ${catalogId}`);
 	else catalogIds.add(catalogId);
-	if (frontmatter(source, 'status') !== 'skeleton') failures.push(`${file}: catalog must remain status=skeleton`);
+	if (!['skeleton', 'draft', 'ready'].includes(frontmatter(source, 'status'))) failures.push(`${file}: invalid catalog status`);
 	if (!frontmatter(source, 'catalogFields')) failures.push(`${file}: catalog field template missing`);
 }
 if (catalogs.length !== 5) failures.push(`expected 5 catalog pages; found ${catalogs.length}`);
