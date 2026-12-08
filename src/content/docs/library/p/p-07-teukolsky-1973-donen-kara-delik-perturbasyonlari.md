@@ -56,8 +56,14 @@ biçiminde ayrılır. $m$ tam sayılı eksensel mod numarası, $\ell\geq\max(|m|
 Gösterimi sadeleştirmek için $S={}_{-2}S_{\ell m}$ ve $u=\cos\theta$ diyelim. Ayrılan açısal denklem
 
 $$
-\frac{d}{du}\left[(1-u^2)\frac{dS}{du}\right]
-+\left[(a\omega u)^2+4a\omega u-\frac{(m-2u)^2}{1-u^2}-2+A_{\ell m}\right]S=0
+\frac{d}{du}\left[(1-u^2)\frac{dS}{du}\right]+V_\theta S=0,
+$$
+
+$$
+\begin{aligned}
+V_\theta={}&(a\omega u)^2+4a\omega u\\
+&-\frac{(m-2u)^2}{1-u^2}-2+A_{\ell m}.
+\end{aligned}
 $$
 
 şeklindedir. $A_{\ell m}=A_{-2,\ell m}(a\omega)$, kutuplarda uygun düzgünlük koşullarıyla belirlenen açısal özdeğerdir. $a\omega=0$ limitinde çözümler spin ağırlıklı küresel harmoniklerdir ve bu konvansiyonda $A_{\ell m}=\ell(\ell+1)-2$ olur. $a\omega\ne0$ olduğunda bunların yerini spin ağırlıklı sferoidal harmonikler alır [2, 4].
@@ -69,15 +75,20 @@ Bu özdeğer sıradan $\ell(\ell+1)$ ile aynı olmak zorunda değildir. Başka k
 $\Delta=r^2-2Mr+a^2$ ve
 
 $$
-K(r)=(r^2+a^2)\omega-am,\qquad
+\begin{gathered}
+K(r)=(r^2+a^2)\omega-am,\\
 \Lambda=A_{\ell m}+a^2\omega^2-2am\omega
+\end{gathered}
 $$
 
 tanımlarıyla, kaynak içermeyen bölgede $s=-2$ radyal denklemi
 
 $$
-\Delta^2\frac{d}{dr}\left(\Delta^{-1}\frac{dR}{dr}\right)
-+\left[\frac{K^2+4i(r-M)K}{\Delta}-8i\omega r-\Lambda\right]R=0
+\Delta^2\frac{d}{dr}\left(\Delta^{-1}\frac{dR}{dr}\right)+V_rR=0,
+$$
+
+$$
+V_r=\frac{K^2+4i(r-M)K}{\Delta}-8i\omega r-\Lambda.
 $$
 
 olur [2, 4]. Buradaki $K(r)$ bir radyal kısaltmadır; Carter sayfasındaki ayrılma sabiti $K$ ile aynı nesne değildir. Denklemdeki $i$ terimleri, seçilen karmaşık dalga değişkeni ve zaman konvansiyonuyla ilgilidir; tek başlarına ölçülen genliğin “hayali” olduğu anlamına gelmez.

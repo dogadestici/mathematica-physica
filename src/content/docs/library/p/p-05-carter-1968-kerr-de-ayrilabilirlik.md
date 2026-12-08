@@ -28,7 +28,10 @@ Bu sabit bugün **Carter sabiti** diye anılır. Ne olduğu, hangi gösterimle t
 $G=c=1$ ve $(-,+,+,+)$ imzasını kullanalım. Kerr kütle parametresi $M$, dönme parametresi $a=J/M$ olsun. Boyer–Lindquist koordinatlarında
 
 $$
-\Sigma=r^2+a^2\cos^2\theta,\qquad \Delta=r^2-2Mr+a^2.
+\begin{gathered}
+\Sigma=r^2+a^2\cos^2\theta,\\
+\Delta=r^2-2Mr+a^2.
+\end{gathered}
 $$
 
 Serbest ve yüksüz bir parçacığın dört-momentumu $p_\mu$, kütlesi $\mu\geq0$ olsun. Kütle kabuğu koşulu $g^{\mu\nu}p_\mu p_\nu=-\mu^2$'dir. $\mu=0$ ışınsal, $\mu>0$ zamansı durumdur. Aşağıdaki $E=-p_t$ ve $L_z=p_\phi$ toplam enerji ve eksensel açısal momentumdur; bunları kütle başına niceliklerle karıştırmamak için $\mu$'yü açık tutuyoruz.
@@ -36,7 +39,10 @@ Serbest ve yüksüz bir parçacığın dört-momentumu $p_\mu$, kütlesi $\mu\ge
 Hamilton–Jacobi yönteminde momentumları $p_\mu=\partial_\mu S$ türevlerinden elde edeceğimiz bir eylem fonksiyonu $S$ ararız. Uygun afin parametre $\lambda$ için
 
 $$
-S=\frac{\mu^2}{2}\lambda-Et+L_z\phi+S_r(r)+S_\theta(\theta)
+\begin{aligned}
+S={}&\frac{\mu^2}{2}\lambda-Et+L_z\phi\\
+&+S_r(r)+S_\theta(\theta)
+\end{aligned}
 $$
 
 ayrılabilir biçimini deneyelim. Burada $S_r$ sadece $r$'ye, $S_\theta$ sadece $\theta$'ya bağlıdır. Bu bir varsayımdır; işe yarayıp yaramadığını denklem belirler.
@@ -47,21 +53,29 @@ Hamilton–Jacobi denklemi kütle kabuğu koşuluna indirgenir. Kerr ters metri�
 
 $$
 \begin{aligned}
-0={}&\Delta(S_r')^2-\frac{[(r^2+a^2)E-aL_z]^2}{\Delta}+\mu^2r^2\\
-&+(S_\theta')^2+\left(aE\sin\theta-\frac{L_z}{\sin\theta}\right)^2+\mu^2a^2\cos^2\theta
+0={}&\Delta(S_r')^2+\mu^2r^2\\
+&-\frac{[(r^2+a^2)E-aL_z]^2}{\Delta}\\
+&+(S_\theta')^2+\mu^2a^2\cos^2\theta\\
+&+\left(aE\sin\theta-\frac{L_z}{\sin\theta}\right)^2.
 \end{aligned}
 $$
 
-elde edilir. Kesme işareti ilgili fonksiyonun kendi değişkenine göre türevidir. İlk satır yalnızca $r$'ye, ikinci satır yalnızca $\theta$'ya bağlıdır. Bağımsız değişkenlerin toplamı her noktada sıfır olabilsin diye bu iki satır zıt işaretli sabitler olmalıdır. Açısal satırı $K$ diye adlandıralım:
+elde edilir. Kesme işareti ilgili fonksiyonun kendi değişkenine göre türevidir. İlk iki satır yalnızca $r$'ye, son iki satır yalnızca $\theta$'ya bağlıdır. Toplamın her noktada sıfır olması için bu iki grubun zıt işaretli sabitler olması gerekir. Açısal grubun toplamına $K$ diyelim.
 
 $$
-K=p_\theta^2+\left(aE\sin\theta-\frac{L_z}{\sin\theta}\right)^2+\mu^2a^2\cos^2\theta.
+\begin{aligned}
+K={}&p_\theta^2+\mu^2a^2\cos^2\theta\\
+&+\left(aE\sin\theta-\frac{L_z}{\sin\theta}\right)^2.
+\end{aligned}
 $$
 
 Yaygın başka bir tanım $Q=K-(L_z-aE)^2$'dir. Kareyi açıp sadeleştirince
 
 $$
-Q=p_\theta^2+\cos^2\theta\left[a^2(\mu^2-E^2)+\frac{L_z^2}{\sin^2\theta}\right]
+\begin{aligned}
+Q={}&p_\theta^2+a^2(\mu^2-E^2)\cos^2\theta\\
+&+L_z^2\cot^2\theta
+\end{aligned}
 $$
 
 bulunur. $Q$ ile $K$ aynı formül değildir; fakat $E$ ve $L_z$ de korunduğundan ikisi de sabittir. Eksen üzerindeki $\sin\theta=0$ ifadelerinde koordinat tekilliğine dikkat etmek gerekir; eksensel geçiş ayrı bir limit olarak değerlendirilir.
@@ -72,10 +86,16 @@ $P(r)=E(r^2+a^2)-aL_z$ diyelim. Önceki eşitlik, $p_r=S_r'$ ve $p_\theta=S_\the
 
 $$
 \begin{aligned}
-\Sigma^2\left(\frac{dr}{d\lambda}\right)^2
-&=P(r)^2-\Delta\left[\mu^2r^2+(L_z-aE)^2+Q\right]\equiv R(r),\\
-\Sigma^2\left(\frac{d\theta}{d\lambda}\right)^2
-&=Q-\cos^2\theta\left[a^2(\mu^2-E^2)+\frac{L_z^2}{\sin^2\theta}\right]\equiv\Theta(\theta)
+\Sigma^2\left(\frac{dr}{d\lambda}\right)^2&=R(r),\\
+\Sigma^2\left(\frac{d\theta}{d\lambda}\right)^2&=\Theta(\theta),
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+R(r)&=P(r)^2-\Delta(\mu^2r^2+K),\\
+\Theta(\theta)&=Q-a^2(\mu^2-E^2)\cos^2\theta\\
+&\quad-L_z^2\cot^2\theta
 \end{aligned}
 $$
 

@@ -38,9 +38,9 @@ tanımlarıyla Kerr metriği
 
 $$
 \begin{aligned}
-ds^2={}&-\left(1-\frac{2Mr}{\Sigma}\right)dt^2
--\frac{4Mar\sin^2\theta}{\Sigma}\,dt\,d\phi
-+\frac{\Sigma}{\Delta}dr^2+\Sigma\,d\theta^2\\
+ds^2={}&-\left(1-\frac{2Mr}{\Sigma}\right)dt^2\\
+&-\frac{4Mar\sin^2\theta}{\Sigma}\,dt\,d\phi\\
+&+\frac{\Sigma}{\Delta}dr^2+\Sigma\,d\theta^2\\
 &+\left(r^2+a^2+\frac{2Ma^2r\sin^2\theta}{\Sigma}\right)
 \sin^2\theta\,d\phi^2.
 \end{aligned}

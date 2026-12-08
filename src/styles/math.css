@@ -4,3 +4,11 @@
 	overflow-x: auto;
 	overflow-y: hidden;
 }
+
+.katex-display > .katex {
+	/* Keep the whole equation in the scroll area, including both gutters. */
+	box-sizing: border-box;
+	min-inline-size: 100%;
+	inline-size: max-content;
+	padding-inline: 0.5rem;
+}
