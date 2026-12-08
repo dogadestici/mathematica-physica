@@ -33,7 +33,9 @@ Planck'ın 2018 CMB verileri, düz $\Lambda$CDM modeli altında $H_0\simeq67.4\p
 
 İki örnek değeri bağımsız ve yaklaşık Gauss hatalı varsayarak yalnızca aritmetik bir karşılaştırma yapalım:
 
-$$\frac{73.04-67.4}{\sqrt{1.04^2+0.5^2}}\simeq4.9.$$
+$$
+\frac{73.04-67.4}{\sqrt{1.04^2+0.5^2}}\simeq4.9.
+$$
 
 Bu sayı belirli iki sonuç ve basitleştirilmiş bağımsızlık varsayımı içindir; analizlerin tam ortak olasılıkları, korelasyonları ve sistematikleri hesaba katılmadan bütün literatürün tek bir “kesin sigma” değeri değildir.
 

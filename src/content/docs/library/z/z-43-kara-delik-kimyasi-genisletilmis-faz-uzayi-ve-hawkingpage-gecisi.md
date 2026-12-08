@@ -25,11 +25,15 @@ Kara delik mekaniğinin ilk yasasında kütle, sıcaklık ve entropi arasındaki
 
 $G=c=\hbar=k_B=1$ birimlerinde negatif kozmolojik sabit için
 
-$$P=-\frac{\Lambda}{8\pi}>0.$$
+$$
+P=-\frac{\Lambda}{8\pi}>0.
+$$
 
 Dönen ve yüklü bir örnek için genişletilmiş birinci yasa, uygun tanımlarla,
 
-$$dM=T\,dS+\Omega\,dJ+\Phi\,dQ+V\,dP$$
+$$
+dM=T\,dS+\Omega\,dJ+\Phi\,dQ+V\,dP
+$$
 
 şeklindedir. $T$ sıcaklık, $S$ entropi, $J$ açısal momentum, $Q$ yük ve $V=(\partial M/\partial P)_{S,J,Q}$ termodinamik hacimdir. Bu çerçevede $M$ genellikle iç enerjiden çok **entalpi** olarak yorumlanır [1]. $V$ tanımı termodinamik türevdir; genel dönen ve yüklü çözümlerde bir koordinat hacmiyle otomatik özdeşleştirilmemelidir.
 
@@ -37,12 +41,16 @@ $$dM=T\,dS+\Omega\,dJ+\Phi\,dQ+V\,dP$$
 
 Dört boyutta $\Lambda=-3/\ell^2$ olsun. Ufuk yarıçapı $r_+$ ile
 
-$$M=\frac{r_+}{2}\left(1+\frac{r_+^2}{\ell^2}\right),\quad
-T=\frac{1}{4\pi r_+}\left(1+\frac{3r_+^2}{\ell^2}\right),\quad S=\pi r_+^2.$$
+$$
+M=\frac{r_+}{2}\left(1+\frac{r_+^2}{\ell^2}\right),\quad
+T=\frac{1}{4\pi r_+}\left(1+\frac{3r_+^2}{\ell^2}\right),\quad S=\pi r_+^2.
+$$
 
 Basınç $P=3/(8\pi\ell^2)$ olduğundan kütle $M=r_+/2+(4\pi/3)Pr_+^3$ biçiminde yazılır. $S$ sabitken $r_+$ da sabittir; dolayısıyla
 
-$$V=\left(\frac{\partial M}{\partial P}\right)_S=\frac{4\pi r_+^3}{3}.$$
+$$
+V=\left(\frac{\partial M}{\partial P}\right)_S=\frac{4\pi r_+^3}{3}.
+$$
 
 Bu özel dönmesiz örnekte termodinamik hacim alışıldık küre hacmine eşittir. Aynı eşitlik her kara delik çözümü için varsayılamaz.
 
@@ -50,7 +58,9 @@ Bu özel dönmesiz örnekte termodinamik hacim alışıldık küre hacmine eşit
 
 Sabit basınç ve sıcaklıkta, aynı sınır koşullarındaki termal AdS ile Schwarzschild–AdS kara deliği karşılaştırıldığında, uygun arka plan çıkarımıyla kara deliğin Gibbs serbest enerjisi $F=M-TS$ olarak
 
-$$F=\frac{r_+}{4}\left(1-\frac{r_+^2}{\ell^2}\right)$$
+$$
+F=\frac{r_+}{4}\left(1-\frac{r_+^2}{\ell^2}\right)
+$$
 
 bulunur. $r_+=\ell$ noktasında $F=0$ ve $T=1/(\pi\ell)$ olur. İdeal kanonik toplulukta büyük kara delik dalı bu sıcaklığın üzerinde termodinamik olarak tercih edilir [2]. Küçük kara delik dalının varlığı ile baskın olması aynı şey değildir; hangi topluluk ve sınır koşullarının seçildiği önemlidir.
 

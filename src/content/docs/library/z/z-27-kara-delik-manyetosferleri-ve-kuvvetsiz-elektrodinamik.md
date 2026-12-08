@@ -25,13 +25,17 @@ Pulsar manyetosferlerini anlamak için geliştirilen plazma düşünceleri, dön
 
 Elektromanyetik alan tensörü $F_{\mu\nu}$, dört akım $J^\nu$ olsun. Kuvvetsiz yaklaşımın temel koşulu
 
-$$F_{\mu\nu}J^\nu=0$$
+$$
+F_{\mu\nu}J^\nu=0
+$$
 
 şeklindedir. Bu, elektromanyetik kuvvetin yük ve akım üzerindeki **net yerel yoğunluğunun** ihmal edildiğini ifade eder. Ne alan sıfırdır ne de akımın sıfır olması zorunludur. Daha genel madde ve alan bütçesinde plazmanın eylemsizliği ve basıncı bu limitte küçük kabul edilir.
 
 Bir yerel eylemsiz çerçevede yük yoğunluğu $\rho_e$, elektrik ve manyetik alanlar $\mathbf E,\mathbf B$ ise uzaysal kuvvet dengesi
 
-$$\rho_e\mathbf E+\mathbf J\times\mathbf B=0$$
+$$
+\rho_e\mathbf E+\mathbf J\times\mathbf B=0
+$$
 
 biçimindedir; burada elektromanyetik birimler $c=1$ olacak biçimde seçilmiştir. Zamansal bileşen $\mathbf J\cdot\mathbf E=0$ koşulunu verir. İşaret ve $c$ çarpanları birim ve alan tensörü konvansiyonuna göre değişir.
 
@@ -39,7 +43,9 @@ biçimindedir; burada elektromanyetik birimler $c=1$ olacak biçimde seçilmişt
 
 İdeal kuvvetsiz çözüm sınıfında sık kullanılan koşullar
 
-$$\mathbf E\cdot\mathbf B=0,\qquad B^2-E^2>0$$
+$$
+\mathbf E\cdot\mathbf B=0,\qquad B^2-E^2>0
+$$
 
 şeklindedir. Birincisi alanın uygun anlamda dejenere olmasını, ikincisi manyetik baskınlığı belirtir. Bu çerçevede yerel olarak elektrik alanın sıfır olduğu uygun bir gözlemci bulunabilir. Eşitlik veya manyetik baskınlığın bozulduğu bölgelerde, örneğin bazı akım tabakalarında, ideal kuvvetsiz model tek başına yeterli olmayabilir.
 

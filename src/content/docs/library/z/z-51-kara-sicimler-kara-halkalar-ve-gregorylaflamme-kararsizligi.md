@@ -25,7 +25,9 @@ Dört boyutlu, uygun koşulları sağlayan durağan kara deliklerin ufuk kesitin
 
 Dört boyutlu Schwarzschild metriğine düz bir $z$ yönü ekleyelim:
 
-$$ds_5^2=-\left(1-\frac{2M}{r}\right)dt^2+\left(1-\frac{2M}{r}\right)^{-1}dr^2+r^2d\Omega_2^2+dz^2.$$
+$$
+ds_5^2=-\left(1-\frac{2M}{r}\right)dt^2+\left(1-\frac{2M}{r}\right)^{-1}dr^2+r^2d\Omega_2^2+dz^2.
+$$
 
 Burada $G=c=1$ kullanıyoruz ve dört boyutlu çözümdeki $M$ geometrik uzunluk birimindedir. Metrik $z$'ye bağlı değildir: Her sabit $z$ kesitinde aynı Schwarzschild geometrisi bulunur. $z$ sonsuza uzarsa düzgün kara sicimin uzaysal ufuk kesiti $S^2\times\mathbb R$; $z$ periyodik bir çember ise $S^2\times S^1$ topolojisindedir. Topoloji, ufuk kesitinin nasıl bağlandığını belirtir; tek başına bir resimdeki boyutları vermez.
 
@@ -33,7 +35,9 @@ Burada $G=c=1$ kullanıyoruz ve dört boyutlu çözümdeki $M$ geometrik uzunluk
 
 Bir denge çözümünü biraz bozduğumuzda bozulma zamanla küçülüyor mu, salınıyor mu, yoksa büyüyor mu? Bunu sınamak için metrikte $h_{ab}$ gibi küçük bir pertürbasyon alırız. Şematik bir kip
 
-$$h_{ab}(t,z,\ldots)=e^{\Omega t+ikz}\,H_{ab}(\ldots)$$
+$$
+h_{ab}(t,z,\ldots)=e^{\Omega t+ikz}\,H_{ab}(\ldots)
+$$
 
 olsun. $\operatorname{Re}\Omega>0$ ise kip doğrusal yaklaşım geçerli kaldığı sürece zamanla büyür. Gregory–Laflamme analizinde belirli kara sicimler için uzun dalga boylarında böyle kipler bulunur [1]. $k$ burada dalga sayısıdır; izin verilen $k$ değerleri ek yönün sınır koşullarına bağlıdır.
 

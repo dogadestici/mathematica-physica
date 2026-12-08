@@ -25,15 +25,19 @@ Spinörlerin matematiksel tarihi 20. yüzyıl başındaki geometri çalışmalar
 
 $V$ bir gerçek vektör uzayı, $g$ onun üzerinde simetrik bir metrik olsun. Burada kullanacağımız işaret seçimiyle **Clifford cebiri**, vektörlerin çarpımı için
 
-$$vw+wv=2g(v,w)\mathbf 1$$
+$$
+vw+wv=2g(v,w)\mathbf 1
+$$
 
 bağıntısını sağlayan birleşmeli cebirdir. Burada $vw$ sıradan skaler çarpım değildir; toplama ve çarpma işlemleri olan daha geniş cebirdeki çarpımdır. Farklı kaynaklar sağ tarafa eksi işareti koyabilir. Matrislerle yapılan bir gösterime cebirin **temsili** denir.
 
 Öklid düzleminde Pauli matrisleriyle somut bir örnek verelim:
 
-$$\sigma_1=\begin{pmatrix}0&1\\1&0\end{pmatrix},\quad
+$$
+\sigma_1=\begin{pmatrix}0&1\\1&0\end{pmatrix},\quad
 \sigma_2=\begin{pmatrix}0&-i\\i&0\end{pmatrix},\quad
-\sigma_3=\begin{pmatrix}1&0\\0&-1\end{pmatrix}.$$
+\sigma_3=\begin{pmatrix}1&0\\0&-1\end{pmatrix}.
+$$
 
 Doğrudan çarpma $\sigma_i\sigma_j+\sigma_j\sigma_i=2\delta_{ij}I$ sonucunu verir. Dolayısıyla iki vektör için $e_1\mapsto\sigma_1$, $e_2\mapsto\sigma_2$ seçimi Öklid işaretli bağıntıyı sağlar. Bu matrislerin çarptığı iki bileşenli kompleks sütun bir spinör gösterimi için örnektir.
 
@@ -41,7 +45,9 @@ Doğrudan çarpma $\sigma_i\sigma_j+\sigma_j\sigma_i=2\delta_{ij}I$ sonucunu ver
 
 $z$ ekseni çevresindeki $\theta$ dönmesini spin yarım temsilinde
 
-$$U(\theta)=e^{-i\theta\sigma_3/2}=\begin{pmatrix}e^{-i\theta/2}&0\\0&e^{i\theta/2}\end{pmatrix}$$
+$$
+U(\theta)=e^{-i\theta\sigma_3/2}=\begin{pmatrix}e^{-i\theta/2}&0\\0&e^{i\theta/2}\end{pmatrix}
+$$
 
 ile gösterelim. $\theta=2\pi$ için $U=-I$, $\theta=4\pi$ için $U=I$. Bunun geometrik kaynağı, spin grubunun uygun dönme grubunu iki katlı örtmesidir. Spinör dönüşümü vektör dönüşümünden farklı bir temsildir; “vektörün gizli bir türü” değildir [1].
 
@@ -51,7 +57,9 @@ Bu bölümde Minkowski imzasını $\eta=\mathrm{diag}(+,-,-,-)$ seçelim. Gamma 
 
 Eğri uzayzamanda **tetrad** $e_a{}^\mu$ her noktada yerel ortonormal çerçeveyi koordinatlara bağlar: $g^{\mu\nu}=e_a{}^\mu e_b{}^\nu\eta^{ab}$. $\gamma^\mu(x)=e_a{}^\mu\gamma^a$ ve
 
-$$\nabla_\mu\psi=\partial_\mu\psi+\frac14\omega_{\mu ab}\gamma^a\gamma^b\psi$$
+$$
+\nabla_\mu\psi=\partial_\mu\psi+\frac14\omega_{\mu ab}\gamma^a\gamma^b\psi
+$$
 
 alınır; burada $\omega_{\mu ab}=-\omega_{\mu ba}$ seçilen konvansiyondaki spin bağlantısıdır. İşaret ve indis yerleri bağlantı tanımına göre değişebilir. Bir spinör alanını bütün manifold üzerinde tanımlamak ayrıca uygun bir **spin yapısı** gerektirebilir; her yerel tetradın varlığı bunun küresel olarak otomatik olduğu anlamına gelmez.
 

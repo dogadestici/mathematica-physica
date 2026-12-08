@@ -23,7 +23,9 @@ Bir cismi bıraktığımızda nasıl düştüğünü, bir saatin başka bir saat
 
 Zayıf eşdeğerlik ilkesi, aynı başlangıç koşullarında ve kütleçekim dışı etkiler ihmal edildiğinde, test cisimlerinin bileşimlerinden bağımsız aynı ivmeyle düşmesini söyler. İki cismin $a_1,a_2$ ivmelerini karşılaştırmak için Eötvös parametresini
 
-$$\eta_{12}=\frac{2(a_1-a_2)}{a_1+a_2}$$
+$$
+\eta_{12}=\frac{2(a_1-a_2)}{a_1+a_2}
+$$
 
 olarak tanımlarız. İşaret hangi cismin önce yazıldığına bağlıdır; sıfır, seçilen ölçüm duyarlılığında fark görülmediği anlamına gelir. Ölçümde $\eta$'nın küçük çıkması tüm olası yeni etkileşimleri dışlamaz: Kullanılan malzemeler ve etkileşimin erişim alanı önemlidir.
 
@@ -35,7 +37,9 @@ Galileo'ya atfedilen serbest düşüş tartışmalarından sonra Loránd Eötvö
 
 2022 nihai analizinde yazarlar titanyum–platin çifti için
 
-$$\eta({\rm Ti,Pt})=[-1.5\pm2.3\;({\rm istatistik})\pm1.5\;({\rm sistematik})]\times10^{-15}$$
+$$
+\eta({\rm Ti,Pt})=[-1.5\pm2.3\;({\rm istatistik})\pm1.5\;({\rm sistematik})]\times10^{-15}
+$$
 
 bildirdiler [1]. Bu değer sıfırla uyumludur. İki belirsizliği birbirine gelişigüzel ekleyip sonucu tek bir kesin sınır gibi sunmuyoruz; birincisi istatistiksel, ikincisi deneyin sistematik hata değerlendirmesidir. Elektrot etkileri, sıcaklık değişimleri ve aracın hareketi modelin parçalarıdır.
 

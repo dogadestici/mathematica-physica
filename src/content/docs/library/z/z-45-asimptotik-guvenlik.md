@@ -25,7 +25,9 @@ Genel göreliliği alışılmış pertürbasyon açılımıyla kuantumlaştırd�
 
 $k$ incelenen enerji ölçeği, $g_i(k)$ ise bir kuramı tarif eden **boyutsuz** bağlaşım sabitleri olsun. Renormalizasyon grubu akışı
 
-$$k\frac{dg_i}{dk}=\beta_i(g_1,g_2,\ldots)$$
+$$
+k\frac{dg_i}{dk}=\beta_i(g_1,g_2,\ldots)
+$$
 
 ile tanımlanır. $\beta_i$ fonksiyonları, ölçek değiştiğinde her parametrenin nasıl değiştiğini anlatır. Bütün beta fonksiyonlarının aynı anda sıfır olduğu $g_i^*$ noktasına **sabit nokta** denir. Sıfır bağlaşım noktasına Gaussian; en az bir uygun bağlaşımın sıfır olmadığı noktaya Gaussian olmayan sabit nokta denir.
 

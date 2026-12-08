@@ -25,11 +25,15 @@ Genel amaçlı sembolik sistemlerin gelişmesini, diferansiyel geometriye ve ten
 
 Düzlemi kutupsal koordinatlarla yazalım:
 
-$$ds^2=dr^2+r^2d\phi^2,\qquad r>0.$$
+$$
+ds^2=dr^2+r^2d\phi^2,\qquad r>0.
+$$
 
 $g_{rr}=1$, $g_{\phi\phi}=r^2$ ve ters metrikte $g^{\phi\phi}=1/r^2$'dir. Levi-Civita bağlantısının
 
-$$\Gamma^i{}_{jk}=\frac12g^{i\ell}(\partial_jg_{k\ell}+\partial_kg_{j\ell}-\partial_\ell g_{jk})$$
+$$
+\Gamma^i{}_{jk}=\frac12g^{i\ell}(\partial_jg_{k\ell}+\partial_kg_{j\ell}-\partial_\ell g_{jk})
+$$
 
 formülünden $\Gamma^r{}_{\phi\phi}=-r$ ve $\Gamma^\phi{}_{r\phi}=\Gamma^\phi{}_{\phi r}=1/r$ çıkar. Bağlantı bileşenleri sıfır değildir; buna rağmen düzlemin eğriliği sıfırdır. Bu örnek, koordinat etkisini fiziksel eğrilikle karıştırmamamız için çok iyi bir sınamadır.
 

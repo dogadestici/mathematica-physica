@@ -35,11 +35,15 @@ Bir dalga, dışarıdaki etkin potansiyel engeliyle nesnenin varsayılan yansıt
 
 Dış geometri Schwarzschild kabul edilirse tortoise koordinatı
 
-$$r_*=r+2M\ln\left(\frac r{2M}-1\right)$$
+$$
+r_*=r+2M\ln\left(\frac r{2M}-1\right)
+$$
 
 ile verilir. $R=2M(1+\epsilon)$ ve $0<\epsilon\ll1$ olsun. Engel yakınındaki konumu $r_{*,\rm b}$ ile gösterirsek yaklaşık gidiş-dönüş süresi
 
-$$\Delta t\simeq 2[r_{*,\rm b}-r_*(R)]\sim4M|\ln\epsilon|$$
+$$
+\Delta t\simeq 2[r_{*,\rm b}-r_*(R)]\sim4M|\ln\epsilon|
+$$
 
 şeklindedir. Son yaklaşık ifade $G=c=1$ birimlerinde ve $\epsilon\to0$ için baskın logaritmik terimdir; sonlu terimler engelin konumuna ve modele bağlıdır. Bu bir dalga biçimi tahmini değil, basit bir zaman ölçeği hesabıdır.
 

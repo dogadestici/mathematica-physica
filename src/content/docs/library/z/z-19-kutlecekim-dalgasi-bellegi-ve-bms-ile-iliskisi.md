@@ -25,8 +25,10 @@ Belleğin doğrusal örnekleri 1970'lerde, doğrusal olmayan katkısı ise 1991'
 
 Zayıf, uzak bölgedeki bir dalga için başlangıçta yakın ve yaklaşık serbest iki parçacığın ayrım vektörü $\xi^i$ olsun. TT ayarında ve önde gelen mertebede dalga geçişinden önce ve sonra
 
-$$\Delta\xi^i\simeq\frac12\Delta h^{\rm TT}_{ij}\,\xi_0^j,\qquad
-\Delta h^{\rm TT}_{ij}=h^{\rm TT}_{ij}(+\infty)-h^{\rm TT}_{ij}(-\infty).$$
+$$
+\Delta\xi^i\simeq\frac12\Delta h^{\rm TT}_{ij}\,\xi_0^j,\qquad
+\Delta h^{\rm TT}_{ij}=h^{\rm TT}_{ij}(+\infty)-h^{\rm TT}_{ij}(-\infty).
+$$
 
 $\xi_0$ başlangıç ayrımıdır. Örneğin yalnızca artı kutuplanmada $x$ doğrultusunda $\Delta h_+=10^{-21}$ ve başlangıç ayrımı $L=4\,\mathrm{km}$ seçilirse $\Delta L\simeq L\Delta h_+/2=2\times10^{-18}\,\mathrm m$ bulunur. Bu yalnızca ideal geometrik ölçek hesabıdır; belirli bir dedektörün doğrudan bu yer değiştirmeyi ölçebileceği sonucu değildir.
 

@@ -19,7 +19,9 @@ outline: ["Tarihsel bağlam", "Tanımlar", "Türetim ve örnekler", "Kaynaklar"]
 
 Bir haritayı büyütürsek açıların değişmemesini bekleriz. Uzayzamanda bunun yerel karşılığı, metriğin pozitif bir fonksiyonla yeniden ölçeklenmesidir:
 
-$$g_{\mu\nu}\longmapsto \widetilde g_{\mu\nu}=\Omega(x)^2g_{\mu\nu},\qquad \Omega(x)>0.$$
+$$
+g_{\mu\nu}\longmapsto \widetilde g_{\mu\nu}=\Omega(x)^2g_{\mu\nu},\qquad \Omega(x)>0.
+$$
 
 Buna **konformal** veya bağlama göre Weyl ölçeklemesi denir. Işık yönleri korunur; fakat uzunluklar ve eğrilik genel olarak değişir. Hermann Weyl 1918'de yerel ölçek düşüncesini kütleçekim ve elektromanyetizmayı birleştirme girişiminde kullandı. Tarihteki Weyl geometrisi ile bugün kullanılan Weyl-tensörünün karesine dayalı her konformal kütleçekim modeli aynı kuram değildir.
 
@@ -27,7 +29,9 @@ Buna **konformal** veya bağlama göre Weyl ölçeklemesi denir. Işık yönleri
 
 Dört boyutta Weyl tensörü $C^\mu{}_{\nu\rho\sigma}$, Riemann eğriliğinin izlerden arındırılmış kısmıdır. Bir gösterimde saf konformal kütleçekim eylemi
 
-$$S_W=\alpha\int d^4x\sqrt{-g}\,C_{\mu\nu\rho\sigma}C^{\mu\nu\rho\sigma}$$
+$$
+S_W=\alpha\int d^4x\sqrt{-g}\,C_{\mu\nu\rho\sigma}C^{\mu\nu\rho\sigma}
+$$
 
 şeklindedir. $\alpha$ bağlaşım katsayısıdır. $\sqrt{-g}$ dört boyutta $\Omega^4$ ile, $C_{\mu\nu\rho\sigma}C^{\mu\nu\rho\sigma}$ ise $\Omega^{-4}$ ile ölçeklenir. Dolayısıyla bütünleşim yoğunluğu değişmez. Bu kontrol özellikle dört boyuta aittir.
 
@@ -37,7 +41,9 @@ Einstein–Hilbert terimi $\sqrt{-g}R$ ise genel yerel ölçeklemede tek başın
 
 Metrik varyasyonu, vakumda konvansiyona bağlı sabit çarpana kadar **Bach tensörü** $B_{\mu\nu}=0$ denklemini verir. Bir yaygın gösterim
 
-$$B_{\mu\nu}=\left(\nabla^\rho\nabla^\sigma+\frac12R^{\rho\sigma}\right)C_{\mu\rho\nu\sigma}$$
+$$
+B_{\mu\nu}=\left(\nabla^\rho\nabla^\sigma+\frac12R^{\rho\sigma}\right)C_{\mu\rho\nu\sigma}
+$$
 
 şeklindedir. Weyl tensörü metriğin ikinci türevlerini içerdiğinden bu alan denklemleri genel olarak dördüncü mertebedendir [1]. Bu, çözüm uzayının ve başlangıç verisinin Einstein kuramından farklı ele alınmasını gerektirir.
 

@@ -31,7 +31,9 @@ Erken evrende ışık, serbest elektronlarla sık sık saçılıyordu. Evren gen
 
 Yön $\hat n$ için sıcaklık farkını küresel harmoniklerle
 
-$$\frac{\Delta T(\hat n)}{T}=\sum_{\ell,m}a_{\ell m}Y_{\ell m}(\hat n)$$
+$$
+\frac{\Delta T(\hat n)}{T}=\sum_{\ell,m}a_{\ell m}Y_{\ell m}(\hat n)
+$$
 
 şeklinde açabiliriz. $\ell$ kabaca açısal ölçeği, $m$ aynı ölçeğin farklı yönsel bileşenlerini etiketler. İstatistiksel izotropi varsayımı altında $C_\ell=\langle |a_{\ell m}|^2\rangle$, o ölçekteki ortalama dalgalanma gücünü anlatır. Gerçekte yalnızca tek bir gökyüzümüz olduğu için özellikle büyük açılarda **kozmik varyans** denen örneklem belirsizliği vardır.
 

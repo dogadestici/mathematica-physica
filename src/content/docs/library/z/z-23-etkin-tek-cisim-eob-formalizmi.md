@@ -25,7 +25,9 @@ Alessandra Buonanno ve Thibault Damour, 1999'da **etkin tek cisim (EOB)** yakla�
 
 Kütleler $m_1,m_2$ için $M=m_1+m_2$, $\mu=m_1m_2/M$ ve $\nu=\mu/M$ tanımlayalım. $\nu$ simetrik kütle oranıdır ve $0<\nu\leq1/4$ aralığındadır; eşit kütlede $1/4$, aşırı kütle oranında sıfıra yaklaşır. Kütle merkezi çerçevesindeki Newton Hamiltonyeni
 
-$$H_N=\frac{p^2}{2\mu}-\frac{GM\mu}{r}$$
+$$
+H_N=\frac{p^2}{2\mu}-\frac{GM\mu}{r}
+$$
 
 olur. Böylece göreli konum, kütlesi $\mu$ olan etkin bir parçacığın hareketi gibi açıklanır.
 
@@ -33,11 +35,15 @@ olur. Böylece göreli konum, kütlesi $\mu$ olan etkin bir parçacığın harek
 
 EOB'nin yaygın bir enerji eşlemesinde, $G=c=1$ birimlerinde gerçek toplam enerji ile etkin enerji için
 
-$$H_{\rm real}=M\sqrt{1+2\nu\left(\frac{H_{\rm eff}}\mu-1\right)}$$
+$$
+H_{\rm real}=M\sqrt{1+2\nu\left(\frac{H_{\rm eff}}\mu-1\right)}
+$$
 
 kullanılır [1]. Bu formülü küçük bağlanma enerjisiyle kontrol edelim. $H_{\rm eff}=\mu+E_{\rm eff}$ ve $|E_{\rm eff}|\ll\mu$ ise karekökün ilk terimleri
 
-$$H_{\rm real}=M+E_{\rm eff}+O(E_{\rm eff}^2)$$
+$$
+H_{\rm real}=M+E_{\rm eff}+O(E_{\rm eff}^2)
+$$
 
 verir; çünkü $M\nu=\mu$. Böylece durağan kütle $M$ çıkarıldıktan sonra Newtoncu etkin enerjiye dönülür. Bu kontrol bütün yüksek mertebeli EOB eşlemesini kanıtlamaz, ancak normalizasyonun doğru sınırı verdiğini gösterir.
 
@@ -51,7 +57,9 @@ Konservatif Hamiltonyen tek başına sarmal düşüş üretmez. Kütleçekim dal
 
 Konumları $\mathbf x_1,\mathbf x_2$ olan iki cisim için kütle merkezi $\mathbf X=(m_1\mathbf x_1+m_2\mathbf x_2)/M$, göreli konum ise $\mathbf r=\mathbf x_1-\mathbf x_2$ olsun. Hızları bu değişkenlerle yazıp kinetik enerjiye koyduğumuzda
 
-$$\frac12m_1v_1^2+\frac12m_2v_2^2=\frac12M\dot{\mathbf X}^{2}+\frac12\mu\dot{\mathbf r}^{2}$$
+$$
+\frac12m_1v_1^2+\frac12m_2v_2^2=\frac12M\dot{\mathbf X}^{2}+\frac12\mu\dot{\mathbf r}^{2}
+$$
 
 elde edilir. İlk terim kütle merkezinin hareketidir; merkez durgun seçildiğinde geriye yalnızca indirgenmiş kütlenin göreli hareketi kalır. EOB'nin esin kaynağı bu sadeleşmedir. Göreli durumda eşleme bir koordinat değişiminden ibaret değildir: Hamiltonyenlerin post-Newton açılımlarının mertebe mertebe eşleştirilmesi gerekir [1].
 

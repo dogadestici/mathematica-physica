@@ -27,7 +27,9 @@ Kapalı, uzaysal iki boyutlu bir yüzeyden geleceğe yönelmiş iki ışık deme
 
 Burulmasız null geodezik demet için, uygun afin parametre $\lambda$ ile Raychaudhuri denklemi
 
-$$\frac{d\theta}{d\lambda}=-\frac12\theta^2-\sigma_{ab}\sigma^{ab}-R_{ab}k^ak^b$$
+$$
+\frac{d\theta}{d\lambda}=-\frac12\theta^2-\sigma_{ab}\sigma^{ab}-R_{ab}k^ak^b
+$$
 
 biçimindedir. $k^a$ null teğet, $\sigma_{ab}$ kayma ve $R_{ab}$ Ricci tensörüdür. Null yakınsama koşulu $R_{ab}k^ak^b\geq0$ ve kayma karesinin negatif olmaması altında $d\theta/d\lambda\leq-\theta^2/2$ elde edilir. Başlangıçta $\theta<0$ ise denklem, uygun koşullarda demetin sonlu afin parametrede odaklanacağını gösterir. Odaklanma hesabı tek başına teoremin bütün küresel ispatı değildir; küresel nedensellik ve topoloji de gerekir.
 

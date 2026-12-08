@@ -25,7 +25,9 @@ Fritz Zwicky 1930'larda Coma kümesindeki galaksi hızlarının görünür madde
 
 Küresel simetrili bir Newton modeli ve dairesel yörünge için
 
-$$\frac{v(r)^2}{r}=\frac{GM(<r)}{r^2},\qquad M(<r)=\frac{rv(r)^2}{G}.$$
+$$
+\frac{v(r)^2}{r}=\frac{GM(<r)}{r^2},\qquad M(<r)=\frac{rv(r)^2}{G}.
+$$
 
 Burada $M(<r)$ yarıçapın içindeki kütledir. Eğer $v(r)$ geniş bir bölgede yaklaşık sabitse bu basit modelde $M(<r)\propto r$ olur. Yani kütle, görünür ışığın büyük kısmı sona erdikten sonra da artmaya devam etmelidir. Gerçek disk galaksilerinin geometrisi küresel değildir; bu denklem sezgisel bir örnektir, ayrıntılı veri indirgeme formülü değildir.
 

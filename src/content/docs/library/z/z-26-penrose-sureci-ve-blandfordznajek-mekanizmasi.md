@@ -29,13 +29,17 @@ Roger Penrose 1969'da ergobölgedeki bir parçalanmanın kara deliğin dönme en
 
 Durağan bir uzayzamanda sonsuzdaki zaman ötelemelerine karşılık gelen Killing vektörü $\xi^a$ ile parçacığın korunmuş enerjisi
 
-$$E=-p_a\xi^a$$
+$$
+E=-p_a\xi^a
+$$
 
 olarak tanımlanır. Ergobölge dışında uygun uzak bölgede $\xi^a$ zamansıdır. Ergobölgede ise uzaysı olabilir; bu yüzden geleceğe yönelen fiziksel parçacıkların bile sonsuza göre tanımlanan $E$ değeri negatif olabilir. Bu, parçacığın yerel gözlemcinin ölçtüğü enerjisinin mutlaka negatif olduğu anlamına gelmez.
 
 Gelen cisim ergobölgede iki parçaya ayrılsın. Yerel dört-momentum korunuyorsa Killing enerjileri de olayda $E_{\rm in}=E_1+E_2$ sağlar. Eğer $E_1<0$ olan parça ufku geçer ve ikinci parça sonsuza kaçarsa
 
-$$E_2=E_{\rm in}-E_1>E_{\rm in}.$$
+$$
+E_2=E_{\rm in}-E_1>E_{\rm in}.
+$$
 
 Kaçan parçanın fazladan enerjisi kara deliğin kütle ve dönme enerjisindeki değişimle dengelenir. Bu basit düşünce deneyinde parçalanmanın kinematik olarak mümkün olması ve parçaların uygun dünya çizgilerini izlemesi ayrıca gereklidir.
 
@@ -43,7 +47,9 @@ Kaçan parçanın fazladan enerjisi kara deliğin kütle ve dönme enerjisindeki
 
 Bir kara delik çevresinde büyük ölçekli manyetik alan ve yeterli plazma varsa, dönen geometri ile alanların etkileşimi uzaklara elektromanyetik enerji ve açısal momentum taşıyan bir akı oluşturabilir [2]. Basit yavaş dönüşlü modellerde güç, uygun koşullarda yaklaşık
 
-$$P_{\rm BZ}\propto\Phi_{\rm BH}^2\Omega_H^2$$
+$$
+P_{\rm BZ}\propto\Phi_{\rm BH}^2\Omega_H^2
+$$
 
 ile ölçeklenir. $\Phi_{\rm BH}$ ufuktan geçen manyetik akının uygun tanımı, $\Omega_H$ ufkun açısal hızıdır. Orantı katsayısı, akı normalizasyonu, alan geometrisi ve birim seçimine bağlıdır. Bu ifade her astrofiziksel jette tek başına kesin güç formülü değildir.
 

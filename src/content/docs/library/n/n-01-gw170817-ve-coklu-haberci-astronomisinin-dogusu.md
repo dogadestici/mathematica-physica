@@ -40,7 +40,9 @@ Kütleçekim dalgasının biçimi iki cismin kütlelerine ve madde içeren cisim
 
 Ölçülen gama başlangıcı, kütleçekim dalgasıyla belirlenen birleşme zamanından $(1.74\pm0.05)$ saniye sonradır [2]. Basitçe, iki haberci aynı anda ve aynı yerden çıkmış, sabit $D$ mesafesini yaklaşık $c$ hızında katetmiş olsun. O zaman
 
-$$|\Delta v|/c\sim |\Delta t|/(D/c).$$
+$$
+|\Delta v|/c\sim |\Delta t|/(D/c).
+$$
 
 Yaklaşık 40 megaparseklik uzaklığın ışıkla aşılması yüz milyon yıldan fazla sürdüğünden, birkaç saniyelik fark $10^{-15}$ mertebesinde bir orana karşılık gelir. Fakat **aynı anda yayılma varsayımı ölçülmüş değildir**: Gama ışını jetin oluşması ve çevreden çıkması nedeniyle birleşmeden sonra üretilebilir. Özgün analiz, emisyon gecikmesi ve uzaklık için açık varsayımlarla $(v_{\rm GW}-v_\gamma)/c$ için yaklaşık $-3\times10^{-15}$ ile $+7\times10^{-16}$ arasında bir sınır verir [2]. Farklı kaynak varsayımları farklı sınır doğurur.
 

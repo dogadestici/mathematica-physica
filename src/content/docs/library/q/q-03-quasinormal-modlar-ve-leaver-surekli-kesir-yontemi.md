@@ -25,13 +25,17 @@ Kara deliklerin sönümlü modları 1970'lerde yoğun biçimde incelendi. Edward
 
 Zaman bağımlılığını $e^{-i\omega t}$ seçelim ve $\omega=\omega_R+i\omega_I$ yazalım. O zaman
 
-$$e^{-i\omega t}=e^{-i\omega_Rt}e^{\omega_It}.$$
+$$
+e^{-i\omega t}=e^{-i\omega_Rt}e^{\omega_It}.
+$$
 
 Dolayısıyla bu konvansiyonda $\omega_I<0$ sönümü, $\tau=-1/\omega_I$ ise genlik için sönüm zamanını gösterir. Örneğin $\omega=2-0.1i$ ise genlik $e^{-0.1t}$ ile azalır ve $\tau=10$ olur; bunların birimi seçilen zaman birimine bağlıdır. Ters zaman işaretiyle çalışan kaynaklarda işaret koşulu da tersine döner.
 
 Radyal denklem, uygun $r_*$ tortoise koordinatıyla çoğu basit örnekte
 
-$$\frac{d^2\psi}{dr_*^2}+[\omega^2-V(r)]\psi=0$$
+$$
+\frac{d^2\psi}{dr_*^2}+[\omega^2-V(r)]\psi=0
+$$
 
 şeklindedir. Ufukta içeri düşen, sonsuzda dışarı giden sınır koşullarını isteriz. $e^{-i\omega t}$ seçimiyle uygun asimptotik bölgelerde bunlar sırasıyla $e^{-i\omega r_*}$ ve $e^{+i\omega r_*}$ biçimindedir. Genel spinli ve dönen problemlerde koordinat ve frekans kaymaları ayrıca dikkate alınır. Bu açık sistemin modları, kapalı bir telin gerçek özfrekanslarıyla aynı sınır probleminden gelmez.
 
@@ -39,15 +43,21 @@ $$\frac{d^2\psi}{dr_*^2}+[\omega^2-V(r)]\psi=0$$
 
 Sınır davranışlarını baştan taşıyan bir çarpan seçip kalan çözümü $\sum_{n=0}^\infty a_n z^n$ serisiyle yazdığımızı düşünelim. Yerine koyma, uygun problemlerde
 
-$$\alpha_n a_{n+1}+\beta_n a_n+\gamma_n a_{n-1}=0\quad(n\geq1),\qquad \alpha_0a_1+\beta_0a_0=0$$
+$$
+\alpha_n a_{n+1}+\beta_n a_n+\gamma_n a_{n-1}=0\quad(n\geq1),\qquad \alpha_0a_1+\beta_0a_0=0
+$$
 
 reküransını verir. Katsayılar genellikle $\omega$'ya bağlıdır. $R_n=a_{n+1}/a_n$ tanımlarsak sonraki reküranstan
 
-$$R_n=-\frac{\gamma_{n+1}}{\beta_{n+1}+\alpha_{n+1}R_{n+1}}$$
+$$
+R_n=-\frac{\gamma_{n+1}}{\beta_{n+1}+\alpha_{n+1}R_{n+1}}
+$$
 
 elde edilir. Bu ifadeyi yine kendisinin içine yerleştirirsek
 
-$$R_0=-\frac{\gamma_1}{\beta_1-\dfrac{\alpha_1\gamma_2}{\beta_2-\dfrac{\alpha_2\gamma_3}{\beta_3-\cdots}}}.$$
+$$
+R_0=-\frac{\gamma_1}{\beta_1-\dfrac{\alpha_1\gamma_2}{\beta_2-\dfrac{\alpha_2\gamma_3}{\beta_3-\cdots}}}.
+$$
 
 Başlangıç denklemi $\beta_0+\alpha_0R_0=0$ ister. Dolayısıyla sürekli kesrin bu denklemi sağladığı kompleks $\omega$ değerlerini ararız. Gerçekte katsayıların biçimi, seçilen açılım ve sınır koşullarına özgüdür; her üç terimli rekürans fiziksel bir kara delik modu değildir [1, 2].
 

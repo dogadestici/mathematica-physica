@@ -25,7 +25,9 @@ Stephen Hawking'in 1974–75'te kara deliklerin kuantum alanları nedeniyle ış
 
 Bir boyutta akış hızı $v(x)$ ve yerel ses hızı $c_s(x)>0$ olsun. Akışkana göre sağa ve sola ilerleyen uzun dalga boylu ses paketlerinin laboratuvar koordinatlarındaki yaklaşık hızları
 
-$$\frac{dx}{dt}=v(x)\pm c_s(x)$$
+$$
+\frac{dx}{dt}=v(x)\pm c_s(x)
+$$
 
 olur. Örneğin akış sola doğru $v=-2c_s$ ise sağa gitmeye çalışan kip için bile $dx/dt=-c_s<0$ çıkar: Dalga laboratuvara göre sola sürüklenir. $v=-c_s$ sınırında bu sağa giden karakteristiğin hızı sıfırdır; uygun durağan ve tek yönlü akışta bu nokta akustik ufuktur.
 
@@ -37,7 +39,9 @@ Bu sonuç dalganın ses hızının uygun koşullarda tanımlandığı hidrodinam
 
 İdeal, barotropik ve girdapsız bir akışkanın küçük hız potansiyeli pertürbasyonları için dalga denklemi, uygun bir **etkin akustik metrik** üzerindeki skaler alan denklemine dönüştürülebilir [2]. Yoğunluk $\rho$, hız $\mathbf v$ ve ses hızı $c_s$ kullanıldığında bu metriğin biçimi, dört boyutlu örnekte bir konformal çarpanla
 
-$$ds_{\rm ac}^2\propto-\bigl(c_s^2-v^2\bigr)dt^2-2\mathbf v\cdot d\mathbf x\,dt+d\mathbf x^2$$
+$$
+ds_{\rm ac}^2\propto-\bigl(c_s^2-v^2\bigr)dt^2-2\mathbf v\cdot d\mathbf x\,dt+d\mathbf x^2
+$$
 
 olarak yazılabilir. Buradaki metrik ses uyarımlarının yayılımını kodlar. Akışkanın oluşturduğu gerçek kütleçekim alanının bu metrik olduğunu veya etkin metriğin Einstein denklemlerini sağladığını söylemiyoruz. Benzetmenin gücü de sınırı da buradadır: Belirli dalga hareketleri ortaktır, dinamiklerin tamamı değil.
 
@@ -45,7 +49,9 @@ olarak yazılabilir. Buradaki metrik ses uyarımlarının yayılımını kodlar.
 
 Uygun durağan ufuk yakınında, kuantum dalgalanmaları için yaklaşık termal bir tayf beklenebilir. Basit bir boyutsal gösterimde sıcaklık, ufuk yakınında $c_s+v$ hızının uzaysal değişimiyle orantılıdır:
 
-$$T_{\rm H}\simeq\frac{\hbar}{2\pi k_{\rm B}}\left|\frac{d(c_s+v)}{dx}\right|_{\rm ufuk}.$$
+$$
+T_{\rm H}\simeq\frac{\hbar}{2\pi k_{\rm B}}\left|\frac{d(c_s+v)}{dx}\right|_{\rm ufuk}.
+$$
 
 Bu ifade tek boyutlu durağan akış ve uygun ufuk/ses dalgası varsayımları altında okunmalıdır; her laboratuvar düzeni için değişmeden kullanılacak bir yasa değildir [1, 2]. Sıcaklık tayfın bir özelliğidir; ortamın gündelik termometreyle ölçülen sıcaklığıyla otomatik olarak aynı değildir.
 

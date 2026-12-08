@@ -31,19 +31,27 @@ Konformal sıkıştırmada $\Omega$, fiziksel bölgenin içinde pozitiftir; uygu
 
 Işık hızını $c=1$ seçelim. Küresel simetriyi göstermek için açısal koordinatları şimdilik bastırırsak radyal kesitte
 
-$$ds^2=-dt^2+dr^2,\qquad r\geq 0.$$
+$$
+ds^2=-dt^2+dr^2,\qquad r\geq 0.
+$$
 
 Işınsal koordinatlar $u=t-r$ ve $v=t+r$ olsun. Buradan $ds^2=-du\,dv$ çıkar. $u$ ve $v$ bütün gerçek değerleri alabilecekken
 
-$$U=\arctan u,\qquad V=\arctan v$$
+$$
+U=\arctan u,\qquad V=\arctan v
+$$
 
 seçimi onları $(-\pi/2,\pi/2)$ aralığına taşır. $du=\sec^2U\,dU$ ve $dv=\sec^2V\,dV$ olduğundan
 
-$$ds^2=-\frac{dU\,dV}{\cos^2U\cos^2V}.$$
+$$
+ds^2=-\frac{dU\,dV}{\cos^2U\cos^2V}.
+$$
 
 İçeride pozitif olan $\Omega=2\cos U\cos V$ ile çarpalım. $T=U+V$ ve $R=V-U$ dersek $dU\,dV=(dT^2-dR^2)/4$ ve
 
-$$d\widetilde s^2=-dT^2+dR^2.$$
+$$
+d\widetilde s^2=-dT^2+dR^2.
+$$
 
 Dolayısıyla radyal ışık doğruları $dT=\pm dR$ biçiminde, yani diyagramda 45 dereceyle çizilir. $r\geq0$ koşulu $R\geq0$ demektir. Aşağıdaki elmasın **sağ yarısı** dört boyutlu Minkowski uzayzamanının radyal diyagramıdır; sol yarı bir boyutlu uzayın negatif yönünü gösteren yardımcı yansımadır.
 

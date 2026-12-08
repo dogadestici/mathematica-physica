@@ -25,7 +25,9 @@ Erken genel görelilikte zayıf alan ve saçılma hesapları yapılmıştı. Son
 
 Şematik olarak gözlenebilir bir saçılma açısı
 
-$$\chi=G\chi_1+G^2\chi_2+G^3\chi_3+\cdots$$
+$$
+\chi=G\chi_1+G^2\chi_2+G^3\chi_3+\cdots
+$$
 
 biçiminde düzenlenebilir. $1$PM, $G$'nin ilk mertebesi; $2$PM ikinci mertebesidir. Katsayılar hız ve kütlelere bağlıdır. Açılım fiziksel boyutsuz bir kontrol parametresiyle, örneğin uygun bir rejimde $GM/(bc^2)$ ile birlikte anlaşılmalıdır; $b$ çarpma parametresidir. Yavaş hızda sapmanın küçük kalması için $GM/(bv^2)$ de uygun biçimde küçük olmalıdır.
 
@@ -35,11 +37,15 @@ PN hız/potansiyel bakımından, PM ise bağlaşım bakımından sıralanır. Bu
 
 Önce Newtoncu ve küçük açılı bir sınırla sezgi kazanalım. Kütlesi baskın $M$ olan cismin yanından $v$ hızıyla, $b$ en yakın doğrusal geçiş uzaklığında geçen bir deneme cismi düşünelim. Sapma küçükse pertürbe olmamış yol boyunca $r^2=b^2+v^2t^2$ alınabilir. Enine ivmenin büyüklüğü
 
-$$a_\perp(t)=\frac{GMb}{(b^2+v^2t^2)^{3/2}}.$$
+$$
+a_\perp(t)=\frac{GMb}{(b^2+v^2t^2)^{3/2}}.
+$$
 
 $-\infty$'dan $+\infty$'ya integre edince $\Delta v_\perp=2GM/(bv)$ bulunur. Küçük açıda $\chi\simeq\Delta v_\perp/v$ olduğundan
 
-$$\chi_{\rm Newton}\simeq\frac{2GM}{bv^2}.$$
+$$
+\chi_{\rm Newton}\simeq\frac{2GM}{bv^2}.
+$$
 
 Bu sonuç relativistik $1$PM formülünün tamamı değildir. Örneğin ışığın genel görelilikteki zayıf alan sapması $4GM/(bc^2)$'dir; Newtoncu sonucu $v=c$ yazarak doğrudan türetmek doğru değildir.
 

@@ -25,14 +25,18 @@ Shakura ve Sunyaev 1970'lerde ince yığılma diskleri için etkili bir model ge
 
 **ISCO**, test parçacığı için en iç kararlı dairesel yörüngedir. Dönmeyen Schwarzschild geometrisinde $G=c=1$ ile birim kütle başına enerji ve açısal momentum
 
-$$E=\frac{1-2M/r}{\sqrt{1-3M/r}},\qquad
-L=\frac{\sqrt{Mr}}{\sqrt{1-3M/r}}$$
+$$
+E=\frac{1-2M/r}{\sqrt{1-3M/r}},\qquad
+L=\frac{\sqrt{Mr}}{\sqrt{1-3M/r}}
+$$
 
 olur. Bu ifadeler zamansı dairesel geodezikler içindir; $r>3M$ gereklidir. Kararlılık ayrıca radyal etkin potansiyelin ikinci türeviyle incelendiğinde $r_{\rm ISCO}=6M$ bulunur. $r=3M$ foton dairesi ile ISCO aynı yer değildir.
 
 ISCO'da $E_{\rm ISCO}=\sqrt{8/9}\simeq0.943$ çıkar. İdeal ince disk modelinde iç sınırda uygun sıfır tork koşulu ve enerjinin yerel ışınımla taşınması varsayılırsa verim yaklaşık
 
-$$\eta=1-E_{\rm ISCO}\simeq0.057$$
+$$
+\eta=1-E_{\rm ISCO}\simeq0.057
+$$
 
 olur: Sonsuzdan gelen durgun kütle enerjisinin yaklaşık yüzde 5.7'si için ideal bir üst model tahminidir. Gerçek akışta manyetik gerilmeler, ışınımın yakalanması ve disk geometrisi bu basit yorumu değiştirebilir [1]. Kerr'de ISCO yarıçapı ve verim spin ile yörüngenin dönme yönüne bağlıdır.
 

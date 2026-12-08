@@ -29,7 +29,9 @@ Einstein Kasım 1915'te yeni alan denklemlerinin zayıf alan yaklaşımıyla bu 
 
 Küresel, dönmeyen bir merkez ve test parçacığı yaklaşımında bir dolanım başına genel görelilik düzeltmesi
 
-$$\Delta\varpi=\frac{6\pi GM}{a(1-e^2)c^2}$$
+$$
+\Delta\varpi=\frac{6\pi GM}{a(1-e^2)c^2}
+$$
 
 olur. $M$ merkez kütlesi, $a$ elipsin yarı büyük ekseni, $e$ dışmerkezliği, $G$ kütleçekim sabiti ve $c$ ışık hızıdır. Paydadaki $a(1-e^2)$ küçüldükçe düzeltme büyür. Formülün boyutsuz olduğunu kontrol edin: $GM/c^2$ bir uzunluktur. Bu sonuç ideal bir model içindir; gerçek efemeris hesabı gezegenleri, Güneş'in basıklığını ve başka düzeltmeleri de içerir [1].
 
@@ -39,7 +41,9 @@ Einstein'ın kuramı ışığın Güneş yakınındaki yörüngesinin de bükül
 
 Zayıf alanda, kütlenin merkezinden en küçük yaklaşık uzaklık $b$ olan ışın için genel görelilikte
 
-$$\alpha\simeq\frac{4GM}{bc^2}.$$
+$$
+\alpha\simeq\frac{4GM}{bc^2}.
+$$
 
 Güneş yüzeyine teğet ideal ışın için sonuç yaklaşık $1.75$ yay saniyesidir. Gözlenen şey ışının yolunu gökte bir çizgi olarak görmek değil, yıldızın açısal konumundaki farktır. 1919 sonucu tarihsel olarak çok önemliydi; modern radyo girişimölçümü ve uzay aracı verileri sapmayı çok daha hassas sınar. Kütle ve ışın geometrisi bilinmeden tek bir açıyı kuramın bütününe eşitleyemeyiz [1, 2].
 
@@ -49,7 +53,9 @@ Irwin Shapiro 1964'te radar sinyalinin Güneş yakınından geçerken ek bir zam
 
 Parametrik post-Newtoncu (PPN) çerçevede basit tek yönlü yaklaşımda gecikme
 
-$$\Delta t\simeq(1+\gamma)\frac{GM}{c^3}\ln\!\left(\frac{4r_1r_2}{b^2}\right)$$
+$$
+\Delta t\simeq(1+\gamma)\frac{GM}{c^3}\ln\!\left(\frac{4r_1r_2}{b^2}\right)
+$$
 
 şeklinde yazılabilir. $r_1,r_2$ uç noktaların merkeze uzaklıkları, $b$ yakın geçiş ölçeğidir; kullanılan yaklaşık geometri ve koordinat koşulları önemlidir. $\gamma$, birim kütlenin uzaysal eğrilik katkısını parametrize eder; genel görelilikte $\gamma=1$'dir. Cassini radyo bağlantısının 2002 geçişine ilişkin analizinde $\gamma-1=(2.1\pm2.3)\times10^{-5}$ raporlandı [3]. Bu belirsizlik ölçüm modelinin kapsamıyla okunmalıdır; bütün alternatif kuramlar için tek bir evrensel yasak değildir.
 
@@ -59,7 +65,9 @@ Robert Pound ve Glen Rebka 1960'ta Harvard'daki bir kulede demir-57'nin dar gama
 
 Dünya yüzeyine yakın zayıf alanda, yüksekteki ve alçaktaki durağan saatler için
 
-$$\frac{\nu_{\rm yüksek}-\nu_{\rm alçak}}{\nu}\simeq\frac{g\Delta h}{c^2}.$$
+$$
+\frac{\nu_{\rm yüksek}-\nu_{\rm alçak}}{\nu}\simeq\frac{g\Delta h}{c^2}.
+$$
 
 $g\simeq9.8\,\mathrm{m/s^2}$ ve $\Delta h=22.5\,\mathrm m$ konursa büyüklük yaklaşık $2.5\times10^{-15}$ çıkar. Yukarı çıkan bir fotonun yüksekteki durağan alıcıya göre frekansı azalır; saatlerin yerel frekanslarını karşılaştırırken hangi saatin ve hangi referansın kullanıldığı açıklanmalıdır. Bu test Einstein eşdeğerlik ilkesinin yerel konum bağımsızlığıyla ilişkilidir; tek başına Einstein alan denklemlerini bütün alternatiflerinden ayırt etmez.
 

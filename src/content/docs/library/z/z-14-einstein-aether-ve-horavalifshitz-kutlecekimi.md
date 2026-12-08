@@ -25,11 +25,15 @@ outline: ["Tarihsel bağlam", "Tanımlar", "Türetim ve örnekler", "Kaynaklar"]
 
 $u^a$ aether alanı ve imza $(-,+,+,+)$ olsun. Birim koşulu
 
-$$g_{ab}u^au^b=-1$$
+$$
+g_{ab}u^au^b=-1
+$$
 
 alanın her noktada yerel bir zaman yönü seçmesini sağlar. Bu koşul eyleme bir Lagrange çarpanı $\lambda$ ile eklenebilir. Şematik eylem
 
-$$S=\frac{1}{16\pi G_{\!\ae}}\int d^4x\sqrt{-g}\,[R-K^{ab}{}_{cd}\nabla_a u^c\nabla_bu^d+\lambda(u^au_a+1)]+S_m$$
+$$
+S=\frac{1}{16\pi G_{\!\ae}}\int d^4x\sqrt{-g}\,[R-K^{ab}{}_{cd}\nabla_a u^c\nabla_bu^d+\lambda(u^au_a+1)]+S_m
+$$
 
 biçimindedir. $K^{ab}{}_{cd}$ metrik, $u^a$ ve dört boyutsuz bağlaşım katsayısıyla kurulur. Bu ifade tek başına bütün alan denklemlerini yazmaz; madde eylemi $S_m$'nin neye bağlandığı da fiziksel tahminler için önemlidir.
 
@@ -39,7 +43,9 @@ Yerel bir düz çerçevede $u^a=(1,0,0,0)$ seçimi koşulu sağlar. Başka bir g
 
 Şematik anizotropik ölçekleme
 
-$$t\mapsto b^z t,\qquad x^i\mapsto b x^i$$
+$$
+t\mapsto b^z t,\qquad x^i\mapsto b x^i
+$$
 
 ile gösterilir; $z$ burada dinamik kritik üs, $b>0$ ölçekleme parametresidir. $z\ne1$ uzay ve zamanın farklı ölçeklenmesi demektir. Önerinin yüksek enerji davranışı, izin verilen terimler ve kuantum özellikler seçilen sürüme bağlıdır. Bir ölçekleme yazmak tek başına kuantum kuramının tamamlandığını veya bütün kararlılık sorunlarının çözüldüğünü göstermez.
 

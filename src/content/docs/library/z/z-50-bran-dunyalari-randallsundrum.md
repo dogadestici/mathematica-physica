@@ -25,7 +25,9 @@ Kaluza–Klein örneğinde ek boyutun fark edilmemesini çok küçük bir çembe
 
 Düz dört boyutlu dilimler için sık kullanılan metrik
 
-$$ds^2=e^{-2k|y|}\eta_{\mu\nu}dx^\mu dx^\nu+dy^2$$
+$$
+ds^2=e^{-2k|y|}\eta_{\mu\nu}dx^\mu dx^\nu+dy^2
+$$
 
 şeklindedir. $y$ ek boyutu, $k>0$ eğrilik ölçeğini, $\eta_{\mu\nu}$ Minkowski metriğini gösterir. $e^{-2k|y|}$ çarpanı, dört boyutlu parçanın ölçeğinin $y$ boyunca nasıl değiştiğini anlatır. Bran gerilimi ve bulk kozmolojik sabiti uygun biçimde seçildiğinde bu geometri Einstein denklemlerini sağlar [1, 2].
 

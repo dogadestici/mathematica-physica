@@ -25,17 +25,23 @@ Mordehai Milgrom 1983'te karakteristik bir ivme ölçeği $a_0$ kullanarak MOND 
 
 $g_N=GM/r^2$ Newton ivmesi, $g$ gerçek radyal ivmenin büyüklüğü olsun. Uygun küresel ve statik durumda sık kullanılan MOND bağıntısı
 
-$$\mu\left(\frac g{a_0}\right)g=g_N$$
+$$
+\mu\left(\frac g{a_0}\right)g=g_N
+$$
 
 ile yazılır. Geçiş fonksiyonu büyük $x$'te $\mu(x)\to1$, küçük $x$'te $\mu(x)\sim x$ davranışını gösterir. Genel, küresel olmayan dağılımlarda bu basit cebirsel bağıntı alan denkleminin yerini otomatik olarak almaz.
 
 Derin MOND rejiminde $g\ll a_0$ olduğundan $g^2/a_0\simeq GM/r^2$ ve
 
-$$g\simeq\frac{\sqrt{GMa_0}}r.$$
+$$
+g\simeq\frac{\sqrt{GMa_0}}r.
+$$
 
 Dairesel yörüngede $g=v^2/r$ olduğundan
 
-$$v^4\simeq GMa_0.$$
+$$
+v^4\simeq GMa_0.
+$$
 
 Böylece izole, sonlu ve küresel kaynak için hız büyük yarıçapta sabite yaklaşır. Bu sonuçta $M$ baryonik kütle olarak yorumlanabilir; gerçek disklerin geometrisi, gaz dağılımı ve dış alan etkileri ayrıntılı modelde hesaba katılmalıdır.
 

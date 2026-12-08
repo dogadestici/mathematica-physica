@@ -25,11 +25,15 @@ Kozmik mikrodalga arka planın (CMB) polarizasyonundaki **B-modları**, bu ilkel
 
 Düz FLRW arka planında uzaysal metriği
 
-$$g_{ij}=a(\eta)^2(\delta_{ij}+h_{ij})$$
+$$
+g_{ij}=a(\eta)^2(\delta_{ij}+h_{ij})
+$$
 
 olarak alalım. $h_{ij}$ için $\partial_i h_{ij}=0$ ve $h_{ii}=0$ koşulları **enine ve izsiz** tensör sektörünü seçer. Anizotropik gerilmenin ihmal edilebildiği doğrusal düzeyde Fourier kipi
 
-$$h_k''+2\mathcal Hh_k'+k^2h_k=0,\qquad \mathcal H=\frac{a'}a$$
+$$
+h_k''+2\mathcal Hh_k'+k^2h_k=0,\qquad \mathcal H=\frac{a'}a
+$$
 
 denklemine uyar. Kesme konformal zamana göre türevdir. Madde kaynaklı tensör anizotropik gerilme varsa denklemin sağ tarafına kaynak terimi gelir. $k\gg\mathcal H$ ve uygun yavaş değişen arka planda dalga salınımlıdır; büyük ölçek davranışı başlangıç koşullarına ve arka plana bağlıdır.
 

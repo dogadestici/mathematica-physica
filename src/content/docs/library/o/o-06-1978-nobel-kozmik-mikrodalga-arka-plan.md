@@ -31,7 +31,9 @@ Gözlenen fazlalığın yaklaşık izotropik olması, yani yönle çok az deği�
 
 Sıcak, yoğun bir evrende fotonlar maddeyle sık etkileşiyordu. Madde soğuyup nötr atomlar oluşabildiğinde fotonların çoğu daha serbest yol almaya başladı. Genişleyen uzayda dalga boyu ölçek faktörü $a$ ile orantılı uzar. İdeal kara cisim tayfı korunurken sıcaklık
 
-$$T\propto\frac1a,\qquad T(z)=T_0(1+z)$$
+$$
+T\propto\frac1a,\qquad T(z)=T_0(1+z)
+$$
 
 şeklinde değişir. $T_0\simeq2.725$ K bugünkü sıcaklık, $z$ kırmızıya kaymadır. Örneğin yalnızca ölçek hesabı için $z=9$ alınırsa ideal bağıntı $T\simeq27.25$ K verir. Bu, tek bir fotonun sıcaklığı olduğu anlamına gelmez; foton topluluğunun tayfını tarif eden sıcaklıktır.
 

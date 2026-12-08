@@ -27,13 +27,17 @@ Augustus Edward Hough Love 20. yüzyıl başında elastik cisimlerin gelgit yan�
 
 Dış Newton potansiyeli $\Phi_{\rm ext}$ için cismin merkezinde izsiz gelgit tensörünü $\mathcal E_{ij}=(\partial_i\partial_j\Phi_{\rm ext})^{\rm STF}$ olarak tanımlayalım. **STF**, simetrik ve izsiz kısmın alınmasıdır. Yavaş değişen, zayıf bir dış alanda indüklenen kütle dörtkutup momentini
 
-$$Q_{ij}=-\lambda\,\mathcal E_{ij}$$
+$$
+Q_{ij}=-\lambda\,\mathcal E_{ij}
+$$
 
 şeklinde yazarız. $\lambda$ boyutlu **gelgit deformabilitesi**dir; işaret, burada seçtiğimiz potansiyel ve dörtkutup konvansiyonuna bağlıdır. Bu denklem doğrusal ve adyabatik yanıt varsayar; ani veya kuvvetli bir gelgitte frekans bağımlılığı ve doğrusal olmayan terimler gerekebilir.
 
 Dört kutuplu boyutsuz Love sayısı $k_2$, yıldızın yarıçapı $R$ ile
 
-$$\lambda=\frac{2}{3}\frac{k_2R^5}{G}$$
+$$
+\lambda=\frac{2}{3}\frac{k_2R^5}{G}
+$$
 
 bağıntısıyla ilişkilidir. Dolayısıyla yarıçap değişimi yanıtta beşinci kuvvetle görünür. Bu, $k_2$'nin sabit kaldığı varsayımsal karşılaştırmada önemlidir; gerçek yıldız modellerinde $k_2$ de iç yapıyla değişir.
 
@@ -41,7 +45,9 @@ bağıntısıyla ilişkilidir. Dolayısıyla yarıçap değişimi yanıtta beşi
 
 Kütle $M$ ve kompaktlık $C=GM/(Rc^2)$ olsun. Boyutsuz deformabilite
 
-$$\Lambda=\frac{\lambda c^{10}}{G^4M^5}=\frac23k_2C^{-5}$$
+$$
+\Lambda=\frac{\lambda c^{10}}{G^4M^5}=\frac23k_2C^{-5}
+$$
 
 olur. Son eşitlik doğrudan $\lambda$ tanımı ve kompaktlığın yerine konmasıyla çıkar. Örnek olarak yalnızca hesabı görmek için $k_2=0.1$, $C=0.2$ seçersek $\Lambda=(2/3)(0.1)(0.2)^{-5}\simeq208$ bulunur. Bunlar bir gözlemsel ölçüm değil, boyutsuz sayıların nasıl kullanıldığını gösteren örnektir.
 

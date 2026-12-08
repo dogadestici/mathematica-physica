@@ -25,11 +25,15 @@ Bir ambulansın sireninden kaynağın nasıl hareket ettiğine dair bilgi alır�
 
 Bileşen kütleleri $m_1,m_2$ için **chirp kütlesi**
 
-$$\mathcal M=\frac{(m_1m_2)^{3/5}}{(m_1+m_2)^{1/5}}$$
+$$
+\mathcal M=\frac{(m_1m_2)^{3/5}}{(m_1+m_2)^{1/5}}
+$$
 
 olarak tanımlanır. Gözlenen kırmızıya kaymış değer $\mathcal M_z=(1+z)\mathcal M$'dir. Dairesel, yavaş ve önde gelen mertebedeki sinyalin karakteristik genliği şematik olarak
 
-$$h\sim\frac{G^{5/3}\mathcal M_z^{5/3}(\pi f)^{2/3}}{c^4d_L}\times(\text{yönelim etkeni})$$
+$$
+h\sim\frac{G^{5/3}\mathcal M_z^{5/3}(\pi f)^{2/3}}{c^4d_L}\times(\text{yönelim etkeni})
+$$
 
 ile ölçeklenir. $f$ gözlenen dalga frekansı, $d_L$ ışınım uzaklığıdır. Kesin genlikte iki kutuplanma, gökyüzü konumu ve dedektör anten yanıtı vardır. Bu yüzden uzaklık ile yörünge eğimi arasında dejenerasyon oluşabilir; genlikten tek başına benzersiz uzaklık okunmaz.
 
@@ -39,7 +43,9 @@ ile ölçeklenir. $f$ gözlenen dalga frekansı, $d_L$ ışınım uzaklığıdı
 
 Elektromanyetik karşılık ve ev sahibi gökada belirlenebilirse gökadanın tayfından kırmızıya kayma ölçülebilir. Küçük $z$ için yaklaşık
 
-$$d_L\simeq\frac{cz}{H_0}$$
+$$
+d_L\simeq\frac{cz}{H_0}
+$$
 
 olduğundan $H_0\simeq cz/d_L$ ile basit bir tahmin yapılabilir. Örneğin yalnızca ölçek görmek için $z=0.01$ ve $d_L=40\ \mathrm{Mpc}$ alınırsa $c\simeq300000\ \mathrm{km/s}$ ile $H_0\simeq75\ \mathrm{km\,s^{-1}\,Mpc^{-1}}$ çıkar. Yakın gökadalarda **özel hızlar** bu yaklaşık hesabı kayda değer biçimde etkiler; örnek bir gerçek olayın sonucu değildir.
 

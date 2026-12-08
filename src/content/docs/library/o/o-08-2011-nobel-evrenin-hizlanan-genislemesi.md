@@ -33,13 +33,17 @@ Sönüklük yalnız uzaklıktan kaynaklanmaz. Aradaki toz, örnek seçimi, farkl
 
 Kozmolojik ölçek faktörü $a(t)$ ve Hubble parametresi $H=\dot a/a$ olsun. **Yavaşlama parametresi**
 
-$$q=-\frac{a\ddot a}{\dot a^2}$$
+$$
+q=-\frac{a\ddot a}{\dot a^2}
+$$
 
 ile tanımlanır. Genişleyen bir evrende $q<0$, $\ddot a>0$ demektir: Ölçek faktörünün artışı ivmelenir. Bu, Hubble parametresi $H$'nin mutlaka artıyor olması gerektiği anlamına gelmez; örneğin $a$ hızlanırken $H$ yine azalabilir. Yıldızların veya galaksilerin her yerel hareketi de kozmik genişlemeyi birebir izlemez.
 
 Küçük kırmızıya kaymalarda düzeye kadar yazılan ışınım uzaklığı açılımı
 
-$$D_L(z)\simeq\frac{cz}{H_0}\left[1+\frac{1-q_0}{2}z+O(z^2)\right]$$
+$$
+D_L(z)\simeq\frac{cz}{H_0}\left[1+\frac{1-q_0}{2}z+O(z^2)\right]
+$$
 
 şeklindedir. $H_0$ ve $q_0$ bugünkü değerlerdir. İvme bilgisi ilk doğrusal terimde değil, sonraki düzeltmelerde belirir; gerçek uzak süpernova analizleri bu kısa açılım yerine uygun tam kozmolojik bağıntıları kullanır.
 

@@ -25,11 +25,15 @@ Burada ince bir ayrım var: **Kerr-benzeri parametrik metrik**, bir gözlem şab
 
 $G=c=1$ ile Kerr'de $a=J/M$ uzunluk boyutundadır. Boyutsuz dönüş parametresi $\chi=J/M^2$ kullanıldığında Kerr'in kütle dört-kutbu
 
-$$Q_{\rm Kerr}=-Ma^2=-\chi^2 M^3$$
+$$
+Q_{\rm Kerr}=-Ma^2=-\chi^2 M^3
+$$
 
 olur. Şimdi yalnızca bir fenomenolojik örnek olarak
 
-$$Q=-\chi^2M^3+\delta Q$$
+$$
+Q=-\chi^2M^3+\delta Q
+$$
 
 yazalım. $\delta Q=0$ Kerr değeridir; sıfırdan farklı bir değer, seçilen çok-kutup tanımı ve model içinde bu bağıntıdan sapmayı gösterir. Bu denklem kendi başına bütün bir metrik tanımlamaz. Bir metrik yazmak, ek bileşenleri ve sınır koşullarını da belirtmeyi gerektirir.
 

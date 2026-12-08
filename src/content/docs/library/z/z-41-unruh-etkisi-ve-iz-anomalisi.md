@@ -25,7 +25,9 @@ William Unruh'un 1976 sonucunda, ideal olarak sonsuz süre sabit öz ivmeyle ile
 
 Öz ivmesi $a$ olan ideal detektörün Unruh sıcaklığı
 
-$$T_U=\frac{\hbar a}{2\pi c k_B}$$
+$$
+T_U=\frac{\hbar a}{2\pi c k_B}
+$$
 
 ile verilir. Burada $\hbar$ indirgenmiş Planck sabiti, $c$ ışık hızı ve $k_B$ Boltzmann sabitidir. Dünya yüzeyindeki $a\simeq9.8\,\mathrm{m/s^2}$ değerini yalnızca ölçek hesabında kullanırsak $T_U\simeq4\times10^{-20}\,\mathrm K$ elde ederiz. Bu, gündelik bir laboratuvarın ideal Unruh düzeneğiyle tüm koşullarda aynı olduğu anlamına gelmez; sonlu süre, çevresel ısı ve detektör özellikleri önemlidir.
 
@@ -37,7 +39,9 @@ Enerji-momentum tensörünün **izi**, $T^\mu{}_{\mu}=g^{\mu\nu}T_{\mu\nu}$'dür
 
 Örnek olarak iki boyutlu, kütlesiz ve konformal gerçek skaler alan için uygun konvansiyonda
 
-$$\langle T^\mu{}_{\mu}\rangle=\frac{\hbar}{24\pi}R$$
+$$
+\langle T^\mu{}_{\mu}\rangle=\frac{\hbar}{24\pi}R
+$$
 
 yazılır; $c=1$ ve $R$ iki boyutlu skaler eğriliktir. Eğrilik tensörünün işaret konvansiyonu ters seçilirse formülün işareti değişebilir. Dört boyuttaki anomali genel olarak Weyl tensörünün karesi, Euler yoğunluğu ve şemaya bağlı türev terimleri gibi farklı geometrik değişmezler içerir; bu basit iki boyutlu formül doğrudan dört boyuta taşınamaz [3].
 

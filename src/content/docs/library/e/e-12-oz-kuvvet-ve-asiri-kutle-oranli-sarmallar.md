@@ -25,7 +25,9 @@ Problem uzun süre zor kaldı; çünkü parçacık noktasal idealleştirildiğin
 
 Büyük kara deliğin kütlesi $M$, küçük cismin kütlesi $\mu$ ve $q=\mu/M\ll1$ olsun. Böyle bir sisteme **aşırı kütle oranlı sarmal düşüş**, kısaca EMRI denir. Alanı şematik olarak
 
-$$g_{\mu\nu}=g^{(0)}_{\mu\nu}+q\,h^{(1)}_{\mu\nu}+O(q^2)$$
+$$
+g_{\mu\nu}=g^{(0)}_{\mu\nu}+q\,h^{(1)}_{\mu\nu}+O(q^2)
+$$
 
 şeklinde düzenleyebiliriz. $g^{(0)}$ büyük kara deliğin arka planı, $h^{(1)}$ seçilen normalizasyondaki birinci mertebe pertürbasyondur. Geodezikten sapmanın ivme olarak ilk katkısı tipik olarak $O(q)$ ölçeğindedir. Çok sayıda yörünge boyunca küçük bir anlık hata birikerek dalga fazında büyük bir fark üretebilir.
 
@@ -35,7 +37,9 @@ $$g_{\mu\nu}=g^{(0)}_{\mu\nu}+q\,h^{(1)}_{\mu\nu}+O(q^2)$$
 
 Noktasal kaynağın pertürbasyonunu $h^{\rm ret}_{\mu\nu}$ ile gösterelim. Detweiler–Whiting yaklaşımında uygun bir tekil alan $h^{\rm S}_{\mu\nu}$ çıkarılarak
 
-$$h^{\rm R}_{\mu\nu}=h^{\rm ret}_{\mu\nu}-h^{\rm S}_{\mu\nu}$$
+$$
+h^{\rm R}_{\mu\nu}=h^{\rm ret}_{\mu\nu}-h^{\rm S}_{\mu\nu}
+$$
 
 şeklinde düzenli alan tanımlanır [2]. Bu ayrım belirli yerel geometrik ve ayar koşulları altında yapılır. Tekil alanı “yalnızca sonsuz bir sayı” sanıp keyfî biçimde silmeyiz: Uygun tanımı ve çıkarma yöntemi fiziksel sonucu elde etmek için gereklidir.
 
@@ -47,8 +51,10 @@ Işınımın enerji ve açısal momentum taşıması yörüngenin uzun vadeli de
 
 Örneğin dairesel bir yörüngede enerjinin frekansa bağlılığı $E(\Omega)$ ve dışarı artı ufka giden ortalama toplam güç $\mathcal F>0$ biliniyorsa adyabatik sınırda
 
-$$\frac{dE}{dt}=-\mathcal F,\qquad
-\frac{d\Omega}{dt}=-\frac{\mathcal F}{dE/d\Omega}.$$
+$$
+\frac{dE}{dt}=-\mathcal F,\qquad
+\frac{d\Omega}{dt}=-\frac{\mathcal F}{dE/d\Omega}.
+$$
 
 Bu basit denge bağıntısı, $E(\Omega)$ düzgün ve tek parametreli dairesel aile uygunken geçerlidir; genel Kerr yörüngelerindeki çok frekanslı hareketin ve rezonansların tümünü içermez. Kerr'de enerji ve açısal momentum yanında Carter sabiti ve onun evrimi de önem taşır [1].
 

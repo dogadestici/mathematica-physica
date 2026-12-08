@@ -27,12 +27,16 @@ Metriği $g_{\mu\nu}=\bar g_{\mu\nu}+h_{\mu\nu}$ biçiminde ayıralım. $h$ kü�
 
 Einstein tensörünü pertürbasyon mertebelerine göre açarsak şematik olarak
 
-$$G[g]=G[\bar g]+G^{(1)}[h]+G^{(2)}[h,h]+\cdots.$$
+$$
+G[g]=G[\bar g]+G^{(1)}[h]+G^{(2)}[h,h]+\cdots.
+$$
 
 Vakum denklemlerinde hızlı birinci mertebe dalga denklemi sağlandıktan sonra, ikinci mertebeden ortalama katkı arka plan denkleminde etkin kaynak olarak yorumlanır:
 
-$$G_{\mu\nu}[\bar g]\simeq\frac{8\pi G}{c^4}t^{\rm GW}_{\mu\nu},\qquad
-t^{\rm GW}_{\mu\nu}\sim-\frac{c^4}{8\pi G}\langle G^{(2)}_{\mu\nu}\rangle.$$
+$$
+G_{\mu\nu}[\bar g]\simeq\frac{8\pi G}{c^4}t^{\rm GW}_{\mu\nu},\qquad
+t^{\rm GW}_{\mu\nu}\sim-\frac{c^4}{8\pi G}\langle G^{(2)}_{\mu\nu}\rangle.
+$$
 
 Bu şematik eşitlikte hangi terimlerin ortalamaya dahil edildiği ve mertebe hesabı önemlidir; yerel olarak keyfî bir koordinatta yazılmış kesin bir enerji tensörü değildir [1].
 
@@ -40,13 +44,17 @@ Bu şematik eşitlikte hangi terimlerin ortalamaya dahil edildiği ve mertebe he
 
 Düz veya uygun yerel arka planda enine–izsiz ayardaki dalga için önde gelen sonuç
 
-$$t^{\rm GW}_{\mu\nu}=\frac{c^4}{32\pi G}\left\langle\partial_\mu h^{\rm TT}_{ij}\,\partial_\nu h^{\rm TT}_{ij}\right\rangle$$
+$$
+t^{\rm GW}_{\mu\nu}=\frac{c^4}{32\pi G}\left\langle\partial_\mu h^{\rm TT}_{ij}\,\partial_\nu h^{\rm TT}_{ij}\right\rangle
+$$
 
 olarak yazılır. $x^0=ct$ seçilmiştir; $i,j$ uzaysal indisleri toplar. Ayar dönüşümlerine ilişkin değişmezlik, yüksek frekans yaklaşımının ve uygun ortalamanın belirlediği mertebede anlaşılmalıdır.
 
 $z$ yönünde yayılan yalnızca artı kutuplanmalı $h_{xx}=h_0\cos\omega(t-z/c)$, $h_{yy}=-h_{xx}$ dalgasını alalım. Diğer TT bileşenleri sıfırdır. Zaman türevlerinin karesi toplandığında iki eşit katkı gelir ve bir periyot ortalaması $\langle\sin^2\rangle=1/2$ olur. Bu nedenle
 
-$$\rho_{\rm GW}=t_{00}=\frac{c^2\omega^2h_0^2}{32\pi G},\qquad F=c\rho_{\rm GW}.$$
+$$
+\rho_{\rm GW}=t_{00}=\frac{c^2\omega^2h_0^2}{32\pi G},\qquad F=c\rho_{\rm GW}.
+$$
 
 Burada $F$ düz arka planda dalganın yayılma yönündeki ortalama enerji akısıdır. İki kutuplanma varsa katkılar uygun biçimde toplanır. $h_0$ boyutsuz olduğundan $\rho_{\rm GW}$ enerji/hacim boyutundadır.
 

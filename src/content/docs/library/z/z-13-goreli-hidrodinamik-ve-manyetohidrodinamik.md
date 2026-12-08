@@ -25,7 +25,9 @@ Bir yıldızın içindeki her parçacığı ayrı ayrı izlemek yerine küçük 
 
 İmza $(-,+,+,+)$ ve $c=1$ seçelim. $u^\mu u_\mu=-1$ ile $u^\mu$ akışkanın dört hızı, $\epsilon$ enerji yoğunluğu ve $p$ izotropik basınçtır. İdeal akışkan için
 
-$$T^{\mu\nu}=(\epsilon+p)u^\mu u^\nu+pg^{\mu\nu}.$$
+$$
+T^{\mu\nu}=(\epsilon+p)u^\mu u^\nu+pg^{\mu\nu}.
+$$
 
 Madde sayısı yoğunluğu $n$ ile parçacık sayısı korunumunu $\nabla_\mu(nu^\mu)=0$, enerji-momentum korunumunu $\nabla_\mu T^{\mu\nu}=0$ yazarız. Akışkanın yerel durgun sisteminde $u=(1,0,0,0)$ ve metrik Minkowski biçimindeyse $T^{00}=\epsilon$, $T^{ii}=p$ bulunur. Yani enerji yoğunluğu ve üç yöndeki basınç açıkça görülür.
 
@@ -35,7 +37,9 @@ Küçük pertürbasyonlarda uygun adyabatik koşul altında ses hızının kares
 
 İdeal MHD yaklaşımı, akışkanın kendi durgun sisteminde elektrik alanın sıfır olduğunu varsayar:
 
-$$F_{\mu\nu}u^\nu=0.$$
+$$
+F_{\mu\nu}u^\nu=0.
+$$
 
 Bu, bütün gözlemcilerin elektrik alanı sıfır ölçeceği anlamına gelmez. Maxwell denklemleri, akışkan denklemleri ve uygun yük/akım modeli birlikte ele alınır. Alanın toplam enerji-momentum tensörüne katkısı, manyetik basınç ve alan çizgileri boyunca yönlü gerilmeler içerir. Bu yüzden manyetik alanı her zaman izotropik bir gaz basıncı gibi ekleyemeyiz.
 

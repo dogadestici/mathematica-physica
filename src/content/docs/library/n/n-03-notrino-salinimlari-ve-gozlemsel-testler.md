@@ -27,13 +27,19 @@ Elektron, müon ve tau nötrinosu **tat durumları**, zayıf etkileşimde nasıl
 
 İki tatlı basit bir vakum modelinde
 
-$$|\nu_\alpha\rangle=\cos\theta|\nu_1\rangle+\sin\theta|\nu_2\rangle,$$
+$$
+|\nu_\alpha\rangle=\cos\theta|\nu_1\rangle+\sin\theta|\nu_2\rangle,
+$$
 
-$$|\nu_\beta\rangle=-\sin\theta|\nu_1\rangle+\cos\theta|\nu_2\rangle.$$
+$$
+|\nu_\beta\rangle=-\sin\theta|\nu_1\rangle+\cos\theta|\nu_2\rangle.
+$$
 
 $\theta$ karışım açısıdır. Yüksek enerjide $E_i\simeq E+m_i^2c^4/(2E)$ yaklaşımı faz farkını belirler. Ortak faz ölçüm olasılığında kaybolur; geriye kütle kareleri farkı $\Delta m^2=m_2^2-m_1^2$ kalır. Olasılık
 
-$$P_{\alpha\to\beta}=\sin^2(2\theta)\sin^2\!\left(1.267\frac{\Delta m^2[\mathrm{eV^2}]L[\mathrm{km}]}{E[\mathrm{GeV}]}\right)$$
+$$
+P_{\alpha\to\beta}=\sin^2(2\theta)\sin^2\!\left(1.267\frac{\Delta m^2[\mathrm{eV^2}]L[\mathrm{km}]}{E[\mathrm{GeV}]}\right)
+$$
 
 olur. Bu sayısal biçimde kütleler eV/$c^2$ biriminde ifade edilir ve $L$ yol, $E$ enerjidir. $\theta=0$ ise tatlar karışmaz; $L=0$ iken dönüşüm olasılığı sıfırdır. Bu kontroller formülün işleyişini gösterir.
 

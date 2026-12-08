@@ -25,7 +25,9 @@ Newton'un kütleçekimi, yavaş hareket eden gezegenlerin büyük bölümünü o
 
 Karakteristik hız $v$, kütleçekim potansiyeli $U\sim GM/r$ ve ışık hızı $c$ için bağlı, yavaş sistemlerde
 
-$$\frac{v^2}{c^2}\sim\frac{U}{c^2}\ll1.$$
+$$
+\frac{v^2}{c^2}\sim\frac{U}{c^2}\ll1.
+$$
 
 Newton terimi **0PN**, ona göre $v^2/c^2$ mertebesindeki bağıl düzeltme **1PN** diye adlandırılır. Işınım tepkisinin ilk dağıtıcı katkısı uygun standart iki cisim sayımında 2.5PN mertebesindedir. Bu sayım bağlı sistemlerde kullanılan hız ve potansiyel ilişkisine dayanır; her relativistik saçılmada aynı biçimde uygulanmaz.
 
@@ -35,8 +37,10 @@ Newton terimi **0PN**, ona göre $v^2/c^2$ mertebesindeki bağıl düzeltme **1P
 
 İmza $(-,+,+,+)$, pozitif Newton potansiyeli $U$ ve uygun standart koordinatlar seçelim. Statik, dönmeyen, yalıtılmış bir kaynak için ilgili terimler şematik olarak
 
-$$g_{00}=-1+\frac{2U}{c^2}-2\beta\frac{U^2}{c^4}+\cdots,\qquad
-g_{ij}=\left(1+2\gamma\frac{U}{c^2}+\cdots\right)\delta_{ij}.$$
+$$
+g_{00}=-1+\frac{2U}{c^2}-2\beta\frac{U^2}{c^4}+\cdots,\qquad
+g_{ij}=\left(1+2\gamma\frac{U}{c^2}+\cdots\right)\delta_{ij}.
+$$
 
 $\gamma$ birim kütlenin oluşturduğu uzaysal eğriliği, $\beta$ kütleçekimin doğrusal olmayan katkısını parametrize eder. Genel görelilikte $\gamma=\beta=1$'dir. Tam PPN formalizminde başka potansiyeller ve parametreler de vardır; yukarıdaki iki denklem tüm PPN metriği değildir [1].
 
@@ -44,7 +48,9 @@ $\gamma$ birim kütlenin oluşturduğu uzaysal eğriliği, $\beta$ kütleçekimi
 
 Bir test cisminin yarı büyük ekseni $a$ ve dışmerkezliği $e$ olan yaklaşık Kepler yörüngesinde, belirli PPN varsayımları altında kütleçekim kaynaklı önde gelen günberi kayması
 
-$$\Delta\varpi=\frac{6\pi GM}{ac^2(1-e^2)}\,\frac{2+2\gamma-\beta}{3}$$
+$$
+\Delta\varpi=\frac{6\pi GM}{ac^2(1-e^2)}\,\frac{2+2\gamma-\beta}{3}
+$$
 
 olur. Bu değer yörünge turu başına radyandır; $M$ merkez cismin kütlesidir. $\gamma=\beta=1$ koyarsak çarpan bire eşit olur ve genel görelilik sonucu çıkar. Güneş'in basıklığı, diğer gezegenlerin etkisi ve ölçüm modelindeki diğer katkılar gerçek bir veri analizinde ayrı değerlendirilir [1].
 

@@ -31,7 +31,9 @@ Ağ, bütün frekansları eksiksiz ölçmez. Bu nedenle görünürlüklerden gö
 
 Schwarzschild kara deliği için $r_g=GM/c^2$ olsun. İdeal modelde kararsız dairesel foton yörüngesi $r=3r_g$ yarıçapındadır; uzaktaki gözlemci için kritik çarpma parametresi
 
-$$b_{\rm kritik}=3\sqrt3\,r_g$$
+$$
+b_{\rm kritik}=3\sqrt3\,r_g
+$$
 
 olur. Bu yüzden ideal gölgenin açısal çapı, uzaklık $D\gg r_g$ iken yaklaşık $\theta_{\rm gölge}=6\sqrt3\,GM/(c^2D)$'dir. Olay ufkunun koordinat yarıçapı ise $2r_g$'dir. Bu üç sayı aynı şeyi anlatmaz: biri foton yörüngesi, biri gözlemcinin gökyüzündeki kritik sınır, diğeri ufuktur.
 

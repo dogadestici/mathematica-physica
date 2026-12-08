@@ -25,15 +25,21 @@ Bir yıldızın dış katmanları iç katmanlara yük uygular; içerideki basın
 
 $G=c=1$ kullanalım. Yıldız statik, küresel simetrili ve basıncı izotropik ideal akışkandan oluşsun. $r$ alan yarıçapı, $\epsilon(r)$ toplam enerji yoğunluğu, $p(r)$ basınç ve $m(r)$ içte kalan geometrik kütle fonksiyonu olsun. Metrik
 
-$$ds^2=-e^{2\Phi(r)}dt^2+\left(1-\frac{2m(r)}r\right)^{-1}dr^2+r^2d\Omega^2.$$
+$$
+ds^2=-e^{2\Phi(r)}dt^2+\left(1-\frac{2m(r)}r\right)^{-1}dr^2+r^2d\Omega^2.
+$$
 
 Einstein denklemlerinden $m'(r)=4\pi r^2\epsilon(r)$ ve
 
-$$\Phi'(r)=\frac{m(r)+4\pi r^3p(r)}{r[r-2m(r)]}$$
+$$
+\Phi'(r)=\frac{m(r)+4\pi r^3p(r)}{r[r-2m(r)]}
+$$
 
 çıkar. Enerji-momentum korunumu $\nabla_aT^{ab}=0$ ise $p'=-(\epsilon+p)\Phi'$ verir. İkisini birleştirince **Tolman–Oppenheimer–Volkoff denklemi** bulunur:
 
-$$\frac{dp}{dr}=-\frac{[\epsilon(r)+p(r)][m(r)+4\pi r^3p(r)]}{r[r-2m(r)]}.$$
+$$
+\frac{dp}{dr}=-\frac{[\epsilon(r)+p(r)][m(r)+4\pi r^3p(r)]}{r[r-2m(r)]}.
+$$
 
 Terimlerdeki basınç katkıları göreli düzeltmelerdir; tek başlarına “basınç yalnızca içeri çeker” gibi yorumlanmamalıdır. Basınç gradyanı dengeyi sağlar ve aynı basınç enerji-momentumun parçasıdır.
 

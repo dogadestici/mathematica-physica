@@ -35,11 +35,15 @@ Böyle bir durumda seçilen yaprakların alanı ufuk boyunca değişmez. Yüzey 
 
 İleri ışınsal zaman $v$ ve $G=c=1$ ile
 
-$$ds^2=-\left(1-\frac{2M(v)}r\right)dv^2+2dv\,dr+r^2d\Omega^2.$$
+$$
+ds^2=-\left(1-\frac{2M(v)}r\right)dv^2+2dv\,dr+r^2d\Omega^2.
+$$
 
 Bir önceki bölümdeki normallerle dış açılım $\theta_{(\ell)}=[1-2M(v)/r]/r$ olur. Dolayısıyla küresel marjinal yaprakların yarıçapı $r_H(v)=2M(v)$ ve alanı
 
-$$A(v)=4\pi r_H^2=16\pi M(v)^2,\qquad \frac{dA}{dv}=32\pi M(v)M'(v).$$
+$$
+A(v)=4\pi r_H^2=16\pi M(v)^2,\qquad \frac{dA}{dv}=32\pi M(v)M'(v).
+$$
 
 $M>0$ ve $M'>0$ ise bu yaprakların alanı artar. Tüp üzerinde $dr=2M' dv$ koyunca açısal olmayan indüklenmiş çizgi elemanı $ds_H^2=4M'(v)dv^2$ olur; dolayısıyla $M'>0$ iken tüp uzaysı, $M'=0$ iken null'dur. Bu hesap, içeri yönelen pozitif null akının basit küresel modeline özgüdür; her dinamik ufkun $r=2M(v)$ biçiminde olduğu sonucu çıkmaz.
 

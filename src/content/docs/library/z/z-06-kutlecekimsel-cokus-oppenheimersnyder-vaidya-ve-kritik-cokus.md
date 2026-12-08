@@ -25,11 +25,15 @@ Aynı dönemde basınçlı yıldızların dengesi üzerine Oppenheimer–Volkoff
 
 Toz, basıncı sıfır kabul edilen ve yerel kütle yoğunluğu $\rho$ olan maddedir. Küresel, homojen iç bölgenin fiziksel yarıçapı $R(\tau)$ olsun; $\tau$ maddeyle birlikte hareket eden gözlemcinin öz zamanıdır. Sınırda Schwarzschild dış çözümüyle uygun eşleştirme yapılır. Başlangıçta yarıçap $R_0$'da durgun ve kütle $M$ ise hareket denklemi
 
-$$\left(\frac{dR}{d\tau}\right)^2=2GM\left(\frac1R-\frac1{R_0}\right)$$
+$$
+\left(\frac{dR}{d\tau}\right)^2=2GM\left(\frac1R-\frac1{R_0}\right)
+$$
 
 olur. Burada kolaylık için uzunluk ve zamanın uyumlu kullanıldığı biçim alınmıştır; $R$ fiziksel uzunluk, $M$ kütledir. Çöküş dalında türev negatiftir. $R=R_0\cos^2\eta$ değişken dönüşümüyle $R_0$'dan $R=0$'a öz zaman
 
-$$\tau_{\rm çöküş}=\frac\pi2\sqrt{\frac{R_0^3}{2GM}}$$
+$$
+\tau_{\rm çöküş}=\frac\pi2\sqrt{\frac{R_0^3}{2GM}}
+$$
 
 bulunur. Bu sonucun koşulu başlangıçta durgun, basınçsız ve homojen ideal modeldir. $R_0$ Schwarzschild yarıçapından büyükse yüzey önce $R=2GM/c^2$'yi geçer, ardından ideal modelde merkezde tekilliğe ulaşır. Ufku geçişin öz zamanda sonlu olması, uzaktaki Schwarzschild koordinat zamanının sınırdaki davranışıyla çelişmez [1].
 
@@ -37,7 +41,9 @@ bulunur. Bu sonucun koşulu başlangıçta durgun, basınçsız ve homojen ideal
 
 Çöken maddeyi basınçsız toz yerine ışık benzeri akıyla modellemek de mümkündür. İçeri yönelen Vaidya çözümünde $G=c=1$ ile
 
-$$ds^2=-\left(1-\frac{2M(v)}r\right)dv^2+2dv\,dr+r^2d\Omega^2.$$
+$$
+ds^2=-\left(1-\frac{2M(v)}r\right)dv^2+2dv\,dr+r^2d\Omega^2.
+$$
 
 $M(v)$ artıyorsa içeri enerji taşıyan null akı söz konusudur. Ancak Vaidya metriği Oppenheimer–Snyder yıldızının aynı madde modeli değildir; birinde null akı, diğerinde zamansı dünya çizgilerine sahip toz kullanılır. $r=2M(v)$ küresel marjinal yüzeydir; olay ufku tüm geleceğe bağlı olduğundan genel olarak bununla aynı yerde değildir.
 
@@ -45,7 +51,9 @@ $M(v)$ artıyorsa içeri enerji taşıyan null akı söz konusudur. Ancak Vaidya
 
 1993'te Matthew Choptuik, küresel simetrili kütlesiz skaler alanın sayısal çöküşünde bir başlangıç verisi ailesini parametreyle ayarladı. Bir tarafta alan dağılırken diğer tarafta kara delik oluşuyordu. Kara delik oluşan tarafta eşik $p_*$'a yaklaşıldığında belirli koşullarda
 
-$$M_{\rm BH}\propto(p-p_*)^\gamma$$
+$$
+M_{\rm BH}\propto(p-p_*)^\gamma
+$$
 
 ölçeklenmesi görüldü [2]. $p$ başlangıç verisini etiketler; $\gamma$ söz konusu madde modeli ve kritik çözüm sınıfıyla ilgilidir. Kütlesiz skaler alan örneğinde yaklaşık $0.37$ bulunur; bu sayı her madde modeli ve her kritik davranış için evrensel değildir. Kritik çözümler ve eşiğe yakın hesaplar özel sayısal dikkat gerektirir.
 

@@ -29,13 +29,17 @@ Bu düşüncenin kökleri daha eskidir. Farklı maddelerin düşüşünü incele
 
 Newton mekaniğinde eylemsiz kütle $m_i$ kuvvetin ivmeyle ilişkisinde, kütleçekimsel kütle $m_g$ ise ağırlıkta görünür:
 
-$$m_i a=m_g g,\qquad a=\frac{m_g}{m_i}g.$$
+$$
+m_i a=m_g g,\qquad a=\frac{m_g}{m_i}g.
+$$
 
 Burada $g$ dış kütleçekim alanının yerel büyüklüğüdür. Eğer $m_g/m_i$ bütün yeterince küçük ve aynı dış koşullardaki deneme cisimleri için aynıysa, cisimlerin serbest düşme ivmesi bileşimlerinden bağımsızdır. Ortak oran, uygun birim seçimiyle bire alınabilir. **Zayıf eşdeğerlik ilkesi** bu serbest düşmenin evrenselliğini ifade eder; deneme cismi demek, kendi kütleçekiminin ve çevreye etkisinin ihmal edilebildiği idealizasyondur [1].
 
 İki cismin ivmesi $a_1,a_2$ için sık kullanılan Eötvös parametresi
 
-$$\eta=\frac{2(a_1-a_2)}{a_1+a_2}$$
+$$
+\eta=\frac{2(a_1-a_2)}{a_1+a_2}
+$$
 
 şeklindedir; bazı kaynaklar mutlak değerini verir. $\eta=0$ ölçümün karşılaştırdığı cisimler arasında fark bulunmadığını anlatır, bütün olası cisimler için matematiksel bir ispat değildir.
 

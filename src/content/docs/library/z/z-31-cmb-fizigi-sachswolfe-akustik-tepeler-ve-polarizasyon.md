@@ -25,7 +25,9 @@ Penzias ve Wilson 1965'te mikrodalga arka planı gözlediler. COBE'nin 1990'lard
 
 Gökyüzü yönü $\hat n$ için sıcaklık farkı $\Theta(\hat n)=\Delta T(\hat n)/\bar T$ olsun. Küresel harmoniklerle
 
-$$\Theta(\hat n)=\sum_{\ell=0}^{\infty}\sum_{m=-\ell}^{\ell}a_{\ell m}Y_{\ell m}(\hat n)$$
+$$
+\Theta(\hat n)=\sum_{\ell=0}^{\infty}\sum_{m=-\ell}^{\ell}a_{\ell m}Y_{\ell m}(\hat n)
+$$
 
 yazılır. $\ell$ açısal ölçekle ilişkilidir: büyük $\ell$ genel olarak daha küçük açıları gösterir. İstatistiksel izotropi varsayımında açısal güç tayfı $C_\ell=\langle|a_{\ell m}|^2\rangle$ ile tanımlanır; açı parantezi uygun istatistiksel topluluk ortalamasıdır. Tek gökyüzü gözlemi, maske, gürültü ve **kozmik varyans** nedeniyle bu ortalamayı kusursuz ölçmez.
 

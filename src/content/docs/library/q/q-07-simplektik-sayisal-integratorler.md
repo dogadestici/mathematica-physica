@@ -27,13 +27,17 @@ Hamilton sisteminde $(q,p)$ konum ve eşlenik momentum, $H(q,p)$ Hamiltonyen ols
 
 Harmonik salınıcıyı $H=(p^2+q^2)/2$ seçelim. Denklemler $\dot q=p$, $\dot p=-q$'dur. Açık Euler yöntemi
 
-$$q_{n+1}=q_n+hp_n,\qquad p_{n+1}=p_n-hq_n$$
+$$
+q_{n+1}=q_n+hp_n,\qquad p_{n+1}=p_n-hq_n
+$$
 
 verir. Bu adımın matrisi $\bigl(\begin{smallmatrix}1&h\\-h&1\end{smallmatrix}\bigr)$ ve determinantı $1+h^2$'dir. Dolayısıyla faz uzayında alan genişler; ayrıca $q_{n+1}^2+p_{n+1}^2=(1+h^2)(q_n^2+p_n^2)$ olduğu için hesaplanan enerji her adımda büyür.
 
 Şimdi momentumu önce güncelleyip yeni değeri konumda kullanalım:
 
-$$p_{n+1}=p_n-hq_n,\qquad q_{n+1}=q_n+hp_{n+1}.$$
+$$
+p_{n+1}=p_n-hq_n,\qquad q_{n+1}=q_n+hp_{n+1}.
+$$
 
 Bu **simplektik Euler** yönteminin matrisi $\bigl(\begin{smallmatrix}1-h^2&h\\-h&1\end{smallmatrix}\bigr)$, determinantı $1$'dir. İki boyutta bu simplektikliği gösterir. Yöntem yine hata yapar; orijinal $H$ enerjisini her adımda tam koruduğunu söyleyemeyiz.
 
@@ -41,8 +45,12 @@ Bu **simplektik Euler** yönteminin matrisi $\bigl(\begin{smallmatrix}1-h^2&h\\-
 
 $H=T(p)+V(q)$ ayrılabiliyorsa, yalnızca $V$ etkisiyle momentum güncellemesi ve yalnızca $T$ etkisiyle konum güncellemesi ayrı ayrı çözülebilir. Yarım momentum, tam konum, yarım momentum sırasıyla
 
-$$p_{n+1/2}=p_n-\frac h2V'(q_n),$$
-$$q_{n+1}=q_n+hT'(p_{n+1/2}),\qquad p_{n+1}=p_{n+1/2}-\frac h2V'(q_{n+1})$$
+$$
+p_{n+1/2}=p_n-\frac h2V'(q_n),
+$$
+$$
+q_{n+1}=q_n+hT'(p_{n+1/2}),\qquad p_{n+1}=p_{n+1/2}-\frac h2V'(q_{n+1})
+$$
 
 elde edilir. Bu adım **Störmer–Verlet** yöntemidir. Her alt akış simplektiktir, bileşkeleri de simplektiktir. Yöntem simetrik ve ikinci mertebedendir: yeterli düzgünlük ve sabit sonlu zaman aralığında küresel hata $O(h^2)$'dir [1].
 

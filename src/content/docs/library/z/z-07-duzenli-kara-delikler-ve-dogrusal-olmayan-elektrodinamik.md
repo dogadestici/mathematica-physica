@@ -25,15 +25,21 @@ Bu bir gözlem sonucu değil, belirli bir madde modeliyle oluşturulmuş kuramsa
 
 $G=c=1$ ve $d\Omega^2=d\theta^2+\sin^2\theta\,d\phi^2$ ile şu statik küresel ansatzı alalım:
 
-$$ds^2=-f(r)dt^2+\frac{dr^2}{f(r)}+r^2d\Omega^2,\qquad f(r)=1-\frac{2m(r)}r.$$
+$$
+ds^2=-f(r)dt^2+\frac{dr^2}{f(r)}+r^2d\Omega^2,\qquad f(r)=1-\frac{2m(r)}r.
+$$
 
 Buradaki $m(r)$, yarıçapa bağlı kütle fonksiyonudur; sabit $m=M$ seçimi Schwarzschild'i verir. Bardeen modelinde bir parametre $g>0$ için
 
-$$m(r)=M\frac{r^3}{(r^2+g^2)^{3/2}},\qquad f(r)=1-\frac{2Mr^2}{(r^2+g^2)^{3/2}}.$$
+$$
+m(r)=M\frac{r^3}{(r^2+g^2)^{3/2}},\qquad f(r)=1-\frac{2Mr^2}{(r^2+g^2)^{3/2}}.
+$$
 
 Bu örnekte $M>0$ ve $g>0$ alıyoruz. $r\gg g$ iken $m(r)\to M$; merkez yakınında ise
 
-$$m(r)=\frac{M}{g^3}r^3+O(r^5),\qquad f(r)=1-\frac{2M}{g^3}r^2+O(r^4).$$
+$$
+m(r)=\frac{M}{g^3}r^3+O(r^5),\qquad f(r)=1-\frac{2M}{g^3}r^2+O(r^4).
+$$
 
 Yani merkez yakınındaki metrik, uygun bir pozitif etkin kozmolojik sabitle de Sitter tipinde davranır. Burada $g$ parametresinin sıfır limitini $r\to0$ limitiyle gelişigüzel değiştirmemeliyiz.
 
@@ -43,7 +49,9 @@ Yani merkez yakınındaki metrik, uygun bir pozitif etkin kozmolojik sabitle de 
 
 Bu metrik ansatzında Ricci skaler eğriliği
 
-$$\mathcal R=\frac{4m'(r)}{r^2}+\frac{2m''(r)}r$$
+$$
+\mathcal R=\frac{4m'(r)}{r^2}+\frac{2m''(r)}r
+$$
 
 olur. Bu modelde açık sonuç $\mathcal R=6Mg^2(4g^2-r^2)/(r^2+g^2)^{7/2}$ biçimindedir. $m(r)\sim Mr^3/g^3$ yerine konursa $\mathcal R\to24M/g^3$ bulunur. Sınır sonludur. Bu, yalnızca Ricci skalerinin kontrolüdür: tam düzenlilik incelemesinde diğer değişmezler ve geometrinin uzatılması da incelenir.
 
@@ -51,7 +59,9 @@ olur. Bu modelde açık sonuç $\mathcal R=6Mg^2(4g^2-r^2)/(r^2+g^2)^{7/2}$ biç
 
 Ufuk adayları $f(r)=0$ kökleridir. $r^2/(r^2+g^2)^{3/2}$ ifadesi türevlenirse pozitif yarıçaptaki en büyük değerinin $r=\sqrt2\,g$'de olduğu görülür. Burada
 
-$$f_{\min}=1-\frac{4M}{3\sqrt3\,g}.$$
+$$
+f_{\min}=1-\frac{4M}{3\sqrt3\,g}.
+$$
 
 Dolayısıyla $M>3\sqrt3\,g/4$ ise iki pozitif kök, eşitlikte çakışık bir kök, daha küçük $M$'de pozitif kök yoktur. Bu nedenle “düzenli metrik” demek otomatik olarak “kara delik ufku var” demek değildir. Çakışık kök ekstremal sınırdır.
 

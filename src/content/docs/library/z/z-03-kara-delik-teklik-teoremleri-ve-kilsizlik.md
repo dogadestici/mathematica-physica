@@ -29,7 +29,9 @@ Dört boyutlu, asimptotik düz, durağan ve eksen simetrili vakum Einstein çöz
 
 Einstein–Maxwell kuramında, uygun ek varsayımlarla elektrik yüklü karşılık Kerr–Newman ailesidir. Birimlerde $G=c=1$ seçersek $M$ kütle, $J$ açısal momentum, $Q$ elektrik yükü ve $a=J/M$ olmak üzere ufuk adayları
 
-$$r_\pm=M\pm\sqrt{M^2-a^2-Q^2}$$
+$$
+r_\pm=M\pm\sqrt{M^2-a^2-Q^2}
+$$
 
 ile verilir. Gerçek kökler için $M^2\geq a^2+Q^2$ gerekir. Eşitlik ekstremal sınırdır; yukarıdaki dejenere olmayan ufuk ifadesini bu sınıra varsayımları kontrol etmeden uygulayamayız.
 
@@ -37,7 +39,9 @@ ile verilir. Gerçek kökler için $M^2\geq a^2+Q^2$ gerekir. Eşitlik ekstremal
 
 Düzgün bir kütlenin kütleçekim alanı yalnızca toplam kütlesine değil, genel olarak daha ayrıntılı **çok-kutuplarına** da bağlıdır. Kerr ailesinde ise uygun tanımlanmış kütle ve akım çokkutupları $M_\ell$ ve $S_\ell$ için
 
-$$M_\ell+iS_\ell=M(ia)^\ell.$$
+$$
+M_\ell+iS_\ell=M(ia)^\ell.
+$$
 
 İlk terimler $M_0=M$, $S_1=Ma=J$ ve $M_2=-Ma^2$'dir. Örneğin $M$ ve $J$ ölçülüp bağımsız bir dört-kutup ölçümü yapılabilirse Kerr bağıntısı sınanabilir. Bir uyuşmazlık, tek başına hangi varsayımın veya modelin yanlış olduğunu söylemez; çevredeki madde ve ölçüm belirsizlikleri de değerlendirilmelidir.
 

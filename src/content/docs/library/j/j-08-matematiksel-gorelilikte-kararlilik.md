@@ -25,7 +25,9 @@ Bu soru **kararlılık** sorusudur. Bir topun çukurun dibindeki konumunu düş�
 
 Bir arka plan metriği $\bar g$ ve küçük $\varepsilon$ için
 
-$$g_{\mu\nu}=\bar g_{\mu\nu}+\varepsilon h_{\mu\nu}+O(\varepsilon^2)$$
+$$
+g_{\mu\nu}=\bar g_{\mu\nu}+\varepsilon h_{\mu\nu}+O(\varepsilon^2)
+$$
 
 yazalım. Einstein denklemlerini $\varepsilon$'ın birinci mertebesinde tutmak **doğrusal pertürbasyon denklemini** verir. Bu denklemde büyüyen çözüm olup olmadığını ve çözümün zamanla nasıl dağıldığını inceleriz. Fakat tam denklemlerde $h^2,h^3,\ldots$ türünden etkileşimler de vardır. Doğrusal kararlılık önemli bir başlangıçtır; tek başına doğrusal olmayan küresel kararlılığın ispatı değildir.
 

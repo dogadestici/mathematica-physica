@@ -29,7 +29,9 @@ Elektronlar göreli değilken enerjileri yaklaşık $p^2/(2m_e)$ olur; buna kar�
 
 Elektronlar aşırı göreli olduğunda $E\simeq pc$ ve yozlaşma enerjisi yaklaşık $R^{-1}$ gibi ölçeklenir. Kütleçekim enerjisi de aynı $R^{-1}$ ölçeğini taşır. Artık sıkıştırmak, basınç lehine eskisi gibi daha hızlı büyüyen bir katkı üretmez. Ayrıntılı hidrostatik denge çözümü, ideal modelde yaklaşık
 
-$$M_{\rm Ch}\simeq\frac{5.83}{\mu_e^2}M_\odot$$
+$$
+M_{\rm Ch}\simeq\frac{5.83}{\mu_e^2}M_\odot
+$$
 
 sınırını verir. $\mu_e\simeq2$ için bu yaklaşık $1.46M_\odot$'dur; yaygın “yaklaşık 1.4 Güneş kütlesi” ifadesi yuvarlanmış ve modele bağlı bir değerdir [1, 2]. Bu türetim ölçek gerekçesidir; tam katsayı yıldız yapı denklemlerinin çözümünden gelir.
 

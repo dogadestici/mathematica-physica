@@ -31,7 +31,9 @@ Genel görelilikte yıldızın kütlesi ışık yollarını büker. Bu yüzden d
 
 Dönmeyen küresel bir yıldızın dışını Schwarzschild geometrisiyle yaklaşıklayalım. Kütleçekimsel yarıçap $r_g=GM/c^2$, çevresel yüzey yarıçapı $R$ ve boyutsuz kompaktlık $u=2GM/(Rc^2)$ olsun. Yüzeyde durağan kaynaktan uzaktaki durağan gözlemciye yayılan ışığın kırmızıya kayması
 
-$$1+z=\left(1-\frac{2GM}{Rc^2}\right)^{-1/2}$$
+$$
+1+z=\left(1-\frac{2GM}{Rc^2}\right)^{-1/2}
+$$
 
 şeklindedir. $u=0.3$ alınırsa $z\approx0.195$ bulunur: Ölçülen enerji, yerel yayım enerjisine göre yaklaşık $1/(1+z)$ ile çarpılır. Bu oyuncak hesap tek başına NICER'ın kullandığı atım modeli değildir; gerçek analizde ışık bükülmesi, hızlı dönüş, enerjiye bağlı emisyon ve alet yanıtı birlikte hesaplanır.
 

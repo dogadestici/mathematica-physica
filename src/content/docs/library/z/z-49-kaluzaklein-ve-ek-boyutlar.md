@@ -25,7 +25,9 @@ Theodor Kaluza 1921'de beş boyutlu genel göreliliğin denklemlerinden dört bo
 
 Koordinatları $(x^\mu,y)$ alalım; $\mu=0,1,2,3$, $y$ ise ek yön olsun. Beş boyutlu metrik bileşenlerini dört boyuttan bakarak ayırdığımızda $g_{\mu\nu}$ bir tensör, $g_{\mu y}$ bir vektör alanı, $g_{yy}$ ise bir skaler alan gibi davranır. Basitleştirilmiş bir yazılış
 
-$$ds_5^2=g_{\mu\nu}(x)dx^\mu dx^\nu+\phi(x)^2[dy+\kappa A_\mu(x)dx^\mu]^2$$
+$$
+ds_5^2=g_{\mu\nu}(x)dx^\mu dx^\nu+\phi(x)^2[dy+\kappa A_\mu(x)dx^\mu]^2
+$$
 
 şeklindedir. Burada $\phi$ ek boyutun fiziksel ölçeğiyle ilişkili skaler, $A_\mu$ ayar alanı ve $\kappa$ seçilen normalizasyon sabitidir. Alanların $y$'den bağımsız alındığı bu sade örnekte $y'=y+\kappa\lambda(x)$ koordinat değişimi yapılırsa aynı geometrik ifade $A'_\mu=A_\mu-\partial_\mu\lambda$ ile korunur. Yani dört boyuttaki ayar dönüşümü, beş boyutlu bir koordinat değişimi olarak ortaya çıkar [1].
 
@@ -35,7 +37,9 @@ Bu gözlem bütün elektromanyetizma ve madde fiziğinin otomatik olarak açıkl
 
 $y\sim y+2\pi R$ olan çembersel bir ek boyutta bir alanın periyodik olması gerekir. Dolayısıyla Fourier açılımı
 
-$$\Phi(x,y)=\sum_{n\in\mathbb Z}\phi_n(x)e^{iny/R}$$
+$$
+\Phi(x,y)=\sum_{n\in\mathbb Z}\phi_n(x)e^{iny/R}
+$$
 
 şeklindedir. $n=0$ sabit kip, $n\ne0$ ise çember etrafında salınan kiplerdir. Beş boyutlu kütlesiz bir skaler için, düz çarpım geometrisinde dört boyutlu kütleler $m_n=|n|\hbar/(Rc)$ olur. $R$ küçüldükçe ilk uyarılmış kipin enerjisi artar. Yeterince düşük enerjili bir deneyde yalnızca sıfır kipinin etkili görünmesinin nedeni budur.
 

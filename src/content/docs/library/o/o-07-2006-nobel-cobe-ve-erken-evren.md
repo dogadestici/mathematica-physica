@@ -25,7 +25,9 @@ NASA'nın 1989'da fırlattığı Cosmic Background Explorer (COBE) bu iki soruyu
 
 İdeal kara cismin sıcaklığı $T$ iken frekansa göre tayfsal ışınımı Planck yasasıyla verilir:
 
-$$B_\nu(T)=\frac{2h\nu^3}{c^2}\frac{1}{e^{h\nu/(k_{\rm B}T)}-1}.$$
+$$
+B_\nu(T)=\frac{2h\nu^3}{c^2}\frac{1}{e^{h\nu/(k_{\rm B}T)}-1}.
+$$
 
 $\nu$ frekans, $h$ Planck sabiti ve $k_{\rm B}$ Boltzmann sabitidir. Burada $B_\nu$, belirli bir frekans aralığı ve yön başına ışınım şiddetini anlatır. Bir frekansta yaklaşık 3 K'ye karşılık gelen sinyal bulmakla çok sayıda frekansta bu eğrinin şeklini doğrulamak farklı işlerdir.
 

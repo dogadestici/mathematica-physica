@@ -25,7 +25,9 @@ Bu bir dedektiflik hikâyesiydi: Bir radyo teleskobu iki yıldızı ayrı ayrı 
 
 Bir pulsarın kendi referansındaki dönme periyodu $P$ yaklaşık kararlıysa, görüş doğrultusundaki hareket gözlenen atım aralığını değiştirir. Hız ışık hızından küçükken kabaca
 
-$$\frac{\Delta P}{P}\simeq\frac{v_{\rm LOS}}{c}$$
+$$
+\frac{\Delta P}{P}\simeq\frac{v_{\rm LOS}}{c}
+$$
 
 olur. $v_{\rm LOS}$ gözlemciden uzaklaşma yönü pozitif seçilen hızdır. Yaklaşan pulsarın atımları daha sık, uzaklaşanınki daha seyrek gelir. Gerçek zamanlama modeli Dünya'nın hareketini, yıldızlararası plazmayı, göreli gecikmeleri ve gözlemevinin saatlerini de içerir.
 

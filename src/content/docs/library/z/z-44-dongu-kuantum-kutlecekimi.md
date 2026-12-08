@@ -31,7 +31,9 @@ Bir **spin ağı**, kenarları birbirine düğümlerle bağlanan bir çizge ve b
 
 $\ell_{\rm P}=\sqrt{G\hbar/c^3}$ Planck uzunluğu ve $\gamma$ pozitif Barbero–Immirzi parametresi olsun. Kenarların yüzeyi genel konumda, enine kestiği basit durumda alan operatörünün özdeğerleri şu biçimi alır [1, 3]:
 
-$$A(S)=8\pi\gamma\ell_{\rm P}^{2}\sum_{p}\sqrt{j_p(j_p+1)}.$$
+$$
+A(S)=8\pi\gamma\ell_{\rm P}^{2}\sum_{p}\sqrt{j_p(j_p+1)}.
+$$
 
 Toplam, $S$ yüzeyini delen $p$ noktaları üzerinden alınır; $j_p$ ilgili kenarın spin etiketidir. Yüzeyi yalnızca $j=\tfrac12$ etiketli bir kenar delerse örnek katkı $4\pi\sqrt3\,\gamma\ell_{\rm P}^2$ olur. Farklı kesişim ve köşe durumlarında formülün uygulanması daha dikkatli yapılır. Bu bir **özdeğerdir**: Genel bir kuantum durumu birçok alan özdurumunun üst üste binmesi olabilir.
 

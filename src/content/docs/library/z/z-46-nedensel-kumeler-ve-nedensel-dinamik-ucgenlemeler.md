@@ -39,7 +39,9 @@ CDT'de başlangıç nesnesi soyut bir sıralama kümesi değil, belirli kurallar
 
 Kuantum genliği fikrini şematik olarak
 
-$$Z\sim\sum_{T}\frac{1}{C_T}\,e^{iS[T]/\hbar}$$
+$$
+Z\sim\sum_{T}\frac{1}{C_T}\,e^{iS[T]/\hbar}
+$$
 
 şeklinde yazabiliriz. $T$ izin verilen üçgenlemeyi, $S[T]$ ona karşılık gelen ayrık eylemi, $C_T$ ise simetriler için uygun ağırlığı gösterir. Bu ifade simülasyonun bütün teknik ayrıntıları değildir; uygun dönüşüm ve düzenleme sonrasında hesaplamaların nasıl tanımlandığı modele bağlıdır.
 

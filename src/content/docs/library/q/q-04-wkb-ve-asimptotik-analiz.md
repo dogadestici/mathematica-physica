@@ -25,11 +25,15 @@ Bir denklemi tam olarak çözememek, onun hakkında hiçbir şey söyleyemeyece�
 
 Zamandan bağımsız Schrödinger denklemini
 
-$$-\frac{\hbar^2}{2m}\psi''+V(x)\psi=E\psi$$
+$$
+-\frac{\hbar^2}{2m}\psi''+V(x)\psi=E\psi
+$$
 
 olarak yazalım. $E>V(x)$ bölgesinde klasik momentum büyüklüğü $p(x)=\sqrt{2m(E-V(x))}$'dir. $\psi=A(x)e^{iS(x)/\hbar}$ biçimini deneyelim. Yerine koyup $\hbar$'nın en düşük mertebesini toplarsak $S'^2=p^2$, yani $S'=\pm p$ çıkar. Sonraki mertebe $2A'S'+AS''=0$ verir; buradan $A\propto p^{-1/2}$ bulunur. Böylece
 
-$$\psi(x)\approx \frac{C_+}{\sqrt{p(x)}}e^{\frac{i}{\hbar}\int^x p(s)ds}+\frac{C_-}{\sqrt{p(x)}}e^{-\frac{i}{\hbar}\int^x p(s)ds}.$$
+$$
+\psi(x)\approx \frac{C_+}{\sqrt{p(x)}}e^{\frac{i}{\hbar}\int^x p(s)ds}+\frac{C_-}{\sqrt{p(x)}}e^{-\frac{i}{\hbar}\int^x p(s)ds}.
+$$
 
 İntegralin alt sınırı sabit faza yedirilebilir. $p$ sabitse bu ifade tam düzlem dalgalarına döner. Yaklaşımın yerel koşullarından biri $\hbar |p'|/p^2\ll1$ olmasıdır: momentum bir dalga boyu boyunca fazla değişmemelidir.
 
@@ -39,7 +43,9 @@ $E=V(x)$ ise $p=0$ olur. Yukarıdaki genlik ıraksar; bu, fiziksel dalganın zor
 
 $E<V$ bölgesinde $\kappa=\sqrt{2m(V-E)}$ tanımlarsak çözümler salınımlı olmak yerine yaklaşık $\kappa^{-1/2}e^{\pm\int\kappa dx/\hbar}$ biçiminde büyür veya azalır. İki basit dönüm noktası $a,b$ arasındaki kalın bir engelde, ek koşullar altında iletim olasılığının baskın üstel çarpanı
 
-$$T\sim\exp\left[-\frac{2}{\hbar}\int_a^b\kappa(x)\,dx\right]$$
+$$
+T\sim\exp\left[-\frac{2}{\hbar}\int_a^b\kappa(x)\,dx\right]
+$$
 
 olur. Ön çarpan ve eşleştirme probleme bağlıdır; bu ifade her engel için kesin eşitlik değildir [1].
 

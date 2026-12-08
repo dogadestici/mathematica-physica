@@ -31,7 +31,9 @@ Einstein denklemleri için bir başlangıç anı seçtiğimizi düşünelim. Bu 
 
 $G=c=1$ birimlerinde, uygun düzgünlük, tamlık, asimptotik davranış ve enerji koşulları altında pozitif enerji teoremi
 
-$$E_{\rm ADM}\geq |\mathbf P_{\rm ADM}|$$
+$$
+E_{\rm ADM}\geq |\mathbf P_{\rm ADM}|
+$$
 
 sonucunu verir. Burada $|\mathbf P|$ asimptotik uzaysal momentumun büyüklüğüdür. Özellikle $E_{\rm ADM}\geq0$ olur. Enerji-momentumun değişmez kütlesi $m_{\rm ADM}=\sqrt{E_{\rm ADM}^2-|\mathbf P_{\rm ADM}|^2}$ olarak yazılabilir. Uygun katılık koşullarında sıfır enerji-momentum durumu Minkowski uzayzamanının başlangıç verisine karşılık gelir [2, 3].
 
@@ -49,7 +51,9 @@ Bir kara deliğin ufuk kesitinin alanı $A$ ise $\sqrt{A/(16\pi)}$ uzunluk boyut
 
 Zaman simetrik veride $K_{ij}=0$ olur. Hamilton kısıtı, konvansiyonumuzla $R(h)=16\pi\rho$ verdiğinden $\rho\geq0$ ise uzaysal skaler eğrilik $R(h)\geq0$'dır. Bu durumda uygun marjinal ufuk kesiti bir **minimal yüzey**le ilişkilidir. Uygun üç boyutlu, asimptotik düz ve negatif olmayan skaler eğrilikli geometride, teoremin belirlediği **en dış minimal sınırın toplam alanı** $A$ için Riemannsal Penrose eşitsizliği
 
-$$m_{\rm ADM}\geq\sqrt{\frac{A}{16\pi}}$$
+$$
+m_{\rm ADM}\geq\sqrt{\frac{A}{16\pi}}
+$$
 
 şeklindedir [4, 5]. En dış olma ve diğer geometrik varsayımlar önemlidir; herhangi bir iç yüzeyin alanını seçip bu ifadeye yerleştirmek aynı teoremi uygulamak değildir. Huisken–Ilmanen'in ters ortalama eğrilik akışı yaklaşımı bağlı ufuk durumunda, Bray'in konformal akış yaklaşımı ise uygun genel durumda birden çok bileşenin toplam alanı için sonuç verir [4, 5].
 
@@ -61,13 +65,17 @@ $$m_{\rm ADM}\geq\sqrt{\frac{A}{16\pi}}$$
 
 Dönmeyen ve yüksüz Schwarzschild kara deliğinde $G=c=1$ iken ufuk yarıçapı $r_H=2M$'dir. Kürenin alanı
 
-$$A=4\pi r_H^2=4\pi(2M)^2=16\pi M^2.$$
+$$
+A=4\pi r_H^2=4\pi(2M)^2=16\pi M^2.
+$$
 
 Dolayısıyla $M=\sqrt{A/(16\pi)}$ buluruz: eşitsizlik tam eşitliğe dönüşür. Uygun katılık ifadesi, eşitlik halinde **ufkun dışındaki** başlangıç geometrisinin Schwarzschild dış bölgesine karşılık geldiğini söyler; bunu iç bölgenin her ayrıntısı hakkında koşulsuz bir iddia gibi okumayalım [5].
 
 Birimleri geri koymak istersek, fiziksel kütle $M_{\rm phys}$ için
 
-$$M_{\rm phys}\geq\frac{c^2}{G}\sqrt{\frac{A}{16\pi}}.$$
+$$
+M_{\rm phys}\geq\frac{c^2}{G}\sqrt{\frac{A}{16\pi}}.
+$$
 
 Burada alan metre kare, $G$ Newton sabiti, $c$ ışık hızıdır. Sağ taraf kütle birimine sahiptir. Birim kontrolü, formülün fiziksel anlamını anlamanın yanında hesap hatalarını yakalamaya da yarar.
 

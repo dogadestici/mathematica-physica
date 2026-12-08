@@ -27,11 +27,15 @@ Einstein 1915'te ışığın Güneş yakınında bükülmesini hesapladı; 1919 
 
 Kaynağın mercek yokken görüleceği açısal konum $\beta$, gözlenen görüntü konumu $\theta$ olsun. Mercek gözlemciden $D_l$, kaynak $D_s$ uzaklıkta; mercek ile kaynak arasındaki açısal çap uzaklığı $D_{ls}$ olsun. Bunlar genişleyen evrende genel olarak $D_s-D_l$ diye çıkarılmaz. Küçük açılar ve ince mercek yaklaşımında
 
-$$\beta=\theta-\frac{D_{ls}}{D_s}\hat\alpha(\theta).$$
+$$
+\beta=\theta-\frac{D_{ls}}{D_s}\hat\alpha(\theta).
+$$
 
 $\hat\alpha$ mercekteki fiziksel sapma açısıdır. Noktasal kütle için zayıf alanda $\hat\alpha\simeq4GM/(c^2b)$ ve en yakın geçiş uzaklığı yaklaşık $b=D_l\theta$ olur. İfadeyi yerine koyarsak
 
-$$\beta=\theta-\frac{\theta_E^2}{\theta},\qquad \theta_E=\sqrt{\frac{4GM}{c^2}\frac{D_{ls}}{D_lD_s}}.$$
+$$
+\beta=\theta-\frac{\theta_E^2}{\theta},\qquad \theta_E=\sqrt{\frac{4GM}{c^2}\frac{D_{ls}}{D_lD_s}}.
+$$
 
 $\theta_E$ **Einstein açısı**dır. Kaynak, mercek ve gözlemci tam hizalanırsa $\beta=0$ için simetri nedeniyle yarıçapı $\theta_E$ olan ideal halka oluşur. Gerçek galaksiler noktasal ve tam simetrik değildir; ışık dağılımı, başka kütleler ve teleskop çözünürlüğü görüntüyü değiştirir.
 

@@ -25,7 +25,9 @@ Döngüsel evren düşüncelerinin eski örnekleri vardır; modern sıçrama mod
 
 Ölçek faktörü $a(t)>0$ olsun. Düzgün bir asgari noktada
 
-$$H=\frac{\dot a}{a}=0,\qquad \dot H>0$$
+$$
+H=\frac{\dot a}{a}=0,\qquad \dot H>0
+$$
 
 koşulları, $\ddot a>0$ ile birlikte büzülmeden genişlemeye geçişi gösterir. $H=0$ anının tek başına sıçrama olduğunu söyleyemeyiz: bir maksimumda genişleme büzülmeye de dönebilir.
 
@@ -35,7 +37,9 @@ koşulları, $\ddot a>0$ ile birlikte büzülmeden genişlemeye geçişi göster
 
 $c=1$ ve uzaysal eğrilik $k$ ile Friedmann denklemlerinin uygun birleşimi
 
-$$\dot H=-4\pi G(\rho+p)+\frac{k}{a^2}$$
+$$
+\dot H=-4\pi G(\rho+p)+\frac{k}{a^2}
+$$
 
 verir. $k=0$ olan düz evrende $\dot H>0$ için $\rho+p<0$ gerekir. İdeal akışkan için bu, sıçrama anında **null enerji koşulunun** ihlalidir. Sonuç yalnızca klasik Einstein denklemleri, düz FLRW geometri ve bu madde tanımı altında çıkar. Pozitif uzaysal eğrilik, değiştirilmiş kütleçekim veya kuantum düzeltmeleri varsayımları değiştirerek farklı yollar açabilir [1].
 
@@ -51,7 +55,9 @@ Bir sıçrama modeli CMB, ilkel element bollukları ve yapı oluşumuyla uyumlu 
 
 Düzgün bir minimumun $t=0$ anında olduğunu seçelim. $\dot a(0)=0$ olduğundan Taylor açılımı
 
-$$a(t)=a_b+\frac12\ddot a(0)t^2+O(t^3),\qquad a_b>0,\quad \ddot a(0)>0$$
+$$
+a(t)=a_b+\frac12\ddot a(0)t^2+O(t^3),\qquad a_b>0,\quad \ddot a(0)>0
+$$
 
 şeklindedir. Küçük negatif zamanlarda $\dot a<0$, küçük pozitif zamanlarda $\dot a>0$ olur: Önce büzülme, sonra genişleme vardır. Yalnızca $\dot a=0$ bilinseydi bunun bir maksimum mu, minimum mu olduğu söylenemezdi. Aynı şekilde bu yerel açılım evrenin çok daha önce ya da sonra nasıl davrandığını belirlemez.
 

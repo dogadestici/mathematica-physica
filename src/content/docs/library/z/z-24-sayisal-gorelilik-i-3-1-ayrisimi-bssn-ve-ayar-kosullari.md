@@ -25,7 +25,9 @@ Arnowitt, Deser ve Misner'in 1960'larda geliştirdiği Hamiltonyen yaklaşım, u
 
 $\Sigma_t$ ile etiketlenen üç boyutlu uzaysı kesitler seçelim. $\gamma_{ij}$ kesit üzerindeki uzaysal metrik, $\alpha$ **lapse**, $\beta^i$ **shift** olsun. İmza $(-,+,+,+)$ ve $c=1$ ile
 
-$$ds^2=-\alpha^2dt^2+\gamma_{ij}(dx^i+\beta^i dt)(dx^j+\beta^j dt).$$
+$$
+ds^2=-\alpha^2dt^2+\gamma_{ij}(dx^i+\beta^i dt)(dx^j+\beta^j dt).
+$$
 
 Lapse, komşu kesitler arasında normale göre öz zamanın nasıl ilerlediğini; shift ise koordinat noktalarının kesit boyunca nasıl kaydığını anlatır. Bunlar fiziksel madde alanları değil, seçilen zaman ve uzay koordinatlarıyla ilgili ayar değişkenleridir. “İstenildiği gibi seçilebilir” derken düzgünlük ve denklemlerin iyi kurulmuşluğu gibi koşulları göz ardı edemeyiz.
 
@@ -33,7 +35,9 @@ Lapse, komşu kesitler arasında normale göre öz zamanın nasıl ilerlediğini
 
 Kesitin uzayzamana gömülmesini anlatan **dış eğrilik**, şu işaret seçimiyle
 
-$$K_{ij}=-\frac{1}{2\alpha}(\partial_t\gamma_{ij}-\mathcal L_\beta\gamma_{ij})$$
+$$
+K_{ij}=-\frac{1}{2\alpha}(\partial_t\gamma_{ij}-\mathcal L_\beta\gamma_{ij})
+$$
 
 olarak yazılır. $\mathcal L_\beta$ shift boyunca Lie türevidir. Başka kaynaklarda $K_{ij}$ işareti ters seçilebilir; bu durumda sonraki bazı denklemler de değişir.
 
@@ -41,8 +45,12 @@ olarak yazılır. $\mathcal L_\beta$ shift boyunca Lie türevidir. Başka kaynak
 
 $D_i$, $\gamma_{ij}$ ile uyumlu türev; $K=\gamma^{ij}K_{ij}$; $\rho$ ve $j^i$ normal gözlemcinin ölçtüğü enerji ve momentum yoğunluğu olsun. $G=c=1$ birimlerinde başlangıç verisi
 
-$${}^{(3)}R+K^2-K_{ij}K^{ij}=16\pi\rho,$$
-$$D_j(K^{ij}-\gamma^{ij}K)=8\pi j^i$$
+$$
+{}^{(3)}R+K^2-K_{ij}K^{ij}=16\pi\rho,
+$$
+$$
+D_j(K^{ij}-\gamma^{ij}K)=8\pi j^i
+$$
 
 kısıtlarını sağlamalıdır. İlki **Hamiltonyen**, ikincisi **momentum kısıtı**dır. Bunlar yalnızca başlangıçta kontrol edilip unutulacak denklemler değildir: sayısal hatalar evrim sırasında kısıt ihlallerini büyütebilir. Çözünürlük arttığında ihlallerin azalması ve bağımsız sınamalar yapılması gerekir.
 

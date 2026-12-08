@@ -25,13 +25,17 @@ Uzak bir süpernovanın parlaklığından uzaklığı, tayfındaki kırmızıya 
 
 $c=1$ birimlerinde FLRW ivme denklemi
 
-$$\frac{\ddot a}{a}=-\frac{4\pi G}{3}\sum_i(\rho_i+3p_i)$$
+$$
+\frac{\ddot a}{a}=-\frac{4\pi G}{3}\sum_i(\rho_i+3p_i)
+$$
 
 şeklindedir; $\rho_i$ enerji yoğunluğu, $p_i$ basınçtır. Kozmolojik sabit ayrı bir terim yerine $\rho_\Lambda=\Lambda/(8\pi G)$ ve $p_\Lambda=-\rho_\Lambda$ akışkanı olarak bu toplama dahil edilebilir. $w_i=p_i/\rho_i$ sabit veya zamana bağlı durum denklemi parametresidir. Toplam $\rho+3p<0$ olduğunda $\ddot a>0$ olur. Tek bir bileşen için $w<-1/3$ yeterli olabilir; fakat başka bileşenler de varsa toplamın işareti belirleyicidir.
 
 Süreklilik denklemi $\dot\rho+3H(\rho+p)=0$'dır. Etkileşmeyen ve sabit $w$'li bir bileşen için
 
-$$\rho(a)\propto a^{-3(1+w)}.$$
+$$
+\rho(a)\propto a^{-3(1+w)}.
+$$
 
 Kontrol edelim: Basınçsız maddede $w=0$ ve $\rho_m\propto a^{-3}$; kozmolojik sabitte $w=-1$ ve $\rho_\Lambda$ sabittir. Kırmızıya kayma $1+z=a_0/a$ ile ilişkilidir; çoğu hesapta bugün $a_0=1$ seçilir.
 
@@ -43,7 +47,9 @@ Kozmolojik sabit alan denklemlerinde geometrik bir terim veya etkin vakum enerji
 
 **Kuintesans**, örneğin kanonik bir skaler alanın zamanla evrilen karanlık enerji bileşeni olarak kullanılmasıdır. Homojen alan için
 
-$$\rho_\phi=\frac12\dot\phi^2+V(\phi),\qquad p_\phi=\frac12\dot\phi^2-V(\phi).$$
+$$
+\rho_\phi=\frac12\dot\phi^2+V(\phi),\qquad p_\phi=\frac12\dot\phi^2-V(\phi).
+$$
 
 Potansiyel terimi baskınsa $w_\phi$ değeri $-1$'e yaklaşabilir. Kanonik pozitif kinetik terimli basit modelde, pozitif toplam yoğunluk varsayımıyla $w_\phi\geq-1$ olur. Daha genel alan kuramları ve etkileşimler bu basit sınıfın dışındadır.
 

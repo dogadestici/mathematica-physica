@@ -23,15 +23,21 @@ Kütleçekim dalgalarını çoğu zaman düz uzayzaman üzerine küçük bir per
 
 ## Bir metrik ve vakum koşulu
 
-$$ds^2=-2\,du\,dv+dx^2+dy^2+H(u,x,y)du^2.$$
+$$
+ds^2=-2\,du\,dv+dx^2+dy^2+H(u,x,y)du^2.
+$$
 
 $u$ dalganın null evre koordinatı, $x,y$ enine koordinatlardır; $k=\partial_v$ null ve kovaryant olarak sabittir. Bu işaret seçimiyle sıfır olmayan Ricci bileşeni
 
-$$R_{uu}=-\frac12(\partial_x^2+\partial_y^2)H$$
+$$
+R_{uu}=-\frac12(\partial_x^2+\partial_y^2)H
+$$
 
 olur. Bu nedenle kozmolojik sabitsiz vakum Einstein denklemi, $H$ için enine düzlemde Laplace denklemini ister:
 
-$$(\partial_x^2+\partial_y^2)H=0.$$
+$$
+(\partial_x^2+\partial_y^2)H=0.
+$$
 
 Örneğin $H=A(u)(x^2-y^2)$ seçelim. $\partial_x^2H=2A(u)$ ve $\partial_y^2H=-2A(u)$ olduğundan toplam sıfırdır. $A(u)$ dalganın profilini belirler. Bir eğrilik bileşeninin sıfır olmaması mümkündür; Ricci tensörünün sıfır olması uzayzamanın mutlaka düz olduğu anlamına gelmez.
 
@@ -45,7 +51,9 @@ $$(\partial_x^2+\partial_y^2)H=0.$$
 
 Negatif kozmolojik sabitli **AdS dalgaları** ise uygun limitlerde anti-de Sitter arka planı üzerinde dalga profili taşır. Tipik bir yazımda $z>0$ için
 
-$$ds^2=\frac{\ell^2}{z^2}\left[-2du\,dv+dx^2+dz^2+H(u,x,z)du^2\right].$$
+$$
+ds^2=\frac{\ell^2}{z^2}\left[-2du\,dv+dx^2+dz^2+H(u,x,z)du^2\right].
+$$
 
 $H=0$ durumunda bu, AdS'nin Poincaré yamasıdır. Genel $H$ için kozmolojik sabitli Einstein denklemleri ayrıca sağlanmalıdır; herhangi bir fonksiyon otomatik olarak çözüm vermez. Konformal çarpan, yukarıdaki düz arka planlı vakum pp-dalgası hesabının doğrudan aynı kalmadığını gösterir.
 

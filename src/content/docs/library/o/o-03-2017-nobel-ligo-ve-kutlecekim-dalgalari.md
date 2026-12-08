@@ -25,7 +25,9 @@ Rainer Weiss lazer girişimölçerinin gürültü kaynaklarını ve kullanılabi
 
 Bir lazer iki dik kola ayrılır, aynalardan döner ve yeniden birleştirilir. Girişim çıktısı iki optik yol arasındaki faz farkına duyarlıdır. Gelen dalganın yönüne ve polarizasyonuna göre kollardaki etkin değişim farklı olur. Basit ölçek hesabında boyutsuz gerinim
 
-$$h\sim\frac{\Delta L}{L}$$
+$$
+h\sim\frac{\Delta L}{L}
+$$
 
 ile anlatılır. $L\simeq4$ km ve $h\sim10^{-21}$ için $Lh\sim4\times10^{-18}$ metredir. Bu, tek aynanın cetvelle yer değiştirmesinin eksiksiz tanımı değil, mertebe hesabıdır; optik kavite ve dedektör yanıtı daha ayrıntılıdır [2].
 

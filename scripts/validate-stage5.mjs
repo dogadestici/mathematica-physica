@@ -35,7 +35,12 @@ for (const record of sourceRecords) {
 	if (!existsSync(file)) { failures.push(`${record.recordId}: built page missing at ${file}`); continue; }
 	const html = readFileSync(file, 'utf8');
 	if (!html.includes(`data-record-id="${record.recordId}"`) || !html.includes('data-reading-tools')) failures.push(`${record.recordId}: built page is missing personal-tool data attributes`);
-	const download = readFileSync(record.path, 'utf8').match(/href="(\/downloads\/(?:topic|lab)\/[^"\n]+)"/)?.[1];
+	const source = readFileSync(record.path, 'utf8');
+	const mathFences = source.match(/^[ \t]*\$\$[ \t]*$/gm)?.length ?? 0;
+	const displayEquations = html.match(/\bclass="katex-display(?:[ "])/g)?.length ?? 0;
+	if (/^[ \t]*\$\$[ \t]*\S/m.test(source)) failures.push(`${record.recordId}: put display math delimiters on their own lines`);
+	if (mathFences !== 2 * displayEquations) failures.push(`${record.recordId}: expected ${mathFences / 2} display equations, rendered ${displayEquations}`);
+	const download = source.match(/href="(\/downloads\/(?:topic|lab)\/[^"\n]+)"/)?.[1];
 	if (download) {
 		const downloadedFile = join('dist', download.replace(/^\//, ''));
 		if (!existsSync(downloadedFile)) failures.push(`${record.recordId}: Markdown download missing at ${downloadedFile}`);

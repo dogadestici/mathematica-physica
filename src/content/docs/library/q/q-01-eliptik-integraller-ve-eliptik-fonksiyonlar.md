@@ -25,7 +25,9 @@ Bu dönüşün bugün Kerr geometrisiyle ilgisi vardır. Geodezik denklemler ayr
 
 $0\le k<1$ için **birinci tür eksik eliptik integral**
 
-$$F(\phi,k)=\int_0^\phi\frac{d\theta}{\sqrt{1-k^2\sin^2\theta}}$$
+$$
+F(\phi,k)=\int_0^\phi\frac{d\theta}{\sqrt{1-k^2\sin^2\theta}}
+$$
 
 olarak tanımlanır. $k$'ye modül denir; bazı kaynaklar bunun yerine $m=k^2$ parametresini kullanır. Bir formülü karşılaştırırken hangi gösterimin seçildiğine bakmak şarttır. $\phi=\pi/2$ için $K(k)=F(\pi/2,k)$, tam integraldir. $k=0$ alırsak $F(\phi,0)=\phi$ ve $K(0)=\pi/2$ buluruz: yeni tanım bildiğimiz bir duruma döndü.
 
@@ -33,11 +35,15 @@ olarak tanımlanır. $k$'ye modül denir; bazı kaynaklar bunun yerine $m=k^2$ p
 
 $u=F(\phi,k)$ eşitliğinde $\phi$'yi $u$ cinsinden düşünelim. Bu açıya Jacobi genliği $\operatorname{am}(u,k)$ denir. Ardından
 
-$$\operatorname{sn}(u,k)=\sin\phi,\quad \operatorname{cn}(u,k)=\cos\phi,\quad \operatorname{dn}(u,k)=\sqrt{1-k^2\sin^2\phi}$$
+$$
+\operatorname{sn}(u,k)=\sin\phi,\quad \operatorname{cn}(u,k)=\cos\phi,\quad \operatorname{dn}(u,k)=\sqrt{1-k^2\sin^2\phi}
+$$
 
 olarak tanımlarız. Tanımlar hemen $\operatorname{sn}^2+\operatorname{cn}^2=1$ ve $\operatorname{dn}^2+k^2\operatorname{sn}^2=1$ özdeşliklerini verir. Ayrıca $du/d\phi=1/\operatorname{dn}$ olduğundan zincir kuralıyla
 
-$$\frac{d}{du}\operatorname{sn}(u,k)=\operatorname{cn}(u,k)\operatorname{dn}(u,k).$$
+$$
+\frac{d}{du}\operatorname{sn}(u,k)=\operatorname{cn}(u,k)\operatorname{dn}(u,k).
+$$
 
 $k=0$ sınırında bunlar sırasıyla $\sin u$, $\cos u$ ve $1$ olur. Böylece eliptik fonksiyonları tanıdığımız trigonometrinin bir uzantısı gibi düşünebiliriz; fakat genel durumda kompleks düzlemde iki bağımsız periyoda sahip olmaları yeni bir özelliktir [2].
 
@@ -45,11 +51,15 @@ $k=0$ sınırında bunlar sırasıyla $\sin u$, $\cos u$ ve $1$ olur. Böylece e
 
 Başlangıçta $x(0)=0$ ve artan dal üzerinde
 
-$$\left(\frac{dx}{d\lambda}\right)^2=(1-x^2)(1-k^2x^2)$$
+$$
+\left(\frac{dx}{d\lambda}\right)^2=(1-x^2)(1-k^2x^2)
+$$
 
 olsun. Değişkenleri ayırıp $x=\sin\theta$ koyarsak
 
-$$\lambda=\int_0^x\frac{ds}{\sqrt{(1-s^2)(1-k^2s^2)}}=F(\arcsin x,k).$$
+$$
+\lambda=\int_0^x\frac{ds}{\sqrt{(1-s^2)(1-k^2s^2)}}=F(\arcsin x,k).
+$$
 
 Öyleyse ilk artan parçada $x(\lambda)=\operatorname{sn}(\lambda,k)$. Daha sonra hareketin dönüm noktalarından geçmesi, karekök dalının ve işaretin süreklilikle seçilmesini gerektirir; sadece kare alınmış denklem işareti belirlemez. Kerr hesabında polinomun kök sıralaması ve gözlenen hareket aralığı aynı nedenle önemlidir.
 

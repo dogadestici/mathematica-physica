@@ -25,9 +25,13 @@ Kozmik mikrodalga arka planın farklı yönlerde benzer sıcaklıkta olması ve 
 
 Düz FLRW evreninde $H=\dot a/a$ ve indirgenmiş Planck kütlesi $M_{\rm Pl}^2=(8\pi G)^{-1}$ olsun; bu bölümde $c=\hbar=1$ kullanıyoruz. Homojen $\phi(t)$ skaler alanı ve potansiyeli $V(\phi)$ için
 
-$$\rho_\phi=\frac12\dot\phi^2+V,\qquad p_\phi=\frac12\dot\phi^2-V,$$
-$$H^2=\frac{\rho_\phi}{3M_{\rm Pl}^2},\qquad
-\ddot\phi+3H\dot\phi+V_{,\phi}=0.$$
+$$
+\rho_\phi=\frac12\dot\phi^2+V,\qquad p_\phi=\frac12\dot\phi^2-V,
+$$
+$$
+H^2=\frac{\rho_\phi}{3M_{\rm Pl}^2},\qquad
+\ddot\phi+3H\dot\phi+V_{,\phi}=0.
+$$
 
 İvme denklemi $\ddot a/a=-(\rho+3p)/(6M_{\rm Pl}^2)$ olduğundan, potansiyel enerji $\dot\phi^2$'den yeterince büyükse $\ddot a>0$ olur. Genel koşul $\rho+3p<0$'dır; pozitif potansiyelin varlığı tek başına yeterli değildir.
 
@@ -35,12 +39,16 @@ $$H^2=\frac{\rho_\phi}{3M_{\rm Pl}^2},\qquad
 
 $\dot\phi^2\ll V$ ve $|\ddot\phi|\ll|3H\dot\phi|$ koşullarında
 
-$$H^2\simeq\frac{V}{3M_{\rm Pl}^2},\qquad 3H\dot\phi\simeq-V_{,\phi}.$$
+$$
+H^2\simeq\frac{V}{3M_{\rm Pl}^2},\qquad 3H\dot\phi\simeq-V_{,\phi}.
+$$
 
 Potansiyele bağlı yavaş yuvarlanma parametreleri
 
-$$\epsilon_V=\frac{M_{\rm Pl}^2}{2}\left(\frac{V_{,\phi}}V\right)^2,\qquad
-\eta_V=M_{\rm Pl}^2\frac{V_{,\phi\phi}}V$$
+$$
+\epsilon_V=\frac{M_{\rm Pl}^2}{2}\left(\frac{V_{,\phi}}V\right)^2,\qquad
+\eta_V=M_{\rm Pl}^2\frac{V_{,\phi\phi}}V
+$$
 
 olarak tanımlanır. Uygun bölgede $\epsilon_V\ll1$ ve $|\eta_V|\ll1$ yavaş yuvarlanmanın tutarlılığına işaret eder; başlangıç koşulları da önemlidir. Genişleme miktarını $N=\ln(a_{\rm son}/a_{\rm ilk})=\int Hdt$ **e-katlanma sayısı** ile ölçeriz. Gerekli $N$ yeniden ısınma ve modele bağlıdır; evrensel tek bir sayı değildir [2].
 
@@ -48,7 +56,9 @@ olarak tanımlanır. Uygun bölgede $\epsilon_V\ll1$ ve $|\eta_V|\ll1$ yavaş yu
 
 Kuantum alan dalgalanmaları genişleyen arka planda klasik istatistiksel pertürbasyonların kökeni için bir mekanizma sağlar. En basit tek alanlı yavaş yuvarlanma modelinde, ufuk geçişi yakınında skaler eğrilik tayfının boyutsuz genliği yaklaşık
 
-$$\mathcal P_{\mathcal R}(k)\simeq\frac{H_*^2}{8\pi^2M_{\rm Pl}^2\epsilon_*}$$
+$$
+\mathcal P_{\mathcal R}(k)\simeq\frac{H_*^2}{8\pi^2M_{\rm Pl}^2\epsilon_*}
+$$
 
 şeklindedir. $*$ ilgili $k$ kipinin yaklaşık $k=aH$ koşulunu sağladığı zamanı, $\epsilon=-\dot H/H^2$ ise Hubble yavaş yuvarlanma parametresini gösterir. Uygun vakum ve kanonik alan varsayımları altında tensör/skaler oranı önde gelen mertebede $r\simeq16\epsilon_*$ olur [2]. Bu ilişkiler çok alanlı veya kanonik olmayan bütün modellere genellenemez.
 

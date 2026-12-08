@@ -27,8 +27,10 @@ $G=c=1$, metrik imzası $(-,+,+,+)$ ve eğrilik işareti [2]'deki konvansiyonla 
 
 Yüksüz durumdaki Mathisson–Papapetrou–Dixon denklemleri
 
-$$\frac{Dp^\mu}{d\tau}=-\frac12R^\mu{}_{\nu\alpha\beta}u^\nu S^{\alpha\beta},\qquad
-\frac{DS^{\mu\nu}}{d\tau}=p^\mu u^\nu-p^\nu u^\mu.$$
+$$
+\frac{Dp^\mu}{d\tau}=-\frac12R^\mu{}_{\nu\alpha\beta}u^\nu S^{\alpha\beta},\qquad
+\frac{DS^{\mu\nu}}{d\tau}=p^\mu u^\nu-p^\nu u^\mu.
+$$
 
 Sağdaki ilk terim **spin–eğrilik kuvveti**dir. $D/d\tau=u^\mu\nabla_\mu$ dünya çizgisi boyunca kovaryant türevdir. Genel durumda $p^\mu$ ile $u^\mu$ paralel olmak zorunda değildir; spin hareketini bir vektörün basitçe geodezik boyunca taşınmasına indirgemek bu yüzden her zaman doğru değildir.
 
@@ -42,7 +44,9 @@ $S^{\mu\nu}=0$ limitinde spin denklemi $p^\mu u^\nu-p^\nu u^\mu=0$ verir: moment
 
 Yapısız, spinsiz bir deneme yükü $q$ için elektromanyetik alan tensörü $F^{\mu\nu}$ ile
 
-$$m\frac{Du^\mu}{d\tau}=qF^\mu{}_{\nu}u^\nu.$$
+$$
+m\frac{Du^\mu}{d\tau}=qF^\mu{}_{\nu}u^\nu.
+$$
 
 Antisimetriden $u_\mu F^{\mu}{}_{\nu}u^\nu=0$ çıkar; Lorentz kuvveti dört hıza diktir ve normalize edilmiş hızın normunu korur. Spinli ve yüklü geniş bir cisimde bu terime ek olarak elektromanyetik dipol kuvvetleri ve torkları oluşabilir; sadece $qFu$ eklemek bütün olası modeli tarif etmez. Hangi manyetik momentin ve tamamlayıcı koşulun kullanıldığı belirtilmelidir.
 

@@ -25,7 +25,9 @@ Elektrik yüküne ilişkin ayar simetrisi, elektromanyetik alanın kuruluşunda 
 
 Kuantum kuramında bir durumun normu negatif olamaz. Süpersimetri cebirinde süperyüklerin uygun birleşimlerinin normlarının pozitifliği, uygun koşullarda kütle ile korunmuş yükler arasında bir alt sınır verir. Bunu şematik olarak
 
-$$M\geq |Z|$$
+$$
+M\geq |Z|
+$$
 
 şeklinde yazalım. Burada $Z$ süpersimetri cebirindeki **merkezi yükün** uygun normalizasyonla alınmış değeridir; birimi ve ifadesi seçilen kurama bağlıdır. Eşitliği sağlayan durumlara BPS durumları denir. Bu durumlar süpersimetrinin bir kısmını koruyabilir ve bazı özellikleri güçlü düzeltmelere karşı korunabilir [3].
 
@@ -35,7 +37,9 @@ Bunu bir denge benzetmesiyle okuyabiliriz: Kütlenin yüklerce belirlenen sını
 
 Elektrik yüklü, dönmeyen Reissner–Nordström çözümünde $G=c=1$ ve uygun yük normalizasyonunda ufuk yarıçapları
 
-$$r_\pm=M\pm\sqrt{M^2-Q^2}$$
+$$
+r_\pm=M\pm\sqrt{M^2-Q^2}
+$$
 
 olur. $M>|Q|$ iken iki kök vardır; $M=|Q|$ olduğunda kökler birleşir ve çözüm **ekstremal** olur. $M<|Q|$ ise bu çözümde gerçek ufuk kökü bulunmaz. Bu cebirsel kontrol, ekstremalliğin ne anlama geldiğini gösterir.
 

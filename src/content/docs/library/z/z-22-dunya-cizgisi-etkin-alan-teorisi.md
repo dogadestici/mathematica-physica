@@ -25,7 +25,9 @@ Goldberger ve Rothstein 2000'lerin ortasında, kompakt cisimlerin kütleçekimse
 
 $c=1$ ve $(-,+,+,+)$ imzasında, spinsiz ideal bir cismin dünya çizgisi $z^\mu(\lambda)$ için eylemi
 
-$$S_{\rm pp}=-m\int d\tau=-m\int d\lambda\sqrt{-g_{\mu\nu}\dot z^\mu\dot z^\nu}.$$
+$$
+S_{\rm pp}=-m\int d\tau=-m\int d\lambda\sqrt{-g_{\mu\nu}\dot z^\mu\dot z^\nu}.
+$$
 
 Burada $m$ kütle, $\tau$ öz zaman ve nokta seçilen $\lambda$ parametresine göre türevdir. Dünya çizgisini değiştirip uç noktaları sabit tutarak bu eylemi varye edersek geodezik denklemi elde edilir. Bu, noktasal terimin sınırlı fakat iyi tanımlanmış başlangıç noktasıdır.
 
@@ -35,7 +37,9 @@ Toplam eyleme kütleçekim alanının eylemi ve her cismin dünya çizgisi katk�
 
 Gerçek bir yıldız nokta değildir. Dış gelgit alanı yıldızın şeklini değiştirir. Bu etki, simetrilerin izin verdiği daha yüksek mertebeli dünya çizgisi terimleriyle temsil edilebilir. Bir örnek, uygun konvansiyonlarda elektrik tipi gelgit tensörü $\mathcal E_{\mu\nu}$ için şematik olarak
 
-$$S_{\rm tidal}\sim C_E\int d\tau\,\mathcal E_{\mu\nu}\mathcal E^{\mu\nu}$$
+$$
+S_{\rm tidal}\sim C_E\int d\tau\,\mathcal E_{\mu\nu}\mathcal E^{\mu\nu}
+$$
 
 içerir. $C_E$ yıldızın iç yapısını taşıyan bir **Wilson katsayısıdır**. Sayısal katsayı, işaret ve $\mathcal E$ tanımı kullanılan eylem konvansiyonuna bağlıdır; burada yalnızca izin verilen yapı ve ölçek fikri gösteriliyor. Love sayıları ve gelgit deformabilitesi, uygun eşleştirmede bu tür katsayılarla ilişkilidir.
 

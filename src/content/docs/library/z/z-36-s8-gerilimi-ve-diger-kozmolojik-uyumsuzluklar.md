@@ -25,7 +25,9 @@ Zayıf kütleçekimsel merceklenme, uzak galaksi görüntülerindeki çok küç�
 
 $\delta=(\rho-\bar\rho)/\bar\rho$ yoğunluk karşıtlığını, yarıçapı $8h^{-1}$ megaparsek olan küresel bir pencereyle düzgünleştirdiğimizi düşünelim. Burada $h=H_0/(100\ \mathrm{km\,s^{-1}\,Mpc^{-1}})$. Bugünkü doğrusal madde yoğunluğu dalgalanmasının bu ölçekteki standart sapmasına $\sigma_8$ denir. Ardından
 
-$$S_8=\sigma_8\left(\frac{\Omega_m}{0.3}\right)^{1/2}$$
+$$
+S_8=\sigma_8\left(\frac{\Omega_m}{0.3}\right)^{1/2}
+$$
 
 tanımlanır. $\Omega_m$ bugünkü madde yoğunluğunun kritik yoğunluğa oranıdır. Bu birleşim merceklenme analizlerinde parametre dejenerasyonunun yönüne yaklaşık uyduğu için kullanışlıdır; her ölçümün tam dejenerasyon yönü aynı olmak zorunda değildir.
 

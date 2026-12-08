@@ -25,17 +25,23 @@ Einstein 1916–1918 yıllarında zayıf alan yaklaşımıyla kütleçekim dalga
 
 Yavaş hareket eden, zayıf iç alanlı ve yalıtılmış bir kaynak için kütle yoğunluğu $\rho$ ile izsiz kütle dörtkutup tensörünü
 
-$$Q_{ij}=\int \rho(t,\mathbf x)\left(x_i x_j-\frac13\delta_{ij}r^2\right)d^3x$$
+$$
+Q_{ij}=\int \rho(t,\mathbf x)\left(x_i x_j-\frac13\delta_{ij}r^2\right)d^3x
+$$
 
 olarak tanımlayalım. İzsiz demek $\delta^{ij}Q_{ij}=0$ demektir. Kaynaktan çok uzakta, gözlem yönüne göre enine–izsiz (**TT**) izdüşümü alınmış dalganın önde gelen terimi
 
-$$h^{\rm TT}_{ij}(t,\mathbf x)=\frac{2G}{c^4R}\ddot Q^{\rm TT}_{ij}(t-R/c)$$
+$$
+h^{\rm TT}_{ij}(t,\mathbf x)=\frac{2G}{c^4R}\ddot Q^{\rm TT}_{ij}(t-R/c)
+$$
 
 şeklindedir. $R$ uzaklık, $t-R/c$ gecikmiş zaman ve nokta zamana göre türevdir. Formül, kaynağın dalga boyuna göre küçük olduğu ve gözlemcinin uzak dalga bölgesinde bulunduğu yaklaşımda kullanılır [1].
 
 Açısal olarak toplam yayılan ortalama güç
 
-$$P_{\rm GW}=\frac{G}{5c^5}\left\langle\dddot Q_{ij}\dddot Q_{ij}\right\rangle$$
+$$
+P_{\rm GW}=\frac{G}{5c^5}\left\langle\dddot Q_{ij}\dddot Q_{ij}\right\rangle
+$$
 
 olur. Tekrarlanan indisler toplanır; açılı ayraç uygun zaman ortalamasıdır. Dörtkutup sabitse veya en fazla doğrusal değişiyorsa üçüncü türev sıfır olduğundan bu mertebede güç çıkmaz. Bu tek formül tüm olası göreli kaynakların eksiksiz ışınımı değildir.
 
@@ -45,11 +51,15 @@ Kütleler $m_1,m_2$, toplam kütle $M=m_1+m_2$, indirgenmiş kütle $\mu=m_1m_2/
 
 $Q_{xx}$ ve $Q_{xy}$ içindeki zamana bağlı terimler $2\Omega$ frekansında salınır. Üç kez türev alıp indisleri topladığımızda $\dddot Q_{ij}\dddot Q_{ij}=32\mu^2a^4\Omega^6$ elde edilir. Böylece
 
-$$P_{\rm GW}=\frac{32}{5}\frac{G^4\mu^2M^3}{c^5a^5}.$$
+$$
+P_{\rm GW}=\frac{32}{5}\frac{G^4\mu^2M^3}{c^5a^5}.
+$$
 
 Dalgadaki baskın frekans bu yaklaşımda yörünge frekansının iki katıdır. Yörünge enerjisi $E=-G\mu M/(2a)$ ve önde gelen adyabatik enerji dengesi $\dot E=-P_{\rm GW}$ ise
 
-$$\dot a=-\frac{64}{5}\frac{G^3\mu M^2}{c^5a^3}<0.$$
+$$
+\dot a=-\frac{64}{5}\frac{G^3\mu M^2}{c^5a^3}<0.
+$$
 
 Ayrım azalır ve frekans artar. Bu **ışınım tepkisi**, dalganın taşıdığı enerjinin kaynak hareketine geri etkisidir. Denklem dairesel, yavaş ve zayıf alanlı yaklaşık model içindir; birleşmenin son evresinde tek başına güvenilir değildir.
 

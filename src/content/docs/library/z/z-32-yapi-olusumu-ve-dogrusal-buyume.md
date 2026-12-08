@@ -25,13 +25,17 @@ Jeans'ın 1902'deki kararsızlık analizi, kütleçekim ile basınç arasındaki
 
 Ortalama yoğunluk $\bar\rho(t)$ ve yerel yoğunluk $\rho(t,\mathbf x)$ için
 
-$$\delta(t,\mathbf x)=\frac{\rho-\bar\rho}{\bar\rho}$$
+$$
+\delta(t,\mathbf x)=\frac{\rho-\bar\rho}{\bar\rho}
+$$
 
 tanımlayalım. $|\delta|\ll1$ ise doğrusal yaklaşım kullanılabilir. Örneğin $\delta=0.01$, yoğunluğun ortalamanın yüzde biri üzerinde olduğu anlamına gelir. $\delta\sim1$ olduğunda pertürbasyon çarpımlarını ihmal etmek genel olarak uygun değildir.
 
 Basınçsız, kendi kütleçekimiyle etkileşen maddenin yeterince küçük ama doğrusal ve ufuk-altı ölçeklerdeki büyümesi için
 
-$$\ddot\delta+2H\dot\delta-4\pi G\bar\rho_m\delta=0.$$
+$$
+\ddot\delta+2H\dot\delta-4\pi G\bar\rho_m\delta=0.
+$$
 
 İkinci terim genişlemenin büyümeyi yavaşlatan katkısıdır; son terim kütleçekimsel kümelenmeyi temsil eder. Bu basit denklem ışınım basıncı, nötrino serbest akışı veya genel göreli tüm büyük ölçek etkilerini kapsamaz [1].
 
@@ -39,11 +43,15 @@ $$\ddot\delta+2H\dot\delta-4\pi G\bar\rho_m\delta=0.$$
 
 Düz, basınçsız maddeyle dolu Einstein–de Sitter modelinde $a\propto t^{2/3}$, $H=2/(3t)$ ve $4\pi G\bar\rho_m=2/(3t^2)$'dir. $\delta=t^p$ deneyelim. Denklem
 
-$$p(p-1)+\frac43p-\frac23=0$$
+$$
+p(p-1)+\frac43p-\frac23=0
+$$
 
 verir. Kökler $p=2/3$ ve $p=-1$'dir. Dolayısıyla
 
-$$\delta(t)=A\,t^{2/3}+B\,t^{-1}=A' a+B'a^{-3/2}.$$
+$$
+\delta(t)=A\,t^{2/3}+B\,t^{-1}=A' a+B'a^{-3/2}.
+$$
 
 İlk terim büyüyen, ikincisi azalan kiptir. Birinci kip için ölçek faktörü iki katına çıkarsa doğrusal $\delta$ da iki katına çıkar; ama bu büyüme sonsuza kadar aynı denklemle sürdürülemez.
 

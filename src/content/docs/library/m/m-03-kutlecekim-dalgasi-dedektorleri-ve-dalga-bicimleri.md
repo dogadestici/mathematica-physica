@@ -25,7 +25,9 @@ Burada “doğrudan”, dedektörün uzayzamandan geçen dalganın yol açtığ�
 
 LIGO'nun birbirine dik iki kolu yaklaşık dört kilometre uzunluğundadır. Lazer ışığı iki kola ayrılır; aynalardan dönen ışık birleştirildiğinde faz farkı girişim çıktısını değiştirir. Bir kütleçekim dalgası, geliş yönüne ve polarizasyona bağlı olarak iki kolun optik yol uzunluklarına farklı katkı yapabilir. Basit bir ifade ile
 
-$$h\sim\frac{\Delta L}{L}.$$
+$$
+h\sim\frac{\Delta L}{L}.
+$$
 
 Burada $h$ boyutsuz **gerinim**, $L$ kol uzunluğu ve $\Delta L$ uygun diferansiyel uzunluk değişimi ölçeğidir. Tanımda kullanılan geometri ve polarizasyona göre sayısal çarpanlar değişebilir. $L=4\,\mathrm{km}$ ve $h\sim10^{-21}$ için $Lh\sim4\times10^{-18}\,\mathrm m$ olur. Bu hesap bir ölçek tahminidir; gerçek dedektörün optik kavitesi, frekansa bağlı yanıtı ve kalibrasyonu basit bir cetvel ölçümünden çok daha karmaşıktır [2].
 
@@ -45,7 +47,9 @@ Post-Newtoncu (PN) yöntem, hızın ışık hızına ve alanın karakteristik ku
 
 Genel göreliliğin en düşük mertebedeki, dairesel ve baskın kuadrupol yaklaşımında dalga frekansı $f$ ile değişim hızı $\dot f$ arasında
 
-$$\dot f=\frac{96}{5}\pi^{8/3}\left(\frac{G\mathcal M_c}{c^3}\right)^{5/3}f^{11/3},\qquad \mathcal M_c=\frac{(m_1m_2)^{3/5}}{(m_1+m_2)^{1/5}}$$
+$$
+\dot f=\frac{96}{5}\pi^{8/3}\left(\frac{G\mathcal M_c}{c^3}\right)^{5/3}f^{11/3},\qquad \mathcal M_c=\frac{(m_1m_2)^{3/5}}{(m_1+m_2)^{1/5}}
+$$
 
 bağıntısı vardır. $\mathcal M_c$ **cıvıltı kütlesi**dir. Bu denklemi tersine çevirirsek, frekansın ne kadar hızlı yükseldiğinden kütlelerin belirli bir birleşimi tahmin edilebilir. Kozmolojik kaynaklarda dedektörde ölçülen frekanstan doğrudan çıkarılan değer kırmızıya kaymış kütledir; kaynak çerçevesindeki kütle için kırmızıya kayma/kozmoloji bilgisi gerekir. Yörünge dışmerkezliği, spin ve yüksek mertebe etkileri basit ifadeyi değiştirir.
 

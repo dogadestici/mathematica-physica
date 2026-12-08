@@ -27,7 +27,9 @@ Gödel evreni bugünkü kozmolojik gözlemlerle doğrudan özdeş tutulmaz. Değ
 
 Koordinatlarla bir kontrol yapabiliriz. Bir metrikte $\phi$ periyodik açı, $0\leq\phi<2\pi$ olsun. Diğer koordinatları sabit tutarak $\phi$ boyunca dolaşırsak
 
-$$ds^2=g_{\phi\phi}\,d\phi^2.$$
+$$
+ds^2=g_{\phi\phi}\,d\phi^2.
+$$
 
 Bu kapalı çember boyunca $g_{\phi\phi}<0$ ise çember zamansıdır. Zaman yönlendirmesiyle uyumluysa kapalı zamansı eğri olur. Gödel geometrisinin uygun koordinatlarında yeterince büyük bazı çemberler bu özelliğe sahiptir [1]. Ancak $\phi$ periyodik değilse aynı yerel formül kapalı eğri vermez: küresel topoloji önemlidir.
 

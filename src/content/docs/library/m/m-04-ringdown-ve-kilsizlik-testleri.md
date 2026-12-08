@@ -25,7 +25,9 @@ Kara deliklerin bu tür titreşimlerini anlamak uzun bir tarihin ürünüdür. R
 
 Basit bir sönümlü sinüzoidi $t\geq t_0$ için şöyle yazalım:
 
-$$h(t)=A e^{-(t-t_0)/\tau}\cos\!\left[2\pi f(t-t_0)+\phi\right].$$
+$$
+h(t)=A e^{-(t-t_0)/\tau}\cos\!\left[2\pi f(t-t_0)+\phi\right].
+$$
 
 $h$ gerinim katkısı, $A$ başlangıç genliği, $f$ frekans, $\tau$ sönüm süresi ve $\phi$ fazdır. Bir $\tau$ süresi sonra genlik $1/e$ katına iner. Örneğin $f=200\,\mathrm{Hz}$ ve $\tau=0.01\,\mathrm s$ seçersek sönüm süresince yaklaşık iki salınım olur. Bunlar gözlemsel bir kara delik ölçümü değil, hesabın ne anlattığını gösteren örnek sayılardır.
 

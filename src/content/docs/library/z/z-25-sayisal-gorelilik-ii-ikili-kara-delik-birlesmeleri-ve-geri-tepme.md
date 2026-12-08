@@ -31,11 +31,15 @@ Hesaplamanın üç temel evresi vardır: **sarmal düşüş**, ortak ufkun ortay
 
 Kütleçekim dalgaları enerjiyle birlikte momentum da taşıyabilir. Yayılan toplam momentum her yönde eşit değilse geriye kalan kara delik ters yönde momentum kazanır. Uzakta uygun bir çerçevede momentum korunumu şematik olarak
 
-$$\mathbf P_{\rm final}=\mathbf P_{\rm initial}-\mathbf P_{\rm rad}$$
+$$
+\mathbf P_{\rm final}=\mathbf P_{\rm initial}-\mathbf P_{\rm rad}
+$$
 
 şeklindedir. Başlangıç kütle merkezi çerçevesinde $\mathbf P_{\rm initial}=0$ seçersek, küçük son hızlar için yaklaşık
 
-$$\mathbf v_{\rm kick}\simeq-\frac{\mathbf P_{\rm rad}}{M_{\rm final}}.$$
+$$
+\mathbf v_{\rm kick}\simeq-\frac{\mathbf P_{\rm rad}}{M_{\rm final}}.
+$$
 
 Bu son ifade $G=c=1$ ve $v_{\rm kick}\ll c$ için yazılmıştır; yüksek hızlarda göreli enerji-momentum bağıntısı kullanılmalıdır. Tam simetrik bir konfigürasyonda ilgili yönlerdeki katkılar birbirini götürebilir. Eşit olmayan kütleler ve uygun spin yönleri anizotropiyi değiştirir; sayısal sonuçlar verilen başlangıç konfigürasyonuna bağlıdır.
 

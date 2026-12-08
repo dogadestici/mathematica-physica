@@ -27,7 +27,9 @@ Yakındaki yıldızlar için **paralaks**, gözlemcinin konumu değiştikçe yı
 
 Görünür kadir $m$, mutlak kadir $M$ ve ışınım uzaklığı $D_L$ parsek cinsindense
 
-$$m-M=5\log_{10}\!\left(\frac{D_L}{10\,\mathrm{pc}}\right).$$
+$$
+m-M=5\log_{10}\!\left(\frac{D_L}{10\,\mathrm{pc}}\right).
+$$
 
 Örneğin uzaklık 10 katına çıkarsa, aynı mutlak parlaklıktaki kaynak 5 kadir daha sönük görünür. Gerçek hesapta tozla sönüm, kalabalık yıldız alanlarında ışık karışması, yıldızların kimyasal bileşimi ve süpernova standartlaştırması gibi etkiler değerlendirilir. Her basamaktaki hata sonuca taşınır; basamaklar bütünüyle birbirinden bağımsız değildir.
 

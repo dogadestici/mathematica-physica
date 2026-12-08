@@ -25,13 +25,17 @@ Bir problemin **iyi kurulmuş** olması, seçilen fonksiyon uzaylarında çözü
 
 Sonsuz bir doğru üzerindeki sabit hızlı dalga denklemini alalım:
 
-$$u_{tt}-c^2u_{xx}=0,\qquad u(0,x)=f(x),\quad u_t(0,x)=g(x),\quad c>0.$$
+$$
+u_{tt}-c^2u_{xx}=0,\qquad u(0,x)=f(x),\quad u_t(0,x)=g(x),\quad c>0.
+$$
 
 Burada $u$ yer değiştirme, $f$ başlangıç şekli ve $g$ başlangıç hızıdır. $\xi=x-ct$, $\eta=x+ct$ değişkenlerinde denklem $u_{\xi\eta}=0$ olur. Bu nedenle yeterince düzgün çözümler $u=F(x-ct)+G(x+ct)$ biçimindedir: iki dalga ters yönlerde ilerler.
 
 Başlangıç koşullarından $F+G=f$ ve $-cF'+cG'=g$ elde edilir. Bu ilişkileri çözdüğümüzde **d'Alembert formülü** çıkar:
 
-$$u(t,x)=\frac{f(x-ct)+f(x+ct)}{2}+\frac{1}{2c}\int_{x-ct}^{x+ct}g(s)\,ds.$$
+$$
+u(t,x)=\frac{f(x-ct)+f(x+ct)}{2}+\frac{1}{2c}\int_{x-ct}^{x+ct}g(s)\,ds.
+$$
 
 Kontrol edelim: $t=0$'da integral sıfırdır ve ilk terim $f(x)$ verir. Zamana göre türev alıp $t=0$ koyunca iki $f'$ terimi birbirini götürür; integralin hareketli uçlarından $g(x)$ elde edilir [1].
 

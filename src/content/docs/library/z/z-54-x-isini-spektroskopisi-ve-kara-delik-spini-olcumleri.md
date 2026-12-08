@@ -25,7 +25,9 @@ Bir kara deliğin dönüşünü ölçmek için üzerine bir işaret koyup kaç s
 
 Kara deliğin kütlesi $M$, açısal momentumu $J$ ve boyutsuz Kerr spini
 
-$$a_*=\frac{cJ}{GM^2}$$
+$$
+a_*=\frac{cJ}{GM^2}
+$$
 
 olsun. İşaret, seçilen yönelimle dönüşün ilişkisini belirtir; Kerr kara deliğinde $|a_*|\leq1$'dir. Test parçacıklarının eşdüzlemsel dairesel yörüngelerinde **en iç kararlı dairesel yörünge**ye ISCO denir. Dönmeyen Schwarzschild durumunda $r_{\rm ISCO}=6GM/c^2$'dir. Aynı yönde dönen disk için Kerr spini büyüdükçe ISCO genel olarak içeri yaklaşır; ters yöndeki yörüngede farklı davranır.
 

@@ -37,7 +37,9 @@ Güneş içindeki madde, nötrinoların yayılımını etkileyebilir. MSW etkisi
 
 İki tatlı vakum yaklaşımında $L$ mesafesi ve $E$ enerjisi için
 
-$$P_{\alpha\to\beta}=\sin^2(2\theta)\sin^2\!\left(1.267\frac{\Delta m^2[\mathrm{eV^2}]L[\mathrm{km}]}{E[\mathrm{GeV}]}\right).$$
+$$
+P_{\alpha\to\beta}=\sin^2(2\theta)\sin^2\!\left(1.267\frac{\Delta m^2[\mathrm{eV^2}]L[\mathrm{km}]}{E[\mathrm{GeV}]}\right).
+$$
 
 $\theta$ karışım açısı, $\Delta m^2$ kütle kareleri farkıdır; kütleler eV/$c^2$ cinsinden ifade edilir. $L/E$ değiştikçe olasılığın değişmesi atmosferik yol karşılaştırmasının temel fikrini anlatır. Güneş içindeki madde etkilerini ise bu vakum ifadesiyle tek başına hesaplayamayız.
 

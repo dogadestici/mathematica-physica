@@ -27,7 +27,9 @@ S2 adı verilen yıldız yaklaşık 16 yılda bir Sgr A* çevresindeki yörünge
 
 Basit iki cisim yaklaşımında Kepler yasası
 
-$$M\simeq\frac{4\pi^2a^3}{GP^2}$$
+$$
+M\simeq\frac{4\pi^2a^3}{GP^2}
+$$
 
 verir. $a$ fiziksel yarı büyük eksen, $P$ periyot ve $M$ yıldızın kütlesi merkezinkinden çok küçük kabul edildiğinde merkezi kütledir. Eğer gözlenen açısal yarı eksen $\theta$ ve uzaklık $R_0$ ise küçük açı yaklaşımında $a\simeq R_0\theta$ kullanılır. Dolayısıyla aynı açısal veri, farklı uzaklık varsayımlarında farklı fiziksel kütle verir. Gerçek analiz buna göreli etkiler ve ölçüm belirsizliklerini ekler.
 
@@ -41,7 +43,9 @@ Bu ayrım önemlidir: Teleskop “kütleçekimsel kayma” adında ayrı bir çi
 
 Newton'un ideal noktasal kütle probleminde elips kapanır. Schwarzschild yaklaşımında günberi her turda biraz ilerler. Merkezi kütle $M$, yarı büyük eksen $a$ ve dışmerkezlik $e$ için ilk mertebede
 
-$$\Delta\varpi\simeq\frac{6\pi GM}{ac^2(1-e^2)}.$$
+$$
+\Delta\varpi\simeq\frac{6\pi GM}{ac^2(1-e^2)}.
+$$
 
 Bu Merkür için kullanılan aynı ifadedir; fiziksel sistem ve gözlem yöntemleri farklıdır. 2020'de GRAVITY işbirliği, S2'nin uzun dönemli astrometri ve hız verilerinde Schwarzschild presesyonuyla uyumlu etki bildirdi [4]. Yıldızların ve gazın oluşturduğu yayılmış kütle de yörüngeyi bozabilir; bunları göreli presesyondan ayırmak modelin bir parçasıdır. Bu sonuç Sgr A*'nın spinine bağlı çerçeve sürüklenmesinin ölçüldüğü anlamına gelmez.
 

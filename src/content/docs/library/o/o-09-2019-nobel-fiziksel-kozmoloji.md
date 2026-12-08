@@ -31,7 +31,9 @@ Bu süreçleri çalıştırmak için yalnızca bir hikâye yeterli değildir. Ge
 
 Ortalama madde yoğunluğu $\bar\rho$ ve yerel yoğunluk $\rho$ için yoğunluk karşıtlığı
 
-$$\delta=\frac{\rho-\bar\rho}{\bar\rho}$$
+$$
+\delta=\frac{\rho-\bar\rho}{\bar\rho}
+$$
 
 olarak tanımlanır. $\delta=0.01$, yerel yoğunluğun ortalamadan yüzde bir büyük olduğu anlamına gelir. Doğrusal rejimde uygun koşullar altında bu küçük farkların büyümesini hesaplayabilir, daha sonra büyük ölçekli galaksi dağılımının istatistikleriyle karşılaştırabiliriz. Galaksiler toplam maddenin kusursuz kopyası değildir; oluşum süreçleri ve **galaksi yanlılığı** ayrıca modellenir.
 

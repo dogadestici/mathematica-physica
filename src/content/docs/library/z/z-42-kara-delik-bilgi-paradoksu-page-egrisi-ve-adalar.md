@@ -25,7 +25,9 @@ Bir kitap yanarsa içeriğini pratikte geri toplamak imkânsız olabilir; ama st
 
 Toplam durum saf olsa bile bir alt sistem, geri kalanla dolaşık olduğu için karışık görünebilir. Işınımın yoğunluk matrisi $\rho_R$ için von Neumann entropisi
 
-$$S(R)=-\operatorname{Tr}(\rho_R\ln\rho_R)$$
+$$
+S(R)=-\operatorname{Tr}(\rho_R\ln\rho_R)
+$$
 
 ile tanımlanır. Bu, kara deliğin geometrik Bekenstein–Hawking entropisi $S_{\rm BH}=A/(4G\hbar)$ ile aynı nicelik değildir; burada $c=k_B=1$ kullanılmıştır. Işınım ile kalan kara delik arasındaki dolaşıklık anlatılırken iki entropinin ilişkisi incelenir.
 
@@ -39,7 +41,9 @@ Eğri, kara deliğin sıcaklığının veya kütlesinin zaman grafiği değildir
 
 Bazı kütleçekim modellerinde ışınım bölgesinin entropisi hesaplanırken, geometrinin içindeki uygun bir $I$ bölgesinin de hesaba katıldığı **ada reçetesi** kullanılır. Şematik biçimde
 
-$$S(R)=\min_{I}\,\operatorname{ext}_{I}\left[\frac{\operatorname{Area}(\partial I)}{4G\hbar}+S_{\rm bulk}(R\cup I)\right].$$
+$$
+S(R)=\min_{I}\,\operatorname{ext}_{I}\left[\frac{\operatorname{Area}(\partial I)}{4G\hbar}+S_{\rm bulk}(R\cup I)\right].
+$$
 
 $\partial I$ aday adanın sınırı, $S_{\rm bulk}$ seçilen kuantum alanlarının birleşik bölgedeki entropisi, $\operatorname{ext}$ uygun kuantum ekstremal yüzey koşulu ve $\min$ adaylar arasında en küçük geçerli sonucu seçme işlemidir. Formül bağlam, renormalizasyon ve aday yüzey tanımları belirtilmeden tek başına hesaplanabilir değildir. Boş ada da aday olabilir [3].
 

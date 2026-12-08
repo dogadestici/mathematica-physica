@@ -27,7 +27,9 @@ Yıldızlardan biri, S2 ya da S0-2, yaklaşık 16 yıllık yörüngesiyle özell
 
 Astrometri yıldızın gökyüzündeki açısal konumlarını, spektroskopi tayf çizgilerinden görüş doğrultusundaki hız bilgisini verir. Uzaklık $R_0$ ve açısal yarı büyük eksen $\theta$ bilindiğinde küçük açı yaklaşımında $a\simeq R_0\theta$ elde edilir. Yıldız kütlesi merkezi kütleden çok küçük ve yörünge yaklaşık Keplercu ise
 
-$$M\simeq\frac{4\pi^2a^3}{GP^2}.$$
+$$
+M\simeq\frac{4\pi^2a^3}{GP^2}.
+$$
 
 $P$ periyottur. Bu formül neden uzaklığın ve yörünge geometrisinin önemli olduğunu gösterir. Gerçek gözlemlerde izdüşüm, referans sistemi, tayf çizgileri, göreli düzeltmeler ve belirsizlikler birlikte değerlendirilir. Yöntemden yaklaşık dört milyon Güneş kütlesi mertebesinde, çok kompakt bir merkezi cisim çıkar [1, 2].
 

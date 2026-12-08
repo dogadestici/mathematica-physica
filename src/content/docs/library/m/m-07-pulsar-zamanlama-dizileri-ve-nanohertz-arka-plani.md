@@ -33,7 +33,9 @@ Bir saat hatası birçok pulsarı benzer şekilde etkileyebilir. Dünya'nın Gü
 
 İki ayrı pulsar ve $x=(1-\cos\theta)/2$ için yaygın normalizasyonda
 
-$$\Gamma(\theta)=\frac12+\frac32x\ln x-\frac{x}{4}$$
+$$
+\Gamma(\theta)=\frac12+\frac32x\ln x-\frac{x}{4}
+$$
 
 şeklinde yazılır; $\theta$ iki pulsarın açısal ayrımıdır ve $x\ln x\to0$ limiti kullanılır. Öz-korelasyon için ek terim ve farklı normalizasyonlar kullanılabilir. Eğri, her çiftin tam olarak bu çizgi üzerinde olması gerektiğini söylemez: Gürültü, sonlu örneklem ve kozmik varyans vardır. Ayrıca bu özel biçim izotropik arka plan ve belirtilen polarizasyon varsayımlarına dayanır.
 

@@ -35,7 +35,9 @@ Russell Hulse ve Joseph Taylor 1974'te PSR B1913+16'yı keşfetti. Atım aralık
 
 Genel görelilikte ivmelenen ikili sistem kütleçekim dalgalarıyla enerji ve açısal momentum taşıyabilir. İlk yaklaşım için dairesel Newton yörüngesinde toplam enerji
 
-$$E=-\frac{Gm_1m_2}{2a},\qquad P_b^2=\frac{4\pi^2a^3}{G(m_1+m_2)}$$
+$$
+E=-\frac{Gm_1m_2}{2a},\qquad P_b^2=\frac{4\pi^2a^3}{G(m_1+m_2)}
+$$
 
 olsun. Burada $a$ yörünge ayrılığı, $P_b$ yörünge periyodu ve $m_1,m_2$ kütlelerdir. Enerji kaybı $E$'yi daha negatif yaparsa $a$ küçülür; Kepler bağıntısı da $P_b$'nin azalacağını söyler. Bu yalnızca yönü açıklayan basit örnektir. Hulse–Taylor yörüngesi dışmerkezlidir; hassas nicel hesap dışmerkezlik ve göreli düzeltmeleri içerir [2, 3].
 

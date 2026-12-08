@@ -21,7 +21,9 @@ Willem de Sitter 1917'de Einstein denklemlerinin pozitif kozmolojik sabitli bir 
 
 Düz kozmolojik yama içinde $c=1$ ile
 
-$$ds^2=-dt^2+e^{2Ht}d\mathbf x^2,\qquad H^2=\frac{\Lambda}{3},\quad\Lambda>0.$$
+$$
+ds^2=-dt^2+e^{2Ht}d\mathbf x^2,\qquad H^2=\frac{\Lambda}{3},\quad\Lambda>0.
+$$
 
 Burada $a(t)=e^{Ht}$ ve $H$ sabittir. Bu koordinatlar de Sitter uzayının tamamını değil, belirli bir yamasını örter. Metrikteki üstel büyüme, farklı koordinatlarla yazıldığında farklı görünebilir; geometri koordinat seçiminden bağımsızdır.
 
@@ -29,7 +31,9 @@ Burada $a(t)=e^{Ht}$ ve $H$ sabittir. Bu koordinatlar de Sitter uzayının tamam
 
 Düz yamada $t$ anındaki eşlik eden bir gözlemci için olay ufkunun fiziksel uzaklığı
 
-$$R_{\rm event}=a(t)\int_t^\infty\frac{dt'}{a(t')}=\frac1H$$
+$$
+R_{\rm event}=a(t)\int_t^\infty\frac{dt'}{a(t')}=\frac1H
+$$
 
 olur. Birimler geri konduğunda uygun zamanda ölçülen Hubble parametresi için $R_{\rm event}=c/H$'dir. Bu hesap tam de Sitter ve seçilen gözlemci içindir; genel zamanla değişen bir kozmolojide olay ufku uzaklığı otomatik olarak $c/H(t)$ değildir.
 
@@ -43,7 +47,9 @@ Asimptotik düz veya AdS uzayzamanlarında kullanılan bazı sınır ve gözlene
 
 **Swampland**, düşük enerjide görünüşte tutarlı olmakla birlikte tam bir kuantum kütleçekimiyle bağdaşamayabileceği düşünülen etkin kuramlar için kullanılan addır. Obied, Ooguri, Spodyneiko ve Vafa 2018'de pozitif potansiyel için şematik bir eğim sınırı önerdiler [2]:
 
-$$M_{\rm Pl}|\nabla V|\geq c_*V,\qquad V>0,\quad c_*>0.$$
+$$
+M_{\rm Pl}|\nabla V|\geq c_*V,\qquad V>0,\quad c_*>0.
+$$
 
 $M_{\rm Pl}$ indirgenmiş Planck kütlesi, $c_*$ önerilen pozitif sabit ve norm alan uzayı metriğiyle alınır. Tam pozitif de Sitter ekstremumunda $\nabla V=0$, $V>0$ olduğundan bu basit öneriyle çelişki ortaya çıkar. Fakat öneri **kanıtlanmış genel bir teorem değildir**: farklılaştırılmış sürümleri, karşı örnek tartışmaları ve kuramsal kontrol koşulları araştırılmaktadır [2, 3].
 
