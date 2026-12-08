@@ -8,6 +8,15 @@ function parseUrl(input, origin) {
 	}
 }
 
+export function encodeOfflineTitle(title) {
+	return encodeURIComponent(String(title).replace(/[\uD800-\uDBFF](?![\uDC00-\uDFFF])|(?<![\uD800-\uDBFF])[\uDC00-\uDFFF]/g, '\uFFFD'));
+}
+
+export function decodeOfflineTitle(title) {
+	if (!title) return '';
+	try { return decodeURIComponent(title); } catch { return title; }
+}
+
 function normalizeBasePath(basePath) {
 	const value = typeof basePath === 'string' && basePath.startsWith('/') ? basePath : '/';
 	return value.endsWith('/') ? value : `${value}/`;
@@ -55,6 +64,7 @@ export function isOfflineAssetUrl(input, origin, basePath = '/') {
 	const path = pathInsideBase(url.pathname, basePath);
 	if (!path) return false;
 	return path.startsWith('/_astro/')
+		|| path.startsWith('/illustrations/')
 		|| path.startsWith('/icons/')
 		|| ['/favicon.svg', '/favicon.ico', '/offline-policy.mjs', '/sw.js', '/site.webmanifest'].includes(path);
 }

@@ -251,6 +251,7 @@ html, body { background: var(--sl-color-bg); }
 	cursor: pointer;
 }
 .reading-button:hover, .reading-select:hover { background: var(--sl-color-bg-inline-code); }
+.reading-download { display: inline-flex; align-items: center; text-decoration: none; }
 .reading-button:disabled { opacity: 0.55; cursor: not-allowed; }
 .reading-button-primary { border-color: var(--sl-color-text-accent); color: var(--sl-color-text-accent); }
 .reading-button-danger { border-color: #8a3c36; color: #8a3c36; }

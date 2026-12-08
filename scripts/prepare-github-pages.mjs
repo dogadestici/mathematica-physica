@@ -1,4 +1,4 @@
-import { readFile, readdir, rm, writeFile } from 'node:fs/promises';
+import { readFile, readdir, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -29,14 +29,7 @@ function rebaseHtml(html) {
 		const value = doubleValue ?? singleValue;
 		return `${attribute}${quote}${withBase(value)}${quote}`;
 	});
-	output = output.replace(/<a\b[^>]*href=(?:"[^"]*\/downloads\/[^\"]*"|'[^']*\/downloads\/[^']*')[^>]*>[\s\S]*?<\/a>/gi, '');
 	return output;
-}
-
-async function removeMarkdownFiles(directory) {
-	for (const file of await walk(directory)) {
-		if (file.toLowerCase().endsWith('.md')) await rm(file, { force: true });
-	}
 }
 
 try {
@@ -51,8 +44,6 @@ for (const file of await walk(distDirectory)) {
 	await writeFile(file, html);
 }
 
-await rm(path.join(distDirectory, 'downloads'), { recursive: true, force: true });
-await removeMarkdownFiles(distDirectory);
 await writeFile(path.join(distDirectory, '.nojekyll'), '');
 
 console.log(`GitHub Pages build sanitized at ${distDirectory}`);

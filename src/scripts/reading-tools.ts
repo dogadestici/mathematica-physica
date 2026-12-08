@@ -24,7 +24,7 @@ const locale = (): Locale => document.documentElement.lang.toLowerCase().startsW
 const copy = (): ReadingCopy => interfaceText[locale()].reading;
 const currentTitle = (): string => document.querySelector('main h1')?.textContent?.trim() || document.title;
 const article = (): HTMLElement => document.querySelector<HTMLElement>('main .sl-markdown-content') ?? document.querySelector<HTMLElement>('main') ?? document.body;
-const SITE_BASE_PATH = new URL(import.meta.env.BASE_URL, location.origin).pathname;
+const SITE_BASE_PATH = new URL(`${import.meta.env.BASE_URL.replace(/\/$/, '')}/`, location.origin).pathname;
 const SITE_BASE_PREFIX = SITE_BASE_PATH === '/' ? '' : SITE_BASE_PATH.replace(/\/$/, '');
 
 interface OfflinePage {
@@ -51,7 +51,7 @@ let offlineRegistration: Promise<ServiceWorkerRegistration | undefined> | undefi
 
 function registerOfflineSupport(): Promise<ServiceWorkerRegistration | undefined> {
 	if (!('serviceWorker' in navigator) || !window.isSecureContext) return Promise.resolve(undefined);
-	const siteBase = new URL(import.meta.env.BASE_URL, location.origin);
+	const siteBase = new URL(SITE_BASE_PATH, location.origin);
 	offlineRegistration ??= navigator.serviceWorker.register(new URL('sw.js', siteBase), {
 		scope: siteBase.pathname, type: 'module', updateViaCache: 'none',
 	}).catch(() => undefined);
@@ -110,6 +110,7 @@ function currentOfflineAssets(): string[] {
 			const url = new URL(candidate, location.origin);
 			if (url.origin !== location.origin) continue;
 		if (url.pathname.startsWith(`${SITE_BASE_PATH}_astro/`)
+			|| url.pathname.startsWith(`${SITE_BASE_PATH}illustrations/`)
 			|| [`${SITE_BASE_PATH}favicon.svg`, `${SITE_BASE_PATH}favicon.ico`].includes(url.pathname)) assets.add(url.href);
 		} catch { /* Ignore malformed or non-URL resource entries. */ }
 	}
@@ -200,7 +201,7 @@ async function syncOfflineButton(button: HTMLButtonElement): Promise<void> {
 		button.setAttribute('aria-pressed', String(saved));
 		button.removeAttribute('title');
 	} catch {
-		button.disabled = true;
+		button.disabled = false;
 		button.textContent = copy().saveOffline;
 		button.title = copy().offlineUnavailable;
 	}
@@ -473,20 +474,30 @@ async function renderPageTools(root: HTMLElement): Promise<void> {
 		bookmarkButton.setAttribute('aria-pressed', String(Boolean(pageBookmark)));
 		toolbar.append(bookmarkButton);
 		const offlineButton = makeButton(c.saveOffline, async () => {
-			if (offlineButton.dataset.offlineSaved === 'true') {
-				await sendOfflineCommand({ type: 'REMOVE_PAGE', url: location.href });
-				showMessage(root, c.offlineRemoved);
-			} else {
-				offlineButton.disabled = true;
-				offlineButton.textContent = c.offlineSaving;
-				const result = await sendOfflineCommand({ type: 'SAVE_PAGE', url: location.href, title: currentTitle(), assets: currentOfflineAssets() });
-				showMessage(root, result.page?.assetsFailed ? c.offlineAssetsPartial : c.offlineSaved);
+			try {
+				if (offlineButton.dataset.offlineSaved === 'true') {
+					await sendOfflineCommand({ type: 'REMOVE_PAGE', url: location.href });
+					showMessage(root, c.offlineRemoved);
+				} else {
+					offlineButton.disabled = true;
+					offlineButton.textContent = c.offlineSaving;
+					const result = await sendOfflineCommand({ type: 'SAVE_PAGE', url: location.href, title: currentTitle(), assets: currentOfflineAssets() });
+					showMessage(root, result.page?.assetsFailed ? c.offlineAssetsPartial : c.offlineSaved);
+				}
+			} finally {
+				await syncOfflineButton(offlineButton);
 			}
-			await syncOfflineButton(offlineButton);
 		}, 'reading-button reading-button-primary');
 		offlineButton.setAttribute('aria-pressed', 'false');
 		toolbar.append(offlineButton);
 		void syncOfflineButton(offlineButton);
+		const markdownLink = element('a', '↓ .md', 'reading-button reading-download');
+		const markdownLabel = locale() === 'en' ? 'Download as Markdown' : 'Markdown olarak indir';
+		markdownLink.href = `${SITE_BASE_PATH}downloads/${recordType}/${recordId.toLowerCase().replace('.', '-')}.md`;
+		markdownLink.download = `${recordType}-${recordId.toLowerCase().replace('.', '-')}.md`;
+		markdownLink.setAttribute('aria-label', markdownLabel);
+		markdownLink.title = markdownLabel;
+		toolbar.append(markdownLink);
 		const pageNoteButton = makeButton(c.addNote, () => {
 			pageNote.hidden = !pageNote.hidden;
 			pageNoteButton.setAttribute('aria-expanded', String(!pageNote.hidden));

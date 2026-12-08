@@ -113,10 +113,20 @@ test('offline page URLs are restricted to the current origin and normalized with
 	assert.equal(normalizeOfflinePageUrl('/workspace/', 'https://site.example'), null);
 });
 
+test('offline titles with Turkish characters can be stored in HTTP headers and restored', () => {
+	const { encodeOfflineTitle, decodeOfflineTitle } = offline();
+	const title = 'Kütleçekim ve ışığın geometrisi';
+	const headers = new Headers({ 'x-mp-offline-title': encodeOfflineTitle(title) });
+	assert.equal(decodeOfflineTitle(headers.get('x-mp-offline-title')), title);
+	assert.equal(decodeOfflineTitle('Eski % kayıt'), 'Eski % kayıt');
+});
+
 test('only same-origin static assets may enter the offline cache', () => {
 	const { isOfflineAssetUrl } = offline();
 	assert.equal(isOfflineAssetUrl('/_astro/site.abc123.css', 'https://site.example'), true);
 	assert.equal(isOfflineAssetUrl('/favicon.svg', 'https://site.example'), true);
+	assert.equal(isOfflineAssetUrl('/mathematica-physica/illustrations/example.svg', 'https://site.example', '/mathematica-physica/'), true);
+	assert.equal(isOfflineAssetUrl('/illustrations/example.svg', 'https://site.example', '/mathematica-physica/'), false);
 	assert.equal(isOfflineAssetUrl('/offline-policy.mjs', 'https://site.example'), true);
 	assert.equal(isOfflineAssetUrl('/workspace/', 'https://site.example'), false);
 	assert.equal(isOfflineAssetUrl('/downloads/topic/a-07.md', 'https://site.example'), false);

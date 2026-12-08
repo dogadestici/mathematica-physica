@@ -1,4 +1,6 @@
 import {
+	decodeOfflineTitle,
+	encodeOfflineTitle,
 	isCacheableOfflineResponse,
 	isOfflineAssetUrl,
 	normalizeOfflinePageUrl,
@@ -68,7 +70,7 @@ async function savePage(message) {
 	}
 	const savedAt = new Date().toISOString();
 	const headers = new Headers(response.headers);
-	headers.set('x-mp-offline-title', safeTitle(message.title) || new URL(pageUrl).pathname.split('/').filter(Boolean).at(-1) || 'Mathematica Physica');
+	headers.set('x-mp-offline-title', encodeOfflineTitle(safeTitle(message.title) || new URL(pageUrl).pathname.split('/').filter(Boolean).at(-1) || 'Mathematica Physica'));
 	headers.set('x-mp-offline-saved-at', savedAt);
 	const cache = await caches.open(PAGE_CACHE);
 	await cache.put(pageUrl, new Response(response.clone().body, {
@@ -77,7 +79,7 @@ async function savePage(message) {
 		headers,
 	}));
 	const assetResult = await cacheAssets(message.assets);
-	return { url: pageUrl, savedAt, ...assetResult };
+	return { url: pageUrl, savedAt, assetsSaved: assetResult.saved, assetsFailed: assetResult.failed };
 }
 
 async function listPages() {
@@ -90,7 +92,7 @@ async function listPages() {
 		const response = await cache.match(request);
 		pages.push({
 			url,
-			title: response?.headers.get('x-mp-offline-title') || new URL(url).pathname.split('/').filter(Boolean).at(-1) || url,
+			title: decodeOfflineTitle(response?.headers.get('x-mp-offline-title')) || new URL(url).pathname.split('/').filter(Boolean).at(-1) || url,
 			savedAt: response?.headers.get('x-mp-offline-saved-at') || '',
 		});
 	}
