@@ -47,6 +47,22 @@ Büzülme sırasında anizotropiler büyüyebilir; düz olmayan ve homojen olmay
 
 Bir sıçrama modeli CMB, ilkel element bollukları ve yapı oluşumuyla uyumlu başlangıç pertürbasyonları üretmelidir. Şu anda böyle bir senaryo gözlemsel olarak doğrulanmış bir geçmiş olarak kabul edilmemelidir; karşılaştırılabilir kuramsal modeller ailesidir.
 
+## Bir sıçramanın yakınında zamanı açalım
+
+Düzgün bir minimumun $t=0$ anında olduğunu seçelim. $\dot a(0)=0$ olduğundan Taylor açılımı
+
+$$a(t)=a_b+\frac12\ddot a(0)t^2+O(t^3),\qquad a_b>0,\quad \ddot a(0)>0$$
+
+şeklindedir. Küçük negatif zamanlarda $\dot a<0$, küçük pozitif zamanlarda $\dot a>0$ olur: Önce büzülme, sonra genişleme vardır. Yalnızca $\dot a=0$ bilinseydi bunun bir maksimum mu, minimum mu olduğu söylenemezdi. Aynı şekilde bu yerel açılım evrenin çok daha önce ya da sonra nasıl davrandığını belirlemez.
+
+## Düz evrende engel nereden çıkıyor?
+
+Klasik düz FLRW modelinde ilk Friedmann denklemi $H^2=8\pi G\rho/3$'tür. Sıçrama anında $H=0$ olduğundan bu varsayımlar altında toplam $\rho=0$ gerekir. İkinci denklemden de $\dot H>0$ için toplam $\rho+p<0$ çıkar. Demek ki sıradan, pozitif yoğunluklu ve $\rho+p\geq0$ sağlayan tek bir ideal akışkanı alıp denklemleri değiştirmeden düz bir sıçrama elde edemeyiz. Bu, bütün sıçramaların olanaksızlığı değil; açıkça belirtilmiş varsayımların sonucudur [1].
+
+## Döngülerde hatırlanması gerekenler
+
+Bir kez sıçramakla sonsuz kez döngü yapmak aynı iddia değildir. Döngüsel bir model, her büzülme ve genişleme boyunca entropinin, anizotropinin ve küçük düzensizliklerin nasıl davrandığını da açıklamalıdır. Özellikle büzülme sırasında bazı katkılar hızla büyüyebilir; düzgün seçilmiş bir arka plan çözümü, yakınındaki bütün çözümlerin de düzgün kalacağını garanti etmez. Bu nedenle bir araştırmacı hem arka planı hem pertürbasyon denklemlerini ve geçerli oldukları enerji aralığını incelemelidir [1, 2].
+
 ## Kaynakça
 
 1. R. Brandenberger ve P. Peter, [“Bouncing Cosmologies: Progress and Problems”](https://arxiv.org/abs/1603.05834), *Foundations of Physics* **47** (2017).

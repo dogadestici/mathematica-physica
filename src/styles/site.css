@@ -131,6 +131,11 @@ html, body { background: var(--sl-color-bg); }
 	font-family: "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
 	font-size: 1.2rem;
 	line-height: 1.8;
+	font-weight: 500;
+}
+
+.main-pane main :is(p, li) {
+	-webkit-text-stroke: 0.1px currentColor;
 }
 
 .main-pane main :is(h1, h2, h3, h4, h5, h6) {

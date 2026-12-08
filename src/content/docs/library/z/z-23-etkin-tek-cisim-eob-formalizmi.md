@@ -47,9 +47,25 @@ Dönmesiz basit modellerde etkin geometri, $u=GM/(c^2r)$ değişkeninin fonksiyo
 
 Konservatif Hamiltonyen tek başına sarmal düşüş üretmez. Kütleçekim dalgasının taşıdığı enerji ve açısal momentumla tutarlı **ışınım tepkisi** de eklenir. Birleşme ve ringdown aşamalarında analitik bilgi, pertürbasyon teorisi ve sayısal görelilik verileri birlikte kullanılabilir [2]. Kalibre edilen parametrelerin geçerli olduğu kütle ve dönüş aralıkları bildirilmelidir; EOB tek bir değişmez formül değil, bir modelleme ailesidir.
 
+## İki cisimden tek cisme: hesap
+
+Konumları $\mathbf x_1,\mathbf x_2$ olan iki cisim için kütle merkezi $\mathbf X=(m_1\mathbf x_1+m_2\mathbf x_2)/M$, göreli konum ise $\mathbf r=\mathbf x_1-\mathbf x_2$ olsun. Hızları bu değişkenlerle yazıp kinetik enerjiye koyduğumuzda
+
+$$\frac12m_1v_1^2+\frac12m_2v_2^2=\frac12M\dot{\mathbf X}^{2}+\frac12\mu\dot{\mathbf r}^{2}$$
+
+elde edilir. İlk terim kütle merkezinin hareketidir; merkez durgun seçildiğinde geriye yalnızca indirgenmiş kütlenin göreli hareketi kalır. EOB'nin esin kaynağı bu sadeleşmedir. Göreli durumda eşleme bir koordinat değişiminden ibaret değildir: Hamiltonyenlerin post-Newton açılımlarının mertebe mertebe eşleştirilmesi gerekir [1].
+
+## Sarmal hareketi nasıl elde ederiz?
+
+Hamilton denklemleri, etkin Hamiltonyenden konum ve momentumun zamanla değişimini verir. Işınım tepkisi yoksa bu modelin enerji kaybı yoktur; bu yüzden ikili sistemin dalga yayarak içeri sarmal düşmesini üretemeyiz. Yaklaşık dairesel bir yörüngede enerji dengesi $dE/dt\simeq-\mathcal F$ olarak ifade edilir: $\mathcal F$ dışarı taşınan enerji akısıdır. Akı pozitifse bağlanma enerjisi daha negatif hâle gelir; yörünge küçülür ve frekans yükselir. Gözlenen dalga biçimindeki giderek sıklaşan salınımların temel fikri budur. Ayrıntılı modellerde ufka giren akı ve anlık enerji tanımlarının da dikkatle ele alınması gerekir.
+
+Bir dalga biçimini hesaplarken son aşamada sarmal düşüş, birleşme ve oluşan cismin sönümlü salınımları uygun biçimde birleştirilir. Sayısal görelilik sonuçları, analitik modeli karşılaştırmak ve bazı sürümlerde kalibre etmek için kullanılır. Bu nedenle modelin eğitim ve sınama aralığının dışına taşması, özellikle sıra dışı kütle oranları veya dönmeler için, ek hata değerlendirmesi gerektirir [2, 3].
+
 ## Kaynakça
 
 1. A. Buonanno ve T. Damour, [“Effective one-body approach to general relativistic two-body dynamics”](https://doi.org/10.1103/PhysRevD.59.084006), *Physical Review D* **59** (1999).
 2. A. Buonanno ve T. Damour, [“Transition from inspiral to plunge in binary black hole coalescences”](https://doi.org/10.1103/PhysRevD.62.064015), *Physical Review D* **62** (2000).
+
+3. A. Buonanno ve B. S. Sathyaprakash, [“Sources of Gravitational Waves: Theory and Observations”](https://arxiv.org/abs/1410.7832), *General Relativity and Gravitation: A Centennial Perspective* (2015).
 
 <a href="/downloads/topic/z-23.md" download="topic-z-23.md">Markdown olarak indir (.md)</a>

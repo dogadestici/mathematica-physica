@@ -47,9 +47,27 @@ $p\ll\epsilon$ ve $2m/r\ll1$ iken, ayrıca $4\pi r^3p\ll m$ olduğu bölgede den
 
 Önce bir **durum denklemi**, örneğin $p=p(\epsilon)$ seçilir. Merkez basıncı $p_c$ verilerek iki denklem dışarı doğru çözülür. Basıncın ilk kez sıfırlandığı yer yüzey yarıçapı $R$, $m(R)$ ise uygun Schwarzschild dış bölgesindeki kütle parametresidir. Farklı $p_c$ değerleri bir kütle–yarıçap eğrisi oluşturur. Maksimum kütle ve kararlılık, durum denklemi ve pertürbasyon varsayımlarıyla incelenir; salt denklem yazmak bunları belirlemez.
 
+## Neden bir durum denklemi gerekiyor?
+
+TOV denklemi, yarıçap değiştikçe basıncın nasıl değiştiğini söyler; fakat belirli bir basınca hangi enerji yoğunluğunun karşılık geldiğini tek başına söylemez. Bunu $p(\epsilon)$ bağıntısı tamamlar. Bir tarif düşünelim: Aynı merkez basıncından başlayan iki farklı madde modeli, iç katmanlarda farklı yoğunluklar ve sonuçta farklı kütleler ile yarıçaplar verebilir. Bu nedenle TOV evrensel bir maksimum kütle sayısı üretmez; sonuç seçilen madde modeline bağlıdır [2].
+
+Dışarı doğru sayısal hesap yapılırken $r=0$ noktasında doğrudan sıfıra bölmek yerine merkeze çok yakın küçük bir yarıçaptan düzenli seriyle başlanır. $p(r)$ pozitif olduğu sürece entegrasyon sürdürülür. $p(R)=0$ koşulu idealize edilmiş yüzeyi tanımlar; dışarıda basınçsız boşluk varsa çözüm Schwarzschild dış çözümüne eşleştirilir. Gerçek yıldızın kabuğu ve atmosferi daha ayrıntılı bir modelde ayrıca ele alınır.
+
+## Kütle–yarıçap eğrisini okumak
+
+Merkez basıncını değiştirerek elde ettiğimiz modelleri bir grafikte yan yana koyalım. Her nokta aynı yıldızın zamanla ilerleyen bir konumu değil, seçilen durum denklemi için ayrı bir denge çözümüdür. Bir kütle ölçümü eğrinin hangi kısımlarının mümkün olduğunu sınırlayabilir; yarıçap bilgisi de buna ek bir sınır getirir. Atarcaların zamanlaması, X-ışını gözlemleri ve birleşen nötron yıldızlarından gelen kütleçekim dalgaları farklı belirsizliklerle bu soruna yaklaşır [2, 3].
+
+Denge çözümünün varlığı kararlı olduğu anlamına gelmez. Kararlılığı anlamak için küçük radyal pertürbasyonların büyüyüp büyümediğine bakmak gerekir. Basit tek parametreli ailelerde kütle eğrisindeki dönüm noktaları önemli ipuçları verebilir; ancak bu ölçütü durum denklemi ve pertürbasyon varsayımlarını belirtmeden her yıldıza uygulayamayız.
+
+## Basınç hem destek hem kütleçekim kaynağı mı?
+
+Evet; iki ifade farklı denklemlerdeki farklı rolleri anlatır. Basıncın merkezden dışarıya doğru azalması, akışkan elemanına dışarı yönlü bir destek sağlar. Öte yandan genel görelilikte basınç enerji-momentum tensöründe yer alır ve geometrinin kaynağına katkıda bulunur. TOV denklemindeki $\epsilon+p$ ve $m+4\pi r^3p$ terimleri bu göreli katkıların izidir. Bir yıldızın dengede kalıp kalmayacağına karar veren, bu etkilerden yalnız birini seçmek değil, tüm denklemi çözmektir.
+
 ## Kaynakça
 
 1. J. R. Oppenheimer ve G. M. Volkoff, [“On Massive Neutron Cores”](https://doi.org/10.1103/PhysRev.55.374), *Physical Review* **55** (1939).
 2. J. M. Lattimer ve M. Prakash, [“The Physics of Neutron Stars”](https://arxiv.org/abs/astro-ph/0405262), *Science* **304** (2004).
+
+3. M. C. Miller ve diğerleri, [“PSR J0030+0451 Mass and Radius from NICER Data and Implications for the Properties of Neutron Star Matter”](https://arxiv.org/abs/1912.05705), *The Astrophysical Journal Letters* **887** (2019).
 
 <a href="/downloads/topic/g-09.md" download="topic-g-09.md">Markdown olarak indir (.md)</a>

@@ -41,6 +41,22 @@ Burada üç soruyu ayırmak gerekir: Matematiksel bir çözümde kapalı zamans�
 
 Kapalı zamansı eğrilerin yokluğu **kronoloji koşulu**dur. Daha güçlü nedensellik koşulları, örneğin daha kuvvetli küresel davranışları talep eder. **Küresel hiperboliklik**, uygun tanımıyla, nedensel eğrilerin ve Cauchy yüzeylerinin iyi davranmasını sağlayan daha güçlü bir koşuldur. Bu ayrım, Cauchy probleminin neden her uzayzamanda aynı biçimde kurulamadığını anlamamıza yardım eder.
 
+## Yerel saat ile küresel zaman arasındaki fark
+
+Bir gözlemci kendi dünya çizgisi boyunca bir saat taşıyabilir. Saatin ölçtüğü öz zaman, zamansı bir yol boyunca $d\tau^2=-ds^2/c^2$ ile ilişkilidir ve uygun geleceğe yönelim seçildiğinde yol boyunca artar. Fakat bundan, bütün gözlemcilerin olaylarını sıralayan tek bir küresel saat bulunduğu sonucu çıkmaz. Gödel'in örneğinin gücü tam buradadır: Yerel olarak alışık olduğumuz zamansı yönler tanımlı olsa bile uzayzamanın bütününe uzandığımızda nedensel yapı farklı davranabilir [1].
+
+Bir benzetmeyle, küçük bir haritada doğu yönüne gitmek açıktır; ama yeterince büyük bir kürede hep doğuya gidip başladığımız boylama dönebiliriz. Bu yalnızca yerellik ile küresellik arasındaki farkı hatırlatır: Uzayzamanın zamansal geometrisi küre üzerindeki bir yürüyüşle aynı değildir ve benzetme tek başına kapalı zamansı eğri kanıtlamaz.
+
+## Kapalı olmak geodezik olmak demek değildir
+
+Geodezik, uygun anlamda serbest düşen bir cismin izlediği yoldur. Zamansı bir eğri ise bir gözlemcinin ışık hızını aşmadan izleyebileceği yönlere sahip olmasını söyler; bu gözlemci yol boyunca ivmeleniyor olabilir. Bu iki tanım farklıdır. Bir çözümde kapalı zamansı eğri bulmak, o çözümde mutlaka kapalı zamansı **geodezik** de bulunduğunu göstermez; mevcut örnekte de belirli bir yol için ayrıca hesap gerekir.
+
+Benzer biçimde, koordinat zamanının azalıyor görünmesi tek başına geçmişe dönüş kanıtı değildir. Önce metrikle yolun zamansı olduğunu, sonra eğrinin gerçekten aynı uzayzaman olayına kapandığını ve gelecek yönelimiyle tutarlı olduğunu kontrol etmeliyiz. Periyodik bir açı etrafında yapılan yukarıdaki hesap, bu kontrollerin en basit örneklerinden biridir.
+
+## Neden bir başlangıç yüzeyi arıyoruz?
+
+Bir Cauchy yüzeyi, uygun tanımıyla, uzatılamayan her nedensel eğrinin tam bir kez kestiği yüzeydir. Böyle bir yüzey üzerindeki uygun başlangıç verileri, iyi kurulmuş alan denklemleri için geleceği ve geçmişi belirleme problemine temel oluşturur. Kapalı bir zamansı eğri varsa böyle bir yüzeyin varlığıyla çelişki ortaya çıkar: Kapalı eğri yüzeyi bir kez keserse tekrar tekrar da keser. Bu gözlem, nedensellik konusunun neden yalnızca felsefi bir zaman yolculuğu tartışması olmadığını gösterir [2].
+
 ## Kaynakça
 
 1. K. Gödel, [“An Example of a New Type of Cosmological Solutions of Einstein's Field Equations of Gravitation”](https://doi.org/10.1103/RevModPhys.21.447), *Reviews of Modern Physics* **21** (1949).

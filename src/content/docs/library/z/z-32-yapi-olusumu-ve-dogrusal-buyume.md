@@ -53,6 +53,18 @@ $$\delta(t)=A\,t^{2/3}+B\,t^{-1}=A' a+B'a^{-3/2}.$$
 
 Karanlık enerji genişlemeyi etkilediğinde büyüme genellikle $\delta\propto a$ yasasından yavaşlar. $D(a)$ doğrusal büyüme faktörü ve $f=d\ln D/d\ln a$ büyüme hızıdır. Galaksi kümelenmesi, merceklenme ve kırmızıya kayma uzayı bozulmaları bu büyümeye duyarlıdır. Galaksiler maddenin kusursuz izleyicileri değildir; **galaksi yanlılığı**, gözlem seçimi ve doğrusal olmayan evrim modellenmelidir [1].
 
+## Büyüme denklemi nereden geliyor?
+
+Biraz daha yakından bakalım. Genişlemeyle birlikte hareket eden koordinatlarda $\mathbf v$, maddenin bu ortalama genişlemeye ek hızını göstersin. Doğrusal süreklilik denklemi $\dot\delta+\nabla\!\cdot\mathbf v/a=0$ der: Bir bölgeye net madde akıyorsa yoğunluk karşıtlığı artar. Basınçsız Euler denklemi bu hızı kütleçekim potansiyeline bağlar; Poisson denklemi de potansiyeli yoğunluk fazlasından hesaplar. Süreklilik denkleminin zamana göre türevini alıp diğer iki denklemi yerine koyunca yukarıdaki büyüme denklemi çıkar [1, 2]. Buradaki nokta, büyümenin yalnızca yoğunluğa değil, maddenin hız alanına da bağlı olmasıdır.
+
+Başlangıç koşulları iki kipin katsayılarını belirler. Örneğin büyüyen kipte $a$ üç katına çıkarken $\delta=0.01$ değeri $0.03$ olur; hâlâ doğrusal rejimdeyiz. Aynı kuralı $\delta=3$ bulunana kadar uygulamak ise haklı değildir: O aşamada ihmal ettiğimiz doğrusal olmayan terimler önem kazanır.
+
+## Basınç ve ölçek neden önemlidir?
+
+Basınçlı bir akışkanda, uygun basitleştirmeler altında ve Fourier dalga sayısı $k$ için denkleme $c_s^2k^2\delta/a^2$ terimi eklenir. Burada $c_s$ ses hızı, $a/k$ ise dalga boyuyla orantılı fiziksel ölçektir. Basınç küçük ölçeklerde sıkışmaya karşı koyarken kütleçekim kümelenmeyi destekler. Bu iki katkının eşitlendiği sınır, **Jeans ölçeğini** tanımlar. Gerçek erken evrende fotonlar, baryonlar ve karanlık maddenin her biri ayrı denklemler gerektirdiği için tek akışkanlı örnek yalnızca başlangıçtır [1].
+
+Gözlemde doğrudan $\delta$ alanının tamamını görmeyiz: Galaksi konumları ve merceklenme gibi ölçülerden istatistiksel sonuçlar çıkarırız. Örneğin güç tayfı, yoğunluk dalgalanmalarının değişik dalga sayılarındaki dağılımını özetler. Bununla hesaplanan $\sigma_8$, belirli bir yumuşatma ölçeğindeki dalgalanma genliğidir; büyüme hızıyla birlikte raporlanan $f\sigma_8$ ise doğrudan bir galaksinin hızı değil, model ve gözlem çıkarımıyla ilişkilendirilen bir büyüklüktür [1].
+
 ## Kaynakça
 
 1. D. Huterer, [“Growth of Cosmic Structure: Probing Dark Energy Beyond Expansion”](https://arxiv.org/abs/2212.05003), *Astronomy and Astrophysics Review* **31** (2023).
