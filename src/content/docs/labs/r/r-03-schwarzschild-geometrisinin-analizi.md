@@ -47,10 +47,22 @@ Nokta öz zamana göre türevdir. Dairesel geodezik için $V'=0$ çözümü $L^2
 
 **Kontrol:** $r\gg M$ için potansiyel $1-2M/r+L^2/r^2+\cdots$ biçimindedir; sabit terim çıkarılıp ikiye bölündüğünde Newtoncu $-M/r+L^2/(2r^2)$ potansiyeli görülür. $M\to0$ düz uzay limitini verir.
 
+## Ufuktan geçen koordinatla çapraz kontrol
+
+Ufuk yakınında $dv=dt+dr/f$ tanımlayın. $dt=dv-dr/f$ yerine konunca $-fdt^2$ içinden çıkan $-dr^2/f$ terimi dışarıdaki $+dr^2/f$ ile birbirini götürür. Böylece
+
+$$
+ds^2=-f\,dv^2+2\,dv\,dr+r^2d\Omega_2^2.
+$$
+
+$v,r$ bloğunun determinantı $-1$ olduğu için bu blok $r=2M$'de de terslenebilir. Bu, eğrilik skalerinin sonluluğundan bağımsız bir düzenlilik kontrolüdür. Kruskal daha sonra iki null koordinatla daha geniş Schwarzschild uzantısını verdi [3]. Tek bir içe giden koordinat yamasının kapsadığı bölge ile o uzantının kapsadığı bölgeleri [diyagramda](/library/z/z-01-penrose-diyagramlari-ve-konformal-sikistirma/) karşılaştırın.
+
 ## Kaynaklar
 
 1. Schwarzschild, K. (1916), [Orijinal makalenin İngilizce çevirisi](https://arxiv.org/abs/physics/9905030).
 2. Carroll, S. M., [Lecture Notes on General Relativity](https://arxiv.org/abs/gr-qc/9712019).
+
+3. Kruskal, [Maximal Extension of Schwarzschild Metric](https://doi.org/10.1103/PhysRev.119.1743) (1960).
 
 ## İlgili ana konu bağlantıları
 

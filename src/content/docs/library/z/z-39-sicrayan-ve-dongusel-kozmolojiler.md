@@ -63,9 +63,14 @@ Klasik düz FLRW modelinde ilk Friedmann denklemi $H^2=8\pi G\rho/3$'tür. Sıç
 
 Bir kez sıçramakla sonsuz kez döngü yapmak aynı iddia değildir. Döngüsel bir model, her büzülme ve genişleme boyunca entropinin, anizotropinin ve küçük düzensizliklerin nasıl davrandığını da açıklamalıdır. Özellikle büzülme sırasında bazı katkılar hızla büyüyebilir; düzgün seçilmiş bir arka plan çözümü, yakınındaki bütün çözümlerin de düzgün kalacağını garanti etmez. Bu nedenle bir araştırmacı hem arka planı hem pertürbasyon denklemlerini ve geçerli oldukları enerji aralığını incelemelidir [1, 2].
 
+## Bir döngü önceki döngüyü hatırlar mı?
+
+Anizotropi içeren basit bir büzülen arka planda etkin kayma katkısı $a^{-6}$ gibi büyür. Korunan bir akışkanın basıncı $p=w\rho$ ve $w$ sabitse süreklilik denklemi $\rho\propto a^{-3(1+w)}$ verir. Oran $\rho_{\rm kayma}/\rho\propto a^{3(w-1)}$ olur. $w>1$ olduğunda büzülme sırasında oran azalır. Bu, ekpirotik büzülmenin bazı modellerde anizotropiyi bastırabilmesinin gerekçesidir. Sıçrama boyunca pertürbasyonların evrimi, kuvvetli bağlaşım ve döngüler arası entropi bilançosu yine ayrı ayrı sınanır. Steinhardt ve Turok'un 2002 önerisi bu tekrarlanan evrim fikrine tarihli bir örnektir [3].
+
 ## Kaynakça
 
 1. R. Brandenberger ve P. Peter, [“Bouncing Cosmologies: Progress and Problems”](https://arxiv.org/abs/1603.05834), *Foundations of Physics* **47** (2017).
 2. M. Koehn, J.-L. Lehners ve B. Ovrut, [“Nonsingular bouncing cosmology: Consistency of the effective description”](https://doi.org/10.1103/PhysRevD.93.103501), *Physical Review D* **93** (2016).
+3. Steinhardt ve Turok, [A Cyclic Model of the Universe](https://doi.org/10.1126/science.1070462) (2002).
 
 <a href="/downloads/topic/z-39.md" download="topic-z-39.md">Markdown olarak indir (.md)</a>

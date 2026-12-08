@@ -51,9 +51,14 @@ Durağan eksen simetrili modellerde manyetik akı yüzeyleri ve alan çizgilerin
 
 FFE, elektromanyetik baskın bölgeler için güçlü bir yaklaşık araçtır. Yoğun akresyon diski, plazma ısınması, parçacık ivmelenmesi veya dirençli yeniden bağlanma için GRMHD, kinetik modeller veya ek fizik gerekebilir. Bu farklı yaklaşımların karşılaştırılması gözlenen jetin kaynağını anlamak için önemlidir.
 
+## Işık yüzeyini düz uzayda görelim
+
+Düz uzayın silindirik koordinatlarında $c=1$ ve $\chi=\partial_t+\Omega_F\partial_\phi$ olsun. $\Omega_F$ bir manyetik akı yüzeyinin açısal hızıdır. $g(\chi,\chi)=-1+\Omega_F^2 R^2$ olduğundan $\chi$ doğrultusu $R=1/|\Omega_F|$ silindirinde null olur. Kerr'de bu denkleme $2\Omega_F g_{t\phi}$ katkısı da girer ve ışık yüzeyleri geometrinin dönmesine duyarlı olur. Bu yüzeylerin yerini bulmak ile olay ufkunun yerini bulmak farklı denklemler gerektirir. Komissarov 2004'te bu ayrımın plazmayla dolu kara delik manyetosferlerinin sayısal çözümlerinde neden önemli olduğunu inceledi [3].
+
 ## Kaynakça
 
 1. S. E. Gralla ve T. Jacobson, [“Spacetime approach to force-free magnetospheres”](https://arxiv.org/abs/1401.6159), *Monthly Notices of the Royal Astronomical Society* **445** (2014).
 2. R. D. Blandford ve R. L. Znajek, [“Electromagnetic extraction of energy from Kerr black holes”](https://doi.org/10.1093/mnras/179.3.433), *Monthly Notices of the Royal Astronomical Society* **179** (1977).
+3. Komissarov, [Electrodynamics of black hole magnetospheres](https://arxiv.org/abs/astro-ph/0402403) (2004).
 
 <a href="/downloads/topic/z-27.md" download="topic-z-27.md">Markdown olarak indir (.md)</a>

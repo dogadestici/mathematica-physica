@@ -45,9 +45,14 @@ $M>0$ ve $M'>0$ ise bu yaprakların alanı artar. Tüp üzerinde $dr=2M' dv$ koy
 
 Önemli fark: $r=2M(v)$ genel olarak **olay ufkunun** konumu değildir. Olay ufku, dışa giden null ışınların tüm gelecekteki davranışıyla belirlenir. İzole ve dinamik ufuklar da kendi tanımları ve seçilmiş yapraklanmalarıyla kullanılmalıdır.
 
+## Her denge tüm uzayzamanın dengesi mi?
+
+Ashtekar ve çalışma arkadaşları 2000'de izole ufuk tanımını dönme ve bozulmaya izin verecek şekilde genişletti [3]. Uzakta ışınım bulunurken ufkun kendisi denge koşullarını sağlayabilir. Vaidya örneğinde bunu alanla karşılaştırın. Marjinal kürenin alanı $A(v)=16\pi M(v)^2$ ise $dA/dv=32\pi M\,dM/dv$. İçeri akı kesilip $M$ sabit kaldığında bu alan değişimi sıfırlanır. Burada $v$ ileri zaman koordinatıdır. Dinamik ve izole ufuk ayrımını bütün uzayzamanı tek bir anda durağan saymadan kurabilmemizin nedeni, koşulları ilgili ufuk hiperyüzeyi üzerinde tanımlamamızdır.
+
 ## Kaynakça
 
 1. A. Ashtekar ve B. Krishnan, [“Isolated and Dynamical Horizons and Their Applications”](https://doi.org/10.12942/lrr-2004-10), *Living Reviews in Relativity* **7** (2004).
 2. A. Ashtekar ve B. Krishnan, [“Dynamical Horizons and Their Properties”](https://doi.org/10.1103/PhysRevD.68.104030), *Physical Review D* **68** (2003).
+3. Ashtekar ve arkadaşları, [Generic Isolated Horizons and Their Applications](https://doi.org/10.1103/PhysRevLett.85.3564) (2000).
 
 <a href="/downloads/topic/z-05.md" download="topic-z-05.md">Markdown olarak indir (.md)</a>

@@ -45,9 +45,14 @@ içerir. $C_E$ yıldızın iç yapısını taşıyan bir **Wilson katsayısıdı
 
 Noktasal idealleştirme kısa mesafede ıraksak ifadeler üretebilir. Bunları düzenlemek ve uygun katsayıları yeniden tanımlamak hesap yönteminin parçasıdır; herhangi bir sonsuz terimi gerekçe göstermeden atmak değildir [1]. Sonucun düzenleyiciden bağımsız fiziksel gözlenebilirlerle kontrol edilmesi gerekir.
 
+## Cismin yarıçapı uzak yörüngede ne zaman görünür?
+
+Dış gelgit alanı $\mathcal E_{ij}$ Newton sınırında $GM'/r^3$ mertebesindedir. Doğrusal tepkide indüklenen dörtkutup $Q_{ij}=-\lambda_{\rm tid}\mathcal E_{ij}$ ile tanımlansın. Tepki enerjisi bu ölçeklerle $\lambda_{\rm tid}(GM')^2/r^6$ mertebesindedir. Ayrım iki katına çıktığında bu terim yaklaşık 64 kat küçülür. $\lambda_{\rm tid}$ değeri, cismin iç denklemlerini çözüp dış alanla eşleyerek bulunur. Binnington ve Poisson 2009'da göreli Love sayılarının bu anlamda nasıl tanımlandığını gösterdi [3]. Statik gelgit tepkisi, cismin çınlama kipleri ve soğurması gibi frekansa bağlı etkilerin tamamını belirlemez.
+
 ## Kaynakça
 
 1. W. D. Goldberger ve I. Z. Rothstein, [“An Effective Field Theory of Gravity for Extended Objects”](https://doi.org/10.1103/PhysRevD.73.104029), *Physical Review D* **73** (2006).
 2. R. A. Porto, [“The Effective Field Theorist's Approach to Gravitational Dynamics”](https://arxiv.org/abs/1601.04914), *Physics Reports* **633** (2016).
+3. Binnington ve Poisson, [Relativistic theory of tidal Love numbers](https://doi.org/10.1103/PhysRevD.80.084018) (2009).
 
 <a href="/downloads/topic/z-22.md" download="topic-z-22.md">Markdown olarak indir (.md)</a>

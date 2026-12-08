@@ -47,9 +47,14 @@ Bu sonuç relativistik $1$PM formülünün tamamı değildir. Örneğin ışığ
 
 İki cismin saçılma genliği, momentum aktarımı gibi değişkenlerde hesaplanır. Uygun klasik limit, uzun menzilli katkılar ve normalizasyon ayrıldıktan sonra saçılma açısı veya momentum dürtüsü gibi klasik niceliklerle ilişki kurulabilir [2]. Döngü sayısı, $G$ mertebesi ve klasik–kuantum katkıların eşleştirilmesi kullanılan yöntem ve bağlama bağlıdır; tek bir diyagramı hiçbir açıklama yapmadan tüm fiziksel sonuçla eşitlemeyiz.
 
+## Saçılma açısı neden çapraz kontrol sağlar?
+
+Küçük açılı saçılmada başlangıçtaki bağıl momentumun büyüklüğü $p_\infty$ ve enine dürtü $\Delta p_\perp$ olsun. Geometri, ilk mertebede $\chi\simeq|\Delta p_\perp|/p_\infty$ verir. Açıyı asimptotik giriş ve çıkış yönlerinden okuduğumuz için yörüngenin ara kısmında kullanılan koordinatlar doğrudan bu tanıma girmez. Bu, farklı Hamiltonyen gösterimleri karşılaştırmak için yararlıdır. Damour 2016'da birinci PM mertebesindeki saçılmayı etkin tek cisim eşleştirmesiyle ilişkilendirdi [3]. İleri PM mertebelerinde ışıma kaybı ile korunumlu dinamik arasındaki ayrım ayrıca yapılır.
+
 ## Kaynakça
 
 1. T. Damour, [“High-energy gravitational scattering and the general relativistic two-body problem”](https://doi.org/10.1103/PhysRevD.97.044038), *Physical Review D* **97** (2018).
 2. Z. Bern ve çalışma arkadaşları, [“Scattering Amplitudes and the Conservative Hamiltonian for Binary Systems at Third Post-Minkowskian Order”](https://doi.org/10.1103/PhysRevLett.122.201603), *Physical Review Letters* **122** (2019).
+3. Damour, [Gravitational scattering, post-Minkowskian approximation and Effective One-Body theory](https://arxiv.org/abs/1609.00354) (2016).
 
 <a href="/downloads/topic/z-21.md" download="topic-z-21.md">Markdown olarak indir (.md)</a>

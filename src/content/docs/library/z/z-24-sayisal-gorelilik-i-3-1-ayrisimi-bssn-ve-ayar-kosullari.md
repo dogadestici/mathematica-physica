@@ -54,9 +54,14 @@ BSSN, aynı geometrik problemi daha uygun evrim değişkenleriyle yeniden düzen
 
 Pratikte yaygın lapse seçimlerinden biri belirli gösterimde $(\partial_t-\beta^i\partial_i)\alpha=-2\alpha K$ biçimindeki **1+log** koşuludur. Shift için de ayrı evrim koşulları kullanılır. Bir ayar seçimi geometrik çözümü değiştirmemeli, ama koordinatları ve sayısal kararlılığı belirgin biçimde etkileyebilir.
 
+## Bir kısıt kalıntısı nasıl yorumlanır?
+
+Aynı başlangıç verisini $h$, $h/2$ ve $h/4$ ağ aralığında ilerletin. Örneğin Hamiltonyen kısıtının aynı fiziksel bölgede hesaplanan normu düzgün, ikinci mertebeden bir rejimde yaklaşık $C h^2$ ise, ağ aralığı yarılanınca norm yaklaşık dört kat düşer. Bu oranı, sinyalin çıkarıldığı bölgede de kontrol edin. Sınır yansımaları, kaba zaman adımı veya düzgün olmayan alanlar basit ölçeklemeyi bozabilir. Campanelli ve arkadaşları 2006'da hareketli puncture yaklaşımıyla kara delik ikililerini içte yapay bir sınır üzerinden kesip çıkarmadan ilerletti [3]. Bu örnek, evrim değişkenlerinin ve koordinat seçiminin aynı Einstein denklemlerinde sayısal sonuçları nasıl etkilediğini gösterir.
+
 ## Kaynakça
 
 1. É. Gourgoulhon, [*3+1 Formalism and Bases of Numerical Relativity*](https://arxiv.org/abs/gr-qc/0703035) (2007).
 2. T. W. Baumgarte ve S. L. Shapiro, [“On the numerical integration of Einstein's field equations”](https://doi.org/10.1103/PhysRevD.59.024007), *Physical Review D* **59** (1998).
+3. Campanelli ve arkadaşları, [Accurate Evolutions of Orbiting Black-Hole Binaries Without Excision](https://arxiv.org/abs/gr-qc/0511048) (2006).
 
 <a href="/downloads/topic/z-24.md" download="topic-z-24.md">Markdown olarak indir (.md)</a>

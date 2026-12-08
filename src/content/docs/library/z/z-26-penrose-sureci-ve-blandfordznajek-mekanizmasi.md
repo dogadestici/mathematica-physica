@@ -49,9 +49,14 @@ ile ölçeklenir. $\Phi_{\rm BH}$ ufuktan geçen manyetik akının uygun tanım�
 
 Penrose süreci parçacıkların enerji bütçesiyle anlatılırken Blandford–Znajek elektromanyetik alanlar ve plazma üzerinden çalışır. Her ikisinde de dönen uzayzamanın enerjisiyle ilişki vardır; bu, her gözlenen jetin hangi mekanizmayla beslendiğinin kesin olarak bilindiği anlamına gelmez.
 
+## Dönme enerjisinin üst sınırını bulalım
+
+$G=c=1$ ile $M_{\rm irr}=\sqrt{A/(16\pi)}$ azaltılamaz kütle olarak tanımlansın. Yüksüz Kerr için $M^2=M_{\rm irr}^2+J^2/(4M_{\rm irr}^2)$ bağıntısı vardır [3]. Ekstremal başlangıçta $J=M^2$ ve $A=8\pi M^2$ olduğundan $M_{\rm irr}=M/\sqrt2$ çıkar. Alanı sabit tutan ideal tersinir sınırda dönme tamamen çekilebilirse $J=0$ sonunda kütle $M_{\rm irr}$ kalır. Elde edilebilecek fark başlangıç kütlesinin yaklaşık yüzde 29'udur. Bu, ideal bir süreçler toplamı için üst sınırdır. Belirli bir parçacık bölünmesinin verimi ya da bir astrofiziksel jetin ölçülen verimi ayrı hesaplanır.
+
 ## Kaynakça
 
 1. R. Penrose, [“Gravitational Collapse: the Role of General Relativity”](https://doi.org/10.1023/A:1016578408204), *Rivista del Nuovo Cimento* **1** (1969); bağlantı 2002 yeniden basımınadır.
 2. R. D. Blandford ve R. L. Znajek, [“Electromagnetic extraction of energy from Kerr black holes”](https://doi.org/10.1093/mnras/179.3.433), *Monthly Notices of the Royal Astronomical Society* **179** (1977).
+3. Christodoulou, [Reversible and Irreversible Transformations in Black-Hole Physics](https://doi.org/10.1103/PhysRevLett.25.1596) (1970).
 
 <a href="/downloads/topic/z-26.md" download="topic-z-26.md">Markdown olarak indir (.md)</a>

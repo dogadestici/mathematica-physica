@@ -57,9 +57,14 @@ Benzer biçimde, koordinat zamanının azalıyor görünmesi tek başına geçmi
 
 Bir Cauchy yüzeyi, uygun tanımıyla, uzatılamayan her nedensel eğrinin tam bir kez kestiği yüzeydir. Böyle bir yüzey üzerindeki uygun başlangıç verileri, iyi kurulmuş alan denklemleri için geleceği ve geçmişi belirleme problemine temel oluşturur. Kapalı bir zamansı eğri varsa böyle bir yüzeyin varlığıyla çelişki ortaya çıkar: Kapalı eğri yüzeyi bir kez keserse tekrar tekrar da keser. Bu gözlem, nedensellik konusunun neden yalnızca felsefi bir zaman yolculuğu tartışması olmadığını gösterir [2].
 
+## Kuantum kuramı hangi noktada zorlanıyor?
+
+Kapalı zamansı eğrilerin oluşmasına doğru bir başlangıç değeri problemi kurduğumuzu düşünelim. Cauchy ufku, başlangıç verilerinin belirlediği bölgenin sınırıdır. Kay, Radzikowski ve Wald 1997'de kompakt biçimde üretilen Cauchy ufuklarında belirli sınır noktalarında, başlangıçtaki düzgün Hadamard kısa mesafe yapısının korunamadığını gösterdi [3]. Hadamard koşulu, iki noktadaki alan korelasyonunun noktalar yaklaşırken hangi tekil yapıya sahip olacağını belirler. Bu yapı bozulursa standart yerel çıkarma yöntemiyle stres tensörünü tanımlamak da sorunlu hale gelir. Sonuç, teoremin varsayımlarına uyan ufukların altında standart yarı klasik hesabın sınırını belirtir. Gödel çözümü başlı başına farklı bir küresel geometridir.
+
 ## Kaynakça
 
 1. K. Gödel, [“An Example of a New Type of Cosmological Solutions of Einstein's Field Equations of Gravitation”](https://doi.org/10.1103/RevModPhys.21.447), *Reviews of Modern Physics* **21** (1949).
 2. S. W. Hawking, [“Chronology protection conjecture”](https://doi.org/10.1103/PhysRevD.46.603), *Physical Review D* **46** (1992).
+3. Kay, Radzikowski ve Wald, [Quantum Field Theory on Spacetimes with a Compactly Generated Cauchy Horizon](https://arxiv.org/abs/gr-qc/9603012) (1997).
 
 <a href="/downloads/topic/z-12.md" download="topic-z-12.md">Markdown olarak indir (.md)</a>

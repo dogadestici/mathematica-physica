@@ -53,9 +53,14 @@ $$\zeta=-\Phi-\mathcal H\frac{\delta\rho}{\bar\rho'},\qquad \mathcal H=\frac{a'}
 
 olarak tanımlanabilir. Buradaki $\Phi$ Newton ayarındaki uzaysal potansiyeldir. Yoğunluk tanımında ve metrik işaretlerinde farklı konvansiyonlar formülün görünümünü değiştirebilir. Adyabatik pertürbasyonlarda, yeterince büyük ölçeklerde ve uygun varsayımlar altında $\zeta$ yaklaşık korunur; entropi pertürbasyonu veya büyük gradyanlar varsa sonuç değişebilir [2].
 
+## Ayar dönüşümünü bir yoğunlukla sınayalım
+
+Bir skaler miktarın arka planı $\bar\rho(\eta)$ ve pertürbasyonu $\delta\rho$ olsun. $\eta$ konformal zamandır. $\tilde\eta=\eta+T$ kuralıyla aynı olayı yeniden etiketleyince, birinci mertebede $\widetilde{\delta\rho}=\delta\rho-\bar\rho'T$ çıkar. Benzer biçimde $\widetilde{\delta p}=\delta p-\bar p'T$. $\bar\rho'\ne0$ ise $\delta p-(\bar p'/\bar\rho')\delta\rho$ birleşiminde iki $T$ terimi birbirini götürür. Böylece adyabatik olmayan basınç pertürbasyonunun ayardan bağımsızlığını doğrudan görürüz. Ma ve Bertschinger 1995'te farklı ayarlardaki evrim denklemlerini aynı kozmolojik model için ayrıntılı karşılaştırdı [3].
+
 ## Kaynakça
 
 1. J. M. Bardeen, [“Gauge-invariant cosmological perturbations”](https://doi.org/10.1103/PhysRevD.22.1882), *Physical Review D* **22** (1980).
 2. K. A. Malik ve D. Wands, [“Cosmological perturbations”](https://arxiv.org/abs/0809.4944), *Physics Reports* **475** (2009).
+3. Ma ve Bertschinger, [Cosmological Perturbation Theory in the Synchronous and Conformal Newtonian Gauges](https://arxiv.org/abs/astro-ph/9401007) (1995).
 
 <a href="/downloads/topic/z-29.md" download="topic-z-29.md">Markdown olarak indir (.md)</a>

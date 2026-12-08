@@ -59,9 +59,14 @@ Dolayısıyla $M>3\sqrt3\,g/4$ ise iki pozitif kök, eşitlikte çakışık bir 
 
 Maxwell kuramının eylem yoğunluğu alan değişmezine doğrusal bağlıdır. **Doğrusal olmayan elektrodinamikte** bunun yerine alan değişmezinin daha genel bir fonksiyonu seçilir. Ayón-Beato ve García'nın yorumu Bardeen geometrisini böyle bir kuramdaki manyetik çözümle ilişkilendirir [1]. Belirli bir çözümün mümkün olması, gereken alanın doğada gözlendiğini veya kuantum kütleçekimin kesin sonucunun bu olduğunu göstermez. Enerji koşulları, iç ufuk kararlılığı ve dinamik çöküşle oluşum ayrıca araştırılır.
 
+## Düzenli merkez maddeye ne söyler?
+
+$G=c=1$ ile küresel metrikte Einstein denklemi $m'=4\pi r^2\rho$ verir. $m(r)=m_3 r^3+O(r^5)$ seçerseniz merkeze yakın enerji yoğunluğu $3m_3/(4\pi)$ değerine yaklaşır. Ayrıca $1-2m/r=1-2m_3r^2+O(r^4)$, $m_3>0$ iken de Sitter tipi çekirdeği gösterir. Buraya kadar bir metrik ve onun gerektirdiği yoğunluğu bulduk. Bu yoğunluğun tutarlı bir alan eyleminden çıkıp çıkmadığı ayrı bir sorudur. Bronnikov'un 2001 çalışmasında düzenli manyetik çekirdekler ile Maxwell zayıf alan limitine sahip tek değerli $L(F)$ kuramlarının düzenli elektriksel çözümlerine ilişkin engel, bu ayrımı görünür kılar [3].
+
 ## Kaynakça
 
 1. E. Ayón-Beato ve A. García, [“The Bardeen Model as a Nonlinear Magnetic Monopole”](https://arxiv.org/abs/gr-qc/0009077), *Physics Letters B* **493** (2000), 149–152.
 2. E. Ayón-Beato ve A. García, [“Regular Black Hole in General Relativity Coupled to Nonlinear Electrodynamics”](https://arxiv.org/abs/gr-qc/9911046), *Physical Review Letters* **80** (1998), 5056–5059.
+3. Bronnikov, [Regular magnetic black holes and monopoles from nonlinear electrodynamics](https://arxiv.org/abs/gr-qc/0006014) (2001).
 
 <a href="/downloads/topic/z-07.md" download="topic-z-07.md">Markdown olarak indir (.md)</a>

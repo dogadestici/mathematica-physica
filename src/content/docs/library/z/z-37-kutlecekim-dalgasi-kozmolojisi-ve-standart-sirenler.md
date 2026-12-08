@@ -49,10 +49,16 @@ Karşılığı belirlenmeyen **karanlık sirenlerde** olası ev sahibi galaksile
 
 Dalga biçimi kalibrasyonu, kaynak yönelimi, ev sahibi belirleme, özel hızlar ve gözlem seçimi uzaklık–kırmızıya kayma çıkarımını etkiler. Çok sayıda olay bazı istatistiksel hataları azaltabilir, ancak ortak sistematikler otomatik olarak yok olmaz. Standart siren kozmolojisi bu nedenle başka yöntemlerden bağımsız varsayımlara sahip olsa da “varsayımsız” bir ölçüm değildir.
 
+## Tek bir standart sirenin sayıları
+
+2017 GW170817 analizinde ev sahibi gökada bilgisi ile dalgadan çıkarılan uzaklık birleştirildi. İlk çalışma $H_0=70.0^{+12.0}_{-8.0}\,\mathrm{km\,s^{-1}\,Mpc^{-1}}$ sonucunu, yüzde 68 güvenilirlik aralığıyla verdi [2]. Asimetrik aralık, ölçümün tek başına bir nokta değerinden ibaret olmadığını gösterir. Daha sonra Mooley ve arkadaşlarının radyo gözlemleri püskürmenin görünür hareketini ölçtü. Hotokezaka ve arkadaşları bu bilgiyi kullanarak izleme açısını ve uzaklığı birlikte daha sıkı sınırladı [4, 5]. Bu tarihsel sıra, iki ayrı gözlenebilirin niçin işe yaradığını anlatır. Dalgadan gelen bilgiler genlik, eğim ve uzaklığı birbirine bağlar. Radyo görüntüleri ise püskürmenin geometrisi hakkında ek veri sağlar.
+
 ## Kaynakça
 
 1. B. F. Schutz, [“Determining the Hubble constant from gravitational wave observations”](https://doi.org/10.1038/323310a0), *Nature* **323** (1986).
 2. LIGO Scientific Collaboration ve Virgo Collaboration ve çalışma arkadaşları, [“A gravitational-wave standard siren measurement of the Hubble constant”](https://arxiv.org/abs/1710.05835), *Nature* **551** (2017).
 3. M. Maggiore, *Gravitational Waves*, cilt 1, Oxford University Press (2008).
+4. Mooley ve arkadaşları, [Superluminal motion of a relativistic jet in the neutron-star merger GW170817](https://doi.org/10.1038/s41586-018-0486-3) (2018).
+5. Hotokezaka ve arkadaşları, [A Hubble constant measurement from superluminal motion of the jet in GW170817](https://arxiv.org/abs/1806.10596) (2019).
 
 <a href="/downloads/topic/z-37.md" download="topic-z-37.md">Markdown olarak indir (.md)</a>

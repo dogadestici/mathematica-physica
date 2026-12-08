@@ -45,9 +45,14 @@ Parametreleri rastgele büyük seçmek, kullanılan metriğin geçerli olduğu b
 
 Bir yıldız yörüngesi, disk tayfı veya dalga biçimi; kütle, dönme, uzaklık, eğim, çevredeki madde ve sapma parametrelerinden birden fazlasına bağlı olabilir. Benzer etkiler üreten parametreler arasındaki **dejenerasyon**, yalnızca tek bir sinyalden benzersiz sonuç çıkarılmasını zorlaştırır. Farklı gözlem türlerini birleştirmek yardımcı olabilir; ama her birinin sistematik hatası ve model varsayımları taşınmalıdır.
 
+## Aynı gözlenebilir iki parametreyi ayırabilir mi?
+
+Bir gözlenebilirin Kerr yakınında $O\simeq O_0+A\,\delta\chi+B\,\epsilon$ biçiminde değiştiğini düşünün. $\delta\chi$ dönme düzeltmesi, $\epsilon$ seçtiğimiz metrik deformasyonu olsun. Bir ölçüm, $A\,\delta\chi+B\,\epsilon$ birleşimine bir sınır koyar. Her ikisini ayrı ayrı belirlemek için katsayı oranları farklı ikinci bir gözlenebilir ya da bağımsız bir dönme ölçümü gerekir. Johannsen ve Psaltis 2011'de bu tür güçlü alan sınamalarında kullanılmak üzere Kerr limitini içeren bir parametrik metrik önerdi [3]. Bir parametrenin değeri, seçilen metrik ailesi ve veri modeli içinde anlam taşır.
+
 ## Kaynakça
 
 1. T. Johannsen, [“Systematic Study of Event Horizons and Pathologies of Parametrically Deformed Kerr Spacetimes”](https://arxiv.org/abs/1304.7786), *Physical Review D* **87** (2013).
 2. P. T. Chruściel, J. Lopes Costa ve M. Heusler, [“Stationary Black Holes: Uniqueness and Beyond”](https://doi.org/10.12942/lrr-2012-7), *Living Reviews in Relativity* (2012).
+3. Johannsen ve Psaltis, [A Metric for Rapidly Spinning Black Holes Suitable for Strong-Field Tests of the No-Hair Theorem](https://arxiv.org/abs/1105.3191) (2011).
 
 <a href="/downloads/topic/z-10.md" download="topic-z-10.md">Markdown olarak indir (.md)</a>

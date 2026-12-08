@@ -47,9 +47,20 @@ olur. Ön çarpan ve eşleştirme probleme bağlıdır; bu ifade her engel için
 
 Kara delik pertürbasyonlarında da etkin potansiyel içeren dalga denklemleri çıkar. Uygun rejimlerde WKB ile saçılma veya quasinormal modlar yaklaşık incelenir. Ancak modların sönümlü ve sınır koşullarının genellikle giden/ufka düşen türden olması, yukarıdaki kapalı kuantum sistemi hesabını doğrudan aynen kullanmamızı engeller. Önce denklemi ve sınır koşullarını açıkça belirtmeliyiz.
 
+## Yaklaşımın sınırını sayıyla görelim
+
+$y''+k(x)^2y=0$ olsun ve $k>0$ olsun. $y=k^{-1/2}e^{i\int k\,dx}$ ifadesini denklemde yerine koyarsak, fazdan gelen $k^2$ terimleri birbirini götürür. Geriye $y$ ile çarpılan
+
+$$
+\frac{3(k')^2}{4k^2}-\frac{k''}{2k}
+$$
+
+kalır. Bu artığı, denklemde tuttuğumuz $k^2$ ölçeğiyle karşılaştırırız. Örneğin boyutsuz $x>0$ için $k=\sqrt{x}$ seçersek artık $5/(16x^2)$, göreli ölçek ise $5/(16x^3)$ olur. $x$ küçülürken yaklaşımın niçin bozulduğunu açıkça görüyoruz. Basit bir dönüm noktasında katsayının doğrusal açılımı Airy denklemini verir. Kara delik kipleri için potansiyel tepesine dayalı WKB hesabı ayrı bir sınır değer problemidir. Iyer ve Will 1987'de bu problem için yüksek mertebeli terimleri geliştirdi [3].
+
 ## Kaynakça
 
 1. B. Zwiebach, [*Semiclassical approximation*, MIT OpenCourseWare](https://www.ocw.mit.edu/courses/8-06-quantum-physics-iii-spring-2018/bf207c35150e1f5d93ef05d4664f406d_MIT8_06S18ch3.pdf).
 2. NIST DLMF, [Büyük parametreli diferansiyel denklemler ve dönüm noktaları](https://dlmf.nist.gov/2.8).
+3. Iyer ve Will, [Black-hole normal modes: A WKB approach](https://doi.org/10.1103/PhysRevD.35.3621) (1987).
 
 <a href="/downloads/topic/q-04.md" download="topic-q-04.md">Markdown olarak indir (.md)</a>

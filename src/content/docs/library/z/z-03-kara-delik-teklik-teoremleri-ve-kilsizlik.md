@@ -45,9 +45,14 @@ $$M_\ell+iS_\ell=M(ia)^\ell.$$
 
 Bu teoremler her dinamik çöküşün mutlaka Kerr'e yerleştiğini tek başına kanıtlamaz; bu, kararlılık ve geç-zaman evrimiyle ilgili ayrı bir sorudur. Çevre maddesi, farklı sınır koşulları, ek skaler alanlar, alternatif kuramlar veya daha yüksek boyutlar teoremin kapsamını değiştirebilir. Böyle modellerde bulunan “saç”, varsayımları farklı bir teoreme karşı otomatik bir çelişki değildir [1].
 
+## Statik bir ufuktan dönen çözüme
+
+Israel 1967'de düzenli bir ufka sahip statik vakum probleminde Schwarzschild sonucuna ulaştı [3]. Buradaki statiklik, zaman ötelemesine ek olarak zaman doğrultusunun uzaysal hiperyüzeylere dik seçilebilmesini ister. Dönen Kerr çözümü için Robinson'ın ele aldığı durağan problem gerekir [2]. Bu farkı çokkutup hesabında görebiliriz. $J=\chi M^2$ ve $G=c=1$ iken Kerr kütle dörtkutbu $M_2=-\chi^2 M^3$ olur. Aynı $M$ için $\chi$ yarıya inince $|M_2|$ dörtte bire düşer. Bağımsız bir $M_2$ ölçümü ancak sistemin yeterince yalıtılmış olduğu ve ölçüm modelinin diğer etkileri ayırabildiği koşullarda bu ilişkiyi sınar.
+
 ## Kaynakça
 
 1. P. T. Chruściel, J. Lopes Costa ve M. Heusler, [“Stationary Black Holes: Uniqueness and Beyond”](https://doi.org/10.12942/lrr-2012-7), *Living Reviews in Relativity* **15** (2012).
 2. D. C. Robinson, “Uniqueness of the Kerr Black Hole”, *Physical Review Letters* **34** (1975), [doi:10.1103/PhysRevLett.34.905](https://doi.org/10.1103/PhysRevLett.34.905).
+3. Israel, [Event Horizons in Static Vacuum Space-Times](https://doi.org/10.1103/PhysRev.164.1776) (1967).
 
 <a href="/downloads/topic/z-03.md" download="topic-z-03.md">Markdown olarak indir (.md)</a>

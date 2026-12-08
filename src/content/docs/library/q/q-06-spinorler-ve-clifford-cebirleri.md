@@ -55,9 +55,16 @@ $$\nabla_\mu\psi=\partial_\mu\psi+\frac14\omega_{\mu ab}\gamma^a\gamma^b\psi$$
 
 alınır; burada $\omega_{\mu ab}=-\omega_{\mu ba}$ seçilen konvansiyondaki spin bağlantısıdır. İşaret ve indis yerleri bağlantı tanımına göre değişebilir. Bir spinör alanını bütün manifold üzerinde tanımlamak ayrıca uygun bir **spin yapısı** gerektirebilir; her yerel tetradın varlığı bunun küresel olarak otomatik olduğu anlamına gelmez.
 
+## Spinörün işaretini deneyde nasıl fark ederiz?
+
+Spin-$1/2$ için birim vektör $\mathbf n$ ekseni çevresinde dönüşüm $U(\theta)=\cos(\theta/2)I-i\sin(\theta/2)\mathbf n\cdot\boldsymbol\sigma$ olsun. $\boldsymbol\sigma$ Pauli matrisleridir. $(\mathbf n\cdot\boldsymbol\sigma)^2=I$ özdeşliği, üstel serinin çift kuvvetlerini kosinüse, tek kuvvetlerini sinüse toplar. $\theta=2\pi$ için $U=-I$, $\theta=4\pi$ için $U=I$ bulunur.
+
+Bir parçacığın bütün durumuna aynı eksi işaretini koyarsak tek bir ölçüm olasılığı değişmez. İki yoldan geçen genlikleri birleştirdiğimizde ise bir kolun işaretini değiştirmek $\lvert A+B\rvert^2$ yerine $\lvert A-B\rvert^2$ verir. Böylece göreli faz saçaklarda görülebilir. Rauch ve arkadaşları bu tür bir dönüşümün etkisini nötron girişimölçümüyle sınadı [3]. Deney, spinör dönüşümünün göreli fazını ölçer.
+
 ## Kaynakça
 
 1. D. Tong, [*Quantum Field Theory*, Dirac denklemi ve Lorentz dönüşümleri](https://www.damtp.cam.ac.uk/user/tong/qft/qfthtml/S4.html).
 2. P. A. M. Dirac, “The Quantum Theory of the Electron”, *Proceedings of the Royal Society A* **117** (1928), [doi:10.1098/rspa.1928.0023](https://doi.org/10.1098/rspa.1928.0023).
+3. Rauch ve arkadaşları, [Verification of coherent spinor rotation of fermions](https://doi.org/10.1016/0375-9601(75)90798-7) (1975).
 
 <a href="/downloads/topic/q-06.md" download="topic-q-06.md">Markdown olarak indir (.md)</a>

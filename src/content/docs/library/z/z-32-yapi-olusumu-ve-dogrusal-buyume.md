@@ -65,9 +65,19 @@ Basınçlı bir akışkanda, uygun basitleştirmeler altında ve Fourier dalga s
 
 Gözlemde doğrudan $\delta$ alanının tamamını görmeyiz: Galaksi konumları ve merceklenme gibi ölçülerden istatistiksel sonuçlar çıkarırız. Örneğin güç tayfı, yoğunluk dalgalanmalarının değişik dalga sayılarındaki dağılımını özetler. Bununla hesaplanan $\sigma_8$, belirli bir yumuşatma ölçeğindeki dalgalanma genliğidir; büyüme hızıyla birlikte raporlanan $f\sigma_8$ ise doğrudan bir galaksinin hızı değil, model ve gözlem çıkarımıyla ilişkilendirilen bir büyüklüktür [1].
 
+## Gökada kataloğu hangi büyüme niceliğine duyarlı?
+
+$D(a)$ doğrusal büyüme genliği olsun. $f=d\ln D/d\ln a$ anlık logaritmik büyüme hızıdır. Madde baskın modelde $D\propto a$ olduğundan $f=1$ elde edilir. Gökada tayflarında ölçülen kırmızıya kaymayı yalnızca uzaklığa çevirirsek, görüş doğrultusundaki özgül hızlar konum haritasını bozar. Kaiser 1987'de bu bozulmanın doğrusal ölçekte nasıl yön bağımlılığı ürettiğini gösterdi [3]. Düzlem paralel yaklaşımda kırmızıya kayma uzayındaki güç tayfı $P_s(k,\mu)=(b+f\mu^2)^2P_m(k)$ biçimindedir. $b$ doğrusal gökada yanlılığı, $P_m$ madde güç tayfı ve $\mu$ Fourier dalga vektörüyle görüş doğrultusu arasındaki açının kosinüsüdür. $\mu=0$ yönünde hız terimi kaybolur. Görüş doğrultusunda $\mu=1$ olur ve güçte büyüme bilgisi görünür. Gerçek bir analiz bu bilgiyi genlik ve yanlılık belirsizlikleriyle birlikte çıkarır.
+
+## Madde çağının dışına çıkınca denklem nasıl değişir?
+
+Basınçsız maddenin baskın olduğu küçük ölçeklerde, bileşenlerin diğer pertürbasyonlarını ihmal edebildiğimizde, $N=\ln a$ değişkeni ile büyüme denklemi $D_{NN}+(2+d\ln H/dN)D_N-\tfrac32\Omega_m(a)D=0$ olur. İkinci terimdeki $2$ genişlemeden, $d\ln H/dN$ ise zaman türevinin dönüşümünden gelir. Einstein–de Sitter örneğinde $\Omega_m=1$ ve $d\ln H/dN=-3/2$. $D\propto e^{sN}$ koyarsak $s^2+s/2-3/2=0$, yani $s=1$ veya $s=-3/2$ buluruz. $\Lambda$ önem kazandığında katsayılar değişir ve aynı kuvvet yasasını kullanamayız. Heath 1977'de farklı genişleme geçmişlerine karşılık gelen büyüme çözümlerini karşılaştırdı [4].
+
 ## Kaynakça
 
 1. D. Huterer, [“Growth of Cosmic Structure: Probing Dark Energy Beyond Expansion”](https://arxiv.org/abs/2212.05003), *Astronomy and Astrophysics Review* **31** (2023).
 2. P. J. E. Peebles, *The Large-Scale Structure of the Universe*, Princeton University Press (1980).
+3. Kaiser, [Clustering in real space and in redshift space](https://doi.org/10.1093/mnras/227.1.1) (1987).
+4. Heath, [The growth of density perturbations in zero pressure Friedmann–Lemaître universes](https://doi.org/10.1093/mnras/179.3.351) (1977).
 
 <a href="/downloads/topic/z-32.md" download="topic-z-32.md">Markdown olarak indir (.md)</a>

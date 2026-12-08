@@ -57,9 +57,16 @@ Kesri sonlu bir derinlikte kesmek yaklaşık sonuç verir. Derinlik arttıkça k
 
 Tek bir sönümlü mod bulmak tam bir kararlılık ispatı değildir. Tüm izinli pertürbasyonların ve olası diğer katkıların ayrı incelenmesi gerekir.
 
+## Sınır koşulu bir frekansı nasıl seçer?
+
+Zaman bağımlılığını $e^{-i\omega t}$ seçelim. Tortoise koordinatı $r_*$ ufukta $-\infty$'ye, uzak bölgede $+\infty$'ye gider. Schwarzschild örneğinde ufka giren dalganın fazı $e^{-i\omega(t+r_*)}$, sonsuza çıkanınki $e^{-i\omega(t-r_*)}$ olur. İkisini aynı anda sağlayan homojen çözüm yalnızca özel $\omega$ değerlerinde çıkar. Neden sıradan reel frekanslar beklemiyoruz? Açık sistemden akı kaçtığı için zaman genliği de değişir. $\omega=\omega_R-i\gamma$, $\gamma>0$ ise genlik $e^{-\gamma t}$ ile söner. Bir salınım süresi $2\pi/|\omega_R|$, genliğin $e$ kat azalması için geçen süre $1/\gamma$'dır.
+
+Leaver, Kerr için 1985'te bu sınır koşullarını seri çözümünün yapısına yerleştirdi. 1986'da Schwarzschild için Green fonksiyonunun spektral ayrışımını ayrıca inceledi [3]. Bu hesapta kutuplar sönümlü kipleri verir. Zamana bağlı genel yanıtın geç zaman kuyruğu gibi başka katkıları da vardır. Birkaç sönümlü sinüsle iyi uyum, analitik sinyalin tüm zamanlarda bu kiplerden oluşmasını gerektirmez.
+
 ## Kaynakça
 
 1. E. W. Leaver, “An analytic representation for the quasi-normal modes of Kerr black holes”, *Proceedings of the Royal Society A* **402** (1985), [doi:10.1098/rspa.1985.0119](https://doi.org/10.1098/rspa.1985.0119).
 2. K. D. Kokkotas ve B. G. Schmidt, [“Quasi-Normal Modes of Stars and Black Holes”](https://link.springer.com/article/10.12942/lrr-1999-2), *Living Reviews in Relativity* (1999).
+3. Leaver, [Spectral decomposition of the perturbation response of the Schwarzschild geometry](https://doi.org/10.1103/PhysRevD.34.384) (1986).
 
 <a href="/downloads/topic/q-03.md" download="topic-q-03.md">Markdown olarak indir (.md)</a>

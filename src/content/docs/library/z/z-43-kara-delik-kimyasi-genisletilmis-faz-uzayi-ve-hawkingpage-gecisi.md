@@ -58,9 +58,14 @@ bulunur. $r_+=\ell$ noktasında $F=0$ ve $T=1/(\pi\ell)$ olur. İdeal kanonik to
 
 Bu geçiş AdS sınır koşullarına ve karşılaştırılan termal arka plana bağlıdır. Astrofiziksel, yaklaşık asimptotik düz bir kara deliğin aynı laboratuvar faz geçişini geçirdiği sonucunu bundan doğrudan çıkaramayız.
 
+## Aynı sıcaklıktaki iki adaydan hangisi seçilir?
+
+Dört boyutlu Schwarzschild–AdS çözümünde $G=1$ ve $x=r_+/\ell$ yazalım. $M=r_+(1+x^2)/2$, $S=\pi r_+^2$ ve $T=(1+3x^2)/(4\pi r_+)$ değerlerini $G_{\rm Gibbs}=M-TS$ ifadesine yerleştirince $G_{\rm Gibbs}=r_+(1-x^2)/4$ çıkar. Termal AdS'nin serbest enerjisi aynı çıkarma reçetesinde sıfır alınırsa, kara delik dalı $r_+>\ell$ olduğunda daha düşük serbest enerjiye sahiptir. $r_+=\ell$ sınırında $T=1/(\pi\ell)$ elde edilir. Kastor, Ray ve Traschen 2009'da kozmolojik sabit değiştiğinde $M$'yi entalpi olarak yorumlamayı birinci yasayla ilişkilendirdi [3]. Serbest enerji hesabı belirli bir termodinamik topluluğa aittir.
+
 ## Kaynakça
 
 1. D. Kubizňák, R. B. Mann ve M. Teo, [“Black hole chemistry: thermodynamics with Lambda”](https://arxiv.org/abs/1608.06147), *Classical and Quantum Gravity* **34** (2017).
 2. S. W. Hawking ve D. N. Page, [“Thermodynamics of Black Holes in anti-de Sitter Space”](https://doi.org/10.1007/BF01208266), *Communications in Mathematical Physics* **87** (1983).
+3. Kastor, Ray ve Traschen, [Enthalpy and the Mechanics of AdS Black Holes](https://arxiv.org/abs/0904.2765) (2009).
 
 <a href="/downloads/topic/z-43.md" download="topic-z-43.md">Markdown olarak indir (.md)</a>

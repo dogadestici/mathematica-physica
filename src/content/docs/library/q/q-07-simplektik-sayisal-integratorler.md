@@ -52,9 +52,22 @@ Salınıcıda adım büyüklüğü yine önemlidir: $0<h<2$ aralığında Verlet
 
 $q_0=1$, $p_0=0$ ve $h=0.1$ alıp iki yöntemi 1000 adım çalıştırın. $H_n=(q_n^2+p_n^2)/2$ değerlerini karşılaştırın. Açık Euler'de $H_n=H_0(1+h^2)^n$ tam sonucunu sınama olarak kullanabilirsiniz. Ardından $h$'yi yarıya indirip hatanın nasıl değiştiğine bakın. Sayısal doğruluk, geometrik özellik ve hesap maliyetini ayrı ayrı değerlendirin.
 
+## Alan korunumu ile kararlılık arasındaki fark
+
+$H=(p^2+q^2)/2$ harmonik osilatöründe, adımı $h$ olan tekme-kayma simplektik Euler güncellemesi $p'=p-hq$, $q'=q+hp'$ olsun. $q,p$ sıralamasında dönüşüm matrisi
+
+$$
+A=\begin{pmatrix}1-h^2 & h\\-h&1\end{pmatrix}
+$$
+
+olur. $\det A=1$ faz düzleminde alanın korunduğunu gösterir. Özdeğerlerin toplamı $2-h^2$, çarpımı birdir. $0<h<2$ iken özdeğerler birim çemberde karmaşık eşleniktir. $h>2$ iken gerçek özdeğerlerden birinin mutlak değeri biri aşar ve genel bir başlangıç koşulu sayısal olarak büyür. Demek ki yöntem simplektik olsa bile zaman adımı kararlılığı belirler. Bu örnekte $h=2$ sınırında ayrıca çift özdeğer incelenmelidir.
+
+Verlet yöntemi atomların zaman içindeki hareketini hesaplamak için de kullanıldı [3]. Bir kütleçekim yörüngesini uzun süre izlerken yöntemden beklediğimiz şey, enerjinin her adımda tam aynı çıkmasından ziyade, uygun adım boyutunda uzun süreli hata davranışının denetlenmesidir.
+
 ## Kaynakça
 
 1. E. Hairer, C. Lubich ve G. Wanner, [“Geometric numerical integration illustrated by the Störmer–Verlet method”](https://www.math.mcgill.ca/gantumur/docs/down/gniverlet.pdf), *Acta Numerica* **12** (2003).
 2. E. Hairer, C. Lubich ve G. Wanner, *Geometric Numerical Integration*, [doi:10.1007/3-540-30666-8](https://doi.org/10.1007/3-540-30666-8).
+3. Verlet, [Computer Experiments on Classical Fluids. I. Thermodynamical Properties of Lennard-Jones Molecules](https://doi.org/10.1103/PhysRev.159.98) (1967).
 
 <a href="/downloads/topic/q-07.md" download="topic-q-07.md">Markdown olarak indir (.md)</a>

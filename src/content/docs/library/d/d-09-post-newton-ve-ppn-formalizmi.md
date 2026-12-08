@@ -52,9 +52,22 @@ olur. Bu değer yörünge turu başına radyandır; $M$ merkez cismin kütlesidi
 
 İkili kara delik dalga biçimlerinde PN hesabı bağlanma enerjisi, ışınım akısı ve faz evrimini yaklaşık verir. Güneş sistemi testlerinde PPN parametreleri bir kuram sınıfını gözlemle karşılaştırır. Güçlü alana veya yüksek hıza yaklaşıldığında kesilmiş PN serisinin hatası büyüyebilir; EOB, sayısal görelilik ve başka yöntemlerle ilişkilendirme gerekir.
 
+## İki ölçüm aynı parametreyi mi sınar?
+
+PPN parametresi $\gamma$, Newton potansiyelinin uzaysal metrikteki etkisini ölçer. Örneğin Güneş yakınından geçen bir radyo sinyali için birinci mertebede tek yönlü Shapiro gecikmesi
+
+$$
+\Delta t=(1+\gamma)\frac{GM_\odot}{c^3}
+\ln\frac{r_1+r_2+R}{r_1+r_2-R}
+$$
+
+biçimindedir. $r_1,r_2$ uydunun ve yer istasyonunun Güneş'e uzaklığı, $R$ ise uç noktalar arasındaki yaklaşık Öklid uzaklığıdır. Logaritmanın içi boyutsuz ve $GM_\odot/c^3$ zaman boyutundadır. Sinyalin yolu Güneş'e yaklaştığında $R$ toplam uzaklığa yaklaşır ve gecikme büyür. Cassini deneyinde ölçülen nicelik, bu gecikmenin zamanla değişmesinden kaynaklanan frekans kaymasıydı [3, 4]. Günberi kayması ise bu bölümdeki standart PPN varsayımları altında $\beta$ ile $\gamma$'nın bir birleşimine duyarlıdır. Farklı gözlenebilirleri birlikte kullanmamızın nedeni budur.
+
 ## Kaynakça
 
 1. C. M. Will, [“The Confrontation between General Relativity and Experiment”](https://doi.org/10.12942/lrr-2014-4), *Living Reviews in Relativity* **17** (2014).
 2. L. Blanchet, [“Gravitational Radiation from Post-Newtonian Sources and Inspiralling Compact Binaries”](https://doi.org/10.12942/lrr-2014-2), *Living Reviews in Relativity* **17** (2014).
+3. Shapiro, [Fourth Test of General Relativity](https://doi.org/10.1103/PhysRevLett.13.789) (1964).
+4. Bertotti, Iess ve Tortora, [A test of general relativity using radio links with the Cassini spacecraft](https://doi.org/10.1038/nature01997) (2003).
 
 <a href="/downloads/topic/d-09.md" download="topic-d-09.md">Markdown olarak indir (.md)</a>

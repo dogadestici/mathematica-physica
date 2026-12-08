@@ -57,9 +57,16 @@ Olay ufku, gelecekteki ışınsal sonsuzluğa sinyal gönderebilen bölgenin sı
 
 Bir deneme yapın: $r=0$ üzerindeki sonlu bir olaydan sağ yukarı 45 derecelik bir çizgi çıkarın. Çizgi $\mathscr I^+$'ya varır. Bu, düz uzayzamanda merkezden yayılan ışığın uzak gözlemcilere ulaşabileceğini anlatır; çizginin kâğıt üzerindeki uzunluğu geçen fiziksel zaman değildir.
 
+## Bir ışın nerede biter?
+
+Düz uzayzamanın radyal kısmında $u=t-r$, $v=t+r$ olsun ve $U=\arctan u$, $V=\arctan v$ seçelim. Şimdi $r=r_0>0$ konumunda bekleyen bir gözlemciyi izleyelim. $t\to+\infty$ iken hem $u$ hem $v$ artar. Dolayısıyla $(U,V)\to(\pi/2,\pi/2)$ ve yol gelecekteki zamansı sonsuza, $i^+$ noktasına gider. $u=u_0$ olan dışarı giden ışıkta ise yalnızca $v$ artar. Bu kez $U$ sonlu iç değerinde kalır ve $V\to\pi/2$ olur. Uç nokta gelecekteki ışınsal sonsuz $\mathscr I^+$ üzerindedir. Son olarak $t=0$ anında $r\to\infty$ alırsak $(U,V)\to(-\pi/2,\pi/2)$, yani uzaysal sonsuz $i^0$ elde edilir. Bu üç limit aynı geometrik sınır parçasına gitmez.
+
+Penrose'un 1963'teki çalışmasında bu ayrım, ışımanın sonsuzdaki davranışını geometrik bir yüzey üzerinden tanımlamaya yarıyordu [1]. Kruskal'ın 1960 tarihli uzantısı ise Schwarzschild ufkundan düzgün geçişi açıkça gösteriyordu [3]. İlki sonsuzu bir konformal sınıra taşır. İkincisi ufukta düzenli koordinatlar kurar. Schwarzschild diyagramını okurken iki işlemin ne işe yaradığını bilmek, ufku ve ışınsal sonsuzu ayırt etmeyi kolaylaştırır.
+
 ## Kaynakça
 
 1. R. Penrose, “Asymptotic Properties of Fields and Space-Times”, *Physical Review Letters* **10**, 66–68 (1963), [doi:10.1103/PhysRevLett.10.66](https://doi.org/10.1103/PhysRevLett.10.66).
 2. S. Carroll, *Lecture Notes on General Relativity*, [bölüm 7: Schwarzschild çözümü ve nedensel yapı](https://ned.ipac.caltech.edu/level5/March01/Carroll3/Carroll7.html).
+3. Kruskal, [Maximal Extension of Schwarzschild Metric](https://doi.org/10.1103/PhysRev.119.1743) (1960).
 
 <a href="/downloads/topic/z-01.md" download="topic-z-01.md">Markdown olarak indir (.md)</a>

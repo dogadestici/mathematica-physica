@@ -47,9 +47,14 @@ Bir kontrol: Dört boyutlu konformal düz bir metrikte $C_{\mu\nu\rho\sigma}=0$ 
 
 Konformal simetri tek başına galaksi gözlemlerinin, kozmolojinin veya kuantum kuramının bütün problemlerini çözmez. Yüksek türevli modellerde serbestlik dereceleri ve olası kararsızlıklar; sınır koşulları ve kuantum yorumu seçilen kurama bağlıdır. İddialar yalnızca uygun madde modeliyle ve bağımsız gözlemlerle karşılaştırılarak değerlendirilebilir.
 
+## Eylemin ölçek değişimini sayalım
+
+Dört boyutta $g_{ab}\to\Omega^2g_{ab}$ dönüşümünde hacim çarpanı $\sqrt{-g}\to\Omega^4\sqrt{-g}$ olur. Karışık indisli Weyl tensörü $C^a{}_{bcd}$ değişmez. Bir indisi aşağı indirip sonra tam daralmayı hesaplarsak $C_{abcd}C^{abcd}\to\Omega^{-4}C_{abcd}C^{abcd}$ çıkar. Çarpanlar birbirini götürür. Boyut $d$ olsaydı hacimden $\Omega^d$ gelecek ve net ağırlık $d-4$ olacaktı. Mannheim ve Kazanas 1989'da bu dört boyutlu kuramda statik ve küresel simetrili bir vakum çözümü verdi [3]. Böyle bir metriğin gözlenebilirlerini hesaplarken saatlerin ve ölçüm çubuklarının hangi madde modeliyle tarif edildiği de belirtilir.
+
 ## Kaynakça
 
 1. H.-S. Liu, H. Lü, C. N. Pope ve J. F. Vázquez-Poritz, [“Not Conformally-Einstein Metrics in Conformal Gravity”](https://arxiv.org/abs/1303.5781), *Classical and Quantum Gravity* (2013).
 2. H. Weyl, [“Gravitation und Elektrizität”](https://doi.org/10.1007/978-3-663-19510-8_11), *Sitzungsberichte der Königlich Preußischen Akademie der Wissenschaften* (1918): tarihsel bağlam için özgün çalışma.
+3. Mannheim ve Kazanas, [Exact Vacuum Solution to Conformal Weyl Gravity and Galactic Rotation Curves](https://doi.org/10.1086/167623) (1989).
 
 <a href="/downloads/topic/z-15.md" download="topic-z-15.md">Markdown olarak indir (.md)</a>

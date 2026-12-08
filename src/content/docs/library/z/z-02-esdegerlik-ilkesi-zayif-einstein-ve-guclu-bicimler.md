@@ -53,9 +53,14 @@ Güçlü eşdeğerlik ilkesi, karşılaştırmayı kütleçekimsel bağlanma ene
 
 MICROSCOPE uydusu farklı bileşimlerdeki deneme kütlelerini karşılaştırdı. 2022'de yayımlanan son analizde titanyum–platin çifti için $\eta=[-1.5\pm2.3\,\text{(istatistik)}\pm1.5\,\text{(sistematik)}]\times10^{-15}$ bulundu; istatistiksel hata bir standart sapma düzeyinde verilmiştir. Sonuç bu ölçümde ihlal kanıtı göstermedi [2]. Bu, eşdeğerlik ilkesini sonsuz hassasiyetle kanıtlamak değil, belirli maddeler ve deney koşulları için çok sıkı bir sınır koymaktır.
 
+## Ay neden bir eşdeğerlik deneyi?
+
+Dünya ile Ay Güneş'e doğru birlikte düşer. Bağlanma enerjisinin toplam kütleye katkısının iki cisimdeki oranı farklıdır. Nordtvedt 1968'de, bu katkı eylemsizlik ve yerçekimi kütlesine farklı girseydi iki yörüngenin ölçülebilir biçimde ayrışacağını hesapladı [3]. Bir modelde $m_g/m_i=1+\eta_N E_g/(mc^2)$ yazalım. $E_g<0$ kütleçekimsel bağlanma enerjisidir. O zaman Güneş'in alanındaki göreli ivme, ilk mertebede $\eta_N$ ile Dünya ve Ay'ın $E_g/(mc^2)$ farkının çarpımına bağlıdır. Ay lazer ölçümlerinde aranan işaret, Güneş doğrultusuyla bağlantılı bu yörünge bozulmasıdır. MICROSCOPE ise farklı bileşimlerde test kütlelerini karşılaştırır. İki deneyin duyarlı olduğu fiziksel farkı ayırmak gerekir.
+
 ## Kaynakça
 
 1. C. M. Will, [“The Confrontation between General Relativity and Experiment”](https://doi.org/10.12942/lrr-2014-4), *Living Reviews in Relativity* **17** (2014).
 2. P. Touboul ve çalışma arkadaşları, [“MICROSCOPE Mission: Final Results of the Test of the Equivalence Principle”](https://doi.org/10.1103/PhysRevLett.129.121102), *Physical Review Letters* **129** (2022).
+3. Nordtvedt, [Equivalence Principle for Massive Bodies. II. Theory](https://doi.org/10.1103/PhysRev.169.1017) (1968).
 
 <a href="/downloads/topic/z-02.md" download="topic-z-02.md">Markdown olarak indir (.md)</a>

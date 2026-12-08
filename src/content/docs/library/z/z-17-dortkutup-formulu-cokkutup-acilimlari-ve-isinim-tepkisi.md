@@ -53,9 +53,21 @@ $$\dot a=-\frac{64}{5}\frac{G^3\mu M^2}{c^5a^3}<0.$$
 
 Ayrım azalır ve frekans artar. Bu **ışınım tepkisi**, dalganın taşıdığı enerjinin kaynak hareketine geri etkisidir. Denklem dairesel, yavaş ve zayıf alanlı yaklaşık model içindir; birleşmenin son evresinde tek başına güvenilir değildir.
 
+## Enerji kaybını yörüngeye geri koyalım
+
+Dairesel ve yavaş değişen bir Newtoncu ikilide toplam kütle $M$, indirgenmiş kütle $\mu$, ayrım $a$ olsun. Yörünge bağlanma enerjisi $E=-G\mu M/(2a)$ olduğundan $dE/da=G\mu M/(2a^2)>0$ çıkar. Yayılan güce $P>0$ dersek $dE/dt=-P$ ve dolayısıyla
+
+$$
+\dot a=-\frac{2a^2 P}{G\mu M}
+=-\frac{64}{5}\frac{G^3\mu M^2}{c^5a^3}
+$$
+
+elde ederiz. Eksi işaretini, enerji kaybı nedeniyle daha sıkı bağlanan ve küçülen yörünge olarak okuyabiliriz. $a$ yarıya inince bu yaklaşımda $|\dot a|$ sekiz kat artar. Peters 1964'te ortalamalı evrim hesabını dışmerkezli yörüngeler için de geliştirdi [3]. Birleşmeye çok yakınken zayıf alan ve yavaş değişim kabulleri ayrıca sınanır.
+
 ## Kaynakça
 
 1. P. C. Peters ve J. Mathews, [“Gravitational Radiation from Point Masses in a Keplerian Orbit”](https://doi.org/10.1103/PhysRev.131.435), *Physical Review* **131** (1963).
 2. L. Blanchet, [“Gravitational Radiation from Post-Newtonian Sources and Inspiralling Compact Binaries”](https://doi.org/10.12942/lrr-2014-2), *Living Reviews in Relativity* (2014).
+3. Peters, [Gravitational Radiation and the Motion of Two Point Masses](https://doi.org/10.1103/PhysRev.136.B1224) (1964).
 
 <a href="/downloads/topic/z-17.md" download="topic-z-17.md">Markdown olarak indir (.md)</a>

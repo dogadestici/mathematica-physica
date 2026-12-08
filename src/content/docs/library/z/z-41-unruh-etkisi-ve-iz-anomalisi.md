@@ -47,10 +47,15 @@ Bir kontrol: Bu iki boyutlu örnekte $R=0$ olan düz bir bölgede yazılan eğri
 
 Unruh etkisi detektör tepkisi ve gözlemciye bağlı parçacık kavramıyla ilgilidir. İz anomalisi kuantum beklenen enerji-momentum tensörünün klasik ölçek simetrisini nasıl değiştirdiğiyle ilgilidir. İkisi eğri uzayzamanda kuantum alan kuramının parçalarıdır, fakat biri diğerinin doğrudan ispatı değildir.
 
+## Bir dedektörü ısıtan yanıtı nasıl okuruz?
+
+Sabit ivmeli ideal bir dedektörde enerji aralığı $\Delta E>0$ olsun. Sonsuz süreli durağan limitte uyarılma ve gevşeme oranlarının oranı $\exp[-\Delta E/(k_BT_U)]$ olur. $\Delta E=k_BT_U$ seçilirse yaklaşık $0.368$ elde edilir. Bu bir ayrıntılı denge ifadesidir ve dedektörün hareketi boyunca örneklediği korelasyonlara dayanır. İz anomalisi ise yeniden normalize edilen kuantum gerilim tensörünün izindeki geometrik katkıyla ilgilidir. Örneğin eğri arka planda klasik düzeyde konformal bir alanın izi, yeniden normalizasyonun ardından eğrilikle orantılı terimler içerebilir. Duff'ın 1977 çalışması bu ikinci hesap çizgisinin örneklerinden biridir [4].
+
 ## Kaynakça
 
 1. W. G. Unruh, [“Notes on black-hole evaporation”](https://doi.org/10.1103/PhysRevD.14.870), *Physical Review D* **14** (1976).
 2. L. C. B. Crispino, A. Higuchi ve G. E. A. Matsas, [“The Unruh effect and its applications”](https://arxiv.org/abs/0710.5373), *Reviews of Modern Physics* **80** (2008).
 3. N. D. Birrell ve P. C. W. Davies, *Quantum Fields in Curved Space*, Cambridge University Press (1982).
+4. Duff, [Observations on conformal anomalies](https://doi.org/10.1016/0550-3213(77)90410-2) (1977).
 
 <a href="/downloads/topic/z-41.md" download="topic-z-41.md">Markdown olarak indir (.md)</a>

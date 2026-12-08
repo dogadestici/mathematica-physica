@@ -47,9 +47,14 @@ $$\Delta t\simeq 2[r_{*,\rm b}-r_*(R)]\sim4M|\ln\epsilon|$$
 
 Olası yankıların gözlenip gözlenmediği veri analizi ve gürültü modeline bağlı araştırma konusudur; burada doğrulanmış bir keşif varsaymıyoruz. Bir aday sinyalin anlamlılığı, seçilen dalga biçimi ailesi, deneme sayısı ve bağımsız analizlerle birlikte değerlendirilmelidir.
 
+## Yüzeyi yaklaştırınca yankı ne kadar gecikir?
+
+Schwarzschild tipi dış bölgede yüzey $r_0=2M(1+\epsilon)$ olsun. Schwarzschild tortoise koordinatı $r_*=r+2M\ln(r/2M-1)$ ile yüzeyde $r_*(r_0)=2M(1+\epsilon)+2M\ln\epsilon$ olur. Potansiyel engelinin konumu yaklaşık sabit ve yüzey yansıtıcıysa, gidiş dönüşün başat gecikmesi $4M|\ln\epsilon|$ mertebesindedir. Yüzeyi ufuk yarıçapına yaklaştırmak, ilk yankıyı yalnızca logaritmik biçimde geciktirir. Cardoso, Franzin ve Pani 2016'da dış potansiyelin erken zamandaki sinyali, iç sınır koşullarının ise daha geç yanıtı şekillendirebildiğini gösterdi [3]. Yankının genliği yüzeyin yansıtıcılığına ve uyarılan kiplere bağlıdır.
+
 ## Kaynakça
 
 1. V. Cardoso ve P. Pani, [“Testing the nature of dark compact objects: a status report”](https://doi.org/10.1007/s41114-019-0020-4), *Living Reviews in Relativity* **22** (2019).
 2. P. O. Mazur ve E. Mottola, [“Gravitational Condensate Stars: An Alternative to Black Holes”](https://arxiv.org/abs/gr-qc/0109035) (2001).
+3. Cardoso, Franzin ve Pani, [Is the gravitational-wave ringdown a probe of the event horizon?](https://arxiv.org/abs/1602.07309) (2016).
 
 <a href="/downloads/topic/z-09.md" download="topic-z-09.md">Markdown olarak indir (.md)</a>
