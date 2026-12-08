@@ -70,3 +70,5 @@ Green fonksiyonu yaklaşımında kuazinormal frekanslar uygun koşullarla tanım
 ### Önerilen ön koşullar
 - [J.01 — Pertürbasyon teorisinin matematiksel temelleri](/library/j/j-01-perturbasyon-teorisinin-matematiksel-temelleri/)
 - [J.04 — Schwarzschild ve Kerr pertürbasyonları](/library/j/j-04-schwarzschild-ve-kerr-perturbasyonlari/)
+
+<a href="/downloads/topic/j-05.md" download="topic-j-05.md">Markdown olarak indir (.md)</a>

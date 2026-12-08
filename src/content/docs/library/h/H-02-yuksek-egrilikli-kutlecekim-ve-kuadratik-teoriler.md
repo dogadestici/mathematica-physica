@@ -75,3 +75,5 @@ Dört boyutta $\Lambda=0$ ve $R_{\mu\nu}=0$ olan Ricci-düz bir metrik için $R=
 ### Önerilen ön koşullar
 - [H.01 — Genel göreliliğin sınırları ve alternatif teorilerin doğuşu](/library/h/h-01-genel-goreliligin-sinirlari-ve-alternatif-teorilerin-dogusu/)
 - [C.05 — Eğrilik tensörleri](/library/c/c-05-egrilik-tensorleri/)
+
+<a href="/downloads/topic/h-02.md" download="topic-h-02.md">Markdown olarak indir (.md)</a>

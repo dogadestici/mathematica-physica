@@ -13,7 +13,7 @@ export const collections = {
 				topicId: z.string().optional(),
 				labId: z.string().optional(),
 				catalogId: z.string().optional(),
-				groupCode: z.enum(['0', 'A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K', 'L']).optional(),
+				groupCode: z.enum(['0', 'A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K', 'L', 'M', 'N', 'O', 'P', 'Q', 'Z']).optional(),
 				prerequisites: z.array(z.string()).optional(),
 				prerequisiteReview: z.enum(['mapped', 'foundational', 'pending']).optional(),
 				relatedTopics: z.array(z.string()).optional(),

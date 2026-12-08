@@ -38,7 +38,7 @@ export const curriculumGroups = [
 	{
 		code: 'D',
 		name: { tr: 'Genel görelilik ve klasik alan teorisi', en: 'General relativity and classical field theory' },
-		count: 8,
+		count: 9,
 		scope: {
 			tr: 'Uzayzaman geometrisi, Einstein denklemleri, alanların varyasyonu ve fiziksel gözlemciler.',
 			en: 'Spacetime geometry, Einstein equations, field variation, and physical observers.',
@@ -47,7 +47,7 @@ export const curriculumGroups = [
 	{
 		code: 'E',
 		name: { tr: 'Kara delikler ve kesin uzayzamanlar', en: 'Black holes and exact spacetimes' },
-		count: 10,
+		count: 12,
 		scope: {
 			tr: 'Kerr ve diğer çözümler, ufuklar, tekillikler, geodezikler ve temel uzayzaman geometrileri.',
 			en: 'Kerr and other solutions, horizons, singularities, geodesics, and core spacetime geometries.',
@@ -65,7 +65,7 @@ export const curriculumGroups = [
 	{
 		code: 'G',
 		name: { tr: 'Madde, kozmoloji ve solucan delikleri', en: 'Matter, cosmology, and wormholes' },
-		count: 8,
+		count: 9,
 		scope: {
 			tr: 'Enerji-momentum kaynakları, kozmolojik geometriler, enerji koşulları ve solucan delikleri.',
 			en: 'Energy-momentum sources, cosmological geometries, energy conditions, and wormholes.',
@@ -83,7 +83,7 @@ export const curriculumGroups = [
 	{
 		code: 'I',
 		name: { tr: 'Korunum yasaları ve kütleçekim yükleri', en: 'Conservation laws and gravitational charges' },
-		count: 6,
+		count: 7,
 		scope: {
 			tr: 'Noether teoremi, akılar, sınır yükleri ve kütleçekimsel korunum nicelikleri.',
 			en: 'Noether’s theorem, fluxes, boundary charges, and conserved gravitational quantities.',
@@ -92,7 +92,7 @@ export const curriculumGroups = [
 	{
 		code: 'J',
 		name: { tr: 'Pertürbasyonlar, kararlılık ve dalgalar', en: 'Perturbations, stability, and waves' },
-		count: 7,
+		count: 8,
 		scope: {
 			tr: 'Doğrusallaştırma, kararlılık, dalga denklemleri ve kütleçekim dalgaları.',
 			en: 'Linearization, stability, wave equations, and gravitational waves.',
@@ -106,6 +106,36 @@ export const curriculumGroups = [
 			tr: 'Kuantum mekaniği, alan teorileri, kuantum kütleçekimi ve ileri geometrik yapılar.',
 			en: 'Quantum mechanics, field theories, quantum gravity, and advanced geometric structures.',
 		},
+	},
+	{
+		code: 'M',
+		name: { tr: 'Gözlemsel kütleçekim', en: 'Observational gravity' },
+		count: 9,
+		scope: { tr: 'Klasik testlerden kütleçekim dalgalarına ve kara delik görüntülerine.', en: 'Klasik testlerden kütleçekim dalgalarına ve kara delik görüntülerine.' },
+	},
+	{
+		code: 'N',
+		name: { tr: 'Çoklu haberci astronomisi', en: 'Multi-messenger astronomy' },
+		count: 4,
+		scope: { tr: 'Kütleçekim dalgaları, ışık ve nötrino gözlemlerinin kesişimi.', en: 'Kütleçekim dalgaları, ışık ve nötrino gözlemlerinin kesişimi.' },
+	},
+	{
+		code: 'O',
+		name: { tr: 'Nobel dizisi', en: 'Nobel Prize stories' },
+		count: 11,
+		scope: { tr: 'Ödül gerekçeleri ve ilgili teorilerle bağlantılı tarihsel anlatılar.', en: 'Ödül gerekçeleri ve ilgili teorilerle bağlantılı tarihsel anlatılar.' },
+	},
+	{
+		code: 'P',
+		name: { tr: 'Klasik makaleler okuma dizisi', en: 'Reading classic papers' },
+		count: 12,
+		scope: { tr: 'Özgün makalelerin bağlamı ve modern gösterimle temel hesapları.', en: 'Özgün makalelerin bağlamı ve modern gösterimle temel hesapları.' },
+	},
+	{
+		code: 'Q',
+		name: { tr: 'Matematiksel araç kutusu', en: 'Mathematical toolkit' },
+		count: 8,
+		scope: { tr: 'Araştırma sırasında ihtiyaç duyulan matematiksel ve sayısal araçlar.', en: 'Araştırma sırasında ihtiyaç duyulan matematiksel ve sayısal araçlar.' },
 	},
 	{
 		code: 'L',

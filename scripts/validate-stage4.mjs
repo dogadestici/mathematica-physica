@@ -72,7 +72,7 @@ for (const path of walk(docsRoot).filter((file) => extname(file).toLowerCase() =
 	map.set(id, { source, file: path });
 }
 
-if (topics.size !== 100) failures.push(`expected 100 topic routes; found ${topics.size}`);
+if (topics.size !== 216) failures.push(`expected 216 topic routes; found ${topics.size}`);
 if (labs.size !== 10) failures.push(`expected 10 lab routes; found ${labs.size}`);
 if (references.size < 3) failures.push(`expected at least 3 source records; found ${references.size}`);
 if (people.size < 3) failures.push(`expected at least 3 people records; found ${people.size}`);

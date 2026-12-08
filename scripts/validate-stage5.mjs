@@ -27,7 +27,7 @@ walk('src/content/docs/library');
 walk('src/content/docs/labs');
 const topicCount = sourceRecords.filter((record) => record.kind === 'topic').length;
 const labCount = sourceRecords.filter((record) => record.kind === 'lab').length;
-if (topicCount !== 100) failures.push(`expected 100 topic records; found ${topicCount}`);
+if (topicCount !== 216) failures.push(`expected 216 topic records; found ${topicCount}`);
 if (labCount !== 10) failures.push(`expected 10 lab records; found ${labCount}`);
 
 for (const record of sourceRecords) {

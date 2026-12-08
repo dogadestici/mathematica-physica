@@ -1,0 +1,1197 @@
+[
+  {
+    "name": "Bilim tarihi ve başlangıç",
+    "items": [
+      {
+        "id": "0.01",
+        "title": "Matematiksel fiziğin doğuşu ve tarihi",
+        "link": "/library/0/0-01-matematiksel-fizigin-dogusu-ve-tarihi-history-of-mathematical-physics/"
+      },
+      {
+        "id": "0.02",
+        "title": "Matematiksel fizik nedir? Araştırma haritası",
+        "link": "/library/0/0-02-matematiksel-fizik-nedir-arastirma-haritasi-research-landscape/"
+      },
+      {
+        "id": "0.03",
+        "title": "Notasyon, birimler ve matematiksel okuryazarlık",
+        "link": "/library/0/0-03-notasyon-birimler-ve-matematiksel-okuryazarlik-notation-and-conventions/"
+      }
+    ]
+  },
+  {
+    "name": "Analitik ve geometrik mekanik",
+    "items": [
+      {
+        "id": "A.01",
+        "title": "Newton'dan Lagrange'a: Mekaniğin dönüşümü",
+        "link": "/library/a/a-01-newton-dan-lagrange-a-mekanigin-donusumu/"
+      },
+      {
+        "id": "A.02",
+        "title": "Varyasyonlar hesabı ve durağan eylem ilkesi",
+        "link": "/library/a/a-02-varyasyonlar-hesabi-ve-duragan-eylem-ilkesi-calculus-of-variations/"
+      },
+      {
+        "id": "A.03",
+        "title": "Lagrange formalizmi",
+        "link": "/library/a/a-03-lagrange-formalizmi/"
+      },
+      {
+        "id": "A.04",
+        "title": "Hamilton formalizmi",
+        "link": "/library/a/a-04-hamilton-formalizmi/"
+      },
+      {
+        "id": "A.05",
+        "title": "Poisson parantezleri ve kanonik dönüşümler",
+        "link": "/library/a/a-05-poisson-parantezleri-ve-kanonik-donusumler/"
+      },
+      {
+        "id": "A.06",
+        "title": "Simplektik geometri",
+        "link": "/library/a/a-06-simplektik-geometri-symplectic-geometry/"
+      },
+      {
+        "id": "A.07",
+        "title": "Noether teoremi ve simetri",
+        "link": "/library/a/a-07-noether-teoremi-ve-simetri/"
+      },
+      {
+        "id": "A.08",
+        "title": "Geometrik indirgeme ve momentum map",
+        "link": "/library/a/a-08-geometrik-indirgeme-ve-momentum-map/"
+      }
+    ]
+  },
+  {
+    "name": "İntegrallenebilirlik ve süperintegrallenebilirlik",
+    "items": [
+      {
+        "id": "B.01",
+        "title": "Hamilton–Jacobi teorisi",
+        "link": "/library/b/b-01-hamiltonjacobi-teorisi/"
+      },
+      {
+        "id": "B.02",
+        "title": "İntegrallenebilirlik nedir?",
+        "link": "/library/b/b-02-integrallenebilirlik-nedir/"
+      },
+      {
+        "id": "B.03",
+        "title": "Liouville–Arnold teoremi",
+        "link": "/library/b/b-03-liouvillearnold-teoremi/"
+      },
+      {
+        "id": "B.04",
+        "title": "Süperintegrallenebilirlik",
+        "link": "/library/b/b-04-superintegrallenebilirlik/"
+      },
+      {
+        "id": "B.05",
+        "title": "Kepler problemi, Runge–Lenz vektörü ve gizli simetriler",
+        "link": "/library/b/b-05-kepler-problemi-rungelenz-vektoru-ve-gizli-simetriler/"
+      },
+      {
+        "id": "B.06",
+        "title": "Süperintegrallenebilir sistemlerin sınıflandırılması",
+        "link": "/library/b/b-06-superintegrallenebilir-sistemlerin-siniflandirilmasi/"
+      },
+      {
+        "id": "B.07",
+        "title": "Stäckel sistemleri ve ayrılabilirlik teorisi",
+        "link": "/library/b/b-07-stackel-sistemleri-ve-ayrilabilirlik-teorisi/"
+      },
+      {
+        "id": "B.08",
+        "title": "İntegrallenemezlik, kaos ve KAM teorisi",
+        "link": "/library/b/b-08-integrallenemezlik-kaos-ve-kam-teorisi/"
+      },
+      {
+        "id": "B.09",
+        "title": "Modern integrallenebilirlik yöntemleri",
+        "link": "/library/b/b-09-modern-integrallenebilirlik-yontemleri/"
+      }
+    ]
+  },
+  {
+    "name": "Diferansiyel geometri ve topoloji",
+    "items": [
+      {
+        "id": "C.01",
+        "title": "Manifoldlar ve diferansiyellenebilir yapılar",
+        "link": "/library/c/c-01-manifoldlar-ve-diferansiyellenebilir-yapilar/"
+      },
+      {
+        "id": "C.02",
+        "title": "Vektör alanları, akışlar ve Lie türevi",
+        "link": "/library/c/c-02-vektor-alanlari-akislar-ve-lie-turevi/"
+      },
+      {
+        "id": "C.03",
+        "title": "Tensörler ve metrik geometrisi",
+        "link": "/library/c/c-03-tensorler-ve-metrik-geometrisi/"
+      },
+      {
+        "id": "C.04",
+        "title": "Bağlantılar, paralel taşıma ve geodezikler",
+        "link": "/library/c/c-04-baglantilar-paralel-tasima-ve-geodezikler/"
+      },
+      {
+        "id": "C.05",
+        "title": "Eğrilik tensörleri",
+        "link": "/library/c/c-05-egrilik-tensorleri/"
+      },
+      {
+        "id": "C.06",
+        "title": "Diferansiyel formlar ve Cartan formalizmi",
+        "link": "/library/c/c-06-diferansiyel-formlar-ve-cartan-formalizmi/"
+      },
+      {
+        "id": "C.07",
+        "title": "Lie grupları ve Lie cebirleri",
+        "link": "/library/c/c-07-lie-gruplari-ve-lie-cebirleri/"
+      },
+      {
+        "id": "C.08",
+        "title": "Demetler, topoloji ve karakteristik sınıflar",
+        "link": "/library/c/c-08-demetler-topoloji-ve-karakteristik-siniflar/"
+      },
+      {
+        "id": "C.09",
+        "title": "Lorentz geometrisi ve nedensellik",
+        "link": "/library/c/c-09-lorentz-geometrisi-ve-nedensellik/"
+      },
+      {
+        "id": "Z.01",
+        "title": "Penrose diyagramları ve konformal sıkıştırma",
+        "link": "/library/z/z-01-penrose-diyagramlari-ve-konformal-sikistirma/"
+      }
+    ]
+  },
+  {
+    "name": "Matematiksel araç kutusu",
+    "items": [
+      {
+        "id": "Q.01",
+        "title": "Eliptik integraller ve eliptik fonksiyonlar",
+        "link": "/library/q/q-01-eliptik-integraller-ve-eliptik-fonksiyonlar/"
+      },
+      {
+        "id": "Q.02",
+        "title": "Sturm–Liouville teorisi ve sferoidal harmonikler",
+        "link": "/library/q/q-02-sturm-liouville-teorisi-ve-sferoidal-harmonikler/"
+      },
+      {
+        "id": "Q.04",
+        "title": "WKB ve asimptotik analiz",
+        "link": "/library/q/q-04-wkb-ve-asimptotik-analiz/"
+      },
+      {
+        "id": "Q.05",
+        "title": "Hiperbolik PDE'ler ve Cauchy problemi",
+        "link": "/library/q/q-05-hiperbolik-pde-ve-cauchy-problemi/"
+      },
+      {
+        "id": "Q.06",
+        "title": "Spinörler ve Clifford cebirleri",
+        "link": "/library/q/q-06-spinorler-ve-clifford-cebirleri/"
+      },
+      {
+        "id": "Q.03",
+        "title": "Quasinormal modlar ve Leaver sürekli kesir yöntemi",
+        "link": "/library/q/q-03-quasinormal-modlar-ve-leaver-surekli-kesir-yontemi/"
+      },
+      {
+        "id": "Q.07",
+        "title": "Simplektik sayısal integratörler",
+        "link": "/library/q/q-07-simplektik-sayisal-integratorler/"
+      },
+      {
+        "id": "Q.08",
+        "title": "Bilgisayar cebiri: xAct, Cadabra ve SageManifolds",
+        "link": "/library/q/q-08-bilgisayar-cebiri-xact-cadabra-ve-sagemanifolds/"
+      }
+    ]
+  },
+  {
+    "name": "Genel görelilik ve klasik alan teorisi",
+    "items": [
+      {
+        "id": "D.01",
+        "title": "Özel görelilikten genel göreliliğe",
+        "link": "/library/d/d-01-ozel-gorelilikten-genel-gorelilige/"
+      },
+      {
+        "id": "D.02",
+        "title": "Klasik alan teorisi",
+        "link": "/library/d/d-02-klasik-alan-teorisi/"
+      },
+      {
+        "id": "D.03",
+        "title": "Einstein–Hilbert eylemi ve alan denklemleri",
+        "link": "/library/d/d-03-einsteinhilbert-eylemi-ve-alan-denklemleri/"
+      },
+      {
+        "id": "D.04",
+        "title": "Genel görelilikte hareket ve gözlemciler",
+        "link": "/library/d/d-04-genel-gorelilikte-hareket-ve-gozlemciler/"
+      },
+      {
+        "id": "D.05",
+        "title": "Einstein denklemlerinin matematiksel yapısı",
+        "link": "/library/d/d-05-einstein-denklemlerinin-matematiksel-yapisi/"
+      },
+      {
+        "id": "D.06",
+        "title": "Kütleçekimin farklı geometrik formülasyonları",
+        "link": "/library/d/d-06-kutlecekimin-farkli-geometrik-formulasyonlari/"
+      },
+      {
+        "id": "D.07",
+        "title": "Raychaudhuri denklemi ve geodezik kongrüanslar",
+        "link": "/library/d/d-07-raychaudhuri-denklemi-ve-geodezik-kongruanslar/"
+      },
+      {
+        "id": "D.08",
+        "title": "Tekillikler ve kozmik sansür",
+        "link": "/library/d/d-08-tekillikler-ve-kozmik-sansur/"
+      },
+      {
+        "id": "Z.02",
+        "title": "Eşdeğerlik ilkesi: zayıf, Einstein ve güçlü biçimler",
+        "link": "/library/z/z-02-esdegerlik-ilkesi-zayif-einstein-ve-guclu-bicimler/"
+      }
+    ]
+  },
+  {
+    "name": "Kara delikler ve kesin uzayzamanlar",
+    "items": [
+      {
+        "id": "E.01",
+        "title": "Schwarzschild uzayzamanı",
+        "link": "/library/e/e-01-schwarzschild-uzayzamani/"
+      },
+      {
+        "id": "E.02",
+        "title": "Reissner–Nordström ve Einstein–Maxwell çözümleri",
+        "link": "/library/e/e-02-reissnernordstrom-ve-einsteinmaxwell-cozumleri/"
+      },
+      {
+        "id": "E.03",
+        "title": "Kerr uzayzamanının geometrisi",
+        "link": "/library/e/e-03-kerr-uzayzamaninin-geometrisi/"
+      },
+      {
+        "id": "E.04",
+        "title": "Kerr geodezikleri ve parçacık dinamiği",
+        "link": "/library/e/e-04-kerr-geodezikleri-ve-parcacik-dinamigi/"
+      },
+      {
+        "id": "E.05",
+        "title": "Kerr–Newman ve genelleştirilmiş dönen geometriler",
+        "link": "/library/e/e-05-kerrnewman-ve-genellestirilmis-donen-geometriler/"
+      },
+      {
+        "id": "E.06",
+        "title": "Ekstremal ve overspinning uzayzamanlar",
+        "link": "/library/e/e-06-ekstremal-ve-overspinning-uzayzamanlar/"
+      },
+      {
+        "id": "E.07",
+        "title": "(Anti-)de Sitter, NUT ve yüksek boyutlu geometriler",
+        "link": "/library/e/e-07-anti-de-sitter-nut-ve-yuksek-boyutlu-geometriler/"
+      },
+      {
+        "id": "E.08",
+        "title": "Yakın-ufuk geometrileri ve NHEK",
+        "link": "/library/e/e-08-yakin-ufuk-geometrileri-ve-nhek/"
+      },
+      {
+        "id": "E.09",
+        "title": "Kesin çözümlerin sınıflandırılması ve üretim yöntemleri",
+        "link": "/library/e/e-09-kesin-cozumlerin-siniflandirilmasi-ve-uretim-yontemleri/"
+      },
+      {
+        "id": "E.10",
+        "title": "Kara delik mekaniği ve termodinamiği",
+        "link": "/library/e/e-10-kara-delik-mekanigi-ve-termodinamigi/"
+      },
+      {
+        "id": "Z.03",
+        "title": "Kara delik teklik teoremleri ve kılsızlık",
+        "link": "/library/z/z-03-kara-delik-teklik-teoremleri-ve-kilsizlik/"
+      },
+      {
+        "id": "Z.04",
+        "title": "Alan teoremi, görünür ufuklar ve tuzaklanmış yüzeyler",
+        "link": "/library/z/z-04-alan-teoremi-gorunur-ufuklar-ve-tuzaklanmis-yuzeyler/"
+      },
+      {
+        "id": "Z.05",
+        "title": "İzole ve dinamik ufuklar",
+        "link": "/library/z/z-05-izole-ve-dinamik-ufuklar/"
+      },
+      {
+        "id": "Z.06",
+        "title": "Kütleçekimsel çöküş: Oppenheimer–Snyder, Vaidya ve kritik çöküş",
+        "link": "/library/z/z-06-kutlecekimsel-cokus-oppenheimersnyder-vaidya-ve-kritik-cokus/"
+      },
+      {
+        "id": "Z.07",
+        "title": "Düzenli kara delikler ve doğrusal olmayan elektrodinamik",
+        "link": "/library/z/z-07-duzenli-kara-delikler-ve-dogrusal-olmayan-elektrodinamik/"
+      },
+      {
+        "id": "Z.08",
+        "title": "Saçlı kara delikler, bozon yıldızları ve spontane skalarizasyon",
+        "link": "/library/z/z-08-sacli-kara-delikler-bozon-yildizlari-ve-spontane-skalarizasyon/"
+      },
+      {
+        "id": "Z.09",
+        "title": "Egzotik kompakt nesneler, gravastarlar ve yankılar",
+        "link": "/library/z/z-09-egzotik-kompakt-nesneler-gravastarlar-ve-yankilar/"
+      },
+      {
+        "id": "Z.10",
+        "title": "Kerr hipotezini parametrize etmek: Kerr-benzeri metrikler",
+        "link": "/library/z/z-10-kerr-hipotezini-parametrize-etmek-kerr-benzeri-metrikler/"
+      },
+      {
+        "id": "Z.11",
+        "title": "pp-dalgaları, Kundt uzayzamanları ve AdS dalgaları",
+        "link": "/library/z/z-11-pp-dalgalari-kundt-uzayzamanlari-ve-ads-dalgalari/"
+      },
+      {
+        "id": "Z.12",
+        "title": "Gödel evreni, kapalı zamansı eğriler ve kronoloji koruması",
+        "link": "/library/z/z-12-godel-evreni-kapali-zamansi-egriler-ve-kronoloji-korumasi/"
+      }
+    ]
+  },
+  {
+    "name": "Geometrik simetriler ve ayrılabilirlik",
+    "items": [
+      {
+        "id": "F.01",
+        "title": "Killing vektörleri",
+        "link": "/library/f/f-01-killing-vektorleri/"
+      },
+      {
+        "id": "F.02",
+        "title": "Konformal simetriler ve homotetik vektörler",
+        "link": "/library/f/f-02-konformal-simetriler-ve-homotetik-vektorler/"
+      },
+      {
+        "id": "F.03",
+        "title": "Killing tensörleri ve gizli simetriler",
+        "link": "/library/f/f-03-killing-tensorleri-ve-gizli-simetriler/"
+      },
+      {
+        "id": "F.04",
+        "title": "Carter sabiti ve Kerr'deki gizli simetri",
+        "link": "/library/f/f-04-carter-sabiti-ve-kerr-deki-gizli-simetri/"
+      },
+      {
+        "id": "F.05",
+        "title": "Killing–Yano tensörleri",
+        "link": "/library/f/f-05-killingyano-tensorleri/"
+      },
+      {
+        "id": "F.06",
+        "title": "Conformal Killing–Yano tensörleri ve principal tensor",
+        "link": "/library/f/f-06-conformal-killingyano-tensorleri-ve-principal-tensor/"
+      },
+      {
+        "id": "F.07",
+        "title": "Kerr–NUT–(A)dS geometrileri ve geometrik integrallenebilirlik",
+        "link": "/library/f/f-07-kerrnut-a-ds-geometrileri-ve-geometrik-integrallenebilirlik/"
+      },
+      {
+        "id": "F.08",
+        "title": "Alan denklemlerinin ayrılabilirliği ve simetri operatörleri",
+        "link": "/library/f/f-08-alan-denklemlerinin-ayrilabilirligi-ve-simetri-operatorleri/"
+      },
+      {
+        "id": "F.09",
+        "title": "Bir uzayzamanın gizli simetrileri nasıl araştırılır?",
+        "link": "/library/f/f-09-bir-uzayzamanin-gizli-simetrileri-nasil-arastirilir/"
+      },
+      {
+        "id": "E.11",
+        "title": "Spinli ve yüklü parçacıkların hareketi",
+        "link": "/library/e/e-11-spinli-ve-yuklu-parcaciklarin-hareketi/"
+      }
+    ]
+  },
+  {
+    "name": "Madde, kompakt yıldızlar ve solucan delikleri",
+    "items": [
+      {
+        "id": "G.01",
+        "title": "Enerji-momentum tensörü ve relativistik madde",
+        "link": "/library/g/g-01-enerji-momentum-tensoru-ve-relativistik-madde/"
+      },
+      {
+        "id": "G.02",
+        "title": "Temel madde modelleri ve durum denklemleri",
+        "link": "/library/g/g-02-temel-madde-modelleri-ve-durum-denklemleri/"
+      },
+      {
+        "id": "G.03",
+        "title": "İzotropi, anizotropi ve homojenlik",
+        "link": "/library/g/g-03-izotropi-anizotropi-ve-homojenlik/"
+      },
+      {
+        "id": "G.04",
+        "title": "Enerji koşulları ve egzotik madde",
+        "link": "/library/g/g-04-enerji-kosullari-ve-egzotik-madde/"
+      },
+      {
+        "id": "G.05",
+        "title": "Kozmolojinin matematiksel temelleri",
+        "link": "/library/g/g-05-kozmolojinin-matematiksel-temelleri/"
+      },
+      {
+        "id": "G.06",
+        "title": "Anizotropik kozmoloji ve Bianchi uzayzamanları",
+        "link": "/library/g/g-06-anizotropik-kozmoloji-ve-bianchi-uzayzamanlari/"
+      },
+      {
+        "id": "G.07",
+        "title": "Solucan delikleri",
+        "link": "/library/g/g-07-solucan-delikleri/"
+      },
+      {
+        "id": "G.08",
+        "title": "Dinamik, dönen ve modifiye kütleçekimde solucan delikleri",
+        "link": "/library/g/g-08-dinamik-donen-ve-modifiye-kutlecekimde-solucan-delikleri/"
+      },
+      {
+        "id": "G.09",
+        "title": "Nötron yıldızları ve TOV denklemi",
+        "link": "/library/g/g-09-notron-yildizlari-ve-tov-denklemi/"
+      },
+      {
+        "id": "Z.13",
+        "title": "Göreli hidrodinamik ve manyetohidrodinamik",
+        "link": "/library/z/z-13-goreli-hidrodinamik-ve-manyetohidrodinamik/"
+      }
+    ]
+  },
+  {
+    "name": "Alternatif ve yüksek eğrilikli kütleçekim",
+    "items": [
+      {
+        "id": "H.01",
+        "title": "Genel göreliliğin sınırları ve alternatif teorilerin doğuşu",
+        "link": "/library/h/h-01-genel-goreliligin-sinirlari-ve-alternatif-teorilerin-dogusu/"
+      },
+      {
+        "id": "H.02",
+        "title": "Yüksek eğrilikli kütleçekim ve kuadratik teoriler",
+        "link": "/library/h/h-02-yuksek-egrilikli-kutlecekim-ve-kuadratik-teoriler/"
+      },
+      {
+        "id": "H.03",
+        "title": "Lovelock ve Gauss–Bonnet kütleçekimi",
+        "link": "/library/h/h-03-lovelock-ve-gaussbonnet-kutlecekimi/"
+      },
+      {
+        "id": "H.04",
+        "title": "f(R) kütleçekimi",
+        "link": "/library/h/h-04-f-r-kutlecekimi/"
+      },
+      {
+        "id": "H.05",
+        "title": "f(R,T) ve madde-eğrilik bağlaşımı",
+        "link": "/library/h/h-05-f-r-t-ve-madde-egrilik-baglasimi/"
+      },
+      {
+        "id": "H.06",
+        "title": "Skaler-tensör teorileri ve Horndeski kütleçekimi",
+        "link": "/library/h/h-06-skaler-tensor-teorileri-ve-horndeski-kutlecekimi/"
+      },
+      {
+        "id": "H.07",
+        "title": "Chern–Simons kütleçekimi",
+        "link": "/library/h/h-07-chernsimons-kutlecekimi/"
+      },
+      {
+        "id": "H.08",
+        "title": "Massive gravity ve üç boyutlu kütleçekim",
+        "link": "/library/h/h-08-massive-gravity-ve-uc-boyutlu-kutlecekim/"
+      },
+      {
+        "id": "H.09",
+        "title": "Torsiyon, teleparallel ve metrik-afin kütleçekim",
+        "link": "/library/h/h-09-torsiyon-teleparallel-ve-metrik-afin-kutlecekim/"
+      },
+      {
+        "id": "Z.14",
+        "title": "Einstein-aether ve Hořava–Lifshitz kütleçekimi",
+        "link": "/library/z/z-14-einstein-aether-ve-horavalifshitz-kutlecekimi/"
+      },
+      {
+        "id": "Z.15",
+        "title": "Konformal ve Weyl kütleçekimi",
+        "link": "/library/z/z-15-konformal-ve-weyl-kutlecekimi/"
+      },
+      {
+        "id": "Z.16",
+        "title": "MOND, TeVeS ve galaktik ölçekte değiştirilmiş dinamik",
+        "link": "/library/z/z-16-mond-teves-ve-galaktik-olcekte-degistirilmis-dinamik/"
+      },
+      {
+        "id": "H.10",
+        "title": "Bir kütleçekim teorisi nasıl değerlendirilir?",
+        "link": "/library/h/h-10-bir-kutlecekim-teorisi-nasil-degerlendirilir/"
+      }
+    ]
+  },
+  {
+    "name": "Korunum yasaları ve kütleçekim yükleri",
+    "items": [
+      {
+        "id": "I.01",
+        "title": "Kütleçekimde enerjinin tanımlanması problemi",
+        "link": "/library/i/i-01-kutlecekimde-enerjinin-tanimlanmasi-problemi/"
+      },
+      {
+        "id": "I.02",
+        "title": "Komar yükleri",
+        "link": "/library/i/i-02-komar-yukleri/"
+      },
+      {
+        "id": "I.03",
+        "title": "ADM, Bondi ve quasi-local kütle",
+        "link": "/library/i/i-03-adm-bondi-ve-quasi-local-kutle/"
+      },
+      {
+        "id": "I.04",
+        "title": "Abbott–Deser ve Abbott–Deser–Tekin yükleri",
+        "link": "/library/i/i-04-abbottdeser-ve-abbottdesertekin-yukleri/"
+      },
+      {
+        "id": "I.05",
+        "title": "Kovaryant faz uzayı ve Iyer–Wald formalizmi",
+        "link": "/library/i/i-05-kovaryant-faz-uzayi-ve-iyerwald-formalizmi/"
+      },
+      {
+        "id": "I.06",
+        "title": "Asimptotik simetriler ve sınır cebirleri",
+        "link": "/library/i/i-06-asimptotik-simetriler-ve-sinir-cebirleri/"
+      },
+      {
+        "id": "I.07",
+        "title": "Pozitif kütle teoremi ve Penrose eşitsizliği",
+        "link": "/library/i/i-07-pozitif-kutle-teoremi-ve-penrose-esitsizligi/"
+      }
+    ]
+  },
+  {
+    "name": "Pertürbasyonlar, kararlılık ve dalgalar",
+    "items": [
+      {
+        "id": "J.01",
+        "title": "Pertürbasyon teorisinin matematiksel temelleri",
+        "link": "/library/j/j-01-perturbasyon-teorisinin-matematiksel-temelleri/"
+      },
+      {
+        "id": "J.02",
+        "title": "Genel görelilikte lineer pertürbasyonlar",
+        "link": "/library/j/j-02-genel-gorelilikte-lineer-perturbasyonlar/"
+      },
+      {
+        "id": "J.03",
+        "title": "Newman–Penrose formalizmi ve spinörler",
+        "link": "/library/j/j-03-newmanpenrose-formalizmi-ve-spinorler/"
+      },
+      {
+        "id": "J.04",
+        "title": "Schwarzschild ve Kerr pertürbasyonları",
+        "link": "/library/j/j-04-schwarzschild-ve-kerr-perturbasyonlari/"
+      },
+      {
+        "id": "J.05",
+        "title": "Quasinormal modlar ve kara delik spektroskopisi",
+        "link": "/library/j/j-05-quasinormal-modlar-ve-kara-delik-spektroskopisi/"
+      },
+      {
+        "id": "J.06",
+        "title": "Kararlılık, süperradyans ve madde pertürbasyonları",
+        "link": "/library/j/j-06-kararlilik-superradyans-ve-madde-perturbasyonlari/"
+      },
+      {
+        "id": "J.07",
+        "title": "Kütleçekim dalgalarının matematiksel ve fiziksel yapısı",
+        "link": "/library/j/j-07-kutlecekim-dalgalarinin-matematiksel-ve-fiziksel-yapisi/"
+      },
+      {
+        "id": "J.08",
+        "title": "Matematiksel görelilikte kararlılık",
+        "link": "/library/j/j-08-matematiksel-gorelilikte-kararlilik/"
+      },
+      {
+        "id": "Z.17",
+        "title": "Dörtkutup formülü, çokkutup açılımları ve ışınım tepkisi",
+        "link": "/library/z/z-17-dortkutup-formulu-cokkutup-acilimlari-ve-isinim-tepkisi/"
+      },
+      {
+        "id": "Z.18",
+        "title": "Isaacson etkin enerji-momentum tensörü",
+        "link": "/library/z/z-18-isaacson-etkin-enerji-momentum-tensoru/"
+      },
+      {
+        "id": "Z.19",
+        "title": "Kütleçekim dalgası belleği ve BMS ile ilişkisi",
+        "link": "/library/z/z-19-kutlecekim-dalgasi-bellegi-ve-bms-ile-iliskisi/"
+      },
+      {
+        "id": "Z.20",
+        "title": "Gelgit Love sayıları ve gelgit deformasyonu",
+        "link": "/library/z/z-20-gelgit-love-sayilari-ve-gelgit-deformasyonu/"
+      }
+    ]
+  },
+  {
+    "name": "İki cisim problemi ve dalga biçimi teorisi",
+    "items": [
+      {
+        "id": "D.09",
+        "title": "Post-Newton ve PPN formalizmi",
+        "link": "/library/d/d-09-post-newton-ve-ppn-formalizmi/"
+      },
+      {
+        "id": "Z.21",
+        "title": "Post-Minkowskian açılım ve saçılma genlikleri yaklaşımı",
+        "link": "/library/z/z-21-post-minkowskian-acilim-ve-sacilma-genlikleri-yaklasimi/"
+      },
+      {
+        "id": "Z.22",
+        "title": "Dünya çizgisi etkin alan teorisi",
+        "link": "/library/z/z-22-dunya-cizgisi-etkin-alan-teorisi/"
+      },
+      {
+        "id": "Z.23",
+        "title": "Etkin tek cisim (EOB) formalizmi",
+        "link": "/library/z/z-23-etkin-tek-cisim-eob-formalizmi/"
+      },
+      {
+        "id": "E.12",
+        "title": "Öz-kuvvet ve aşırı kütle oranlı sarmallar",
+        "link": "/library/e/e-12-oz-kuvvet-ve-asiri-kutle-oranli-sarmallar/"
+      },
+      {
+        "id": "Z.24",
+        "title": "Sayısal görelilik I: 3+1 ayrışımı, BSSN ve ayar koşulları",
+        "link": "/library/z/z-24-sayisal-gorelilik-i-3-1-ayrisimi-bssn-ve-ayar-kosullari/"
+      },
+      {
+        "id": "Z.25",
+        "title": "Sayısal görelilik II: ikili kara delik birleşmeleri ve geri tepme",
+        "link": "/library/z/z-25-sayisal-gorelilik-ii-ikili-kara-delik-birlesmeleri-ve-geri-tepme/"
+      }
+    ]
+  },
+  {
+    "name": "Göreli astrofizik teorisi",
+    "items": [
+      {
+        "id": "Z.26",
+        "title": "Penrose süreci ve Blandford–Znajek mekanizması",
+        "link": "/library/z/z-26-penrose-sureci-ve-blandfordznajek-mekanizmasi/"
+      },
+      {
+        "id": "Z.27",
+        "title": "Kara delik manyetosferleri ve kuvvetsiz elektrodinamik",
+        "link": "/library/z/z-27-kara-delik-manyetosferleri-ve-kuvvetsiz-elektrodinamik/"
+      },
+      {
+        "id": "Z.28",
+        "title": "Göreli yığılma diskleri: Novikov–Thorne, ISCO ve QPO modelleri",
+        "link": "/library/z/z-28-goreli-yigilma-diskleri-novikovthorne-isco-ve-qpo-modelleri/"
+      }
+    ]
+  },
+  {
+    "name": "Kozmoloji teorisi",
+    "items": [
+      {
+        "id": "Z.29",
+        "title": "Kozmolojik pertürbasyon teorisi ve ayar-bağımsız değişkenler",
+        "link": "/library/z/z-29-kozmolojik-perturbasyon-teorisi-ve-ayar-bagimsiz-degiskenler/"
+      },
+      {
+        "id": "Z.30",
+        "title": "Şişme: yavaş yuvarlanma, kuantum dalgalanmalar ve tensör modları",
+        "link": "/library/z/z-30-sisme-yavas-yuvarlanma-kuantum-dalgalanmalar-ve-tensor-modlari/"
+      },
+      {
+        "id": "Z.31",
+        "title": "CMB fiziği: Sachs–Wolfe, akustik tepeler ve polarizasyon",
+        "link": "/library/z/z-31-cmb-fizigi-sachswolfe-akustik-tepeler-ve-polarizasyon/"
+      },
+      {
+        "id": "Z.32",
+        "title": "Yapı oluşumu ve doğrusal büyüme",
+        "link": "/library/z/z-32-yapi-olusumu-ve-dogrusal-buyume/"
+      },
+      {
+        "id": "Z.33",
+        "title": "Karanlık madde: kütleçekimsel kanıtlar ve modeller",
+        "link": "/library/z/z-33-karanlik-madde-kutlecekimsel-kanitlar-ve-modeller/"
+      },
+      {
+        "id": "Z.34",
+        "title": "Karanlık enerji: kozmolojik sabit problemi, kuintesans ve dinamik modeller",
+        "link": "/library/z/z-34-karanlik-enerji-kozmolojik-sabit-problemi-kuintesans-ve-dinamik-modeller/"
+      },
+      {
+        "id": "Z.35",
+        "title": "Hubble gerilimi: ölçümler, sistematikler ve önerilen çözümler",
+        "link": "/library/z/z-35-hubble-gerilimi-olcumler-sistematikler-ve-onerilen-cozumler/"
+      },
+      {
+        "id": "Z.36",
+        "title": "S8 gerilimi ve diğer kozmolojik uyumsuzluklar",
+        "link": "/library/z/z-36-s8-gerilimi-ve-diger-kozmolojik-uyumsuzluklar/"
+      },
+      {
+        "id": "Z.37",
+        "title": "Kütleçekim dalgası kozmolojisi ve standart sirenler",
+        "link": "/library/z/z-37-kutlecekim-dalgasi-kozmolojisi-ve-standart-sirenler/"
+      },
+      {
+        "id": "Z.38",
+        "title": "İlkel kütleçekim dalgaları ve B-modları",
+        "link": "/library/z/z-38-ilkel-kutlecekim-dalgalari-ve-b-modlari/"
+      },
+      {
+        "id": "Z.39",
+        "title": "Sıçrayan ve döngüsel kozmolojiler",
+        "link": "/library/z/z-39-sicrayan-ve-dongusel-kozmolojiler/"
+      },
+      {
+        "id": "Z.40",
+        "title": "de Sitter uzayı, dS kuantum kütleçekimi ve swampland tartışması",
+        "link": "/library/z/z-40-de-sitter-uzayi-ds-kuantum-kutlecekimi-ve-swampland-tartismasi/"
+      }
+    ]
+  },
+  {
+    "name": "Kuantum teorileri ve modern matematiksel fizik",
+    "items": [
+      {
+        "id": "K.01",
+        "title": "Kuantum mekaniğinin matematiksel temelleri",
+        "link": "/library/k/k-01-kuantum-mekaniginin-matematiksel-temelleri/"
+      },
+      {
+        "id": "K.02",
+        "title": "Relativistik alan denklemleri",
+        "link": "/library/k/k-02-relativistik-alan-denklemleri/"
+      },
+      {
+        "id": "K.03",
+        "title": "Kuantum alan teorisinin yapısı",
+        "link": "/library/k/k-03-kuantum-alan-teorisinin-yapisi/"
+      },
+      {
+        "id": "K.04",
+        "title": "Eğri uzayzamanda kuantum alan teorisi",
+        "link": "/library/k/k-04-egri-uzayzamanda-kuantum-alan-teorisi/"
+      },
+      {
+        "id": "Z.41",
+        "title": "Unruh etkisi ve iz anomalisi",
+        "link": "/library/z/z-41-unruh-etkisi-ve-iz-anomalisi/"
+      },
+      {
+        "id": "Z.42",
+        "title": "Kara delik bilgi paradoksu, Page eğrisi ve adalar",
+        "link": "/library/z/z-42-kara-delik-bilgi-paradoksu-page-egrisi-ve-adalar/"
+      },
+      {
+        "id": "K.05",
+        "title": "Kuantum kütleçekimi ve etkin alan teorileri",
+        "link": "/library/k/k-05-kuantum-kutlecekimi-ve-etkin-alan-teorileri/"
+      },
+      {
+        "id": "K.06",
+        "title": "Holografi, AdS/CFT ve Kerr/CFT",
+        "link": "/library/k/k-06-holografi-ads-cft-ve-kerr-cft/"
+      },
+      {
+        "id": "Z.43",
+        "title": "Kara delik kimyası: genişletilmiş faz uzayı ve Hawking–Page geçişi",
+        "link": "/library/z/z-43-kara-delik-kimyasi-genisletilmis-faz-uzayi-ve-hawkingpage-gecisi/"
+      },
+      {
+        "id": "K.07",
+        "title": "İleri geometrik yapılar ve matematiksel fiziğin diğer yönleri",
+        "link": "/library/k/k-07-ileri-geometrik-yapilar-ve-matematiksel-fizigin-diger-yonleri/"
+      }
+    ]
+  },
+  {
+    "name": "Kuantum kütleçekimi yaklaşımları ve ek boyutlar",
+    "items": [
+      {
+        "id": "Z.44",
+        "title": "Döngü kuantum kütleçekimi",
+        "link": "/library/z/z-44-dongu-kuantum-kutlecekimi/"
+      },
+      {
+        "id": "Z.45",
+        "title": "Asimptotik güvenlik",
+        "link": "/library/z/z-45-asimptotik-guvenlik/"
+      },
+      {
+        "id": "Z.46",
+        "title": "Nedensel kümeler ve nedensel dinamik üçgenlemeler",
+        "link": "/library/z/z-46-nedensel-kumeler-ve-nedensel-dinamik-ucgenlemeler/"
+      },
+      {
+        "id": "Z.47",
+        "title": "Sicim teorisi ve kütleçekim: bir genel bakış",
+        "link": "/library/z/z-47-sicim-teorisi-ve-kutlecekim-bir-genel-bakis/"
+      },
+      {
+        "id": "Z.48",
+        "title": "Süperkütleçekim ve BPS kara delikleri",
+        "link": "/library/z/z-48-superkutlecekim-ve-bps-kara-delikleri/"
+      },
+      {
+        "id": "Z.49",
+        "title": "Kaluza–Klein ve ek boyutlar",
+        "link": "/library/z/z-49-kaluzaklein-ve-ek-boyutlar/"
+      },
+      {
+        "id": "Z.50",
+        "title": "Bran dünyaları (Randall–Sundrum)",
+        "link": "/library/z/z-50-bran-dunyalari-randallsundrum/"
+      },
+      {
+        "id": "Z.51",
+        "title": "Kara sicimler, kara halkalar ve Gregory–Laflamme kararsızlığı",
+        "link": "/library/z/z-51-kara-sicimler-kara-halkalar-ve-gregorylaflamme-kararsizligi/"
+      },
+      {
+        "id": "Z.52",
+        "title": "Analog kütleçekim",
+        "link": "/library/z/z-52-analog-kutlecekim/"
+      }
+    ]
+  },
+  {
+    "name": "Gözlemsel kütleçekim",
+    "items": [
+      {
+        "id": "M.01",
+        "title": "Genel göreliliğin klasik testleri",
+        "link": "/library/m/m-01-genel-goreliligin-klasik-testleri/"
+      },
+      {
+        "id": "Z.53",
+        "title": "Laboratuvar ve Güneş sistemi testleri: MICROSCOPE, Ay lazer menzil ölçümü, atom saatleri, Gravity Probe B",
+        "link": "/library/z/z-53-laboratuvar-ve-gunes-sistemi-testleri-microscope-ay-lazer-menzil-olcumu-ato/"
+      },
+      {
+        "id": "M.02",
+        "title": "Pulsarlar ve çift pulsar zamanlaması",
+        "link": "/library/m/m-02-pulsarlar-ve-cift-pulsar-zamanlamasi/"
+      },
+      {
+        "id": "M.03",
+        "title": "Kütleçekim dalgası dedektörleri ve dalga biçimleri",
+        "link": "/library/m/m-03-kutlecekim-dalgasi-dedektorleri-ve-dalga-bicimleri/"
+      },
+      {
+        "id": "M.04",
+        "title": "Ringdown ve kılsızlık testleri",
+        "link": "/library/m/m-04-ringdown-ve-kilsizlik-testleri/"
+      },
+      {
+        "id": "M.05",
+        "title": "Kara delik gölgeleri ve EHT",
+        "link": "/library/m/m-05-kara-delik-golgeleri-ve-eht/"
+      },
+      {
+        "id": "M.06",
+        "title": "Galaksi merkezi ve S2 yıldızı",
+        "link": "/library/m/m-06-galaksi-merkezi-ve-s2-yildizi/"
+      },
+      {
+        "id": "Z.54",
+        "title": "X-ışını spektroskopisi ve kara delik spini ölçümleri",
+        "link": "/library/z/z-54-x-isini-spektroskopisi-ve-kara-delik-spini-olcumleri/"
+      },
+      {
+        "id": "Z.55",
+        "title": "NICER ve nötron yıldızı yarıçapları",
+        "link": "/library/z/z-55-nicer-ve-notron-yildizi-yaricaplari/"
+      },
+      {
+        "id": "M.07",
+        "title": "Pulsar zamanlama dizileri ve nanohertz arka planı",
+        "link": "/library/m/m-07-pulsar-zamanlama-dizileri-ve-nanohertz-arka-plani/"
+      },
+      {
+        "id": "M.08",
+        "title": "LISA ve aşırı kütle oranlı sarmallar",
+        "link": "/library/m/m-08-lisa-ve-asiri-kutle-oranli-sarmallar/"
+      },
+      {
+        "id": "Z.56",
+        "title": "Üçüncü nesil dedektörler: Einstein Telescope ve Cosmic Explorer",
+        "link": "/library/z/z-56-ucuncu-nesil-dedektorler-einstein-telescope-ve-cosmic-explorer/"
+      },
+      {
+        "id": "M.09",
+        "title": "Kütleçekimsel merceklenme",
+        "link": "/library/m/m-09-kutlecekimsel-merceklenme/"
+      }
+    ]
+  },
+  {
+    "name": "Gözlemsel kozmoloji",
+    "items": [
+      {
+        "id": "Z.57",
+        "title": "CMB gözlemleri: COBE'den Planck'a ve sonrasına",
+        "link": "/library/z/z-57-cmb-gozlemleri-cobe-den-planck-a-ve-sonrasina/"
+      },
+      {
+        "id": "Z.58",
+        "title": "Mesafe merdiveni ve Hubble sabiti ölçümleri",
+        "link": "/library/z/z-58-mesafe-merdiveni-ve-hubble-sabiti-olcumleri/"
+      },
+      {
+        "id": "Z.59",
+        "title": "Büyük ölçekli yapı taramaları: DESI, Euclid, Rubin/LSST, Roman",
+        "link": "/library/z/z-59-buyuk-olcekli-yapi-taramalari-desi-euclid-rubin-lsst-roman/"
+      }
+    ]
+  },
+  {
+    "name": "Çoklu haberci astronomisi",
+    "items": [
+      {
+        "id": "N.01",
+        "title": "GW170817 ve çoklu haberci astronomisinin doğuşu",
+        "link": "/library/n/n-01-gw170817-ve-coklu-haberci-astronomisinin-dogusu/"
+      },
+      {
+        "id": "Z.60",
+        "title": "Gama ışını astronomisi ve kısa gama ışını patlamaları",
+        "link": "/library/z/z-60-gama-isini-astronomisi-ve-kisa-gama-isini-patlamalari/"
+      },
+      {
+        "id": "N.02",
+        "title": "Yüksek enerjili nötrino astronomisi: IceCube, KM3NeT, Baikal-GVD",
+        "link": "/library/n/n-02-icecube-ve-yuksek-enerjili-notrino-astronomisi/"
+      },
+      {
+        "id": "Z.61",
+        "title": "Kozmik ışınlar: Pierre Auger ve Telescope Array",
+        "link": "/library/z/z-61-kozmik-isinlar-pierre-auger-ve-telescope-array/"
+      },
+      {
+        "id": "N.03",
+        "title": "Nötrino salınımları ve gözlemsel testler",
+        "link": "/library/n/n-03-notrino-salinimlari-ve-gozlemsel-testler/"
+      },
+      {
+        "id": "N.04",
+        "title": "Lorentz simetrisi ve çoklu haberci testleri",
+        "link": "/library/n/n-04-lorentz-simetrisi-ve-coklu-haberci-testleri/"
+      }
+    ]
+  },
+  {
+    "name": "Nobel dizisi",
+    "items": [
+      {
+        "id": "O.06",
+        "title": "1978: Kozmik mikrodalga arka plan",
+        "link": "/library/o/o-06-1978-nobel-kozmik-mikrodalga-arka-plan/"
+      },
+      {
+        "id": "O.01",
+        "title": "1983: Chandrasekhar ve yıldızların evrimi",
+        "link": "/library/o/o-01-1983-nobel-chandrasekhar-ve-yildizlarin-evrimi/"
+      },
+      {
+        "id": "O.02",
+        "title": "1993: Hulse–Taylor çift pulsarı",
+        "link": "/library/o/o-02-1993-nobel-hulse-taylor-cift-pulsari/"
+      },
+      {
+        "id": "O.10",
+        "title": "2002: Güneş ve kozmik nötrinolar",
+        "link": "/library/o/o-10-2002-nobel-gunes-ve-kozmik-notrinolar/"
+      },
+      {
+        "id": "O.07",
+        "title": "2006: COBE ve erken evren",
+        "link": "/library/o/o-07-2006-nobel-cobe-ve-erken-evren/"
+      },
+      {
+        "id": "O.08",
+        "title": "2011: Evrenin hızlanan genişlemesi",
+        "link": "/library/o/o-08-2011-nobel-evrenin-hizlanan-genislemesi/"
+      },
+      {
+        "id": "O.11",
+        "title": "2015: Nötrino salınımları",
+        "link": "/library/o/o-11-2015-nobel-notrino-salinimlari/"
+      },
+      {
+        "id": "O.03",
+        "title": "2017: LIGO ve kütleçekim dalgaları",
+        "link": "/library/o/o-03-2017-nobel-ligo-ve-kutlecekim-dalgalari/"
+      },
+      {
+        "id": "O.09",
+        "title": "2019: Fiziksel kozmoloji",
+        "link": "/library/o/o-09-2019-nobel-fiziksel-kozmoloji/"
+      },
+      {
+        "id": "O.04",
+        "title": "2020: Penrose ve tekillik teoremleri",
+        "link": "/library/o/o-04-2020-nobel-penrose-ve-tekillik-teoremleri/"
+      },
+      {
+        "id": "O.05",
+        "title": "2020: Galaksi merkezindeki süper kütleli nesne",
+        "link": "/library/o/o-05-2020-nobel-galaksi-merkezindeki-super-kutleli-nesne/"
+      },
+      {
+        "id": "Z.62",
+        "title": "2021: Karmaşık sistemler ve iklim fiziği",
+        "link": "/library/z/z-62-2021-nobel-fizik-odulu/"
+      },
+      {
+        "id": "Z.63",
+        "title": "2022: Kuantum dolanıklığı ve Bell eşitsizlikleri",
+        "link": "/library/z/z-63-2022-nobel-fizik-odulu/"
+      },
+      {
+        "id": "Z.64",
+        "title": "2023: Attosaniye ışık darbeleri ve elektron dinamiği",
+        "link": "/library/z/z-64-2023-nobel-fizik-odulu/"
+      },
+      {
+        "id": "Z.65",
+        "title": "2024: Yapay sinir ağlarının fiziksel temelleri",
+        "link": "/library/z/z-65-2024-nobel-fizik-odulu/"
+      },
+      {
+        "id": "Z.66",
+        "title": "2025: Makroskopik kuantum tünellemesi ve elektrik devreleri",
+        "link": "/library/z/z-66-2025-nobel-fizik-odulu/"
+      }
+    ]
+  },
+  {
+    "name": "Klasik makaleler okuma dizisi",
+    "items": [
+      {
+        "id": "P.01",
+        "title": "Schwarzschild 1916: Küresel simetrili vakum çözümü",
+        "link": "/library/p/p-01-schwarzschild-1916-kuresel-simetrili-vakum-cozumu/"
+      },
+      {
+        "id": "P.02",
+        "title": "ADM 1962: Kütleçekimin kanonik yapısı ve enerji",
+        "link": "/library/p/p-02-adm-1962-kutlecekimin-kanonik-yapisi-ve-enerji/"
+      },
+      {
+        "id": "P.03",
+        "title": "Kerr 1963: Dönen kütlenin geometrisi",
+        "link": "/library/p/p-03-kerr-1963-donen-kutlenin-geometrisi/"
+      },
+      {
+        "id": "P.04",
+        "title": "Penrose 1965: Kütleçekimsel çökme ve tekillikler",
+        "link": "/library/p/p-04-penrose-1965-kutlecekimsel-cokme-ve-tekillikler/"
+      },
+      {
+        "id": "P.05",
+        "title": "Carter 1968: Kerr'de ayrılabilirlik",
+        "link": "/library/p/p-05-carter-1968-kerr-de-ayrilabilirlik/"
+      },
+      {
+        "id": "P.06",
+        "title": "Bardeen–Carter–Hawking 1973: Kara delik mekaniği",
+        "link": "/library/p/p-06-bardeen-carter-hawking-1973-kara-delik-mekanigi/"
+      },
+      {
+        "id": "P.07",
+        "title": "Teukolsky 1973: Dönen kara delik pertürbasyonları",
+        "link": "/library/p/p-07-teukolsky-1973-donen-kara-delik-perturbasyonlari/"
+      },
+      {
+        "id": "P.08",
+        "title": "Hawking 1975: Kara deliklerin parçacık yaratımı",
+        "link": "/library/p/p-08-hawking-1975-kara-deliklerin-parcacik-yaratimi/"
+      },
+      {
+        "id": "P.09",
+        "title": "Abbott–Deser 1982: Kozmolojik sabitli korunmuş yükler",
+        "link": "/library/p/p-09-abbott-deser-1982-kozmolojik-sabitli-korunmus-yukler/"
+      },
+      {
+        "id": "P.10",
+        "title": "Brown–Henneaux 1986: AdS sınır simetrileri",
+        "link": "/library/p/p-10-brown-henneaux-1986-ads-sinir-simetrileri/"
+      },
+      {
+        "id": "P.11",
+        "title": "Iyer–Wald 1994: Noether yükü ve kara delik entropisi",
+        "link": "/library/p/p-11-iyer-wald-1994-noether-yuku-ve-kara-delik-entropisi/"
+      },
+      {
+        "id": "P.12",
+        "title": "Kerr/CFT 2009: Ufuk yakınında holografi",
+        "link": "/library/p/p-12-kerr-cft-2009-ufuk-yakininda-holografi/"
+      }
+    ]
+  },
+  {
+    "name": "Araştırma yöntemleri ve akademik kültür",
+    "items": [
+      {
+        "id": "L.01",
+        "title": "Matematiksel fizik makalesi nasıl okunur?",
+        "link": "/library/l/l-01-matematiksel-fizik-makalesi-nasil-okunur/"
+      },
+      {
+        "id": "L.02",
+        "title": "Literatür taraması ve araştırma problemi belirleme",
+        "link": "/library/l/l-02-literatur-taramasi-ve-arastirma-problemi-belirleme/"
+      },
+      {
+        "id": "L.03",
+        "title": "Bir uzayzaman geometrisi üzerinde araştırma yapma",
+        "link": "/library/l/l-03-bir-uzayzaman-geometrisi-uzerinde-arastirma-yapma/"
+      },
+      {
+        "id": "L.04",
+        "title": "Sembolik ve sayısal matematiksel fizik",
+        "link": "/library/l/l-04-sembolik-ve-sayisal-matematiksel-fizik/"
+      },
+      {
+        "id": "L.05",
+        "title": "Bilimsel yazım, ispat ve yayın",
+        "link": "/library/l/l-05-bilimsel-yazim-ispat-ve-yayin/"
+      },
+      {
+        "id": "L.06",
+        "title": "Bilimsel ekoller, akademisyenler ve araştırma kültürü",
+        "link": "/library/l/l-06-bilimsel-ekoller-akademisyenler-ve-arastirma-kulturu/"
+      }
+    ]
+  }
+]

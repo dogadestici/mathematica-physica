@@ -93,3 +93,5 @@ $$
 ### Önerilen ön koşullar
 - [K.03 — Kuantum alan teorisinin yapısı](/library/k/k-03-kuantum-alan-teorisinin-yapisi/)
 - [D.03 — Einstein–Hilbert eylemi ve alan denklemleri](/library/d/d-03-einsteinhilbert-eylemi-ve-alan-denklemleri/)
+
+<a href="/downloads/topic/k-04.md" download="topic-k-04.md">Markdown olarak indir (.md)</a>

@@ -74,3 +74,5 @@ Kontou’nun 2024 tarihli çalışması [5], kuantum enerji eşitsizliklerinin b
 - [G.01 — Enerji-momentum tensörü ve relativistik madde](/library/g/g-01-enerji-momentum-tensoru-ve-relativistik-madde/)
 - [G.03 — İzotropi, anizotropi ve homojenlik](/library/g/g-03-izotropi-anizotropi-ve-homojenlik/)
 - [G.04 — Enerji koşulları ve egzotik madde](/library/g/g-04-enerji-kosullari-ve-egzotik-madde/)
+
+<a href="/downloads/topic/g-07.md" download="topic-g-07.md">Markdown olarak indir (.md)</a>

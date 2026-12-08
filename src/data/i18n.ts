@@ -10,7 +10,7 @@ export const interfaceText = {
 		libraryTitle: 'Kütüphane',
 		libraryIntro: 'Bir konu grubunu açıp kayıtları inceleyin. Henüz yazılmamış konular iskelet olarak işaretlenir.',
 		groupCount: 'konu',
-		plannedContent: 'İskelet',
+		plannedContent: 'Planlandı',
 		skeletonLabel: 'Akademik içerik iskeleti',
 		prerequisitePending: 'Önerilen ön koşullar bu iskelet kaydında henüz eşleştirilmedi.',
 		focusMode: 'Odak modu',

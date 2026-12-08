@@ -4,7 +4,7 @@ import { fileURLToPath } from 'node:url';
 
 const root = resolve(fileURLToPath(new URL('..', import.meta.url)));
 const docsRoot = join(root, 'src/content/docs');
-const expectedGroups = { '0': 3, A: 8, B: 9, C: 9, D: 8, E: 10, F: 9, G: 8, H: 10, I: 6, J: 7, K: 7, L: 6 };
+const expectedGroups = { '0': 3, A: 8, B: 9, C: 9, D: 9, E: 12, F: 9, G: 9, H: 10, I: 7, J: 8, K: 7, L: 6, M: 9, N: 4, O: 11, P: 12, Q: 8, Z: 66 };
 const failures = [];
 
 function walk(directory) {
@@ -94,7 +94,7 @@ for (const { file, source } of topics) {
 	}
 }
 
-if (topics.length !== 100) failures.push(`expected 100 topic records; found ${topics.length}`);
+if (topics.length !== 216) failures.push(`expected 216 topic records; found ${topics.length}`);
 for (const [group, expected] of Object.entries(expectedGroups)) {
 	if (groupCounts[group] !== expected) failures.push(`group ${group}: expected ${expected} topics; found ${groupCounts[group]}`);
 }
@@ -118,7 +118,7 @@ for (const { file, source } of catalogs) {
 	if (!['skeleton', 'draft', 'ready'].includes(frontmatter(source, 'status'))) failures.push(`${file}: invalid catalog status`);
 	if (!frontmatter(source, 'catalogFields')) failures.push(`${file}: catalog field template missing`);
 }
-if (catalogs.length !== 5) failures.push(`expected 5 catalog pages; found ${catalogs.length}`);
+if (catalogs.length !== 6) failures.push(`expected 6 catalog pages; found ${catalogs.length}`);
 
 for (const { file, source } of typed) {
 	const referenced = [
