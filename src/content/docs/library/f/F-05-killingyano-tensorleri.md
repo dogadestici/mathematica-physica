@@ -1,6 +1,6 @@
 ---
 title: "Killing–Yano tensörleri"
-description: "Tanımlar, örnek hesaplar ve kaynaklarla matematiksel fizik dersi."
+description: "Killing–Yano tensörleri, paralel taşıma ve Kerr geometrisindeki gizli simetri."
 contentType: topic
 status: ready
 topicId: "F.05"

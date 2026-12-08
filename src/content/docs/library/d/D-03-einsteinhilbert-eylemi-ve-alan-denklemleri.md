@@ -1,6 +1,6 @@
 ---
 title: "Einstein–Hilbert eylemi ve alan denklemleri"
-description: "Açıklamalar, örnekler ve kaynaklarla matematiksel fizik dersi."
+description: "Einstein–Hilbert eyleminin varyasyonu, sınır terimleri ve Einstein alan denklemleri."
 contentType: topic
 status: ready
 topicId: "D.03"

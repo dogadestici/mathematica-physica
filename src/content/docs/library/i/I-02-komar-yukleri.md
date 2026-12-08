@@ -1,6 +1,6 @@
 ---
 title: "Komar yükleri"
-description: "Tarihsel bağlam, örnek hesaplar ve kaynaklarla matematiksel fizik dersi."
+description: "Killing simetrileriyle Komar kütlesi ve açısal momentumun yüzey integralleri."
 contentType: topic
 status: ready
 topicId: "I.02"

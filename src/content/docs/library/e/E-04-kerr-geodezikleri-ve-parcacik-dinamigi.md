@@ -1,6 +1,6 @@
 ---
 title: "Kerr geodezikleri ve parçacık dinamiği"
-description: "Kavramlar, türetimler ve kaynaklarla matematiksel fizik dersi."
+description: "Kerr uzayzamanında geodezik hareket, korunmuş nicelikler ve ayrılmış yörünge denklemleri."
 contentType: topic
 status: ready
 topicId: "E.04"

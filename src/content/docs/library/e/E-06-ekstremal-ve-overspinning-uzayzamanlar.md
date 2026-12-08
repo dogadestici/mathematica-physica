@@ -1,6 +1,6 @@
 ---
 title: "Ekstremal ve overspinning uzayzamanlar"
-description: "Kavramlar, türetimler ve kaynaklarla matematiksel fizik dersi."
+description: "Kerr–Newman ekstremallik sınırı, ufuklar ve aşırı döndürme düşünce deneyleri."
 contentType: topic
 status: ready
 topicId: "E.06"
@@ -18,11 +18,13 @@ outline: ["Okuma rehberi", "Temel kavramlar", "Örnek ve hesap", "Kaynakça"]
 
 ## Okuma rehberi
 
-Bir kara deliğin dönmesini veya yükünü artırdığımızı hayal edelim. Ufuk hep var kalır mı? Önce “ekstremal” sözcüğünün ne anlama geldiğini matematikten çıkaracağız. Sonra bir parçacık atarak sınırın aşılabileceğini iddia eden düşünce deneylerinin hangi adımlara bağlı olduğunu göreceğiz. Burada $G=c=1$, $M>0$ kullanıyoruz [1, 2].
+Bir kara deliğe açısal momentum veya elektrik yükü taşıran bir cisim gönderelim. Cismin getirdiği yük ya da dönme yeterince büyükse, ufuk denkleminin kökleri ortadan kalkabilir mi? Sorunun cazibesi buradan geliyor: Ufuksuz bir son durum elde edersek, genel göreliliğin kozmik sansür varsayımını sınamış oluruz.
 
-Bir kara deliğin dönmesini veya yükünü artırarak olay ufkunu ortadan kaldırabilir miyiz? Dışarıdan bakınca, fazla açısal momentum taşıyan bir parçacık göndermek ufuk denklemindeki sınırı aşmak için yeterli gibi görünebilir. Fakat parçacık kara deliğe gerçekten düşemiyorsa, yalnızca başlangıç ve son durumların sayılarıyla yapılan hesap fiziksel süreci anlatmaz.
+Wald 1974’te tam ekstremal bir kara deliğe parçacık gönderme deneyini inceledi. Parçacığın son durumu ekstremalliğin ötesine taşıyacak kadar açısal momentum taşıması, aynı zamanda ufuktan içeri girme koşuluyla çatışıyordu [2]. Bu sonuç, yakın fakat tam ekstremal olmayan bir başlangıç için de geçerli miydi? İlk bakışta küçük gibi görünen bu fark daha sonraki tartışmanın merkezine yerleşti.
 
-Robert Wald 1974’te ekstremal kara delikler için bu tür bir düşünce deneyini inceledi ([makale](https://doi.org/10.1016/0003-4916(74)90125-0)). Daha sonra Sorce ve Wald 2017’de belirli düzeneklerde ikinci mertebe etkilerin önemini araştırdı ([çalışma](https://arxiv.org/abs/1707.05862)). Her hesap kendi yaklaşımına bağlıdır; bu çalışmalar kozmik sansürün bütün biçimlerinin genel olarak kanıtlandığı anlamına gelmez. Önce parçacığın ufku geçebilmesi için gereken koşulu yazalım.
+1999’da Hubeny, yakın ekstremal Reissner–Nordström çözümünde test parçacığı yaklaşımının aşırı yüklenmeye izin veren bir aralık verebildiğini gösterdi [4]. Jacobson ve Sotiriou 2009’da benzer bir soruyu yakın ekstremal Kerr için sordu; ihmal edilen öz-kuvvet ve ışınım etkilerinin sonucu değiştirebileceğini belirttiler [5]. Barausse, Cardoso ve Khanna 2010’da ışınımsal etkileri inceledi [6]; Sorce ve Wald ise 2017’de ikinci mertebe pertürbasyonları sistematik olarak ele aldı [3]. Böylece soru yalnız bir cebir eşitsizliğinden çıkıp parçacık ile geometrinin karşılıklı etkisine dönüştü. Önce bu tartışmanın kullandığı ekstremallik sınırını kuralım.
+
+**Konvansiyonlar:** Dört boyutta $G=c=1$, metrik imzası $(-,+,+,+)$ ve $M>0$ kullanıyoruz; Riemann işareti [notasyon rehberindeki](/library/0/0-03-notasyon-birimler-ve-matematiksel-okuryazarlik-notation-and-conventions/) seçimdir. $Q_{\rm e}$ elektrik yüküdür.
 
 ## Bir karekökün anlattığı
 
@@ -72,13 +74,28 @@ Fakat parçacığın ufka gerçekten girebilmesi de gerekir. Geleceğe yönelmi�
 
 Bu hesap parçacığın ufka ulaşmasını $E,L$ ile ifade eden koşula ve test yaklaşımına dayanır; her olası madde modeli veya başlangıç verisi için genel bir kanıt değildir. Ekstremale yakın durumda birinci mertebeden hesapta yanıltıcı aralıklar ortaya çıkabilir. **Geri tepki**, parçacığın alan ve geometri üzerindeki etkisini; **öz-kuvvet**, parçacığın kendi pertürbasyonuyla etkileşimini anlatır. Sorce–Wald analizi belirli varsayımlarda ikinci mertebe katkıları sistematik biçimde hesaba katar [3]. Kozmik sansürün kapsamı için hangi madde koşullarının ve dinamik varsayımların kullanıldığı açıkça söylenmelidir.
 
-Sorce ve Wald [2017’de](https://arxiv.org/abs/1707.05862) belirli enerji ve pertürbasyon varsayımları altında ikinci mertebe katkıları ele aldı. [2025 tarihli başka bir ön baskı](https://arxiv.org/abs/2509.05087) farklı kütleçekim modellerindeki benzer düşünce deneylerini araştırıyor; bunlar genel görelilikte kozmik sansürün bütün biçimlerine ilişkin nihai kanıt değildir.
+## Alanın bugünkü yönleri
+
+Test parçacığı hesaplarında temel mesele, yakalanma ve ekstremallik eşitsizliklerini aynı yaklaşık mertebede karşılaştırmaktır [4, 5]. Öz-kuvvet çalışmaları ise cismin kendi alanıyla etkileşimini ve ışınım kaybını hesaba katar; örneğin Colleoni ve Barack 2015’te Kerr üzerinde öz-kuvvetin etkisini araştırdı [7]. Üçüncü bir yol, Sorce–Wald’ın kanonik enerji ve ikinci mertebe pertürbasyon yöntemidir [3].
+
+Genel göreliliğin dışındaki modellerde ufuk denklemi ve parçacığın bağlaşımı değişebilir. Biswas, Sadhu ve Sarkar’ın 2026’da yayımlanan çalışması [8], Kerr–Newman dışındaki belirli dönen kara delik modellerinde yükleme süreçlerini bu açıdan inceler. Bu çalışmaların sonuçları seçilen kuramın denklemleri ve madde koşullarıyla birlikte okunmalıdır.
+
+## Varsayımlar ve geçerlilik sınırları
+
+Yukarıdaki eşitsizlik hesabı geleceğe yönelmiş test parçacıkları ve ekstremal Kerr başlangıcı içindir. Geri tepki, öz-kuvvet, ufuk ötesi küresel geometri ve farklı madde modelleri ayrıca araştırılır; bu tek örnek genel kozmik sansür varsayımının ispatı değildir.
 
 ## Kaynakça
 
 1. David Tong, [*General Relativity*, §6](https://www.damtp.cam.ac.uk/user/tong/gr/grhtml/S6.html): ufuklar, ekstremallik ve Kerr–Newman.
 2. Robert Wald, [“Gedanken experiments to destroy a black hole”](https://doi.org/10.1016/0003-4916(74)90125-0), *Annals of Physics* 82 (1974), 548–556.
 3. Jonathan Sorce ve Robert M. Wald, [“Gedanken Experiments to Destroy a Black Hole II: Kerr–Newman”](https://arxiv.org/abs/1707.05862): ikinci mertebe pertürbasyon analizi.
+
+
+4. Veronika E. Hubeny (1999), [Overcharging a Black Hole and Cosmic Censorship](https://arxiv.org/abs/gr-qc/9808043).
+5. Ted Jacobson ve Thomas P. Sotiriou (2009), [Over-spinning a black hole with a test body](https://arxiv.org/abs/0907.4146).
+6. Enrico Barausse, Vitor Cardoso ve Gaurav Khanna (2010), [Test bodies and naked singularities: is the self-force the cosmic censor?](https://arxiv.org/abs/1008.5159).
+7. Marc Colleoni ve Leor Barack (2015), [Overspinning a Kerr black hole: the effect of self-force](https://arxiv.org/abs/1501.07330).
+8. Shauvik Biswas, Amruta Sadhu ve Sudipta Sarkar (2026), [Overcharging Extremal Rotating Black Holes](https://arxiv.org/abs/2509.05087).
 
 ## Ön koşullar ve konu bağlantıları
 

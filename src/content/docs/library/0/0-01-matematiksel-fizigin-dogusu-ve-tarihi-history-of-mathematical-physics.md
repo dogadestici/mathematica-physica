@@ -66,7 +66,7 @@ Kerr uzayzamanında hareketin incelenmesi, Hamilton–Jacobi yöntemlerini ve Ca
 
 ## Türkiye'den bir kesit
 
-Türkiye'deki teorik ve matematiksel fizik tarihi tek bir kişinin öyküsünden ibaret değildir. Boğaziçi Üniversitesi arşivine göre Feza Gürsey, 1951'de İstanbul Üniversitesi Tatbiki Matematik Kürsüsü'ne atandı; 1950'lerde Fikret Kortel ve Cahit Arf ile birlikte yeni fikirlerin tartışıldığı seminerler ve dersler düzenledi [9]. ODTÜ'nün tarihçesinde ise bölümdeki erken araştırma alanları arasında matematiksel fizik de sayılır [10]. Bu iki örnek, daha geniş bir kurumsal ve bilimsel tarihin yalnızca başlangıç noktalarıdır.
+Türkiye'deki teorik ve matematiksel fizik tarihi tek bir kişinin öyküsünden ibaret değildir. Boğaziçi Üniversitesi arşivine göre Feza Gürsey, 1951'de İstanbul Üniversitesi Tatbiki Matematik Kürsüsü'ne atandı; 1950'lerde Fikret Kortel ve Cahit Arf ile birlikte yeni fikirlerin tartışıldığı seminerler ve dersler düzenledi [9]. ODTÜ'nün tarihçesinde ise bölümdeki erken araştırma alanları arasında matematiksel fizik de sayılır [10]. Aynı yıllarda Erdal İnönü ile Eugene Wigner, fiziksel simetri grupları arasındaki limit ilişkisini inceliyordu. İnönü, o dönemi anlatırken Galilei grubu temsillerindeki bir sorudan yola çıktıklarını; genelleştirdikleri daralma fikrinin makalesini Türkiye’ye dönüşünün ardından yazışarak tamamladıklarını anlatır [11, 12]. 1953 tarihli çalışmaları bugün İnönü–Wigner grup daralması adıyla bilinir. Bu yöntem, farklı fiziksel rejimlerdeki simetrilerin nasıl ilişkilendirilebileceğini anlamak için bir köprü kurar.
 
 <a id="2-kalem-ve-kagit"></a>
 ## Kısa hesap: dairesel yörünge ve Kepler ölçeği
@@ -107,7 +107,7 @@ Bu çizgi bugünkü hesaplara da uzanır: Yihan Shen ve Yajuan Sun’ın [2024 �
 
 ## Kaynakça ve doğrulama
 
-1. Stanford Encyclopedia of Philosophy, [“Medieval Skepticism”](https://plato.stanford.edu/entries/skepticism-medieval/). İbnü'l-Heysem'in optiği ve sonraki okurları.
+1. İbnü’l-Heysem, [The Optics of Ibn al-Haytham, Books I–III](https://commons.warburg.sas.ac.uk/downloads/z603qx40z?locale=en), çev. ve yorum A. I. Sabra, Warburg Institute, 1989.
 2. Max Planck Institute for Gravitational Physics, [“Kepler's laws”](https://www.einstein-online.info/en/explandict/keplers-laws/). Kepler yasaları ile Newton mekaniği ilişkisi.
 3. Royal Society, [*Principia* katalog kaydı](https://catalogues.royalsociety.org/CalmView/Record.aspx?id=18577&src=CalmView.CatalogL) ve [Newton hakkında](https://royalsociety.org/news/2012/newton-death-mask-3d/). Yayın tarihi ve kalkülüs bağlamı.
 4. University of St Andrews, MacTutor, [Riemann biyografisi](https://mathshistory.st-andrews.ac.uk/Biographies/Riemann/). 1854 dersi.
@@ -117,6 +117,8 @@ Bu çizgi bugünkü hesaplara da uzanır: Yihan Shen ve Yajuan Sun’ın [2024 �
 8. Christian Heinicke ve Friedrich W. Hehl, [*Schwarzschild and Kerr Solutions of Einstein's Field Equation*](https://arxiv.org/abs/1503.02172), 2015. Çözümlere ve tarihsel bağlamlarına giriş.
 9. Boğaziçi Üniversitesi Arşivleri, [Feza Gürsey dijital sergisi](https://bogaziciarsivleri.bogazici.edu.tr/sergi/gursey.php). Türkiye'deki seminer ve kurum bağlamı.
 10. ODTÜ Fen Edebiyat Fakültesi, [Fizik Bölümü tarihçesi](https://fef2.metu.edu.tr/node/71). Bölümdeki erken araştırma alanları.
+11. Erdal İnönü ve Eugene P. Wigner (1953), [On the Contraction of Groups and Their Representations](https://pmc.ncbi.nlm.nih.gov/articles/PMC1063815/).
+12. Erdal İnönü, [çalışmanın doğuşuna ilişkin kişisel anlatım](https://ysfine.com/wigner/inonu.pdf).
 
 
 <a href="/downloads/topic/0-01.md" download="topic-0-01.md">Markdown olarak indir (.md)</a>

@@ -1,6 +1,6 @@
 ---
 title: "Carter sabiti ve Kerr'deki gizli simetri"
-description: "Tanımlar, örnek hesaplar ve kaynaklarla matematiksel fizik dersi."
+description: "Kerr geometrisinde Hamilton–Jacobi ayrılması, Carter sabiti ve Killing tensörü."
 contentType: topic
 status: ready
 topicId: "F.04"
@@ -8,9 +8,6 @@ groupCode: "F"
 prerequisites: ["E.03", "E.04", "F.03"]
 prerequisiteReview: mapped
 relatedTopics: ["E.03", "E.04", "F.03"]
-conceptIds: ["kerr-metric"]
-personIds: ["roy-kerr"]
-referenceIds: ["kerr-1963", "kerr-biography"]
 scope: |
   Brandon Carter'ın çalışmaları, Kerr Hamilton–Jacobi ayrımı, dördüncü bağımsız integral, Carter sabiti konvansiyonları, Killing tensöründen ilk integral, radyal ve açısal hareket, 4 boyutlu kotanjant faz uzayının doğru serbestlik derecesi sayımı (8 boyut, kısıtlar ayrıca ele alınır), Liouville integrallenebilirliği, genel ve ekvatoryal hareket farkı, pertürbe metriklerde Carter benzeri integraller.
 outline: ["Okuma rehberi", "Temel kavramlar", "Örnek ve hesap", "Kaynakça"]
@@ -20,15 +17,11 @@ outline: ["Okuma rehberi", "Temel kavramlar", "Örnek ve hesap", "Kaynakça"]
 
 ## Okuma rehberi
 
-Kerr kara deliği çevresinde bir parçacığın enerjisini ve dönme ekseni etrafındaki açısal momentumunu biliyoruz. Yine de parçacık ekvator düzleminden çıkıyorsa, yalnızca bu iki sayı hareketin bütün yönlerini anlatmaz. Brandon Carter'ın bulduğu ek sabit, kutupsal hareketin de düzenli biçimde incelenmesini sağlar [1, 2]. Bu bölümde daha önce [Kerr yörüngelerinde](/library/e/e-04-kerr-geodezikleri-ve-parcacik-dinamigi/) kullandığımız $\mathcal Q$'nun nereden geldiğini ve ne anlama geldiğini göreceğiz.
+Bu bölümde Kerr yörüngelerindeki Carter sabitinin nereden geldiğini ve kutupsal hareketi nasıl belirlediğini göreceğiz. $G=c=1$ ve $(-,+,+,+)$ imzasını kullanıyoruz; $M$ kütle, $a=J/M$ dönme parametresi, $\Delta=r^2-2Mr+a^2$ ve $\Sigma=r^2+a^2\cos^2\theta$’dır. Buradaki $\mathcal Q$ elektrik yükü değildir.
 
-$G=c=1$, $(-,+,+,+)$ kullanıyoruz. $M$ kara deliğin kütlesi, $a=J/M$ dönme parametresi ve $\Delta=r^2-2Mr+a^2$, $\Sigma=r^2+a^2\cos^2\theta$ olsun. $\mathcal Q$ **elektrik yükü değildir**.
+Kerr çözümü 1963’te ortaya konduğunda, dönmenin uzayzamanı nasıl değiştirdiğini biliyorduk; fakat bu geometride genel bir yörüngeyi çözmek başka bir işti. Zaman ötelemesi enerjiyi, dönme ekseni çevresindeki simetri de açısal momentumun bir bileşenini korur. Ekvator düzleminden ayrılan bir parçacık için bunlara bir bilgi daha gerekir.
 
-Carter [1968’de](https://doi.org/10.1103/PhysRev.174.1559), Kerr ailesinde Hamilton–Jacobi denkleminin ayrıldığını gösterdiğinde, enerjiden ve eksenel açısal momentumdan farklı bir sabit ortaya çıktı. Soru, bu sabitin nereden geldiği ve genel eğimli yörüngelerin hangi enlemlere ulaşabileceğiydi.
-
-Kerr çözümü yayımlandığında dönme geometrisinin bulunmuş olması, bu geometrideki yörüngelerin kolayca hesaplanacağı anlamına gelmiyordu. Zaman ötelemesi ve eksen çevresindeki dönme iki açık simetri veriyordu. Ama genel bir parçacık yörüngesi ekvator düzleminde kalmadığından bu iki bilgi hesabı tamamlamıyordu.
-
-Brandon Carter 1968’de başka bir kapı buldu: Hamilton–Jacobi denklemi uygun koordinatlarda radyal ve açısal değişkenlere ayrılıyordu ([özgün çalışma](https://doi.org/10.1103/PhysRev.174.1559)). Bu ayrılmadan yeni bir sabit çıktı. Daha sonra onun ikinci dereceden bir Killing tensörüyle ilişkisi anlaşıldı: Demek ki korunmuş bir niceliğin arkasında her zaman açıkça görülen bir dönme veya öteleme olması gerekmiyordu. Aşağıda önce bu sabitin neyi saydığını, sonra geometrik kökenini inceleyeceğiz.
+Brandon Carter 1968’de Hamilton–Jacobi denklemini ayrıştırarak bu eksik bilgiyi buldu [1]. İki yıl sonra Walker ve Penrose, Kerr’i de içeren bir uzayzaman sınıfında ikinci dereceden ilk integrallerin geometrik kökenini inceledi [2]. Hesabın ilginç yanı, yeni sabitin görünür bir öteleme ya da dönmeden gelmemesidir. Şimdi ayrılmanın nasıl çalıştığını satır satır görelim.
 
 ## İki görünür simetri, bir ek sabit
 
@@ -48,7 +41,26 @@ olup $\mu=1$ birim kütleli zamansı, $\mu=0$ null hareketi gösterir. $H$'nin s
 
 ## Ayrılma sabitini okuyalım
 
-Hamilton–Jacobi fonksiyonunu $S=-Et+L_z\varphi+S_r(r)+S_\theta(\theta)+\mu^2s/2$ diye ayırıp $g^{\mu\nu}\partial_\mu S\partial_\nu S=-\mu^2$ denklemine yerleştirelim. $s$ uygun afin parametredir. $\Sigma$ ile çarpılınca, radyal terimler ile yalnızca $\theta$'ya bağlı terimler ayrılır. Ayrılan açısal bölümden
+Hamilton–Jacobi fonksiyonunu $S=-Et+L_z\varphi+S_r(r)+S_\theta(\theta)+\mu^2s/2$ olarak seçelim. $p_\mu=\partial_\mu S$ ve $g^{\mu\nu}p_\mu p_\nu=-\mu^2$ kullanacağız. Boyer–Lindquist koordinatlarında, işimize yarayan ters metrik bileşenleri [1, 3]
+
+$$
+\begin{aligned}
+\Sigma g^{rr}&=\Delta,&\quad \Sigma g^{\theta\theta}&=1,\\
+\Sigma g^{tt}&=-\frac{(r^2+a^2)^2}{\Delta}+a^2\sin^2\theta,\\
+\Sigma g^{t\varphi}&=-\frac{a(r^2+a^2)}{\Delta}+a,\\
+\Sigma g^{\varphi\varphi}&=\frac1{\sin^2\theta}-\frac{a^2}{\Delta}.
+\end{aligned}
+$$
+
+$\Delta\ne0$ ve $\sin\theta\ne0$ olan bu koordinat bölgesinde yerine koyup her tarafı $\Sigma$ ile çarpalım. Çapraz terimde $2g^{t\varphi}p_tp_\varphi=-2E L_zg^{t\varphi}$ kullanıldığını unutmayalım:
+
+$$
+0=\underbrace{\Delta p_r^2-\frac{[(r^2+a^2)E-aL_z]^2}{\Delta}+\mu^2r^2}_{\text{yalnız }r}
++\underbrace{p_\theta^2+\left(\frac{L_z}{\sin\theta}-aE\sin\theta\right)^2+\mu^2a^2\cos^2\theta}_{\text{yalnız }\theta}.
+$$
+
+Birbirinden bağımsız $r$ ve $\theta$ değişkenlerine bağlı bu iki ifade aynı toplamı verdiğine göre her biri bir sabite eşit olmalıdır. Açısal ifadeye $K$ diyelim. Kareyi açıp sabit $(L_z-aE)^2$ terimini çıkarırsak $\mathcal Q=K-(L_z-aE)^2$ ve
+
 
 $$
 \mathcal Q=p_\theta^2+\cos^2\theta
@@ -92,17 +104,38 @@ Hesabı kontrol edelim: $L^2-L_z^2=p_\theta^2+L_z^2(1/\sin^2\theta-1)=p_\theta^2
 
 Carter'ın ayrılma sabiti, uygun bir ikinci mertebe Killing tensörünün momentumla çarpımından $K=K^{\mu\nu}p_\mu p_\nu$ olarak elde edilebilir. Bu tensör, metriğin ve Killing vektörlerinin basit simetrik çarpımlarına indirgenemeyen bir yapıyı kodlar [2].
 
+Bu konvansiyonda kovaryant momentumlarla kullanabileceğimiz açık bir seçim
+
+$$
+K^{\mu\nu}=\delta^\mu_\theta\delta^\nu_\theta+
+\frac{\delta^\mu_\varphi\delta^\nu_\varphi}{\sin^2\theta}
++a^2\sin^2\theta\,\delta^\mu_t\delta^\nu_t
++2a\,\delta^{(\mu}_t\delta^{\nu)}_\varphi
+-a^2\cos^2\theta\,g^{\mu\nu}
+$$
+
+biçimindedir. Parantez simetrizasyonu yarım katsayılıdır. $p_t=-E$ ve $g^{\mu\nu}p_\mu p_\nu=-\mu^2$ koyduğumuzda sırasıyla $p_\theta^2$, $L_z^2/\sin^2\theta$, $a^2E^2\sin^2\theta$, $-2aEL_z$ ve $a^2\mu^2\cos^2\theta$ elde ederiz. Toplam, az önceki açısal $K$ ifadesinin tam kendisidir. Killing–Yano iki formundan kurulan tensör için kaynaklardaki farklı metrik ve Killing vektörü çarpımları, bu $K$ seçimine başka korunmuş niceliklerin eklenmesine karşılık gelebilir; ayrıntılı geometrik yapı [Killing–Yano bölümünde](/library/f/f-05-killingyano-tensorleri/) incelenir [3].
+
 Dört boyutlu uzayzamanın kotanjant faz uzayı $T^*M$ **sekiz boyutludur**: dört konum ve dört momentum bileşeni vardır. Geodezik Hamiltonyen sistem için $H,E,L_z,K$, genel düzenli bölgelerde fonksiyonel olarak bağımsız ve çiftler hâlinde Poisson parantezleri sıfır olan dört integraldir. Bu, dört serbestlik dereceli sistem için Liouville integrallenebilirliği sağlar. Belirli bir kütle kabuğunu seçmek ve yeniden parametreleme serbestliğini ele almak ayrı adımlardır; bunları baştan yapıp faz uzayının boyutunu açıklamasız değiştirmiyoruz [3]. Özel yörüngelerde bağımsızlık kaybolabileceğinden “her noktada” demiyoruz.
 
-Tam integrallenebilirlik bir yörüngenin mutlaka kapalı olduğu veya bütün integrallerin başlangıçtan beri bilindiği anlamına gelmez. Kerr'den farklı bir pertürbe metrikte de Carter benzeri bir sabidin sürüp sürmediği ayrıca denetlenmelidir; yalnızca metriğin Kerr'e yakın olması exact bir Killing tensörünü garanti etmez.
+Tam integrallenebilirlik bir yörüngenin mutlaka kapalı olduğu veya bütün integrallerin başlangıçtan beri bilindiği anlamına gelmez. Kerr'den farklı bir pertürbe metrikte de Carter benzeri bir sabitin sürüp sürmediği ayrıca denetlenmelidir; yalnızca metriğin Kerr'e yakın olması exact bir Killing tensörünü garanti etmez.
 
-He ve Li’nin [2024 ön baskısı](https://arxiv.org/abs/2407.11178), belirli başka metriklerde gizli simetriler, null yörüngeler ve foton bölgelerini inceliyor. Bu, Carter’ın sorusunun genelleştirilmesidir; her alternatif geometride Kerr’deki aynı sabitin bulunduğu iddiası değildir.
+## Araştırmanın devamı
+
+Carter sabiti yalnız parçacık yörüngelerinin hesabında değil, dalga denklemlerinin ayrılmasında da önem taşır. Kerr’de skaler alan ve belirli spinli alanlar için ayrılma, kara deliğin saçılma ve titreşim problemlerini daha küçük denklemlere indirger [3]. Birinci araştırma çizgisi, bu yöntemin Kerr–NUT–(A)dS gibi daha geniş çözüm ailelerine hangi geometrik yapı sayesinde taşındığıdır.
+
+İkinci çizgide, bilinen metrikten simetri bulmak yerine bir Killing tensörü verilip bu tensörle uyumlu metrikler aranır. He ve Li 2024’te böyle bir başlangıçla ters metrik üzerindeki denklemleri ve bazı null yörünge problemlerini inceledi [4]. Üçüncü çizgi, Kerr’den sapmaların veya dış alanların ek integrali hangi mertebede koruduğunu araştırır. Burada yaklaşık korunumla tam Killing tensörü birbirinden ayrılır: yaklaşımın hata mertebesi ve hareketin ne kadar süre incelendiği sonucun parçasıdır.
+
+## Varsayımlar ve geçerlilik sınırları
+
+Hesap dört boyutlu Kerr vakumunda, seçilen Boyer–Lindquist koordinat bölgesinde ve afin parametreli geodezikler içindir. Bağımsızlık ifadesi düzenli genel faz uzayı noktalarında geçerlidir; koordinat ekseni, ufuk ve özel yörüngeler uygun sınırlarla ayrıca ele alınır.
 
 ## Kaynakça
 
 1. Brandon Carter, [“Global Structure of the Kerr Family of Gravitational Fields”](https://doi.org/10.1103/PhysRev.174.1559), *Physical Review* 174 (1968), 1559–1571.
 2. Martin Walker ve Roger Penrose, [“On quadratic first integrals of the geodesic equations for type [22] spacetimes”](https://doi.org/10.1007/BF01649445), *Communications in Mathematical Physics* 18 (1970), 265–274.
 3. Valeri P. Frolov, Pavel Krtouš ve David Kubizňák, [“Black holes, hidden symmetries, and complete integrability”](https://arxiv.org/abs/1705.05482).
+4. Song He ve Yi Li (2024), [Spacetime with prescribed hidden symmetry](https://arxiv.org/abs/2407.11178).
 
 ## Ön koşullar ve konu bağlantıları
 
@@ -110,17 +143,5 @@ He ve Li’nin [2024 ön baskısı](https://arxiv.org/abs/2407.11178), belirli b
 - [E.03 — Kerr uzayzamanının geometrisi](/library/e/e-03-kerr-uzayzamaninin-geometrisi/)
 - [E.04 — Kerr geodezikleri ve parçacık dinamiği](/library/e/e-04-kerr-geodezikleri-ve-parcacik-dinamigi/)
 - [F.03 — Killing tensörleri ve gizli simetriler](/library/f/f-03-killing-tensorleri-ve-gizli-simetriler/)
-
-## Kaynaklar, araştırmacılar ve kavramlar
-
-### Kaynaklar
-- [Gravitational Field of a Spinning Mass as an Example of Algebraically Special Metrics](/sources/#kerr-1963)
-- [Roy Patrick Kerr — Biography](/sources/#kerr-biography)
-
-### Araştırmacılar
-- [Roy P. Kerr](/people/#roy-kerr)
-
-### Kavramlar
-- [Kerr metriği / Kerr metric](/catalogs/glossary/#kerr-metric)
 
 <a href="/downloads/topic/f-04.md" download="topic-f-04.md">Markdown olarak indir (.md)</a>

@@ -1,6 +1,6 @@
 ---
 title: "Killing tensörleri ve gizli simetriler"
-description: "Tanımlar, örnek hesaplar ve kaynaklarla matematiksel fizik dersi."
+description: "Killing tensörleri, ikinci dereceden korunumlar ve geodezik hareketin gizli simetrileri."
 contentType: topic
 status: ready
 topicId: "F.03"

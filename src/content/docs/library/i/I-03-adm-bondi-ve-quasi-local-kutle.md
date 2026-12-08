@@ -1,6 +1,6 @@
 ---
 title: "ADM, Bondi ve quasi-local kütle"
-description: "Tarihsel bağlam, örnek hesaplar ve kaynaklarla matematiksel fizik dersi."
+description: "ADM ve Bondi kütleleri, asimptotik sınırlar ve yarı yerel enerji kavramı."
 contentType: topic
 status: ready
 topicId: "I.03"
